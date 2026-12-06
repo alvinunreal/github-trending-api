@@ -2,48 +2,16 @@
   "title": "GitHub Rust Languages Monthly Trending",
   "description": "Monthly Trending of Rust Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sun, 06 Dec 2026 07:10:23 GMT",
+  "pubDate": "Sun, 06 Dec 2026 13:07:09 GMT",
   "items": [
-    {
-      "title": "vercel-labs/agent-browser",
-      "url": "https://github.com/vercel-labs/agent-browser",
-      "description": "Browser automation CLI for AI agents",
-      "language": "Rust",
-      "languageColor": "#dea584",
-      "stars": "55,681",
-      "forks": "3,881",
-      "addStars": "10,182",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/366502?s=40&v=4",
-          "name": "ctate",
-          "url": "https://github.com/ctate"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/51397083?s=40&v=4",
-          "name": "Railly",
-          "url": "https://github.com/Railly"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/70215676?s=40&v=4",
-          "name": "lahfir",
-          "url": "https://github.com/lahfir"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
-        }
-      ]
-    },
     {
       "title": "LadybirdBrowser/ladybird",
       "url": "https://github.com/LadybirdBrowser/ladybird",
       "description": "Truly independent web browser",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "70,662",
-      "forks": "3,416",
+      "stars": "70,693",
+      "forks": "3,418",
       "addStars": "4,018",
       "contributors": [
         {
@@ -74,13 +42,45 @@
       ]
     },
     {
+      "title": "vercel-labs/agent-browser",
+      "url": "https://github.com/vercel-labs/agent-browser",
+      "description": "Browser automation CLI for AI agents",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": "55,712",
+      "forks": "3,883",
+      "addStars": "10,182",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/366502?s=40&v=4",
+          "name": "ctate",
+          "url": "https://github.com/ctate"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/51397083?s=40&v=4",
+          "name": "Railly",
+          "url": "https://github.com/Railly"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/70215676?s=40&v=4",
+          "name": "lahfir",
+          "url": "https://github.com/lahfir"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        }
+      ]
+    },
+    {
       "title": "anomalyco/hex",
       "url": "https://github.com/anomalyco/hex",
       "description": "Local voice dictation for mac, windows and linux",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "9,724",
-      "forks": "704",
+      "stars": "9,735",
+      "forks": "708",
       "addStars": "4,517",
       "contributors": [
         {
@@ -106,35 +106,13 @@
       ]
     },
     {
-      "title": "vercel-labs/agent-desktop",
-      "url": "https://github.com/vercel-labs/agent-desktop",
-      "description": "Computer use CLI for AI agents",
-      "language": "Rust",
-      "languageColor": "#dea584",
-      "stars": "28,244",
-      "forks": "2,112",
-      "addStars": "11,914",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/70215676?s=40&v=4",
-          "name": "lahfir",
-          "url": "https://github.com/lahfir"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/366502?s=40&v=4",
-          "name": "ctate",
-          "url": "https://github.com/ctate"
-        }
-      ]
-    },
-    {
       "title": "rustdesk/rustdesk",
       "url": "https://github.com/rustdesk/rustdesk",
       "description": "An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "133,446",
-      "forks": "21,765",
+      "stars": "133,492",
+      "forks": "21,783",
       "addStars": "5,398",
       "contributors": [
         {
@@ -165,12 +143,34 @@
       ]
     },
     {
+      "title": "vercel-labs/agent-desktop",
+      "url": "https://github.com/vercel-labs/agent-desktop",
+      "description": "Computer use CLI for AI agents",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": "28,266",
+      "forks": "2,111",
+      "addStars": "11,914",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/70215676?s=40&v=4",
+          "name": "lahfir",
+          "url": "https://github.com/lahfir"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/366502?s=40&v=4",
+          "name": "ctate",
+          "url": "https://github.com/ctate"
+        }
+      ]
+    },
+    {
       "title": "astral-sh/ruff",
       "url": "https://github.com/astral-sh/ruff",
       "description": "An extremely fast Python linter and code formatter, written in Rust.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "51,852",
+      "stars": "51,861",
       "forks": "2,860",
       "addStars": "2,456",
       "contributors": [
@@ -202,8 +202,8 @@
       "description": "Tiny, Performant & 100% Native client for Discord made in Rust",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "2,119",
-      "forks": "246",
+      "stars": "2,131",
+      "forks": "249",
       "addStars": "1,132",
       "contributors": [
         {
@@ -234,34 +234,39 @@
       ]
     },
     {
-      "title": "pbakaus/impeccable",
-      "url": "https://github.com/pbakaus/impeccable",
-      "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
+      "title": "rust-lang/cargo",
+      "url": "https://github.com/rust-lang/cargo",
+      "description": "The Rust package manager",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "122,650",
-      "forks": "7,483",
-      "addStars": "19,302",
+      "stars": "15,872",
+      "forks": "3,306",
+      "addStars": "235",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/43004?s=40&v=4",
-          "name": "pbakaus",
-          "url": "https://github.com/pbakaus"
+          "avatar": "https://avatars.githubusercontent.com/u/3372342?s=40&v=4",
+          "name": "bors",
+          "url": "https://github.com/bors"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
+          "avatar": "https://avatars.githubusercontent.com/u/60961?s=40&v=4",
+          "name": "epage",
+          "url": "https://github.com/epage"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/32850166?s=40&v=4",
-          "name": "abdulwahabone",
-          "url": "https://github.com/abdulwahabone"
+          "avatar": "https://avatars.githubusercontent.com/u/14314532?s=40&v=4",
+          "name": "weihanglo",
+          "url": "https://github.com/weihanglo"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/199161495?s=40&v=4",
-          "name": "cursoragent",
-          "url": "https://github.com/cursoragent"
+          "avatar": "https://avatars.githubusercontent.com/u/43198?s=40&v=4",
+          "name": "ehuss",
+          "url": "https://github.com/ehuss"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/64996?s=40&v=4",
+          "name": "alexcrichton",
+          "url": "https://github.com/alexcrichton"
         }
       ]
     },
@@ -271,8 +276,8 @@
       "description": "Build smaller, faster, and more secure desktop and mobile applications with a web frontend.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "113,594",
-      "forks": "4,268",
+      "stars": "113,602",
+      "forks": "4,270",
       "addStars": "1,936",
       "contributors": [
         {
@@ -298,13 +303,72 @@
       ]
     },
     {
+      "title": "pbakaus/impeccable",
+      "url": "https://github.com/pbakaus/impeccable",
+      "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": "122,792",
+      "forks": "7,493",
+      "addStars": "19,302",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/43004?s=40&v=4",
+          "name": "pbakaus",
+          "url": "https://github.com/pbakaus"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/32850166?s=40&v=4",
+          "name": "abdulwahabone",
+          "url": "https://github.com/abdulwahabone"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/199161495?s=40&v=4",
+          "name": "cursoragent",
+          "url": "https://github.com/cursoragent"
+        }
+      ]
+    },
+    {
+      "title": "GyulyVGC/sniffnet",
+      "url": "https://github.com/GyulyVGC/sniffnet",
+      "description": "Comfortably monitor your network traffic 🕵️‍♂️",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": "43,595",
+      "forks": "2,038",
+      "addStars": "1,772",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/100347457?s=40&v=4",
+          "name": "GyulyVGC",
+          "url": "https://github.com/GyulyVGC"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/101053125?s=40&v=4",
+          "name": "Crirock",
+          "url": "https://github.com/Crirock"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/48846352?s=40&v=4",
+          "name": "joshuamegnauth54",
+          "url": "https://github.com/joshuamegnauth54"
+        }
+      ]
+    },
+    {
       "title": "confeden/Antigravity",
       "url": "https://github.com/confeden/Antigravity",
       "description": "Antigravity в России без VPN и смены региона аккаунта Google",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "2,090",
-      "forks": "111",
+      "stars": "2,096",
+      "forks": "112",
       "addStars": "912",
       "contributors": [
         {
@@ -320,71 +384,39 @@
       ]
     },
     {
-      "title": "ModernRelay/omnigraph",
-      "url": "https://github.com/ModernRelay/omnigraph",
-      "description": "Object-storage native graph database with branching and typed ontology",
+      "title": "aimod-cc/Agent2API",
+      "url": "https://github.com/aimod-cc/Agent2API",
+      "description": "Local AI routing gateway with Agent client takeover — reuse existing client logins, call 50+ AI clients through one base URL, with unified OpenAI / Anthropic / Images APIs, multi-account routing, check-in, balance and request reports · 本地 AI 路由网关 + Agent 客户端接管：复用各家客户端登录态，一个 base_url 调用 50+ 家模型额度，统一 OpenAI / Anthropic / 生图接口，多账号选路、签到、余额与请求报表一体管理",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "3,426",
-      "forks": "354",
-      "addStars": "1,543",
+      "stars": "3,305",
+      "forks": "907",
+      "addStars": "1,408",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/176176572?s=40&v=4",
-          "name": "aaltshuler",
-          "url": "https://github.com/aaltshuler"
+          "avatar": "https://avatars.githubusercontent.com/u/57995614?s=40&v=4",
+          "name": "aimod-cc",
+          "url": "https://github.com/aimod-cc"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/6823991?s=40&v=4",
-          "name": "ragnorc",
-          "url": "https://github.com/ragnorc"
+          "avatar": "https://avatars.githubusercontent.com/u/144605632?s=40&v=4",
+          "name": "shadyrispy",
+          "url": "https://github.com/shadyrispy"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
+          "avatar": "https://avatars.githubusercontent.com/u/162561395?s=40&v=4",
+          "name": "noobxiaomeng",
+          "url": "https://github.com/noobxiaomeng"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/13484327?s=40&v=4",
-          "name": "azimafroozeh",
-          "url": "https://github.com/azimafroozeh"
-        }
-      ]
-    },
-    {
-      "title": "Universal-Debloater-Alliance/universal-android-debloater-next-generation",
-      "url": "https://github.com/Universal-Debloater-Alliance/universal-android-debloater-next-generation",
-      "description": "Cross-platform GUI written in Rust using ADB to debloat non-rooted Android devices. Improve your privacy, the security and battery life of your device.",
-      "language": "Rust",
-      "languageColor": "#dea584",
-      "stars": "10,554",
-      "forks": "473",
-      "addStars": "822",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/50231698?s=40&v=4",
-          "name": "AnonymousWP",
-          "url": "https://github.com/AnonymousWP"
+          "avatar": "https://avatars.githubusercontent.com/u/149155411?s=40&v=4",
+          "name": "coulsontl",
+          "url": "https://github.com/coulsontl"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/55300518?s=40&v=4",
-          "name": "0x192",
-          "url": "https://github.com/0x192"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/72750891?s=40&v=4",
-          "name": "Frigyes06",
-          "url": "https://github.com/Frigyes06"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/76864299?s=40&v=4",
-          "name": "Rudxain",
-          "url": "https://github.com/Rudxain"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/107522312?s=40&v=4",
-          "name": "lavafroth",
-          "url": "https://github.com/lavafroth"
+          "avatar": "https://avatars.githubusercontent.com/u/261020116?s=40&v=4",
+          "name": "Rat0323",
+          "url": "https://github.com/Rat0323"
         }
       ]
     },
@@ -394,7 +426,7 @@
       "description": "A batteries-included framework for building web apps",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "7,424",
+      "stars": "7,427",
       "forks": "319",
       "addStars": "1,128",
       "contributors": [
@@ -421,29 +453,34 @@
       ]
     },
     {
-      "title": "GyulyVGC/sniffnet",
-      "url": "https://github.com/GyulyVGC/sniffnet",
-      "description": "Comfortably monitor your network traffic 🕵️‍♂️",
+      "title": "ModernRelay/omnigraph",
+      "url": "https://github.com/ModernRelay/omnigraph",
+      "description": "Object-storage native graph database with branching and typed ontology",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "43,581",
-      "forks": "2,037",
-      "addStars": "1,772",
+      "stars": "3,435",
+      "forks": "354",
+      "addStars": "1,543",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/100347457?s=40&v=4",
-          "name": "GyulyVGC",
-          "url": "https://github.com/GyulyVGC"
+          "avatar": "https://avatars.githubusercontent.com/u/176176572?s=40&v=4",
+          "name": "aaltshuler",
+          "url": "https://github.com/aaltshuler"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/101053125?s=40&v=4",
-          "name": "Crirock",
-          "url": "https://github.com/Crirock"
+          "avatar": "https://avatars.githubusercontent.com/u/6823991?s=40&v=4",
+          "name": "ragnorc",
+          "url": "https://github.com/ragnorc"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/48846352?s=40&v=4",
-          "name": "joshuamegnauth54",
-          "url": "https://github.com/joshuamegnauth54"
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/13484327?s=40&v=4",
+          "name": "azimafroozeh",
+          "url": "https://github.com/azimafroozeh"
         }
       ]
     }

@@ -2,7 +2,7 @@
   "title": "GitHub Cmake Languages Daily Trending",
   "description": "Daily Trending of Cmake Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sun, 06 Dec 2026 07:10:23 GMT",
+  "pubDate": "Sun, 06 Dec 2026 13:07:09 GMT",
   "items": [
     {
       "title": "microsoft/vcpkg",
@@ -47,7 +47,7 @@
       "description": "CMake-based MinGW-w64 Cross Toolchain",
       "language": "CMake",
       "languageColor": "#DA3434",
-      "stars": "1,938",
+      "stars": "1,939",
       "forks": "288",
       "addStars": "6",
       "contributors": [
@@ -79,76 +79,125 @@
       ]
     },
     {
-      "title": "arsenm/sanitizers-cmake",
-      "url": "https://github.com/arsenm/sanitizers-cmake",
-      "description": "CMake modules to help use sanitizers",
+      "title": "Andersama/obs-asio",
+      "url": "https://github.com/Andersama/obs-asio",
+      "description": "ASIO plugin for OBS-Studio",
       "language": "CMake",
       "languageColor": "#DA3434",
-      "stars": "412",
-      "forks": "74",
-      "addStars": "0",
+      "stars": "863",
+      "forks": "57",
+      "addStars": "1",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/6250567?s=40&v=4",
-          "name": "alehaa",
-          "url": "https://github.com/alehaa"
+          "avatar": "https://avatars.githubusercontent.com/u/9283407?s=40&v=4",
+          "name": "pkviet",
+          "url": "https://github.com/pkviet"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/138339?s=40&v=4",
-          "name": "arsenm",
-          "url": "https://github.com/arsenm"
+          "avatar": "https://avatars.githubusercontent.com/u/25020235?s=40&v=4",
+          "name": "Andersama",
+          "url": "https://github.com/Andersama"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/45819833?s=40&v=4",
-          "name": "MiguelBarro",
-          "url": "https://github.com/MiguelBarro"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/775309?s=40&v=4",
-          "name": "smspillaz",
-          "url": "https://github.com/smspillaz"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/30975249?s=40&v=4",
-          "name": "purple-lazy",
-          "url": "https://github.com/purple-lazy"
+          "avatar": "https://avatars.githubusercontent.com/u/232347?s=40&v=4",
+          "name": "wkpark",
+          "url": "https://github.com/wkpark"
         }
       ]
     },
     {
-      "title": "ecmwf/ecbuild",
-      "url": "https://github.com/ecmwf/ecbuild",
-      "description": "A CMake-based build system, consisting of a collection of CMake macros and functions that ease the managing of software build systems",
+      "title": "minecraft-linux/mcpelauncher-manifest",
+      "url": "https://github.com/minecraft-linux/mcpelauncher-manifest",
+      "description": "The main repository for the Linux and Mac OS Bedrock edition Minecraft launcher.",
       "language": "CMake",
       "languageColor": "#DA3434",
-      "stars": "38",
-      "forks": "41",
+      "stars": "1,729",
+      "forks": "144",
       "addStars": "0",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/965734?s=40&v=4",
-          "name": "tlmquintino",
-          "url": "https://github.com/tlmquintino"
+          "avatar": "https://avatars.githubusercontent.com/u/5191659?s=40&v=4",
+          "name": "MCMrARM",
+          "url": "https://github.com/MCMrARM"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/346079?s=40&v=4",
-          "name": "kynan",
-          "url": "https://github.com/kynan"
+          "avatar": "https://avatars.githubusercontent.com/u/44845461?s=40&v=4",
+          "name": "ChristopherHX",
+          "url": "https://github.com/ChristopherHX"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/829513?s=40&v=4",
-          "name": "oiffrig",
-          "url": "https://github.com/oiffrig"
+          "avatar": "https://avatars.githubusercontent.com/u/85067619?s=40&v=4",
+          "name": "GameParrot",
+          "url": "https://github.com/GameParrot"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/222951?s=40&v=4",
-          "name": "wdeconinck",
-          "url": "https://github.com/wdeconinck"
+          "avatar": "https://avatars.githubusercontent.com/u/42083774?s=40&v=4",
+          "name": "0xCatPKG",
+          "url": "https://github.com/0xCatPKG"
+        }
+      ]
+    },
+    {
+      "title": "steinbergmedia/vst3sdk",
+      "url": "https://github.com/steinbergmedia/vst3sdk",
+      "description": "VST 3 Plug-In SDK",
+      "language": "CMake",
+      "languageColor": "#DA3434",
+      "stars": "2,416",
+      "forks": "242",
+      "addStars": "0",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/16340258?s=40&v=4",
+          "name": "ygrabit",
+          "url": "https://github.com/ygrabit"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/1312753?s=40&v=4",
-          "name": "marcosbento",
-          "url": "https://github.com/marcosbento"
+          "avatar": "https://avatars.githubusercontent.com/u/5485512?s=40&v=4",
+          "name": "scheffle",
+          "url": "https://github.com/scheffle"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/22274925?s=40&v=4",
+          "name": "Msixty7",
+          "url": "https://github.com/Msixty7"
+        }
+      ]
+    },
+    {
+      "title": "corrosion-rs/corrosion",
+      "url": "https://github.com/corrosion-rs/corrosion",
+      "description": "Marrying Rust and CMake - Easy Rust and C/C++ Integration!",
+      "language": "CMake",
+      "languageColor": "#DA3434",
+      "stars": "1,520",
+      "forks": "159",
+      "addStars": "0",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/55576758?s=40&v=4",
+          "name": "jschwe",
+          "url": "https://github.com/jschwe"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/2292643?s=40&v=4",
+          "name": "AndrewGaspar",
+          "url": "https://github.com/AndrewGaspar"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1486?s=40&v=4",
+          "name": "tronical",
+          "url": "https://github.com/tronical"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/959326?s=40&v=4",
+          "name": "ogoffart",
+          "url": "https://github.com/ogoffart"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/60313747?s=40&v=4",
+          "name": "yuval-nextsilicon",
+          "url": "https://github.com/yuval-nextsilicon"
         }
       ]
     }

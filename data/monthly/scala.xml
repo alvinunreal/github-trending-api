@@ -3,7 +3,7 @@
     <title>GitHub Scala Languages Monthly Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Monthly Trending of Scala Languages in GitHub</description>
-    <pubDate>Sun, 06 Dec 2026 07:10:23 GMT</pubDate>
+    <pubDate>Sun, 06 Dec 2026 13:07:09 GMT</pubDate>
     <item>
       <title>apache/spark</title>
       <link>https://github.com/apache/spark</link>
@@ -11,8 +11,8 @@
       <guid>https://github.com/apache/spark</guid>
       <language>Scala</language>
       <languageColor>#c22d40</languageColor>
-      <stars>44,735</stars>
-      <forks>29,559</forks>
+      <stars>44,737</stars>
+      <forks>29,557</forks>
       <addStars>394</addStars>
       <contributors>
         <contributor>
@@ -39,6 +39,44 @@
           <avatar>https://avatars.githubusercontent.com/u/3182036?s=40&amp;v=4</avatar>
           <name>cloud-fan</name>
           <url>https://github.com/cloud-fan</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>lichess-org/lila</title>
+      <link>https://github.com/lichess-org/lila</link>
+      <description>♞ lichess.org: the forever free, adless and open source chess server ♞</description>
+      <guid>https://github.com/lichess-org/lila</guid>
+      <language>Scala</language>
+      <languageColor>#c22d40</languageColor>
+      <stars>19,087</stars>
+      <forks>2,835</forks>
+      <addStars>163</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/140370?s=40&amp;v=4</avatar>
+          <name>ornicar</name>
+          <url>https://github.com/ornicar</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/402777?s=40&amp;v=4</avatar>
+          <name>niklasf</name>
+          <url>https://github.com/niklasf</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/437967?s=40&amp;v=4</avatar>
+          <name>lenguyenthanh</name>
+          <url>https://github.com/lenguyenthanh</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/271432?s=40&amp;v=4</avatar>
+          <name>fitztrev</name>
+          <url>https://github.com/fitztrev</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/19309705?s=40&amp;v=4</avatar>
+          <name>benediktwerner</name>
+          <url>https://github.com/benediktwerner</url>
         </contributor>
       </contributors>
     </item>
@@ -87,7 +125,7 @@
       <guid>https://github.com/twitter/the-algorithm</guid>
       <language>Scala</language>
       <languageColor>#c22d40</languageColor>
-      <stars>74,135</stars>
+      <stars>74,137</stars>
       <forks>13,220</forks>
       <addStars>214</addStars>
       <contributors>
@@ -115,7 +153,7 @@
       <guid>https://github.com/JohnSnowLabs/spark-nlp</guid>
       <language>Scala</language>
       <languageColor>#c22d40</languageColor>
-      <stars>4,161</stars>
+      <stars>4,162</stars>
       <forks>741</forks>
       <addStars>6</addStars>
       <contributors>
@@ -143,82 +181,6 @@
           <avatar>https://avatars.githubusercontent.com/u/37355249?s=40&amp;v=4</avatar>
           <name>danilojsl</name>
           <url>https://github.com/danilojsl</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
-      <title>lichess-org/lila</title>
-      <link>https://github.com/lichess-org/lila</link>
-      <description>♞ lichess.org: the forever free, adless and open source chess server ♞</description>
-      <guid>https://github.com/lichess-org/lila</guid>
-      <language>Scala</language>
-      <languageColor>#c22d40</languageColor>
-      <stars>19,084</stars>
-      <forks>2,833</forks>
-      <addStars>163</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/140370?s=40&amp;v=4</avatar>
-          <name>ornicar</name>
-          <url>https://github.com/ornicar</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/402777?s=40&amp;v=4</avatar>
-          <name>niklasf</name>
-          <url>https://github.com/niklasf</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/437967?s=40&amp;v=4</avatar>
-          <name>lenguyenthanh</name>
-          <url>https://github.com/lenguyenthanh</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/271432?s=40&amp;v=4</avatar>
-          <name>fitztrev</name>
-          <url>https://github.com/fitztrev</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/19309705?s=40&amp;v=4</avatar>
-          <name>benediktwerner</name>
-          <url>https://github.com/benediktwerner</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
-      <title>delta-io/delta</title>
-      <link>https://github.com/delta-io/delta</link>
-      <description>An open-source storage framework that enables building a Lakehouse architecture with compute engines including Spark, PrestoDB, Flink, Trino, and Hive and APIs</description>
-      <guid>https://github.com/delta-io/delta</guid>
-      <language>Scala</language>
-      <languageColor>#c22d40</languageColor>
-      <stars>9,096</stars>
-      <forks>2,234</forks>
-      <addStars>40</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/59617782?s=40&amp;v=4</avatar>
-          <name>scottsand-db</name>
-          <url>https://github.com/scottsand-db</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/89107911?s=40&amp;v=4</avatar>
-          <name>allisonport-db</name>
-          <url>https://github.com/allisonport-db</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/1719945?s=40&amp;v=4</avatar>
-          <name>vkorukanti</name>
-          <url>https://github.com/vkorukanti</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/1000778?s=40&amp;v=4</avatar>
-          <name>zsxwing</name>
-          <url>https://github.com/zsxwing</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/2551496?s=40&amp;v=4</avatar>
-          <name>prakharjain09</name>
-          <url>https://github.com/prakharjain09</url>
         </contributor>
       </contributors>
     </item>
@@ -261,6 +223,44 @@
       </contributors>
     </item>
     <item>
+      <title>delta-io/delta</title>
+      <link>https://github.com/delta-io/delta</link>
+      <description>An open-source storage framework that enables building a Lakehouse architecture with compute engines including Spark, PrestoDB, Flink, Trino, and Hive and APIs</description>
+      <guid>https://github.com/delta-io/delta</guid>
+      <language>Scala</language>
+      <languageColor>#c22d40</languageColor>
+      <stars>9,096</stars>
+      <forks>2,233</forks>
+      <addStars>40</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/59617782?s=40&amp;v=4</avatar>
+          <name>scottsand-db</name>
+          <url>https://github.com/scottsand-db</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/89107911?s=40&amp;v=4</avatar>
+          <name>allisonport-db</name>
+          <url>https://github.com/allisonport-db</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/1719945?s=40&amp;v=4</avatar>
+          <name>vkorukanti</name>
+          <url>https://github.com/vkorukanti</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/1000778?s=40&amp;v=4</avatar>
+          <name>zsxwing</name>
+          <url>https://github.com/zsxwing</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/2551496?s=40&amp;v=4</avatar>
+          <name>prakharjain09</name>
+          <url>https://github.com/prakharjain09</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
       <title>apache/carbondata</title>
       <link>https://github.com/apache/carbondata</link>
       <description>High performance data store solution</description>
@@ -295,6 +295,82 @@
           <avatar>https://avatars.githubusercontent.com/u/8135701?s=40&amp;v=4</avatar>
           <name>gvramana</name>
           <url>https://github.com/gvramana</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>llm4s/llm4s</title>
+      <link>https://github.com/llm4s/llm4s</link>
+      <description>Scala 3 and JVM toolkit for LLM applications: one client for OpenAI, Anthropic, Gemini, Ollama and more, with agents, tool calling, RAG and MCP</description>
+      <guid>https://github.com/llm4s/llm4s</guid>
+      <language>Scala</language>
+      <languageColor>#c22d40</languageColor>
+      <stars>285</stars>
+      <forks>156</forks>
+      <addStars>9</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/39022252?s=40&amp;v=4</avatar>
+          <name>kannupriyakalra</name>
+          <url>https://github.com/kannupriyakalra</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/2352078?s=40&amp;v=4</avatar>
+          <name>rorygraves</name>
+          <url>https://github.com/rorygraves</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
+          <name>claude</name>
+          <url>https://github.com/claude</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/595111?s=40&amp;v=4</avatar>
+          <name>vim89</name>
+          <url>https://github.com/vim89</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/117119879?s=40&amp;v=4</avatar>
+          <name>Vi-shub</name>
+          <url>https://github.com/Vi-shub</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>apache/gluten</title>
+      <link>https://github.com/apache/gluten</link>
+      <description>Gluten is a middle layer responsible for offloading JVM-based SQL engines' execution to native engines.</description>
+      <guid>https://github.com/apache/gluten</guid>
+      <language>Scala</language>
+      <languageColor>#c22d40</languageColor>
+      <stars>1,636</stars>
+      <forks>691</forks>
+      <addStars>20</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/11284395?s=40&amp;v=4</avatar>
+          <name>zhztheplayer</name>
+          <url>https://github.com/zhztheplayer</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/137994563?s=40&amp;v=4</avatar>
+          <name>GlutenPerfBot</name>
+          <url>https://github.com/GlutenPerfBot</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/13806761?s=40&amp;v=4</avatar>
+          <name>philo-he</name>
+          <url>https://github.com/philo-he</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/43917?s=40&amp;v=4</avatar>
+          <name>zhouyuan</name>
+          <url>https://github.com/zhouyuan</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/52736607?s=40&amp;v=4</avatar>
+          <name>marin-ma</name>
+          <url>https://github.com/marin-ma</url>
         </contributor>
       </contributors>
     </item>
@@ -337,6 +413,39 @@
       </contributors>
     </item>
     <item>
+      <title>apache/datafusion-comet</title>
+      <link>https://github.com/apache/datafusion-comet</link>
+      <description>Apache DataFusion Comet Spark Accelerator</description>
+      <guid>https://github.com/apache/datafusion-comet</guid>
+      <language>Scala</language>
+      <languageColor>#c22d40</languageColor>
+      <stars>1,331</stars>
+      <forks>432</forks>
+      <addStars>18</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/934084?s=40&amp;v=4</avatar>
+          <name>andygrove</name>
+          <url>https://github.com/andygrove</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/68855?s=40&amp;v=4</avatar>
+          <name>viirya</name>
+          <url>https://github.com/viirya</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/10247224?s=40&amp;v=4</avatar>
+          <name>comphead</name>
+          <url>https://github.com/comphead</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/6855576?s=40&amp;v=4</avatar>
+          <name>mbutrovich</name>
+          <url>https://github.com/mbutrovich</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
       <title>ucb-bar/chipyard</title>
       <link>https://github.com/ucb-bar/chipyard</link>
       <description>An Agile RISC-V SoC Design Framework with in-order cores, out-of-order cores, accelerators, and more</description>
@@ -375,117 +484,13 @@
       </contributors>
     </item>
     <item>
-      <title>llm4s/llm4s</title>
-      <link>https://github.com/llm4s/llm4s</link>
-      <description>Scala 3 and JVM toolkit for LLM applications: one client for OpenAI, Anthropic, Gemini, Ollama and more, with agents, tool calling, RAG and MCP</description>
-      <guid>https://github.com/llm4s/llm4s</guid>
-      <language>Scala</language>
-      <languageColor>#c22d40</languageColor>
-      <stars>285</stars>
-      <forks>155</forks>
-      <addStars>9</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/39022252?s=40&amp;v=4</avatar>
-          <name>kannupriyakalra</name>
-          <url>https://github.com/kannupriyakalra</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/2352078?s=40&amp;v=4</avatar>
-          <name>rorygraves</name>
-          <url>https://github.com/rorygraves</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
-          <name>claude</name>
-          <url>https://github.com/claude</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/595111?s=40&amp;v=4</avatar>
-          <name>vim89</name>
-          <url>https://github.com/vim89</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/117119879?s=40&amp;v=4</avatar>
-          <name>Vi-shub</name>
-          <url>https://github.com/Vi-shub</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
-      <title>OpenXiangShan/XiangShanLab</title>
-      <link>https://github.com/OpenXiangShan/XiangShanLab</link>
-      <description>XiangShanLab is the open-source XiangShan ecosystem's entry layer — a learning, practice, and collaboration hub spanning the RISC-V processor core and its specialized domains, making high-performance processor design learnable, doable, and participable, and welcoming collaborators from academia and industry to join real open-source development.</description>
-      <guid>https://github.com/OpenXiangShan/XiangShanLab</guid>
-      <language>Scala</language>
-      <languageColor>#c22d40</languageColor>
-      <stars>66</stars>
-      <forks>58</forks>
-      <addStars>5</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/61073069?s=40&amp;v=4</avatar>
-          <name>syhhyl</name>
-          <url>https://github.com/syhhyl</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/95285866?s=40&amp;v=4</avatar>
-          <name>TimeFlysLeo</name>
-          <url>https://github.com/TimeFlysLeo</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/185732821?s=40&amp;v=4</avatar>
-          <name>HisionWang</name>
-          <url>https://github.com/HisionWang</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/197852272?s=40&amp;v=4</avatar>
-          <name>skye1577</name>
-          <url>https://github.com/skye1577</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
-      <title>apache/datafusion-comet</title>
-      <link>https://github.com/apache/datafusion-comet</link>
-      <description>Apache DataFusion Comet Spark Accelerator</description>
-      <guid>https://github.com/apache/datafusion-comet</guid>
-      <language>Scala</language>
-      <languageColor>#c22d40</languageColor>
-      <stars>1,331</stars>
-      <forks>432</forks>
-      <addStars>18</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/934084?s=40&amp;v=4</avatar>
-          <name>andygrove</name>
-          <url>https://github.com/andygrove</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/68855?s=40&amp;v=4</avatar>
-          <name>viirya</name>
-          <url>https://github.com/viirya</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/10247224?s=40&amp;v=4</avatar>
-          <name>comphead</name>
-          <url>https://github.com/comphead</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/6855576?s=40&amp;v=4</avatar>
-          <name>mbutrovich</name>
-          <url>https://github.com/mbutrovich</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
       <title>joernio/joern</title>
       <link>https://github.com/joernio/joern</link>
       <description>Open-source code analysis platform for C/C++/Java/Binary/Javascript/Python/Kotlin based on code property graphs. Discord https://discord.gg/vv4MH284Hc</description>
       <guid>https://github.com/joernio/joern</guid>
       <language>Scala</language>
       <languageColor>#c22d40</languageColor>
-      <stars>3,693</stars>
+      <stars>3,694</stars>
       <forks>480</forks>
       <addStars>74</addStars>
       <contributors>
@@ -513,6 +518,44 @@
           <avatar>https://avatars.githubusercontent.com/u/3519109?s=40&amp;v=4</avatar>
           <name>xavierpinho</name>
           <url>https://github.com/xavierpinho</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>scala/scala3</title>
+      <link>https://github.com/scala/scala3</link>
+      <description>The Scala 3 compiler, also known as Dotty.</description>
+      <guid>https://github.com/scala/scala3</guid>
+      <language>Scala</language>
+      <languageColor>#c22d40</languageColor>
+      <stars>6,346</stars>
+      <forks>1,200</forks>
+      <addStars>22</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/795990?s=40&amp;v=4</avatar>
+          <name>odersky</name>
+          <url>https://github.com/odersky</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/3648029?s=40&amp;v=4</avatar>
+          <name>nicolasstucki</name>
+          <url>https://github.com/nicolasstucki</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/63430?s=40&amp;v=4</avatar>
+          <name>smarter</name>
+          <url>https://github.com/smarter</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/754633?s=40&amp;v=4</avatar>
+          <name>liufengyun</name>
+          <url>https://github.com/liufengyun</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/1084930?s=40&amp;v=4</avatar>
+          <name>DarkDimius</name>
+          <url>https://github.com/DarkDimius</url>
         </contributor>
       </contributors>
     </item>

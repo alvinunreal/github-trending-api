@@ -3,7 +3,7 @@
     <title>GitHub Lua Languages Weekly Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Weekly Trending of Lua Languages in GitHub</description>
-    <pubDate>Sun, 06 Dec 2026 07:10:23 GMT</pubDate>
+    <pubDate>Sun, 06 Dec 2026 13:07:09 GMT</pubDate>
     <item>
       <title>Flowseal/zapret-discord-youtube</title>
       <link>https://github.com/Flowseal/zapret-discord-youtube</link>
@@ -11,8 +11,8 @@
       <guid>https://github.com/Flowseal/zapret-discord-youtube</guid>
       <language>Lua</language>
       <languageColor>#000080</languageColor>
-      <stars>37,516</stars>
-      <forks>2,807</forks>
+      <stars>37,563</stars>
+      <forks>2,808</forks>
       <addStars>636</addStars>
       <contributors>
         <contributor>
@@ -49,8 +49,8 @@
       <guid>https://github.com/folke/tokyonight.nvim</guid>
       <language>Lua</language>
       <languageColor>#000080</languageColor>
-      <stars>8,386</stars>
-      <forks>556</forks>
+      <stars>8,391</stars>
+      <forks>557</forks>
       <addStars>73</addStars>
       <contributors>
         <contributor>
@@ -82,8 +82,8 @@
       <guid>https://github.com/stevearc/conform.nvim</guid>
       <language>Lua</language>
       <languageColor>#000080</languageColor>
-      <stars>5,538</stars>
-      <forks>329</forks>
+      <stars>5,541</stars>
+      <forks>330</forks>
       <addStars>79</addStars>
       <contributors>
         <contributor>
@@ -143,7 +143,7 @@
       <guid>https://github.com/stevearc/oil.nvim</guid>
       <language>Lua</language>
       <languageColor>#000080</languageColor>
-      <stars>7,110</stars>
+      <stars>7,116</stars>
       <forks>272</forks>
       <addStars>66</addStars>
       <contributors>
@@ -170,13 +170,46 @@
       </contributors>
     </item>
     <item>
+      <title>lewis6991/gitsigns.nvim</title>
+      <link>https://github.com/lewis6991/gitsigns.nvim</link>
+      <description>Git integration for buffers</description>
+      <guid>https://github.com/lewis6991/gitsigns.nvim</guid>
+      <language>Lua</language>
+      <languageColor>#000080</languageColor>
+      <stars>7,345</stars>
+      <forks>313</forks>
+      <addStars>94</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/7904185?s=40&amp;v=4</avatar>
+          <name>lewis6991</name>
+          <url>https://github.com/lewis6991</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/33953936?s=40&amp;v=4</avatar>
+          <name>dundargoc</name>
+          <url>https://github.com/dundargoc</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/91544758?s=40&amp;v=4</avatar>
+          <name>phanen</name>
+          <url>https://github.com/phanen</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/161548?s=40&amp;v=4</avatar>
+          <name>andersevenrud</name>
+          <url>https://github.com/andersevenrud</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
       <title>folke/lazy.nvim</title>
       <link>https://github.com/folke/lazy.nvim</link>
       <description>💤 A modern plugin manager for Neovim</description>
       <guid>https://github.com/folke/lazy.nvim</guid>
       <language>Lua</language>
       <languageColor>#000080</languageColor>
-      <stars>21,896</stars>
+      <stars>21,899</stars>
       <forks>670</forks>
       <addStars>104</addStars>
       <contributors>
@@ -204,8 +237,8 @@
       <guid>https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2</guid>
       <language>Lua</language>
       <languageColor>#000080</languageColor>
-      <stars>1,981</stars>
-      <forks>529</forks>
+      <stars>1,982</stars>
+      <forks>530</forks>
       <addStars>23</addStars>
       <contributors>
         <contributor>
@@ -231,73 +264,63 @@
       </contributors>
     </item>
     <item>
-      <title>lewis6991/gitsigns.nvim</title>
-      <link>https://github.com/lewis6991/gitsigns.nvim</link>
-      <description>Git integration for buffers</description>
-      <guid>https://github.com/lewis6991/gitsigns.nvim</guid>
+      <title>nvim-treesitter/nvim-treesitter</title>
+      <link>https://github.com/nvim-treesitter/nvim-treesitter</link>
+      <description>Nvim Treesitter configurations and abstraction layer</description>
+      <guid>https://github.com/nvim-treesitter/nvim-treesitter</guid>
       <language>Lua</language>
       <languageColor>#000080</languageColor>
-      <stars>7,343</stars>
-      <forks>313</forks>
-      <addStars>94</addStars>
+      <stars>14,683</stars>
+      <forks>1,451</forks>
+      <addStars>66</addStars>
       <contributors>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/7904185?s=40&amp;v=4</avatar>
-          <name>lewis6991</name>
-          <url>https://github.com/lewis6991</url>
+          <avatar>https://avatars.githubusercontent.com/u/19864447?s=40&amp;v=4</avatar>
+          <name>web-flow</name>
+          <url>https://github.com/web-flow</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/33953936?s=40&amp;v=4</avatar>
-          <name>dundargoc</name>
-          <url>https://github.com/dundargoc</url>
+          <avatar>https://avatars.githubusercontent.com/u/7189118?s=40&amp;v=4</avatar>
+          <name>theHamsta</name>
+          <url>https://github.com/theHamsta</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/91544758?s=40&amp;v=4</avatar>
-          <name>phanen</name>
-          <url>https://github.com/phanen</url>
+          <avatar>https://avatars.githubusercontent.com/u/2361214?s=40&amp;v=4</avatar>
+          <name>clason</name>
+          <url>https://github.com/clason</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/161548?s=40&amp;v=4</avatar>
-          <name>andersevenrud</name>
-          <url>https://github.com/andersevenrud</url>
+          <avatar>https://avatars.githubusercontent.com/u/29718261?s=40&amp;v=4</avatar>
+          <name>amaanq</name>
+          <url>https://github.com/amaanq</url>
         </contributor>
       </contributors>
     </item>
     <item>
-      <title>id577/FS25_AdvancedDamageSystem</title>
-      <link>https://github.com/id577/FS25_AdvancedDamageSystem</link>
-      <description>Advanced Damage System mod for Farming Simulator 25</description>
-      <guid>https://github.com/id577/FS25_AdvancedDamageSystem</guid>
+      <title>neovim/nvim-lspconfig</title>
+      <link>https://github.com/neovim/nvim-lspconfig</link>
+      <description>Quickstart configs for Nvim LSP</description>
+      <guid>https://github.com/neovim/nvim-lspconfig</guid>
       <language>Lua</language>
       <languageColor>#000080</languageColor>
-      <stars>351</stars>
-      <forks>28</forks>
-      <addStars>15</addStars>
+      <stars>14,031</stars>
+      <forks>2,514</forks>
+      <addStars>16</addStars>
       <contributors>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/83970636?s=40&amp;v=4</avatar>
-          <name>id577</name>
-          <url>https://github.com/id577</url>
+          <avatar>https://avatars.githubusercontent.com/u/13316262?s=40&amp;v=4</avatar>
+          <name>mjlbach</name>
+          <url>https://github.com/mjlbach</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
-          <name>claude</name>
-          <url>https://github.com/claude</url>
+          <avatar>https://avatars.githubusercontent.com/u/1359421?s=40&amp;v=4</avatar>
+          <name>justinmk</name>
+          <url>https://github.com/justinmk</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/37108041?s=40&amp;v=4</avatar>
-          <name>etrigo1</name>
-          <url>https://github.com/etrigo1</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/116664442?s=40&amp;v=4</avatar>
-          <name>Squallqt</name>
-          <url>https://github.com/Squallqt</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/18017568?s=40&amp;v=4</avatar>
-          <name>Ozz-Modding</name>
-          <url>https://github.com/Ozz-Modding</url>
+          <avatar>https://avatars.githubusercontent.com/u/4556097?s=40&amp;v=4</avatar>
+          <name>h-michael</name>
+          <url>https://github.com/h-michael</url>
         </contributor>
       </contributors>
     </item>
@@ -308,7 +331,7 @@
       <guid>https://github.com/amzxyz/rime-wanxiang</guid>
       <language>Lua</language>
       <languageColor>#000080</languageColor>
-      <stars>5,308</stars>
+      <stars>5,310</stars>
       <forks>182</forks>
       <addStars>78</addStars>
       <contributors>
@@ -331,6 +354,44 @@
           <avatar>https://avatars.githubusercontent.com/u/295119686?s=40&amp;v=4</avatar>
           <name>shoudaoshuangpin</name>
           <url>https://github.com/shoudaoshuangpin</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>koreader/koreader</title>
+      <link>https://github.com/koreader/koreader</link>
+      <description>An ebook reader application supporting PDF, DjVu, EPUB, FB2 and many more formats, running on Cervantes, Kindle, Kobo, PocketBook and Android devices</description>
+      <guid>https://github.com/koreader/koreader</guid>
+      <language>Lua</language>
+      <languageColor>#000080</languageColor>
+      <stars>31,622</stars>
+      <forks>2,086</forks>
+      <addStars>209</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/670302?s=40&amp;v=4</avatar>
+          <name>houqp</name>
+          <url>https://github.com/houqp</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/751535?s=40&amp;v=4</avatar>
+          <name>chrox</name>
+          <url>https://github.com/chrox</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/202757?s=40&amp;v=4</avatar>
+          <name>Frenzie</name>
+          <url>https://github.com/Frenzie</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/111974?s=40&amp;v=4</avatar>
+          <name>NiLuJe</name>
+          <url>https://github.com/NiLuJe</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/24273478?s=40&amp;v=4</avatar>
+          <name>poire-z</name>
+          <url>https://github.com/poire-z</url>
         </contributor>
       </contributors>
     </item>
@@ -373,80 +434,14 @@
       </contributors>
     </item>
     <item>
-      <title>koreader/koreader</title>
-      <link>https://github.com/koreader/koreader</link>
-      <description>An ebook reader application supporting PDF, DjVu, EPUB, FB2 and many more formats, running on Cervantes, Kindle, Kobo, PocketBook and Android devices</description>
-      <guid>https://github.com/koreader/koreader</guid>
-      <language>Lua</language>
-      <languageColor>#000080</languageColor>
-      <stars>31,615</stars>
-      <forks>2,086</forks>
-      <addStars>209</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/670302?s=40&amp;v=4</avatar>
-          <name>houqp</name>
-          <url>https://github.com/houqp</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/751535?s=40&amp;v=4</avatar>
-          <name>chrox</name>
-          <url>https://github.com/chrox</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/202757?s=40&amp;v=4</avatar>
-          <name>Frenzie</name>
-          <url>https://github.com/Frenzie</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/111974?s=40&amp;v=4</avatar>
-          <name>NiLuJe</name>
-          <url>https://github.com/NiLuJe</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/24273478?s=40&amp;v=4</avatar>
-          <name>poire-z</name>
-          <url>https://github.com/poire-z</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
-      <title>neovim/nvim-lspconfig</title>
-      <link>https://github.com/neovim/nvim-lspconfig</link>
-      <description>Quickstart configs for Nvim LSP</description>
-      <guid>https://github.com/neovim/nvim-lspconfig</guid>
-      <language>Lua</language>
-      <languageColor>#000080</languageColor>
-      <stars>14,031</stars>
-      <forks>2,514</forks>
-      <addStars>16</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/13316262?s=40&amp;v=4</avatar>
-          <name>mjlbach</name>
-          <url>https://github.com/mjlbach</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/1359421?s=40&amp;v=4</avatar>
-          <name>justinmk</name>
-          <url>https://github.com/justinmk</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/4556097?s=40&amp;v=4</avatar>
-          <name>h-michael</name>
-          <url>https://github.com/h-michael</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
       <title>nvim-lua/kickstart.nvim</title>
       <link>https://github.com/nvim-lua/kickstart.nvim</link>
       <description>A launch point for your personal nvim configuration</description>
       <guid>https://github.com/nvim-lua/kickstart.nvim</guid>
       <language>Lua</language>
       <languageColor>#000080</languageColor>
-      <stars>31,742</stars>
-      <forks>46,114</forks>
+      <stars>31,744</stars>
+      <forks>46,116</forks>
       <addStars>28</addStars>
       <contributors>
         <contributor>
@@ -477,35 +472,106 @@
       </contributors>
     </item>
     <item>
-      <title>iDvel/rime-ice</title>
-      <link>https://github.com/iDvel/rime-ice</link>
-      <description>Rime 配置：雾凇拼音 | 长期维护的简体词库</description>
-      <guid>https://github.com/iDvel/rime-ice</guid>
+      <title>id577/FS25_AdvancedDamageSystem</title>
+      <link>https://github.com/id577/FS25_AdvancedDamageSystem</link>
+      <description>Advanced Damage System mod for Farming Simulator 25</description>
+      <guid>https://github.com/id577/FS25_AdvancedDamageSystem</guid>
       <language>Lua</language>
       <languageColor>#000080</languageColor>
-      <stars>20,540</stars>
-      <forks>1,207</forks>
-      <addStars>130</addStars>
+      <stars>352</stars>
+      <forks>28</forks>
+      <addStars>15</addStars>
       <contributors>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/14658234?s=40&amp;v=4</avatar>
-          <name>iDvel</name>
-          <url>https://github.com/iDvel</url>
+          <avatar>https://avatars.githubusercontent.com/u/83970636?s=40&amp;v=4</avatar>
+          <name>id577</name>
+          <url>https://github.com/id577</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/46740470?s=40&amp;v=4</avatar>
-          <name>Lithium-7</name>
-          <url>https://github.com/Lithium-7</url>
+          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
+          <name>claude</name>
+          <url>https://github.com/claude</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/76689045?s=40&amp;v=4</avatar>
-          <name>mirtlecn</name>
-          <url>https://github.com/mirtlecn</url>
+          <avatar>https://avatars.githubusercontent.com/u/37108041?s=40&amp;v=4</avatar>
+          <name>etrigo1</name>
+          <url>https://github.com/etrigo1</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/153287866?s=40&amp;v=4</avatar>
-          <name>hegotit</name>
-          <url>https://github.com/hegotit</url>
+          <avatar>https://avatars.githubusercontent.com/u/116664442?s=40&amp;v=4</avatar>
+          <name>Squallqt</name>
+          <url>https://github.com/Squallqt</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/18017568?s=40&amp;v=4</avatar>
+          <name>Ozz-Modding</name>
+          <url>https://github.com/Ozz-Modding</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>obsidian-nvim/obsidian.nvim</title>
+      <link>https://github.com/obsidian-nvim/obsidian.nvim</link>
+      <description>Obsidian 🤝 Neovim (actively maintained version)</description>
+      <guid>https://github.com/obsidian-nvim/obsidian.nvim</guid>
+      <language>Lua</language>
+      <languageColor>#000080</languageColor>
+      <stars>2,265</stars>
+      <forks>154</forks>
+      <addStars>9</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/8812459?s=40&amp;v=4</avatar>
+          <name>epwalsh</name>
+          <url>https://github.com/epwalsh</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/111681693?s=40&amp;v=4</avatar>
+          <name>neo451</name>
+          <url>https://github.com/neo451</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/33852783?s=40&amp;v=4</avatar>
+          <name>guspix</name>
+          <url>https://github.com/guspix</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/57687781?s=40&amp;v=4</avatar>
+          <name>pyroMain404</name>
+          <url>https://github.com/pyroMain404</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>stevearc/overseer.nvim</title>
+      <link>https://github.com/stevearc/overseer.nvim</link>
+      <description>A task runner and job management plugin for Neovim</description>
+      <guid>https://github.com/stevearc/overseer.nvim</guid>
+      <language>Lua</language>
+      <languageColor>#000080</languageColor>
+      <stars>1,962</stars>
+      <forks>110</forks>
+      <addStars>7</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/506791?s=40&amp;v=4</avatar>
+          <name>stevearc</name>
+          <url>https://github.com/stevearc</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/339433?s=40&amp;v=4</avatar>
+          <name>emmanueltouzery</name>
+          <url>https://github.com/emmanueltouzery</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/5359919?s=40&amp;v=4</avatar>
+          <name>chrisvander</name>
+          <url>https://github.com/chrisvander</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/16623787?s=40&amp;v=4</avatar>
+          <name>jedrzejboczar</name>
+          <url>https://github.com/jedrzejboczar</url>
         </contributor>
       </contributors>
     </item>
@@ -544,39 +610,6 @@
           <avatar>https://avatars.githubusercontent.com/u/9094640?s=40&amp;v=4</avatar>
           <name>rhino1998</name>
           <url>https://github.com/rhino1998</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
-      <title>stevearc/overseer.nvim</title>
-      <link>https://github.com/stevearc/overseer.nvim</link>
-      <description>A task runner and job management plugin for Neovim</description>
-      <guid>https://github.com/stevearc/overseer.nvim</guid>
-      <language>Lua</language>
-      <languageColor>#000080</languageColor>
-      <stars>1,961</stars>
-      <forks>110</forks>
-      <addStars>7</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/506791?s=40&amp;v=4</avatar>
-          <name>stevearc</name>
-          <url>https://github.com/stevearc</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/339433?s=40&amp;v=4</avatar>
-          <name>emmanueltouzery</name>
-          <url>https://github.com/emmanueltouzery</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/5359919?s=40&amp;v=4</avatar>
-          <name>chrisvander</name>
-          <url>https://github.com/chrisvander</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/16623787?s=40&amp;v=4</avatar>
-          <name>jedrzejboczar</name>
-          <url>https://github.com/jedrzejboczar</url>
         </contributor>
       </contributors>
     </item>
@@ -652,78 +685,25 @@
       </contributors>
     </item>
     <item>
-      <title>ThePrimeagen/refactoring.nvim</title>
-      <link>https://github.com/ThePrimeagen/refactoring.nvim</link>
-      <description>The Refactoring library based off the Refactoring book by Martin Fowler</description>
-      <guid>https://github.com/ThePrimeagen/refactoring.nvim</guid>
+      <title>aimeoa/hanshuang-codex</title>
+      <link>https://github.com/aimeoa/hanshuang-codex</link>
+      <description>针对GPT 6.0,workbuddyV4.1flash的破甲实验项目</description>
+      <guid>https://github.com/aimeoa/hanshuang-codex</guid>
       <language>Lua</language>
       <languageColor>#000080</languageColor>
-      <stars>3,670</stars>
-      <forks>110</forks>
-      <addStars>4</addStars>
+      <stars>1,243</stars>
+      <forks>287</forks>
+      <addStars>119</addStars>
       <contributors>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/53507599?s=40&amp;v=4</avatar>
-          <name>TheLeoP</name>
-          <url>https://github.com/TheLeoP</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/20077627?s=40&amp;v=4</avatar>
-          <name>teddylear</name>
-          <url>https://github.com/teddylear</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/4458174?s=40&amp;v=4</avatar>
-          <name>ThePrimeagen</name>
-          <url>https://github.com/ThePrimeagen</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/56097527?s=40&amp;v=4</avatar>
-          <name>pranavrao145</name>
-          <url>https://github.com/pranavrao145</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/9512444?s=40&amp;v=4</avatar>
-          <name>olimorris</name>
-          <url>https://github.com/olimorris</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
-      <title>AndyHazz/bookshelf.koplugin</title>
-      <link>https://github.com/AndyHazz/bookshelf.koplugin</link>
-      <description>A nice looking home screen for KOReader. Lets you pick a book from your shelf and read it, with some customisation around the book preview info that's shown.</description>
-      <guid>https://github.com/AndyHazz/bookshelf.koplugin</guid>
-      <language>Lua</language>
-      <languageColor>#000080</languageColor>
-      <stars>1,309</stars>
-      <forks>61</forks>
-      <addStars>27</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/517731?s=40&amp;v=4</avatar>
-          <name>AndyHazz</name>
-          <url>https://github.com/AndyHazz</url>
+          <avatar>https://avatars.githubusercontent.com/u/154602560?s=40&amp;v=4</avatar>
+          <name>aimeoa</name>
+          <url>https://github.com/aimeoa</url>
         </contributor>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
           <name>claude</name>
           <url>https://github.com/claude</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/130438938?s=40&amp;v=4</avatar>
-          <name>peterboda236</name>
-          <url>https://github.com/peterboda236</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/31612605?s=40&amp;v=4</avatar>
-          <name>yefq</name>
-          <url>https://github.com/yefq</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/17461617?s=40&amp;v=4</avatar>
-          <name>d1-m4ss</name>
-          <url>https://github.com/d1-m4ss</url>
         </contributor>
       </contributors>
     </item>

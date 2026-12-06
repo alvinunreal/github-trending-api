@@ -2,48 +2,16 @@
   "title": "GitHub Systemverilog Languages Weekly Trending",
   "description": "Weekly Trending of Systemverilog Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sun, 06 Dec 2026 07:10:23 GMT",
+  "pubDate": "Sun, 06 Dec 2026 13:07:09 GMT",
   "items": [
-    {
-      "title": "adam-maj/tiny-gpu",
-      "url": "https://github.com/adam-maj/tiny-gpu",
-      "description": "A minimal GPU design in Verilog to learn how GPUs work from the ground up",
-      "language": "SystemVerilog",
-      "languageColor": "#DAE1C2",
-      "stars": "13,928",
-      "forks": "1,369",
-      "addStars": "109",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/64697628?s=40&v=4",
-          "name": "adam-maj",
-          "url": "https://github.com/adam-maj"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/10238372?s=40&v=4",
-          "name": "ashaltu",
-          "url": "https://github.com/ashaltu"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/22633385?s=40&v=4",
-          "name": "eltociear",
-          "url": "https://github.com/eltociear"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/38108242?s=40&v=4",
-          "name": "xianbaoqian",
-          "url": "https://github.com/xianbaoqian"
-        }
-      ]
-    },
     {
       "title": "verilator/verilator",
       "url": "https://github.com/verilator/verilator",
       "description": "Verilator open-source SystemVerilog simulator and lint system",
       "language": "SystemVerilog",
       "languageColor": "#DAE1C2",
-      "stars": "4,137",
-      "forks": "1,012",
+      "stars": "4,139",
+      "forks": "1,014",
       "addStars": "21",
       "contributors": [
         {
@@ -79,7 +47,7 @@
       "description": "OpenTitan: Open source silicon root of trust",
       "language": "SystemVerilog",
       "languageColor": "#DAE1C2",
-      "stars": "3,813",
+      "stars": "3,814",
       "forks": "1,184",
       "addStars": "24",
       "contributors": [
@@ -107,6 +75,38 @@
           "avatar": "https://avatars.githubusercontent.com/u/20307557?s=40&v=4",
           "name": "vogelpi",
           "url": "https://github.com/vogelpi"
+        }
+      ]
+    },
+    {
+      "title": "adam-maj/tiny-gpu",
+      "url": "https://github.com/adam-maj/tiny-gpu",
+      "description": "A minimal GPU design in Verilog to learn how GPUs work from the ground up",
+      "language": "SystemVerilog",
+      "languageColor": "#DAE1C2",
+      "stars": "13,929",
+      "forks": "1,369",
+      "addStars": "109",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/64697628?s=40&v=4",
+          "name": "adam-maj",
+          "url": "https://github.com/adam-maj"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/10238372?s=40&v=4",
+          "name": "ashaltu",
+          "url": "https://github.com/ashaltu"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/22633385?s=40&v=4",
+          "name": "eltociear",
+          "url": "https://github.com/eltociear"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/38108242?s=40&v=4",
+          "name": "xianbaoqian",
+          "url": "https://github.com/xianbaoqian"
         }
       ]
     },
@@ -153,8 +153,8 @@
       "description": "Ibex is a small 32-bit RISC-V CPU core with high-level of verification (previously known as zero-riscy)",
       "language": "SystemVerilog",
       "languageColor": "#DAE1C2",
-      "stars": "2,207",
-      "forks": "851",
+      "stars": "2,208",
+      "forks": "852",
       "addStars": "11",
       "contributors": [
         {
@@ -217,6 +217,43 @@
       ]
     },
     {
+      "title": "chipsalliance/i3c-core",
+      "url": "https://github.com/chipsalliance/i3c-core",
+      "description": "",
+      "language": "SystemVerilog",
+      "languageColor": "#DAE1C2",
+      "stars": "62",
+      "forks": "41",
+      "addStars": "1",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/3785621?s=40&v=4",
+          "name": "kgugala",
+          "url": "https://github.com/kgugala"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/39563896?s=40&v=4",
+          "name": "robertszczepanski",
+          "url": "https://github.com/robertszczepanski"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/47315577?s=40&v=4",
+          "name": "mkurc-ant",
+          "url": "https://github.com/mkurc-ant"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/58303687?s=40&v=4",
+          "name": "wkkuna",
+          "url": "https://github.com/wkkuna"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/120088471?s=40&v=4",
+          "name": "mczyz-antmicro",
+          "url": "https://github.com/mczyz-antmicro"
+        }
+      ]
+    },
+    {
       "title": "openhwfoundation/cvw",
       "url": "https://github.com/openhwfoundation/cvw",
       "description": "CORE-V Wally is a configurable RISC-V Processor associated with RISC-V System-on-Chip Design textbook. Contains a 5-stage pipeline, support for A, B, C, D, F, M and Q extensions, and optional caches, BP, FPU, VM/MMU, AHB, RAMs, and peripherals.",
@@ -254,39 +291,113 @@
       ]
     },
     {
-      "title": "chipsalliance/i3c-core",
-      "url": "https://github.com/chipsalliance/i3c-core",
-      "description": "",
+      "title": "openhwfoundation/cvfpu",
+      "url": "https://github.com/openhwfoundation/cvfpu",
+      "description": "Parametric floating-point unit with support for standard RISC-V formats and operations as well as transprecision formats.",
       "language": "SystemVerilog",
       "languageColor": "#DAE1C2",
-      "stars": "62",
-      "forks": "41",
-      "addStars": "1",
+      "stars": "660",
+      "forks": "188",
+      "addStars": "2",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/3785621?s=40&v=4",
-          "name": "kgugala",
-          "url": "https://github.com/kgugala"
+          "avatar": "https://avatars.githubusercontent.com/u/9446837?s=40&v=4",
+          "name": "michael-platzer",
+          "url": "https://github.com/michael-platzer"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/39563896?s=40&v=4",
-          "name": "robertszczepanski",
-          "url": "https://github.com/robertszczepanski"
+          "avatar": "https://avatars.githubusercontent.com/u/55248931?s=40&v=4",
+          "name": "MikeOpenHWGroup",
+          "url": "https://github.com/MikeOpenHWGroup"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/47315577?s=40&v=4",
-          "name": "mkurc-ant",
-          "url": "https://github.com/mkurc-ant"
+          "avatar": "https://avatars.githubusercontent.com/u/58440026?s=40&v=4",
+          "name": "IhsaneTahir",
+          "url": "https://github.com/IhsaneTahir"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/58303687?s=40&v=4",
-          "name": "wkkuna",
-          "url": "https://github.com/wkkuna"
+          "avatar": "https://avatars.githubusercontent.com/u/55843305?s=40&v=4",
+          "name": "lucabertaccini",
+          "url": "https://github.com/lucabertaccini"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/120088471?s=40&v=4",
-          "name": "mczyz-antmicro",
-          "url": "https://github.com/mczyz-antmicro"
+          "avatar": "https://avatars.githubusercontent.com/u/18549773?s=40&v=4",
+          "name": "davideschiavone",
+          "url": "https://github.com/davideschiavone"
+        }
+      ]
+    },
+    {
+      "title": "pulp-platform/axi",
+      "url": "https://github.com/pulp-platform/axi",
+      "description": "AXI SystemVerilog synthesizable IP modules and verification infrastructure for high-performance on-chip communication",
+      "language": "SystemVerilog",
+      "languageColor": "#DAE1C2",
+      "stars": "1,780",
+      "forks": "384",
+      "addStars": "13",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/3583291?s=40&v=4",
+          "name": "andreaskurth",
+          "url": "https://github.com/andreaskurth"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/65011851?s=40&v=4",
+          "name": "thommythomaso",
+          "url": "https://github.com/thommythomaso"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/6088584?s=40&v=4",
+          "name": "micprog",
+          "url": "https://github.com/micprog"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/6261373?s=40&v=4",
+          "name": "suehtamacv",
+          "url": "https://github.com/suehtamacv"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/57579812?s=40&v=4",
+          "name": "imchenwu",
+          "url": "https://github.com/imchenwu"
+        }
+      ]
+    },
+    {
+      "title": "pulp-platform/common_cells",
+      "url": "https://github.com/pulp-platform/common_cells",
+      "description": "Common SystemVerilog components",
+      "language": "SystemVerilog",
+      "languageColor": "#DAE1C2",
+      "stars": "822",
+      "forks": "211",
+      "addStars": "4",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/3583291?s=40&v=4",
+          "name": "andreaskurth",
+          "url": "https://github.com/andreaskurth"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/17752123?s=40&v=4",
+          "name": "colluca",
+          "url": "https://github.com/colluca"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/6498078?s=40&v=4",
+          "name": "niwis",
+          "url": "https://github.com/niwis"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/109749469?s=40&v=4",
+          "name": "phsauter",
+          "url": "https://github.com/phsauter"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/33124232?s=40&v=4",
+          "name": "stmach",
+          "url": "https://github.com/stmach"
         }
       ]
     }

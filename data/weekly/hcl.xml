@@ -3,7 +3,7 @@
     <title>GitHub Hcl Languages Weekly Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Weekly Trending of Hcl Languages in GitHub</description>
-    <pubDate>Sun, 06 Dec 2026 07:10:23 GMT</pubDate>
+    <pubDate>Sun, 06 Dec 2026 13:07:09 GMT</pubDate>
     <item>
       <title>terraform-google-modules/terraform-google-kubernetes-engine</title>
       <link>https://github.com/terraform-google-modules/terraform-google-kubernetes-engine</link>
@@ -11,7 +11,7 @@
       <guid>https://github.com/terraform-google-modules/terraform-google-kubernetes-engine</guid>
       <language>HCL</language>
       <languageColor>#844FBA</languageColor>
-      <stars>1,287</stars>
+      <stars>1,288</stars>
       <forks>1,296</forks>
       <addStars>0</addStars>
       <contributors>
@@ -190,35 +190,30 @@
       </contributors>
     </item>
     <item>
-      <title>chainguard-images/images</title>
-      <link>https://github.com/chainguard-images/images</link>
-      <description>Public Chainguard Images</description>
-      <guid>https://github.com/chainguard-images/images</guid>
+      <title>terraform-google-modules/terraform-google-log-export</title>
+      <link>https://github.com/terraform-google-modules/terraform-google-log-export</link>
+      <description>Creates log exports at the project, folder, or organization level</description>
+      <guid>https://github.com/terraform-google-modules/terraform-google-log-export</guid>
       <language>HCL</language>
       <languageColor>#844FBA</languageColor>
-      <stars>706</stars>
-      <forks>175</forks>
-      <addStars>3</addStars>
+      <stars>108</stars>
+      <forks>91</forks>
+      <addStars>0</addStars>
       <contributors>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/393494?s=40&amp;v=4</avatar>
-          <name>jdolitsky</name>
-          <url>https://github.com/jdolitsky</url>
+          <avatar>https://avatars.githubusercontent.com/u/60107303?s=40&amp;v=4</avatar>
+          <name>cloud-foundation-bot</name>
+          <url>https://github.com/cloud-foundation-bot</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/210737?s=40&amp;v=4</avatar>
-          <name>imjasonh</name>
-          <url>https://github.com/imjasonh</url>
+          <avatar>https://avatars.githubusercontent.com/u/1627801?s=40&amp;v=4</avatar>
+          <name>morgante</name>
+          <url>https://github.com/morgante</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/2442466?s=40&amp;v=4</avatar>
-          <name>mattmoor</name>
-          <url>https://github.com/mattmoor</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/246775?s=40&amp;v=4</avatar>
-          <name>amouat</name>
-          <url>https://github.com/amouat</url>
+          <avatar>https://avatars.githubusercontent.com/u/10655063?s=40&amp;v=4</avatar>
+          <name>aaron-lane</name>
+          <url>https://github.com/aaron-lane</url>
         </contributor>
       </contributors>
     </item>
@@ -256,58 +251,40 @@
       </contributors>
     </item>
     <item>
-      <title>terraform-google-modules/terraform-google-log-export</title>
-      <link>https://github.com/terraform-google-modules/terraform-google-log-export</link>
-      <description>Creates log exports at the project, folder, or organization level</description>
-      <guid>https://github.com/terraform-google-modules/terraform-google-log-export</guid>
+      <title>cloudposse/terraform-aws-ecs-container-definition</title>
+      <link>https://github.com/cloudposse/terraform-aws-ecs-container-definition</link>
+      <description>Terraform module to generate well-formed JSON documents (container definitions) that are passed to the aws_ecs_task_definition Terraform resource</description>
+      <guid>https://github.com/cloudposse/terraform-aws-ecs-container-definition</guid>
       <language>HCL</language>
       <languageColor>#844FBA</languageColor>
-      <stars>108</stars>
-      <forks>91</forks>
+      <stars>350</stars>
+      <forks>238</forks>
       <addStars>0</addStars>
       <contributors>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/60107303?s=40&amp;v=4</avatar>
-          <name>cloud-foundation-bot</name>
-          <url>https://github.com/cloud-foundation-bot</url>
+          <avatar>https://avatars.githubusercontent.com/u/7775707?s=40&amp;v=4</avatar>
+          <name>nitrocode</name>
+          <url>https://github.com/nitrocode</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/1627801?s=40&amp;v=4</avatar>
-          <name>morgante</name>
-          <url>https://github.com/morgante</url>
+          <avatar>https://avatars.githubusercontent.com/u/58130806?s=40&amp;v=4</avatar>
+          <name>actions-bot</name>
+          <url>https://github.com/actions-bot</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/10655063?s=40&amp;v=4</avatar>
-          <name>aaron-lane</name>
-          <url>https://github.com/aaron-lane</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
-      <title>hashicorp/terraform-cidr-subnets</title>
-      <link>https://github.com/hashicorp/terraform-cidr-subnets</link>
-      <description>A Terraform module for calculating subnet IP address prefixes</description>
-      <guid>https://github.com/hashicorp/terraform-cidr-subnets</guid>
-      <language>HCL</language>
-      <languageColor>#844FBA</languageColor>
-      <stars>80</stars>
-      <forks>39</forks>
-      <addStars>0</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/20180?s=40&amp;v=4</avatar>
-          <name>apparentlymart</name>
-          <url>https://github.com/apparentlymart</url>
+          <avatar>https://avatars.githubusercontent.com/u/11232728?s=40&amp;v=4</avatar>
+          <name>cloudpossebot</name>
+          <url>https://github.com/cloudpossebot</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/1546119?s=40&amp;v=4</avatar>
-          <name>techsolx</name>
-          <url>https://github.com/techsolx</url>
+          <avatar>https://avatars.githubusercontent.com/u/65916846?s=40&amp;v=4</avatar>
+          <name>actions-user</name>
+          <url>https://github.com/actions-user</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/7110138?s=40&amp;v=4</avatar>
-          <name>CalebAlbers</name>
-          <url>https://github.com/CalebAlbers</url>
+          <avatar>https://avatars.githubusercontent.com/u/52489?s=40&amp;v=4</avatar>
+          <name>osterman</name>
+          <url>https://github.com/osterman</url>
         </contributor>
       </contributors>
     </item>

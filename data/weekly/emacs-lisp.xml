@@ -3,7 +3,7 @@
     <title>GitHub Emacs-lisp Languages Weekly Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Weekly Trending of Emacs-lisp Languages in GitHub</description>
-    <pubDate>Sun, 06 Dec 2026 07:10:23 GMT</pubDate>
+    <pubDate>Sun, 06 Dec 2026 13:07:09 GMT</pubDate>
     <item>
       <title>xenodium/agent-shell</title>
       <link>https://github.com/xenodium/agent-shell</link>
@@ -43,78 +43,40 @@
       </contributors>
     </item>
     <item>
-      <title>company-mode/company-mode</title>
-      <link>https://github.com/company-mode/company-mode</link>
-      <description>Modular in-buffer completion framework for Emacs</description>
-      <guid>https://github.com/company-mode/company-mode</guid>
+      <title>seagle0128/doom-modeline</title>
+      <link>https://github.com/seagle0128/doom-modeline</link>
+      <description>A fancy and fast mode-line inspired by minimalism design.</description>
+      <guid>https://github.com/seagle0128/doom-modeline</guid>
       <language>Emacs Lisp</language>
       <languageColor>#c065db</languageColor>
-      <stars>2,290</stars>
-      <forks>240</forks>
-      <addStars>0</addStars>
+      <stars>1,541</stars>
+      <forks>172</forks>
+      <addStars>1</addStars>
       <contributors>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/271877?s=40&amp;v=4</avatar>
-          <name>dgutov</name>
-          <url>https://github.com/dgutov</url>
+          <avatar>https://avatars.githubusercontent.com/u/140797?s=40&amp;v=4</avatar>
+          <name>seagle0128</name>
+          <url>https://github.com/seagle0128</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/81999?s=40&amp;v=4</avatar>
-          <name>nschum</name>
-          <url>https://github.com/nschum</url>
+          <avatar>https://avatars.githubusercontent.com/u/59777257?s=40&amp;v=4</avatar>
+          <name>dr-scsi</name>
+          <url>https://github.com/dr-scsi</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/296460?s=40&amp;v=4</avatar>
-          <name>yugaego</name>
-          <url>https://github.com/yugaego</url>
+          <avatar>https://avatars.githubusercontent.com/u/510883?s=40&amp;v=4</avatar>
+          <name>hlissner</name>
+          <url>https://github.com/hlissner</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/321194?s=40&amp;v=4</avatar>
-          <name>nikital</name>
-          <url>https://github.com/nikital</url>
+          <avatar>https://avatars.githubusercontent.com/u/20887?s=40&amp;v=4</avatar>
+          <name>seanfarley</name>
+          <url>https://github.com/seanfarley</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/3629383?s=40&amp;v=4</avatar>
-          <name>monnier</name>
-          <url>https://github.com/monnier</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
-      <title>emacs-mirror/emacs</title>
-      <link>https://github.com/emacs-mirror/emacs</link>
-      <description>Mirror of GNU Emacs</description>
-      <guid>https://github.com/emacs-mirror/emacs</guid>
-      <language>Emacs Lisp</language>
-      <languageColor>#c065db</languageColor>
-      <stars>5,266</stars>
-      <forks>1,430</forks>
-      <addStars>9</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/20908835?s=40&amp;v=4</avatar>
-          <name>Eli-Zaretskii</name>
-          <url>https://github.com/Eli-Zaretskii</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/4054496?s=40&amp;v=4</avatar>
-          <name>rgmorris</name>
-          <url>https://github.com/rgmorris</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/3629383?s=40&amp;v=4</avatar>
-          <name>monnier</name>
-          <url>https://github.com/monnier</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/572024?s=40&amp;v=4</avatar>
-          <name>eggert</name>
-          <url>https://github.com/eggert</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/553982?s=40&amp;v=4</avatar>
-          <name>larsmagne</name>
-          <url>https://github.com/larsmagne</url>
+          <avatar>https://avatars.githubusercontent.com/u/516706?s=40&amp;v=4</avatar>
+          <name>marienz</name>
+          <url>https://github.com/marienz</url>
         </contributor>
       </contributors>
     </item>
@@ -125,8 +87,8 @@
       <guid>https://github.com/google/styleguide</guid>
       <language>Emacs Lisp</language>
       <languageColor>#c065db</languageColor>
-      <stars>39,907</stars>
-      <forks>12,920</forks>
+      <stars>39,908</stars>
+      <forks>12,919</forks>
       <addStars>31</addStars>
       <contributors>
         <contributor>
@@ -148,6 +110,82 @@
           <avatar>https://avatars.githubusercontent.com/u/68491?s=40&amp;v=4</avatar>
           <name>gpshead</name>
           <url>https://github.com/gpshead</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>magit/transient</title>
+      <link>https://github.com/magit/transient</link>
+      <description>Transient commands</description>
+      <guid>https://github.com/magit/transient</guid>
+      <language>Emacs Lisp</language>
+      <languageColor>#c065db</languageColor>
+      <stars>892</stars>
+      <forks>76</forks>
+      <addStars>1</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/25046?s=40&amp;v=4</avatar>
+          <name>tarsius</name>
+          <url>https://github.com/tarsius</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/3629383?s=40&amp;v=4</avatar>
+          <name>monnier</name>
+          <url>https://github.com/monnier</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/1297788?s=40&amp;v=4</avatar>
+          <name>kyleam</name>
+          <url>https://github.com/kyleam</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/20908835?s=40&amp;v=4</avatar>
+          <name>Eli-Zaretskii</name>
+          <url>https://github.com/Eli-Zaretskii</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/50191376?s=40&amp;v=4</avatar>
+          <name>josephmturner</name>
+          <url>https://github.com/josephmturner</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>magnars/dash.el</title>
+      <link>https://github.com/magnars/dash.el</link>
+      <description>A modern list library for Emacs</description>
+      <guid>https://github.com/magnars/dash.el</guid>
+      <language>Emacs Lisp</language>
+      <languageColor>#c065db</languageColor>
+      <stars>1,746</stars>
+      <forks>138</forks>
+      <addStars>0</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/265785?s=40&amp;v=4</avatar>
+          <name>magnars</name>
+          <url>https://github.com/magnars</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/9121222?s=40&amp;v=4</avatar>
+          <name>basil-conto</name>
+          <url>https://github.com/basil-conto</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/2664959?s=40&amp;v=4</avatar>
+          <name>Fuco1</name>
+          <url>https://github.com/Fuco1</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/70800?s=40&amp;v=4</avatar>
+          <name>Wilfred</name>
+          <url>https://github.com/Wilfred</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/1211003?s=40&amp;v=4</avatar>
+          <name>fbergroth</name>
+          <url>https://github.com/fbergroth</url>
         </contributor>
       </contributors>
     </item>

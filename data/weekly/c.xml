@@ -3,7 +3,7 @@
     <title>GitHub C Languages Weekly Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Weekly Trending of C Languages in GitHub</description>
-    <pubDate>Sun, 06 Dec 2026 07:10:23 GMT</pubDate>
+    <pubDate>Sun, 06 Dec 2026 13:07:09 GMT</pubDate>
     <item>
       <title>madler/zlib</title>
       <link>https://github.com/madler/zlib</link>
@@ -11,8 +11,8 @@
       <guid>https://github.com/madler/zlib</guid>
       <language>C</language>
       <languageColor>#555555</languageColor>
-      <stars>7,336</stars>
-      <forks>2,933</forks>
+      <stars>7,337</stars>
+      <forks>2,934</forks>
       <addStars>64</addStars>
       <contributors>
         <contributor>
@@ -49,8 +49,8 @@
       <guid>https://github.com/meta/zstd</guid>
       <language>C</language>
       <languageColor>#555555</languageColor>
-      <stars>28,487</stars>
-      <forks>2,736</forks>
+      <stars>28,494</stars>
+      <forks>2,737</forks>
       <addStars>117</addStars>
       <contributors>
         <contributor>
@@ -81,13 +81,127 @@
       </contributors>
     </item>
     <item>
+      <title>daijro/camoufox</title>
+      <link>https://github.com/daijro/camoufox</link>
+      <description>🦊 Anti-detect browser</description>
+      <guid>https://github.com/daijro/camoufox</guid>
+      <language>C</language>
+      <languageColor>#555555</languageColor>
+      <stars>14,226</stars>
+      <forks>1,264</forks>
+      <addStars>354</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/72637910?s=40&amp;v=4</avatar>
+          <name>daijro</name>
+          <url>https://github.com/daijro</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
+          <name>claude</name>
+          <url>https://github.com/claude</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/46006813?s=40&amp;v=4</avatar>
+          <name>JWriter20</name>
+          <url>https://github.com/JWriter20</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/48842933?s=40&amp;v=4</avatar>
+          <name>heydryft</name>
+          <url>https://github.com/heydryft</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/103264516?s=40&amp;v=4</avatar>
+          <name>coffeegrind123</name>
+          <url>https://github.com/coffeegrind123</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>flipperdevices/flipperzero-firmware</title>
+      <link>https://github.com/flipperdevices/flipperzero-firmware</link>
+      <description>Flipper Zero firmware source code</description>
+      <guid>https://github.com/flipperdevices/flipperzero-firmware</guid>
+      <language>C</language>
+      <languageColor>#555555</languageColor>
+      <stars>17,117</stars>
+      <forks>3,580</forks>
+      <addStars>100</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/1633132?s=40&amp;v=4</avatar>
+          <name>skotopes</name>
+          <url>https://github.com/skotopes</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/277532?s=40&amp;v=4</avatar>
+          <name>hedger</name>
+          <url>https://github.com/hedger</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/4784169?s=40&amp;v=4</avatar>
+          <name>DrZlo13</name>
+          <url>https://github.com/DrZlo13</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/44112859?s=40&amp;v=4</avatar>
+          <name>gornekich</name>
+          <url>https://github.com/gornekich</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/12886640?s=40&amp;v=4</avatar>
+          <name>glitchcore</name>
+          <url>https://github.com/glitchcore</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>curl/curl</title>
+      <link>https://github.com/curl/curl</link>
+      <description>A command line tool and library for transferring data with URL syntax, supporting DICT, FILE, FTP, FTPS, GOPHER, GOPHERS, HTTP, HTTPS, IMAP, IMAPS, LDAP, LDAPS, MQTT, MQTTS, POP3, POP3S, RTSP, SCP, SFTP, SMTP, SMTPS, TELNET, TFTP, WS and WSS. libcurl offers a myriad of powerful features</description>
+      <guid>https://github.com/curl/curl</guid>
+      <language>C</language>
+      <languageColor>#555555</languageColor>
+      <stars>43,842</stars>
+      <forks>7,579</forks>
+      <addStars>163</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/177011?s=40&amp;v=4</avatar>
+          <name>bagder</name>
+          <url>https://github.com/bagder</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/1446897?s=40&amp;v=4</avatar>
+          <name>vszakats</name>
+          <url>https://github.com/vszakats</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/242954?s=40&amp;v=4</avatar>
+          <name>yangtse</name>
+          <url>https://github.com/yangtse</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/1523871?s=40&amp;v=4</avatar>
+          <name>captain-caveman2k</name>
+          <url>https://github.com/captain-caveman2k</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/228259?s=40&amp;v=4</avatar>
+          <name>dfandrich</name>
+          <url>https://github.com/dfandrich</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
       <title>karpathy/llama2.c</title>
       <link>https://github.com/karpathy/llama2.c</link>
       <description>Inference Llama 2 in one file of pure C</description>
       <guid>https://github.com/karpathy/llama2.c</guid>
       <language>C</language>
       <languageColor>#555555</languageColor>
-      <stars>20,517</stars>
+      <stars>20,519</stars>
       <forks>2,698</forks>
       <addStars>186</addStars>
       <contributors>
@@ -115,44 +229,6 @@
           <avatar>https://avatars.githubusercontent.com/u/1090367?s=40&amp;v=4</avatar>
           <name>tairov</name>
           <url>https://github.com/tairov</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
-      <title>daijro/camoufox</title>
-      <link>https://github.com/daijro/camoufox</link>
-      <description>🦊 Anti-detect browser</description>
-      <guid>https://github.com/daijro/camoufox</guid>
-      <language>C</language>
-      <languageColor>#555555</languageColor>
-      <stars>14,217</stars>
-      <forks>1,262</forks>
-      <addStars>354</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/72637910?s=40&amp;v=4</avatar>
-          <name>daijro</name>
-          <url>https://github.com/daijro</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
-          <name>claude</name>
-          <url>https://github.com/claude</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/46006813?s=40&amp;v=4</avatar>
-          <name>JWriter20</name>
-          <url>https://github.com/JWriter20</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/48842933?s=40&amp;v=4</avatar>
-          <name>heydryft</name>
-          <url>https://github.com/heydryft</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/103264516?s=40&amp;v=4</avatar>
-          <name>coffeegrind123</name>
-          <url>https://github.com/coffeegrind123</url>
         </contributor>
       </contributors>
     </item>
@@ -201,8 +277,8 @@
       <guid>https://github.com/Genymobile/scrcpy</guid>
       <language>C</language>
       <languageColor>#555555</languageColor>
-      <stars>156,680</stars>
-      <forks>14,354</forks>
+      <stars>156,698</stars>
+      <forks>14,358</forks>
       <addStars>710</addStars>
       <contributors>
         <contributor>
@@ -233,144 +309,40 @@
       </contributors>
     </item>
     <item>
-      <title>DeusData/codebase-memory-mcp</title>
-      <link>https://github.com/DeusData/codebase-memory-mcp</link>
-      <description>Local code intelligence for developers and AI agents. Connect code, docs and infrastructure in a persistent graph, with CBM Lens, MCP tools, agent integrations and change-aware test selection.</description>
-      <guid>https://github.com/DeusData/codebase-memory-mcp</guid>
+      <title>86Box/86Box</title>
+      <link>https://github.com/86Box/86Box</link>
+      <description>Emulator of x86-based machines.</description>
+      <guid>https://github.com/86Box/86Box</guid>
       <language>C</language>
       <languageColor>#555555</languageColor>
-      <stars>49,674</stars>
-      <forks>4,176</forks>
-      <addStars>401</addStars>
+      <stars>5,062</stars>
+      <forks>668</forks>
+      <addStars>25</addStars>
       <contributors>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/81762164?s=40&amp;v=4</avatar>
-          <name>DeusData</name>
-          <url>https://github.com/DeusData</url>
+          <avatar>https://avatars.githubusercontent.com/u/10365853?s=40&amp;v=4</avatar>
+          <name>OBattler</name>
+          <url>https://github.com/OBattler</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/72750828?s=40&amp;v=4</avatar>
-          <name>BernhardJackiewicz</name>
-          <url>https://github.com/BernhardJackiewicz</url>
+          <avatar>https://avatars.githubusercontent.com/u/540874?s=40&amp;v=4</avatar>
+          <name>richardg867</name>
+          <url>https://github.com/richardg867</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
-          <name>claude</name>
-          <url>https://github.com/claude</url>
+          <avatar>https://avatars.githubusercontent.com/u/38420290?s=40&amp;v=4</avatar>
+          <name>Cacodemon345</name>
+          <url>https://github.com/Cacodemon345</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/144919470?s=40&amp;v=4</avatar>
-          <name>DavidHLP</name>
-          <url>https://github.com/DavidHLP</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
-      <title>jqlang/jq</title>
-      <link>https://github.com/jqlang/jq</link>
-      <description>Command-line JSON processor</description>
-      <guid>https://github.com/jqlang/jq</guid>
-      <language>C</language>
-      <languageColor>#555555</languageColor>
-      <stars>36,630</stars>
-      <forks>2,271</forks>
-      <addStars>290</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/79765?s=40&amp;v=4</avatar>
-          <name>stedolan</name>
-          <url>https://github.com/stedolan</url>
+          <avatar>https://avatars.githubusercontent.com/u/3143407?s=40&amp;v=4</avatar>
+          <name>jriwanek</name>
+          <url>https://github.com/jriwanek</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/604851?s=40&amp;v=4</avatar>
-          <name>nicowilliams</name>
-          <url>https://github.com/nicowilliams</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/375258?s=40&amp;v=4</avatar>
-          <name>itchyny</name>
-          <url>https://github.com/itchyny</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/1940490?s=40&amp;v=4</avatar>
-          <name>dtolnay</name>
-          <url>https://github.com/dtolnay</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
-      <title>valkey-io/valkey</title>
-      <link>https://github.com/valkey-io/valkey</link>
-      <description>A flexible distributed key-value database that is optimized for caching and other realtime workloads.</description>
-      <guid>https://github.com/valkey-io/valkey</guid>
-      <language>C</language>
-      <languageColor>#555555</languageColor>
-      <stars>28,032</stars>
-      <forks>1,534</forks>
-      <addStars>112</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/65632?s=40&amp;v=4</avatar>
-          <name>antirez</name>
-          <url>https://github.com/antirez</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/22811481?s=40&amp;v=4</avatar>
-          <name>enjoy-binbin</name>
-          <url>https://github.com/enjoy-binbin</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/7045099?s=40&amp;v=4</avatar>
-          <name>oranagra</name>
-          <url>https://github.com/oranagra</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/9845?s=40&amp;v=4</avatar>
-          <name>pietern</name>
-          <url>https://github.com/pietern</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/34459052?s=40&amp;v=4</avatar>
-          <name>madolson</name>
-          <url>https://github.com/madolson</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
-      <title>curl/curl</title>
-      <link>https://github.com/curl/curl</link>
-      <description>A command line tool and library for transferring data with URL syntax, supporting DICT, FILE, FTP, FTPS, GOPHER, GOPHERS, HTTP, HTTPS, IMAP, IMAPS, LDAP, LDAPS, MQTT, MQTTS, POP3, POP3S, RTSP, SCP, SFTP, SMTP, SMTPS, TELNET, TFTP, WS and WSS. libcurl offers a myriad of powerful features</description>
-      <guid>https://github.com/curl/curl</guid>
-      <language>C</language>
-      <languageColor>#555555</languageColor>
-      <stars>43,841</stars>
-      <forks>7,575</forks>
-      <addStars>163</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/177011?s=40&amp;v=4</avatar>
-          <name>bagder</name>
-          <url>https://github.com/bagder</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/1446897?s=40&amp;v=4</avatar>
-          <name>vszakats</name>
-          <url>https://github.com/vszakats</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/242954?s=40&amp;v=4</avatar>
-          <name>yangtse</name>
-          <url>https://github.com/yangtse</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/1523871?s=40&amp;v=4</avatar>
-          <name>captain-caveman2k</name>
-          <url>https://github.com/captain-caveman2k</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/228259?s=40&amp;v=4</avatar>
-          <name>dfandrich</name>
-          <url>https://github.com/dfandrich</url>
+          <avatar>https://avatars.githubusercontent.com/u/9269715?s=40&amp;v=4</avatar>
+          <name>TC1995</name>
+          <url>https://github.com/TC1995</url>
         </contributor>
       </contributors>
     </item>
@@ -381,8 +353,8 @@
       <guid>https://github.com/microsoft/PowerToys</guid>
       <language>C</language>
       <languageColor>#555555</languageColor>
-      <stars>141,827</stars>
-      <forks>8,776</forks>
+      <stars>141,837</stars>
+      <forks>8,818</forks>
       <addStars>393</addStars>
       <contributors>
         <contributor>
@@ -413,91 +385,25 @@
       </contributors>
     </item>
     <item>
-      <title>tmux/tmux</title>
-      <link>https://github.com/tmux/tmux</link>
-      <description>tmux source code</description>
-      <guid>https://github.com/tmux/tmux</guid>
+      <title>DeusData/codebase-memory-mcp</title>
+      <link>https://github.com/DeusData/codebase-memory-mcp</link>
+      <description>Local code intelligence for developers and AI agents. Connect code, docs and infrastructure in a persistent graph, with CBM Lens, MCP tools, agent integrations and change-aware test selection.</description>
+      <guid>https://github.com/DeusData/codebase-memory-mcp</guid>
       <language>C</language>
       <languageColor>#555555</languageColor>
-      <stars>50,832</stars>
-      <forks>3,072</forks>
-      <addStars>237</addStars>
+      <stars>49,685</stars>
+      <forks>4,177</forks>
+      <addStars>401</addStars>
       <contributors>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/304243?s=40&amp;v=4</avatar>
-          <name>nicm</name>
-          <url>https://github.com/nicm</url>
+          <avatar>https://avatars.githubusercontent.com/u/81762164?s=40&amp;v=4</avatar>
+          <name>DeusData</name>
+          <url>https://github.com/DeusData</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/101281?s=40&amp;v=4</avatar>
-          <name>ThomasAdam</name>
-          <url>https://github.com/ThomasAdam</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/772823?s=40&amp;v=4</avatar>
-          <name>tcunha</name>
-          <url>https://github.com/tcunha</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/65916846?s=40&amp;v=4</avatar>
-          <name>actions-user</name>
-          <url>https://github.com/actions-user</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/4175366?s=40&amp;v=4</avatar>
-          <name>mgrant0</name>
-          <url>https://github.com/mgrant0</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
-      <title>erincatto/box3d</title>
-      <link>https://github.com/erincatto/box3d</link>
-      <description>Box3D is a 3D physics engine for games</description>
-      <guid>https://github.com/erincatto/box3d</guid>
-      <language>C</language>
-      <languageColor>#555555</languageColor>
-      <stars>6,861</stars>
-      <forks>407</forks>
-      <addStars>37</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/7284063?s=40&amp;v=4</avatar>
-          <name>erincatto</name>
-          <url>https://github.com/erincatto</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/696656?s=40&amp;v=4</avatar>
-          <name>gafferongames</name>
-          <url>https://github.com/gafferongames</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/5415177?s=40&amp;v=4</avatar>
-          <name>ZehMatt</name>
-          <url>https://github.com/ZehMatt</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/5589147?s=40&amp;v=4</avatar>
-          <name>EthanRutherford</name>
-          <url>https://github.com/EthanRutherford</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
-      <title>InterceptSuite/ProxyBridge</title>
-      <link>https://github.com/InterceptSuite/ProxyBridge</link>
-      <description>Proxy Client to force proxy to any Windows, MacOS, Linux, Android &amp; iOS Application TCP and UDP traffic</description>
-      <guid>https://github.com/InterceptSuite/ProxyBridge</guid>
-      <language>C</language>
-      <languageColor>#555555</languageColor>
-      <stars>7,592</stars>
-      <forks>480</forks>
-      <addStars>176</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/39705906?s=40&amp;v=4</avatar>
-          <name>Anof-cyber</name>
-          <url>https://github.com/Anof-cyber</url>
+          <avatar>https://avatars.githubusercontent.com/u/72750828?s=40&amp;v=4</avatar>
+          <name>BernhardJackiewicz</name>
+          <url>https://github.com/BernhardJackiewicz</url>
         </contributor>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
@@ -505,47 +411,85 @@
           <url>https://github.com/claude</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/195818135?s=40&amp;v=4</avatar>
-          <name>1rhino2</name>
-          <url>https://github.com/1rhino2</url>
+          <avatar>https://avatars.githubusercontent.com/u/144919470?s=40&amp;v=4</avatar>
+          <name>DavidHLP</name>
+          <url>https://github.com/DavidHLP</url>
         </contributor>
       </contributors>
     </item>
     <item>
-      <title>git/git</title>
-      <link>https://github.com/git/git</link>
-      <description>Git Source Code Mirror - This is a publish-only repository but pull requests can be turned into patches to the mailing list via GitGitGadget (https://gitgitgadget.github.io/). Please follow Documentation/SubmittingPatches procedure for any of your improvements.</description>
-      <guid>https://github.com/git/git</guid>
+      <title>open-quantum-safe/liboqs</title>
+      <link>https://github.com/open-quantum-safe/liboqs</link>
+      <description>C library for prototyping and experimenting with quantum-resistant cryptography</description>
+      <guid>https://github.com/open-quantum-safe/liboqs</guid>
       <language>C</language>
       <languageColor>#555555</languageColor>
-      <stars>64,648</stars>
-      <forks>28,732</forks>
-      <addStars>149</addStars>
+      <stars>3,198</stars>
+      <forks>828</forks>
+      <addStars>46</addStars>
       <contributors>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/54884?s=40&amp;v=4</avatar>
-          <name>gitster</name>
-          <url>https://github.com/gitster</url>
+          <avatar>https://avatars.githubusercontent.com/u/8843219?s=40&amp;v=4</avatar>
+          <name>dstebila</name>
+          <url>https://github.com/dstebila</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/45925?s=40&amp;v=4</avatar>
-          <name>peff</name>
-          <url>https://github.com/peff</url>
+          <avatar>https://avatars.githubusercontent.com/u/16247285?s=40&amp;v=4</avatar>
+          <name>christianpaquin</name>
+          <url>https://github.com/christianpaquin</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/127790?s=40&amp;v=4</avatar>
-          <name>dscho</name>
-          <url>https://github.com/dscho</url>
+          <avatar>https://avatars.githubusercontent.com/u/57787676?s=40&amp;v=4</avatar>
+          <name>baentsch</name>
+          <url>https://github.com/baentsch</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/4056630?s=40&amp;v=4</avatar>
-          <name>pks-t</name>
-          <url>https://github.com/pks-t</url>
+          <avatar>https://avatars.githubusercontent.com/u/39264796?s=40&amp;v=4</avatar>
+          <name>SWilson4</name>
+          <url>https://github.com/SWilson4</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/45301?s=40&amp;v=4</avatar>
-          <name>avar</name>
-          <url>https://github.com/avar</url>
+          <avatar>https://avatars.githubusercontent.com/u/149199?s=40&amp;v=4</avatar>
+          <name>bhess</name>
+          <url>https://github.com/bhess</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>openzfs/zfs</title>
+      <link>https://github.com/openzfs/zfs</link>
+      <description>OpenZFS on Linux and FreeBSD</description>
+      <guid>https://github.com/openzfs/zfs</guid>
+      <language>C</language>
+      <languageColor>#555555</languageColor>
+      <stars>12,613</stars>
+      <forks>2,116</forks>
+      <addStars>17</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/148917?s=40&amp;v=4</avatar>
+          <name>behlendorf</name>
+          <url>https://github.com/behlendorf</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/130670?s=40&amp;v=4</avatar>
+          <name>robn</name>
+          <url>https://github.com/robn</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/6709544?s=40&amp;v=4</avatar>
+          <name>nabijaczleweli</name>
+          <url>https://github.com/nabijaczleweli</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/5219480?s=40&amp;v=4</avatar>
+          <name>amotin</name>
+          <url>https://github.com/amotin</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/1386373?s=40&amp;v=4</avatar>
+          <name>ryao</name>
+          <url>https://github.com/ryao</url>
         </contributor>
       </contributors>
     </item>

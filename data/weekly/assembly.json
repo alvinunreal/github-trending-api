@@ -2,7 +2,7 @@
   "title": "GitHub Assembly Languages Weekly Trending",
   "description": "Weekly Trending of Assembly Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sun, 06 Dec 2026 07:10:23 GMT",
+  "pubDate": "Sun, 06 Dec 2026 13:07:09 GMT",
   "items": [
     {
       "title": "chrislgarry/Apollo-11",
@@ -10,7 +10,7 @@
       "description": "Original Apollo 11 Guidance Computer (AGC) source code for the command and lunar modules.",
       "language": "Assembly",
       "languageColor": "#6E4C13",
-      "stars": "77,173",
+      "stars": "77,175",
       "forks": "8,333",
       "addStars": "294",
       "contributors": [
@@ -106,81 +106,12 @@
       ]
     },
     {
-      "title": "briansmith/ring",
-      "url": "https://github.com/briansmith/ring",
-      "description": "An experiment.",
-      "language": "Assembly",
-      "languageColor": "#6E4C13",
-      "stars": "4,239",
-      "forks": "820",
-      "addStars": "63",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/16816?s=40&v=4",
-          "name": "briansmith",
-          "url": "https://github.com/briansmith"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/109690?s=40&v=4",
-          "name": "davidben",
-          "url": "https://github.com/davidben"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/21203?s=40&v=4",
-          "name": "agl",
-          "url": "https://github.com/agl"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/545707?s=40&v=4",
-          "name": "dvorak42",
-          "url": "https://github.com/dvorak42"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/653608?s=40&v=4",
-          "name": "nharper",
-          "url": "https://github.com/nharper"
-        }
-      ]
-    },
-    {
-      "title": "RibShark/OmniDrive",
-      "url": "https://github.com/RibShark/OmniDrive",
-      "description": "",
-      "language": "Assembly",
-      "languageColor": "#6E4C13",
-      "stars": "1,316",
-      "forks": "67",
-      "addStars": "44",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1957489?s=40&v=4",
-          "name": "RibShark",
-          "url": "https://github.com/RibShark"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/84397998?s=40&v=4",
-          "name": "SlimDread",
-          "url": "https://github.com/SlimDread"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/6449237?s=40&v=4",
-          "name": "fabiangreffrath",
-          "url": "https://github.com/fabiangreffrath"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/138427222?s=40&v=4",
-          "name": "Deterous",
-          "url": "https://github.com/Deterous"
-        }
-      ]
-    },
-    {
       "title": "openhwfoundation/cva6",
       "url": "https://github.com/openhwfoundation/cva6",
       "description": "The CORE-V CVA6 is a highly configurable, 6-stage RISC-V core for both application and embedded applications. Application class configurations are capable of booting Linux.",
       "language": "Assembly",
       "languageColor": "#6E4C13",
-      "stars": "3,237",
+      "stars": "3,238",
       "forks": "1,077",
       "addStars": "21",
       "contributors": [
@@ -212,12 +143,81 @@
       ]
     },
     {
+      "title": "RibShark/OmniDrive",
+      "url": "https://github.com/RibShark/OmniDrive",
+      "description": "",
+      "language": "Assembly",
+      "languageColor": "#6E4C13",
+      "stars": "1,317",
+      "forks": "67",
+      "addStars": "44",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1957489?s=40&v=4",
+          "name": "RibShark",
+          "url": "https://github.com/RibShark"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/84397998?s=40&v=4",
+          "name": "SlimDread",
+          "url": "https://github.com/SlimDread"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/6449237?s=40&v=4",
+          "name": "fabiangreffrath",
+          "url": "https://github.com/fabiangreffrath"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/138427222?s=40&v=4",
+          "name": "Deterous",
+          "url": "https://github.com/Deterous"
+        }
+      ]
+    },
+    {
+      "title": "briansmith/ring",
+      "url": "https://github.com/briansmith/ring",
+      "description": "An experiment.",
+      "language": "Assembly",
+      "languageColor": "#6E4C13",
+      "stars": "4,252",
+      "forks": "820",
+      "addStars": "63",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/16816?s=40&v=4",
+          "name": "briansmith",
+          "url": "https://github.com/briansmith"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/109690?s=40&v=4",
+          "name": "davidben",
+          "url": "https://github.com/davidben"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/21203?s=40&v=4",
+          "name": "agl",
+          "url": "https://github.com/agl"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/545707?s=40&v=4",
+          "name": "dvorak42",
+          "url": "https://github.com/dvorak42"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/653608?s=40&v=4",
+          "name": "nharper",
+          "url": "https://github.com/nharper"
+        }
+      ]
+    },
+    {
       "title": "ThirteenAG/GTAIV.EFLC.FusionFix",
       "url": "https://github.com/ThirteenAG/GTAIV.EFLC.FusionFix",
       "description": "This project aims to fix or address some issues in Grand Theft Auto IV: The Complete Edition",
       "language": "Assembly",
       "languageColor": "#6E4C13",
-      "stars": "3,765",
+      "stars": "3,767",
       "forks": "135",
       "addStars": "61",
       "contributors": [
@@ -313,39 +313,39 @@
       ]
     },
     {
-      "title": "BLAKE3-team/BLAKE3",
-      "url": "https://github.com/BLAKE3-team/BLAKE3",
-      "description": "the official Rust and C implementations of the BLAKE3 cryptographic hash function",
+      "title": "riscv-software-src/riscv-tests",
+      "url": "https://github.com/riscv-software-src/riscv-tests",
+      "description": "",
       "language": "Assembly",
       "languageColor": "#6E4C13",
-      "stars": "6,559",
-      "forks": "504",
-      "addStars": "24",
+      "stars": "1,274",
+      "forks": "576",
+      "addStars": "8",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/860932?s=40&v=4",
-          "name": "oconnor663",
-          "url": "https://github.com/oconnor663"
+          "avatar": "https://avatars.githubusercontent.com/u/16123885?s=40&v=4",
+          "name": "timsifive",
+          "url": "https://github.com/timsifive"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/1407263?s=40&v=4",
-          "name": "sneves",
-          "url": "https://github.com/sneves"
+          "avatar": "https://avatars.githubusercontent.com/u/1031106?s=40&v=4",
+          "name": "aswaterman",
+          "url": "https://github.com/aswaterman"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/3204810?s=40&v=4",
-          "name": "veorq",
-          "url": "https://github.com/veorq"
+          "avatar": "https://avatars.githubusercontent.com/u/703957?s=40&v=4",
+          "name": "yunsup",
+          "url": "https://github.com/yunsup"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/5796962?s=40&v=4",
-          "name": "BurningEnlightenment",
-          "url": "https://github.com/BurningEnlightenment"
+          "avatar": "https://avatars.githubusercontent.com/u/17858596?s=40&v=4",
+          "name": "mwachs5",
+          "url": "https://github.com/mwachs5"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/13936020?s=40&v=4",
-          "name": "mkrupcale",
-          "url": "https://github.com/mkrupcale"
+          "avatar": "https://avatars.githubusercontent.com/u/1383006?s=40&v=4",
+          "name": "palmer-dabbelt",
+          "url": "https://github.com/palmer-dabbelt"
         }
       ]
     },
@@ -387,39 +387,39 @@
       ]
     },
     {
-      "title": "riscv-software-src/riscv-tests",
-      "url": "https://github.com/riscv-software-src/riscv-tests",
-      "description": "",
+      "title": "BLAKE3-team/BLAKE3",
+      "url": "https://github.com/BLAKE3-team/BLAKE3",
+      "description": "the official Rust and C implementations of the BLAKE3 cryptographic hash function",
       "language": "Assembly",
       "languageColor": "#6E4C13",
-      "stars": "1,274",
-      "forks": "576",
-      "addStars": "8",
+      "stars": "6,560",
+      "forks": "504",
+      "addStars": "24",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/16123885?s=40&v=4",
-          "name": "timsifive",
-          "url": "https://github.com/timsifive"
+          "avatar": "https://avatars.githubusercontent.com/u/860932?s=40&v=4",
+          "name": "oconnor663",
+          "url": "https://github.com/oconnor663"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/1031106?s=40&v=4",
-          "name": "aswaterman",
-          "url": "https://github.com/aswaterman"
+          "avatar": "https://avatars.githubusercontent.com/u/1407263?s=40&v=4",
+          "name": "sneves",
+          "url": "https://github.com/sneves"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/703957?s=40&v=4",
-          "name": "yunsup",
-          "url": "https://github.com/yunsup"
+          "avatar": "https://avatars.githubusercontent.com/u/3204810?s=40&v=4",
+          "name": "veorq",
+          "url": "https://github.com/veorq"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/17858596?s=40&v=4",
-          "name": "mwachs5",
-          "url": "https://github.com/mwachs5"
+          "avatar": "https://avatars.githubusercontent.com/u/5796962?s=40&v=4",
+          "name": "BurningEnlightenment",
+          "url": "https://github.com/BurningEnlightenment"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/1383006?s=40&v=4",
-          "name": "palmer-dabbelt",
-          "url": "https://github.com/palmer-dabbelt"
+          "avatar": "https://avatars.githubusercontent.com/u/13936020?s=40&v=4",
+          "name": "mkrupcale",
+          "url": "https://github.com/mkrupcale"
         }
       ]
     },
@@ -457,6 +457,80 @@
           "avatar": "https://avatars.githubusercontent.com/u/22537733?s=40&v=4",
           "name": "rod-chapman",
           "url": "https://github.com/rod-chapman"
+        }
+      ]
+    },
+    {
+      "title": "leachim6/hello-world",
+      "url": "https://github.com/leachim6/hello-world",
+      "description": "Hello world in every computer language. Thanks to everyone who contributes to this, make sure to see contributing.md for contribution instructions!",
+      "language": "Assembly",
+      "languageColor": "#6E4C13",
+      "stars": "12,062",
+      "forks": "2,117",
+      "addStars": "11",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/4377?s=40&v=4",
+          "name": "leachim6",
+          "url": "https://github.com/leachim6"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/29491356?s=40&v=4",
+          "name": "Richienb",
+          "url": "https://github.com/Richienb"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/66077254?s=40&v=4",
+          "name": "MrBrain295",
+          "url": "https://github.com/MrBrain295"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/2615179?s=40&v=4",
+          "name": "dcondrey",
+          "url": "https://github.com/dcondrey"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/41156994?s=40&v=4",
+          "name": "gnuhead-chieb",
+          "url": "https://github.com/gnuhead-chieb"
+        }
+      ]
+    },
+    {
+      "title": "apple/swift-crypto",
+      "url": "https://github.com/apple/swift-crypto",
+      "description": "Open-source implementation of a substantial portion of the API of Apple CryptoKit suitable for use on all Swift supported platforms.",
+      "language": "Assembly",
+      "languageColor": "#6E4C13",
+      "stars": "1,747",
+      "forks": "245",
+      "addStars": "3",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1382556?s=40&v=4",
+          "name": "Lukasa",
+          "url": "https://github.com/Lukasa"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1125539?s=40&v=4",
+          "name": "simonjbeaumont",
+          "url": "https://github.com/simonjbeaumont"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/104022490?s=40&v=4",
+          "name": "rnro",
+          "url": "https://github.com/rnro"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/864410?s=40&v=4",
+          "name": "Sajjon",
+          "url": "https://github.com/Sajjon"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/63311?s=40&v=4",
+          "name": "compnerd",
+          "url": "https://github.com/compnerd"
         }
       ]
     },
@@ -535,113 +609,39 @@
       ]
     },
     {
-      "title": "apple/swift-crypto",
-      "url": "https://github.com/apple/swift-crypto",
-      "description": "Open-source implementation of a substantial portion of the API of Apple CryptoKit suitable for use on all Swift supported platforms.",
+      "title": "PRoX2011/x16-PRos",
+      "url": "https://github.com/PRoX2011/x16-PRos",
+      "description": "Simple 16 bit (real mode) operating system writen in NASM from scratch",
       "language": "Assembly",
       "languageColor": "#6E4C13",
-      "stars": "1,747",
-      "forks": "245",
-      "addStars": "3",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1382556?s=40&v=4",
-          "name": "Lukasa",
-          "url": "https://github.com/Lukasa"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1125539?s=40&v=4",
-          "name": "simonjbeaumont",
-          "url": "https://github.com/simonjbeaumont"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/104022490?s=40&v=4",
-          "name": "rnro",
-          "url": "https://github.com/rnro"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/864410?s=40&v=4",
-          "name": "Sajjon",
-          "url": "https://github.com/Sajjon"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/63311?s=40&v=4",
-          "name": "compnerd",
-          "url": "https://github.com/compnerd"
-        }
-      ]
-    },
-    {
-      "title": "ebitengine/purego",
-      "url": "https://github.com/ebitengine/purego",
-      "description": "A library for calling C functions from Go without Cgo",
-      "language": "Assembly",
-      "languageColor": "#6E4C13",
-      "stars": "4,156",
-      "forks": "145",
-      "addStars": "16",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/10792661?s=40&v=4",
-          "name": "TotallyGamerJet",
-          "url": "https://github.com/TotallyGamerJet"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/16950?s=40&v=4",
-          "name": "hajimehoshi",
-          "url": "https://github.com/hajimehoshi"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/3747816?s=40&v=4",
-          "name": "qmuntal",
-          "url": "https://github.com/qmuntal"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/20224954?s=40&v=4",
-          "name": "gdams",
-          "url": "https://github.com/gdams"
-        }
-      ]
-    },
-    {
-      "title": "Rangi42/polishedcrystal",
-      "url": "https://github.com/Rangi42/polishedcrystal",
-      "description": "An upgrade to Pokémon Crystal. Brings features and content up to date, and adds some original content.",
-      "language": "Assembly",
-      "languageColor": "#6E4C13",
-      "stars": "1,706",
-      "forks": "353",
+      "stars": "789",
+      "forks": "57",
       "addStars": "4",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/1761576?s=40&v=4",
-          "name": "roukaour",
-          "url": "https://github.com/roukaour"
+          "avatar": "https://avatars.githubusercontent.com/u/168980588?s=40&v=4",
+          "name": "PRoX2011",
+          "url": "https://github.com/PRoX2011"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/35663410?s=40&v=4",
-          "name": "Rangi42",
-          "url": "https://github.com/Rangi42"
+          "avatar": "https://avatars.githubusercontent.com/u/142213932?s=40&v=4",
+          "name": "desvor58",
+          "url": "https://github.com/desvor58"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/5430027?s=40&v=4",
-          "name": "FredrIQ",
-          "url": "https://github.com/FredrIQ"
+          "avatar": "https://avatars.githubusercontent.com/u/173697764?s=40&v=4",
+          "name": "Loxsete",
+          "url": "https://github.com/Loxsete"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/1654211?s=40&v=4",
-          "name": "yenatch",
-          "url": "https://github.com/yenatch"
+          "avatar": "https://avatars.githubusercontent.com/u/98309267?s=40&v=4",
+          "name": "akbe2020",
+          "url": "https://github.com/akbe2020"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/101238?s=40&v=4",
-          "name": "kanzure",
-          "url": "https://github.com/kanzure"
+          "avatar": "https://avatars.githubusercontent.com/u/179692930?s=40&v=4",
+          "name": "qwez-dev",
+          "url": "https://github.com/qwez-dev"
         }
       ]
     }

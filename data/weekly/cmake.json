@@ -2,7 +2,7 @@
   "title": "GitHub Cmake Languages Weekly Trending",
   "description": "Weekly Trending of Cmake Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sun, 06 Dec 2026 07:10:23 GMT",
+  "pubDate": "Sun, 06 Dec 2026 13:07:09 GMT",
   "items": [
     {
       "title": "microsoft/vcpkg",
@@ -38,43 +38,6 @@
           "avatar": "https://avatars.githubusercontent.com/u/13567791?s=40&v=4",
           "name": "dg0yt",
           "url": "https://github.com/dg0yt"
-        }
-      ]
-    },
-    {
-      "title": "arsenm/sanitizers-cmake",
-      "url": "https://github.com/arsenm/sanitizers-cmake",
-      "description": "CMake modules to help use sanitizers",
-      "language": "CMake",
-      "languageColor": "#DA3434",
-      "stars": "412",
-      "forks": "74",
-      "addStars": "0",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/6250567?s=40&v=4",
-          "name": "alehaa",
-          "url": "https://github.com/alehaa"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/138339?s=40&v=4",
-          "name": "arsenm",
-          "url": "https://github.com/arsenm"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/45819833?s=40&v=4",
-          "name": "MiguelBarro",
-          "url": "https://github.com/MiguelBarro"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/775309?s=40&v=4",
-          "name": "smspillaz",
-          "url": "https://github.com/smspillaz"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/30975249?s=40&v=4",
-          "name": "purple-lazy",
-          "url": "https://github.com/purple-lazy"
         }
       ]
     },
@@ -116,6 +79,80 @@
       ]
     },
     {
+      "title": "arsenm/sanitizers-cmake",
+      "url": "https://github.com/arsenm/sanitizers-cmake",
+      "description": "CMake modules to help use sanitizers",
+      "language": "CMake",
+      "languageColor": "#DA3434",
+      "stars": "412",
+      "forks": "74",
+      "addStars": "0",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/6250567?s=40&v=4",
+          "name": "alehaa",
+          "url": "https://github.com/alehaa"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/138339?s=40&v=4",
+          "name": "arsenm",
+          "url": "https://github.com/arsenm"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/45819833?s=40&v=4",
+          "name": "MiguelBarro",
+          "url": "https://github.com/MiguelBarro"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/775309?s=40&v=4",
+          "name": "smspillaz",
+          "url": "https://github.com/smspillaz"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/30975249?s=40&v=4",
+          "name": "purple-lazy",
+          "url": "https://github.com/purple-lazy"
+        }
+      ]
+    },
+    {
+      "title": "shinchiro/mpv-winbuild-cmake",
+      "url": "https://github.com/shinchiro/mpv-winbuild-cmake",
+      "description": "CMake-based MinGW-w64 Cross Toolchain",
+      "language": "CMake",
+      "languageColor": "#DA3434",
+      "stars": "1,939",
+      "forks": "288",
+      "addStars": "24",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/9623615?s=40&v=4",
+          "name": "shinchiro",
+          "url": "https://github.com/shinchiro"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/11155705?s=40&v=4",
+          "name": "zhongfly",
+          "url": "https://github.com/zhongfly"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/17702502?s=40&v=4",
+          "name": "myfreeer",
+          "url": "https://github.com/myfreeer"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/4589807?s=40&v=4",
+          "name": "NotTsunami",
+          "url": "https://github.com/NotTsunami"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/41094733?s=40&v=4",
+          "name": "hooke007",
+          "url": "https://github.com/hooke007"
+        }
+      ]
+    },
+    {
       "title": "corrosion-rs/corrosion",
       "url": "https://github.com/corrosion-rs/corrosion",
       "description": "Marrying Rust and CMake - Easy Rust and C/C++ Integration!",
@@ -153,39 +190,39 @@
       ]
     },
     {
-      "title": "shinchiro/mpv-winbuild-cmake",
-      "url": "https://github.com/shinchiro/mpv-winbuild-cmake",
-      "description": "CMake-based MinGW-w64 Cross Toolchain",
+      "title": "boostorg/cmake",
+      "url": "https://github.com/boostorg/cmake",
+      "description": "CMake support infrastructure Boost submodule",
       "language": "CMake",
       "languageColor": "#DA3434",
-      "stars": "1,938",
-      "forks": "288",
-      "addStars": "24",
+      "stars": "119",
+      "forks": "39",
+      "addStars": "0",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/9623615?s=40&v=4",
-          "name": "shinchiro",
-          "url": "https://github.com/shinchiro"
+          "avatar": "https://avatars.githubusercontent.com/u/3116174?s=40&v=4",
+          "name": "pdimov",
+          "url": "https://github.com/pdimov"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/11155705?s=40&v=4",
-          "name": "zhongfly",
-          "url": "https://github.com/zhongfly"
+          "avatar": "https://avatars.githubusercontent.com/u/309017?s=40&v=4",
+          "name": "Flamefire",
+          "url": "https://github.com/Flamefire"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/17702502?s=40&v=4",
-          "name": "myfreeer",
-          "url": "https://github.com/myfreeer"
+          "avatar": "https://avatars.githubusercontent.com/u/30894796?s=40&v=4",
+          "name": "Neumann-A",
+          "url": "https://github.com/Neumann-A"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/4589807?s=40&v=4",
-          "name": "NotTsunami",
-          "url": "https://github.com/NotTsunami"
+          "avatar": "https://avatars.githubusercontent.com/u/10316270?s=40&v=4",
+          "name": "k3DW",
+          "url": "https://github.com/k3DW"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/41094733?s=40&v=4",
-          "name": "hooke007",
-          "url": "https://github.com/hooke007"
+          "avatar": "https://avatars.githubusercontent.com/u/75637426?s=40&v=4",
+          "name": "Pansysk75",
+          "url": "https://github.com/Pansysk75"
         }
       ]
     },
@@ -262,38 +299,6 @@
           "avatar": "https://avatars.githubusercontent.com/u/10751153?s=40&v=4",
           "name": "xmfcx",
           "url": "https://github.com/xmfcx"
-        }
-      ]
-    },
-    {
-      "title": "minecraft-linux/mcpelauncher-manifest",
-      "url": "https://github.com/minecraft-linux/mcpelauncher-manifest",
-      "description": "The main repository for the Linux and Mac OS Bedrock edition Minecraft launcher.",
-      "language": "CMake",
-      "languageColor": "#DA3434",
-      "stars": "1,729",
-      "forks": "144",
-      "addStars": "4",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/5191659?s=40&v=4",
-          "name": "MCMrARM",
-          "url": "https://github.com/MCMrARM"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/44845461?s=40&v=4",
-          "name": "ChristopherHX",
-          "url": "https://github.com/ChristopherHX"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/85067619?s=40&v=4",
-          "name": "GameParrot",
-          "url": "https://github.com/GameParrot"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/42083774?s=40&v=4",
-          "name": "0xCatPKG",
-          "url": "https://github.com/0xCatPKG"
         }
       ]
     }

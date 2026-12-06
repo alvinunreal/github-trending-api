@@ -2,7 +2,7 @@
   "title": "GitHub Qml Languages Weekly Trending",
   "description": "Weekly Trending of Qml Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sun, 06 Dec 2026 07:10:23 GMT",
+  "pubDate": "Sun, 06 Dec 2026 13:07:09 GMT",
   "items": [
     {
       "title": "ilyamiro/serpantinum",
@@ -10,8 +10,8 @@
       "description": "A shell for wayland compositors",
       "language": "QML",
       "languageColor": "#44a51c",
-      "stars": "7,937",
-      "forks": "391",
+      "stars": "7,940",
+      "forks": "393",
       "addStars": "106",
       "contributors": [
         {
@@ -74,12 +74,34 @@
       ]
     },
     {
+      "title": "diinki/linux-antiquity",
+      "url": "https://github.com/diinki/linux-antiquity",
+      "description": "A highly tasteful Linux-theme, reminiscent of art-nouveau and old drawings related to astronomy, science, and mythology.",
+      "language": "QML",
+      "languageColor": "#44a51c",
+      "stars": "1,146",
+      "forks": "26",
+      "addStars": "5",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/56029514?s=40&v=4",
+          "name": "diinki",
+          "url": "https://github.com/diinki"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/64716204?s=40&v=4",
+          "name": "davimf721",
+          "url": "https://github.com/davimf721"
+        }
+      ]
+    },
+    {
       "title": "Darkkal44/qylock",
       "url": "https://github.com/Darkkal44/qylock",
       "description": "A cozy collection of sddm-themes & quickshell lockscreen setups.",
       "language": "QML",
       "languageColor": "#44a51c",
-      "stars": "3,258",
+      "stars": "3,259",
       "forks": "131",
       "addStars": "74",
       "contributors": [
@@ -153,8 +175,8 @@
       "description": "A dynamic desktop shell for Hyprland",
       "language": "QML",
       "languageColor": "#44a51c",
-      "stars": "423",
-      "forks": "24",
+      "stars": "426",
+      "forks": "25",
       "addStars": "26",
       "contributors": [
         {
@@ -185,24 +207,34 @@
       ]
     },
     {
-      "title": "diinki/linux-antiquity",
-      "url": "https://github.com/diinki/linux-antiquity",
-      "description": "A highly tasteful Linux-theme, reminiscent of art-nouveau and old drawings related to astronomy, science, and mythology.",
+      "title": "caelestia-dots/shell",
+      "url": "https://github.com/caelestia-dots/shell",
+      "description": "A fluid, morphing shell for your Linux desktop",
       "language": "QML",
       "languageColor": "#44a51c",
-      "stars": "1,146",
-      "forks": "26",
-      "addStars": "5",
+      "stars": "13,646",
+      "forks": "1,040",
+      "addStars": "85",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/56029514?s=40&v=4",
-          "name": "diinki",
-          "url": "https://github.com/diinki"
+          "avatar": "https://avatars.githubusercontent.com/u/61896496?s=40&v=4",
+          "name": "soramanew",
+          "url": "https://github.com/soramanew"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/64716204?s=40&v=4",
-          "name": "davimf721",
-          "url": "https://github.com/davimf721"
+          "avatar": "https://avatars.githubusercontent.com/u/242878146?s=40&v=4",
+          "name": "atdma",
+          "url": "https://github.com/atdma"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/76127109?s=40&v=4",
+          "name": "dxnnv",
+          "url": "https://github.com/dxnnv"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/5213174?s=40&v=4",
+          "name": "PixelKhaos",
+          "url": "https://github.com/PixelKhaos"
         }
       ]
     },
@@ -244,81 +276,12 @@
       ]
     },
     {
-      "title": "caelestia-dots/shell",
-      "url": "https://github.com/caelestia-dots/shell",
-      "description": "A fluid, morphing shell for your Linux desktop",
-      "language": "QML",
-      "languageColor": "#44a51c",
-      "stars": "13,642",
-      "forks": "1,039",
-      "addStars": "85",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/61896496?s=40&v=4",
-          "name": "soramanew",
-          "url": "https://github.com/soramanew"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/242878146?s=40&v=4",
-          "name": "atdma",
-          "url": "https://github.com/atdma"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/76127109?s=40&v=4",
-          "name": "dxnnv",
-          "url": "https://github.com/dxnnv"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/5213174?s=40&v=4",
-          "name": "PixelKhaos",
-          "url": "https://github.com/PixelKhaos"
-        }
-      ]
-    },
-    {
-      "title": "end-4/dots-hyprland",
-      "url": "https://github.com/end-4/dots-hyprland",
-      "description": "Usability-first dotfiles",
-      "language": "QML",
-      "languageColor": "#44a51c",
-      "stars": "16,819",
-      "forks": "1,438",
-      "addStars": "67",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/97237370?s=40&v=4",
-          "name": "end-4",
-          "url": "https://github.com/end-4"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/129247596?s=40&v=4",
-          "name": "clsty",
-          "url": "https://github.com/clsty"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/84292598?s=40&v=4",
-          "name": "jwihardi",
-          "url": "https://github.com/jwihardi"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/173799252?s=40&v=4",
-          "name": "vaguesyntax",
-          "url": "https://github.com/vaguesyntax"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/45454768?s=40&v=4",
-          "name": "H0mire",
-          "url": "https://github.com/H0mire"
-        }
-      ]
-    },
-    {
       "title": "Swordfish90/cool-retro-term",
       "url": "https://github.com/Swordfish90/cool-retro-term",
       "description": "A good looking terminal emulator which mimics the old cathode display...",
       "language": "QML",
       "languageColor": "#44a51c",
-      "stars": "26,612",
+      "stars": "26,613",
       "forks": "1,053",
       "addStars": "21",
       "contributors": [
@@ -346,6 +309,43 @@
           "avatar": "https://avatars.githubusercontent.com/u/184714?s=40&v=4",
           "name": "rbanffy",
           "url": "https://github.com/rbanffy"
+        }
+      ]
+    },
+    {
+      "title": "0-ss/MacShell",
+      "url": "https://github.com/0-ss/MacShell",
+      "description": "MacOS Tahoe-like shell for Hyprland",
+      "language": "QML",
+      "languageColor": "#44a51c",
+      "stars": "473",
+      "forks": "51",
+      "addStars": "22",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/186504400?s=40&v=4",
+          "name": "0-ss",
+          "url": "https://github.com/0-ss"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/192828851?s=40&v=4",
+          "name": "vsoultann",
+          "url": "https://github.com/vsoultann"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/206447286?s=40&v=4",
+          "name": "Doffi4",
+          "url": "https://github.com/Doffi4"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/229525379?s=40&v=4",
+          "name": "juanpimg",
+          "url": "https://github.com/juanpimg"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/266348710?s=40&v=4",
+          "name": "Adriyache32",
+          "url": "https://github.com/Adriyache32"
         }
       ]
     }

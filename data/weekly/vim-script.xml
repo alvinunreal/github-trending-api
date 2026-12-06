@@ -3,7 +3,7 @@
     <title>GitHub Vim-script Languages Weekly Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Weekly Trending of Vim-script Languages in GitHub</description>
-    <pubDate>Sun, 06 Dec 2026 07:10:23 GMT</pubDate>
+    <pubDate>Sun, 06 Dec 2026 13:07:09 GMT</pubDate>
     <item>
       <title>neovim/neovim</title>
       <link>https://github.com/neovim/neovim</link>
@@ -11,8 +11,8 @@
       <guid>https://github.com/neovim/neovim</guid>
       <language>Vim Script</language>
       <languageColor>#199f4b</languageColor>
-      <stars>104,300</stars>
-      <forks>7,353</forks>
+      <stars>104,305</stars>
+      <forks>7,354</forks>
       <addStars>531</addStars>
       <contributors>
         <contributor>
@@ -39,6 +39,44 @@
           <avatar>https://avatars.githubusercontent.com/u/2361214?s=40&amp;v=4</avatar>
           <name>clason</name>
           <url>https://github.com/clason</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>vim/vim</title>
+      <link>https://github.com/vim/vim</link>
+      <description>The official Vim repository</description>
+      <guid>https://github.com/vim/vim</guid>
+      <language>Vim Script</language>
+      <languageColor>#199f4b</languageColor>
+      <stars>41,413</stars>
+      <forks>6,249</forks>
+      <addStars>121</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/8530623?s=40&amp;v=4</avatar>
+          <name>brammool</name>
+          <url>https://github.com/brammool</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/244927?s=40&amp;v=4</avatar>
+          <name>chrisbra</name>
+          <url>https://github.com/chrisbra</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/35768171?s=40&amp;v=4</avatar>
+          <name>zeertzjq</name>
+          <url>https://github.com/zeertzjq</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/4298407?s=40&amp;v=4</avatar>
+          <name>yegappan</name>
+          <url>https://github.com/yegappan</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/518808?s=40&amp;v=4</avatar>
+          <name>h-east</name>
+          <url>https://github.com/h-east</url>
         </contributor>
       </contributors>
     </item>
@@ -81,40 +119,40 @@
       </contributors>
     </item>
     <item>
-      <title>vim/vim</title>
-      <link>https://github.com/vim/vim</link>
-      <description>The official Vim repository</description>
-      <guid>https://github.com/vim/vim</guid>
+      <title>preservim/nerdcommenter</title>
+      <link>https://github.com/preservim/nerdcommenter</link>
+      <description>Vim plugin for intensely nerdy commenting powers</description>
+      <guid>https://github.com/preservim/nerdcommenter</guid>
       <language>Vim Script</language>
       <languageColor>#199f4b</languageColor>
-      <stars>41,412</stars>
-      <forks>6,250</forks>
-      <addStars>121</addStars>
+      <stars>5,000</stars>
+      <forks>440</forks>
+      <addStars>0</addStars>
       <contributors>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/8530623?s=40&amp;v=4</avatar>
-          <name>brammool</name>
-          <url>https://github.com/brammool</url>
+          <avatar>https://avatars.githubusercontent.com/u/173595?s=40&amp;v=4</avatar>
+          <name>alerque</name>
+          <url>https://github.com/alerque</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/244927?s=40&amp;v=4</avatar>
-          <name>chrisbra</name>
-          <url>https://github.com/chrisbra</url>
+          <avatar>https://avatars.githubusercontent.com/u/1671?s=40&amp;v=4</avatar>
+          <name>scrooloose</name>
+          <url>https://github.com/scrooloose</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/35768171?s=40&amp;v=4</avatar>
-          <name>zeertzjq</name>
-          <url>https://github.com/zeertzjq</url>
+          <avatar>https://avatars.githubusercontent.com/u/1170799?s=40&amp;v=4</avatar>
+          <name>benjifisher</name>
+          <url>https://github.com/benjifisher</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/4298407?s=40&amp;v=4</avatar>
-          <name>yegappan</name>
-          <url>https://github.com/yegappan</url>
+          <avatar>https://avatars.githubusercontent.com/u/4974883?s=40&amp;v=4</avatar>
+          <name>Houl</name>
+          <url>https://github.com/Houl</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/518808?s=40&amp;v=4</avatar>
-          <name>h-east</name>
-          <url>https://github.com/h-east</url>
+          <avatar>https://avatars.githubusercontent.com/u/19489738?s=40&amp;v=4</avatar>
+          <name>tomtomjhj</name>
+          <url>https://github.com/tomtomjhj</url>
         </contributor>
       </contributors>
     </item>
@@ -125,7 +163,7 @@
       <guid>https://github.com/junegunn/vim-plug</guid>
       <language>Vim Script</language>
       <languageColor>#199f4b</languageColor>
-      <stars>35,794</stars>
+      <stars>35,796</stars>
       <forks>1,930</forks>
       <addStars>8</addStars>
       <contributors>
@@ -157,40 +195,96 @@
       </contributors>
     </item>
     <item>
-      <title>preservim/nerdcommenter</title>
-      <link>https://github.com/preservim/nerdcommenter</link>
-      <description>Vim plugin for intensely nerdy commenting powers</description>
-      <guid>https://github.com/preservim/nerdcommenter</guid>
+      <title>github/copilot.vim</title>
+      <link>https://github.com/github/copilot.vim</link>
+      <description>Neovim plugin for GitHub Copilot</description>
+      <guid>https://github.com/github/copilot.vim</guid>
       <language>Vim Script</language>
       <languageColor>#199f4b</languageColor>
-      <stars>5,000</stars>
-      <forks>439</forks>
-      <addStars>0</addStars>
+      <stars>11,729</stars>
+      <forks>852</forks>
+      <addStars>6</addStars>
       <contributors>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/173595?s=40&amp;v=4</avatar>
-          <name>alerque</name>
-          <url>https://github.com/alerque</url>
+          <avatar>https://avatars.githubusercontent.com/u/378?s=40&amp;v=4</avatar>
+          <name>tpope</name>
+          <url>https://github.com/tpope</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/1671?s=40&amp;v=4</avatar>
-          <name>scrooloose</name>
-          <url>https://github.com/scrooloose</url>
+          <avatar>https://avatars.githubusercontent.com/u/782512?s=40&amp;v=4</avatar>
+          <name>djensenius</name>
+          <url>https://github.com/djensenius</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>vim-test/vim-test</title>
+      <link>https://github.com/vim-test/vim-test</link>
+      <description>Run your tests at the speed of thought</description>
+      <guid>https://github.com/vim-test/vim-test</guid>
+      <language>Vim Script</language>
+      <languageColor>#199f4b</languageColor>
+      <stars>3,167</stars>
+      <forks>410</forks>
+      <addStars>1</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/795488?s=40&amp;v=4</avatar>
+          <name>janko</name>
+          <url>https://github.com/janko</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/1170799?s=40&amp;v=4</avatar>
-          <name>benjifisher</name>
-          <url>https://github.com/benjifisher</url>
+          <avatar>https://avatars.githubusercontent.com/u/2069958?s=40&amp;v=4</avatar>
+          <name>codeinabox</name>
+          <url>https://github.com/codeinabox</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/4974883?s=40&amp;v=4</avatar>
-          <name>Houl</name>
-          <url>https://github.com/Houl</url>
+          <avatar>https://avatars.githubusercontent.com/u/5612942?s=40&amp;v=4</avatar>
+          <name>trisys3</name>
+          <url>https://github.com/trisys3</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/19489738?s=40&amp;v=4</avatar>
-          <name>tomtomjhj</name>
-          <url>https://github.com/tomtomjhj</url>
+          <avatar>https://avatars.githubusercontent.com/u/8156884?s=40&amp;v=4</avatar>
+          <name>willfish</name>
+          <url>https://github.com/willfish</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>vim-airline/vim-airline-themes</title>
+      <link>https://github.com/vim-airline/vim-airline-themes</link>
+      <description>A collection of themes for vim-airline</description>
+      <guid>https://github.com/vim-airline/vim-airline-themes</guid>
+      <language>Vim Script</language>
+      <languageColor>#199f4b</languageColor>
+      <stars>2,070</stars>
+      <forks>348</forks>
+      <addStars>2</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/306502?s=40&amp;v=4</avatar>
+          <name>bling</name>
+          <url>https://github.com/bling</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/244927?s=40&amp;v=4</avatar>
+          <name>chrisbra</name>
+          <url>https://github.com/chrisbra</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/36619465?s=40&amp;v=4</avatar>
+          <name>get-me-power</name>
+          <url>https://github.com/get-me-power</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/9766?s=40&amp;v=4</avatar>
+          <name>blueyed</name>
+          <url>https://github.com/blueyed</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/1803997?s=40&amp;v=4</avatar>
+          <name>notpratheek</name>
+          <url>https://github.com/notpratheek</url>
         </contributor>
       </contributors>
     </item>
@@ -229,39 +323,6 @@
           <avatar>https://avatars.githubusercontent.com/u/1104419?s=40&amp;v=4</avatar>
           <name>lucc</name>
           <url>https://github.com/lucc</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
-      <title>vim-test/vim-test</title>
-      <link>https://github.com/vim-test/vim-test</link>
-      <description>Run your tests at the speed of thought</description>
-      <guid>https://github.com/vim-test/vim-test</guid>
-      <language>Vim Script</language>
-      <languageColor>#199f4b</languageColor>
-      <stars>3,167</stars>
-      <forks>410</forks>
-      <addStars>1</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/795488?s=40&amp;v=4</avatar>
-          <name>janko</name>
-          <url>https://github.com/janko</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/2069958?s=40&amp;v=4</avatar>
-          <name>codeinabox</name>
-          <url>https://github.com/codeinabox</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/5612942?s=40&amp;v=4</avatar>
-          <name>trisys3</name>
-          <url>https://github.com/trisys3</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/8156884?s=40&amp;v=4</avatar>
-          <name>willfish</name>
-          <url>https://github.com/willfish</url>
         </contributor>
       </contributors>
     </item>

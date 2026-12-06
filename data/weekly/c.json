@@ -2,7 +2,7 @@
   "title": "GitHub C Languages Weekly Trending",
   "description": "Weekly Trending of C Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sun, 06 Dec 2026 07:10:23 GMT",
+  "pubDate": "Sun, 06 Dec 2026 13:07:09 GMT",
   "items": [
     {
       "title": "madler/zlib",
@@ -10,8 +10,8 @@
       "description": "A massively spiffy yet delicately unobtrusive compression library.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "7,336",
-      "forks": "2,933",
+      "stars": "7,337",
+      "forks": "2,934",
       "addStars": "64",
       "contributors": [
         {
@@ -47,8 +47,8 @@
       "description": "Zstandard - Fast real-time compression algorithm",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "28,487",
-      "forks": "2,736",
+      "stars": "28,494",
+      "forks": "2,737",
       "addStars": "117",
       "contributors": [
         {
@@ -79,12 +79,123 @@
       ]
     },
     {
+      "title": "daijro/camoufox",
+      "url": "https://github.com/daijro/camoufox",
+      "description": "🦊 Anti-detect browser",
+      "language": "C",
+      "languageColor": "#555555",
+      "stars": "14,226",
+      "forks": "1,264",
+      "addStars": "354",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/72637910?s=40&v=4",
+          "name": "daijro",
+          "url": "https://github.com/daijro"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/46006813?s=40&v=4",
+          "name": "JWriter20",
+          "url": "https://github.com/JWriter20"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/48842933?s=40&v=4",
+          "name": "heydryft",
+          "url": "https://github.com/heydryft"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/103264516?s=40&v=4",
+          "name": "coffeegrind123",
+          "url": "https://github.com/coffeegrind123"
+        }
+      ]
+    },
+    {
+      "title": "flipperdevices/flipperzero-firmware",
+      "url": "https://github.com/flipperdevices/flipperzero-firmware",
+      "description": "Flipper Zero firmware source code",
+      "language": "C",
+      "languageColor": "#555555",
+      "stars": "17,117",
+      "forks": "3,580",
+      "addStars": "100",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1633132?s=40&v=4",
+          "name": "skotopes",
+          "url": "https://github.com/skotopes"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/277532?s=40&v=4",
+          "name": "hedger",
+          "url": "https://github.com/hedger"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/4784169?s=40&v=4",
+          "name": "DrZlo13",
+          "url": "https://github.com/DrZlo13"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/44112859?s=40&v=4",
+          "name": "gornekich",
+          "url": "https://github.com/gornekich"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/12886640?s=40&v=4",
+          "name": "glitchcore",
+          "url": "https://github.com/glitchcore"
+        }
+      ]
+    },
+    {
+      "title": "curl/curl",
+      "url": "https://github.com/curl/curl",
+      "description": "A command line tool and library for transferring data with URL syntax, supporting DICT, FILE, FTP, FTPS, GOPHER, GOPHERS, HTTP, HTTPS, IMAP, IMAPS, LDAP, LDAPS, MQTT, MQTTS, POP3, POP3S, RTSP, SCP, SFTP, SMTP, SMTPS, TELNET, TFTP, WS and WSS. libcurl offers a myriad of powerful features",
+      "language": "C",
+      "languageColor": "#555555",
+      "stars": "43,842",
+      "forks": "7,579",
+      "addStars": "163",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/177011?s=40&v=4",
+          "name": "bagder",
+          "url": "https://github.com/bagder"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1446897?s=40&v=4",
+          "name": "vszakats",
+          "url": "https://github.com/vszakats"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/242954?s=40&v=4",
+          "name": "yangtse",
+          "url": "https://github.com/yangtse"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1523871?s=40&v=4",
+          "name": "captain-caveman2k",
+          "url": "https://github.com/captain-caveman2k"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/228259?s=40&v=4",
+          "name": "dfandrich",
+          "url": "https://github.com/dfandrich"
+        }
+      ]
+    },
+    {
       "title": "karpathy/llama2.c",
       "url": "https://github.com/karpathy/llama2.c",
       "description": "Inference Llama 2 in one file of pure C",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "20,517",
+      "stars": "20,519",
       "forks": "2,698",
       "addStars": "186",
       "contributors": [
@@ -112,43 +223,6 @@
           "avatar": "https://avatars.githubusercontent.com/u/1090367?s=40&v=4",
           "name": "tairov",
           "url": "https://github.com/tairov"
-        }
-      ]
-    },
-    {
-      "title": "daijro/camoufox",
-      "url": "https://github.com/daijro/camoufox",
-      "description": "🦊 Anti-detect browser",
-      "language": "C",
-      "languageColor": "#555555",
-      "stars": "14,217",
-      "forks": "1,262",
-      "addStars": "354",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/72637910?s=40&v=4",
-          "name": "daijro",
-          "url": "https://github.com/daijro"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/46006813?s=40&v=4",
-          "name": "JWriter20",
-          "url": "https://github.com/JWriter20"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/48842933?s=40&v=4",
-          "name": "heydryft",
-          "url": "https://github.com/heydryft"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/103264516?s=40&v=4",
-          "name": "coffeegrind123",
-          "url": "https://github.com/coffeegrind123"
         }
       ]
     },
@@ -195,8 +269,8 @@
       "description": "Display and control your Android device",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "156,680",
-      "forks": "14,354",
+      "stars": "156,698",
+      "forks": "14,358",
       "addStars": "710",
       "contributors": [
         {
@@ -227,140 +301,39 @@
       ]
     },
     {
-      "title": "DeusData/codebase-memory-mcp",
-      "url": "https://github.com/DeusData/codebase-memory-mcp",
-      "description": "Local code intelligence for developers and AI agents. Connect code, docs and infrastructure in a persistent graph, with CBM Lens, MCP tools, agent integrations and change-aware test selection.",
+      "title": "86Box/86Box",
+      "url": "https://github.com/86Box/86Box",
+      "description": "Emulator of x86-based machines.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "49,674",
-      "forks": "4,176",
-      "addStars": "401",
+      "stars": "5,062",
+      "forks": "668",
+      "addStars": "25",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/81762164?s=40&v=4",
-          "name": "DeusData",
-          "url": "https://github.com/DeusData"
+          "avatar": "https://avatars.githubusercontent.com/u/10365853?s=40&v=4",
+          "name": "OBattler",
+          "url": "https://github.com/OBattler"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/72750828?s=40&v=4",
-          "name": "BernhardJackiewicz",
-          "url": "https://github.com/BernhardJackiewicz"
+          "avatar": "https://avatars.githubusercontent.com/u/540874?s=40&v=4",
+          "name": "richardg867",
+          "url": "https://github.com/richardg867"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
+          "avatar": "https://avatars.githubusercontent.com/u/38420290?s=40&v=4",
+          "name": "Cacodemon345",
+          "url": "https://github.com/Cacodemon345"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/144919470?s=40&v=4",
-          "name": "DavidHLP",
-          "url": "https://github.com/DavidHLP"
-        }
-      ]
-    },
-    {
-      "title": "jqlang/jq",
-      "url": "https://github.com/jqlang/jq",
-      "description": "Command-line JSON processor",
-      "language": "C",
-      "languageColor": "#555555",
-      "stars": "36,630",
-      "forks": "2,271",
-      "addStars": "290",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/79765?s=40&v=4",
-          "name": "stedolan",
-          "url": "https://github.com/stedolan"
+          "avatar": "https://avatars.githubusercontent.com/u/3143407?s=40&v=4",
+          "name": "jriwanek",
+          "url": "https://github.com/jriwanek"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/604851?s=40&v=4",
-          "name": "nicowilliams",
-          "url": "https://github.com/nicowilliams"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/375258?s=40&v=4",
-          "name": "itchyny",
-          "url": "https://github.com/itchyny"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1940490?s=40&v=4",
-          "name": "dtolnay",
-          "url": "https://github.com/dtolnay"
-        }
-      ]
-    },
-    {
-      "title": "valkey-io/valkey",
-      "url": "https://github.com/valkey-io/valkey",
-      "description": "A flexible distributed key-value database that is optimized for caching and other realtime workloads.",
-      "language": "C",
-      "languageColor": "#555555",
-      "stars": "28,032",
-      "forks": "1,534",
-      "addStars": "112",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/65632?s=40&v=4",
-          "name": "antirez",
-          "url": "https://github.com/antirez"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/22811481?s=40&v=4",
-          "name": "enjoy-binbin",
-          "url": "https://github.com/enjoy-binbin"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/7045099?s=40&v=4",
-          "name": "oranagra",
-          "url": "https://github.com/oranagra"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/9845?s=40&v=4",
-          "name": "pietern",
-          "url": "https://github.com/pietern"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/34459052?s=40&v=4",
-          "name": "madolson",
-          "url": "https://github.com/madolson"
-        }
-      ]
-    },
-    {
-      "title": "curl/curl",
-      "url": "https://github.com/curl/curl",
-      "description": "A command line tool and library for transferring data with URL syntax, supporting DICT, FILE, FTP, FTPS, GOPHER, GOPHERS, HTTP, HTTPS, IMAP, IMAPS, LDAP, LDAPS, MQTT, MQTTS, POP3, POP3S, RTSP, SCP, SFTP, SMTP, SMTPS, TELNET, TFTP, WS and WSS. libcurl offers a myriad of powerful features",
-      "language": "C",
-      "languageColor": "#555555",
-      "stars": "43,841",
-      "forks": "7,575",
-      "addStars": "163",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/177011?s=40&v=4",
-          "name": "bagder",
-          "url": "https://github.com/bagder"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1446897?s=40&v=4",
-          "name": "vszakats",
-          "url": "https://github.com/vszakats"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/242954?s=40&v=4",
-          "name": "yangtse",
-          "url": "https://github.com/yangtse"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1523871?s=40&v=4",
-          "name": "captain-caveman2k",
-          "url": "https://github.com/captain-caveman2k"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/228259?s=40&v=4",
-          "name": "dfandrich",
-          "url": "https://github.com/dfandrich"
+          "avatar": "https://avatars.githubusercontent.com/u/9269715?s=40&v=4",
+          "name": "TC1995",
+          "url": "https://github.com/TC1995"
         }
       ]
     },
@@ -370,8 +343,8 @@
       "description": "Microsoft PowerToys is a collection of utilities that supercharge productivity and customization on Windows",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "141,827",
-      "forks": "8,776",
+      "stars": "141,837",
+      "forks": "8,818",
       "addStars": "393",
       "contributors": [
         {
@@ -402,88 +375,24 @@
       ]
     },
     {
-      "title": "tmux/tmux",
-      "url": "https://github.com/tmux/tmux",
-      "description": "tmux source code",
+      "title": "DeusData/codebase-memory-mcp",
+      "url": "https://github.com/DeusData/codebase-memory-mcp",
+      "description": "Local code intelligence for developers and AI agents. Connect code, docs and infrastructure in a persistent graph, with CBM Lens, MCP tools, agent integrations and change-aware test selection.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "50,832",
-      "forks": "3,072",
-      "addStars": "237",
+      "stars": "49,685",
+      "forks": "4,177",
+      "addStars": "401",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/304243?s=40&v=4",
-          "name": "nicm",
-          "url": "https://github.com/nicm"
+          "avatar": "https://avatars.githubusercontent.com/u/81762164?s=40&v=4",
+          "name": "DeusData",
+          "url": "https://github.com/DeusData"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/101281?s=40&v=4",
-          "name": "ThomasAdam",
-          "url": "https://github.com/ThomasAdam"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/772823?s=40&v=4",
-          "name": "tcunha",
-          "url": "https://github.com/tcunha"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/65916846?s=40&v=4",
-          "name": "actions-user",
-          "url": "https://github.com/actions-user"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/4175366?s=40&v=4",
-          "name": "mgrant0",
-          "url": "https://github.com/mgrant0"
-        }
-      ]
-    },
-    {
-      "title": "erincatto/box3d",
-      "url": "https://github.com/erincatto/box3d",
-      "description": "Box3D is a 3D physics engine for games",
-      "language": "C",
-      "languageColor": "#555555",
-      "stars": "6,861",
-      "forks": "407",
-      "addStars": "37",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/7284063?s=40&v=4",
-          "name": "erincatto",
-          "url": "https://github.com/erincatto"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/696656?s=40&v=4",
-          "name": "gafferongames",
-          "url": "https://github.com/gafferongames"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/5415177?s=40&v=4",
-          "name": "ZehMatt",
-          "url": "https://github.com/ZehMatt"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/5589147?s=40&v=4",
-          "name": "EthanRutherford",
-          "url": "https://github.com/EthanRutherford"
-        }
-      ]
-    },
-    {
-      "title": "InterceptSuite/ProxyBridge",
-      "url": "https://github.com/InterceptSuite/ProxyBridge",
-      "description": "Proxy Client to force proxy to any Windows, MacOS, Linux, Android & iOS Application TCP and UDP traffic",
-      "language": "C",
-      "languageColor": "#555555",
-      "stars": "7,592",
-      "forks": "480",
-      "addStars": "176",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/39705906?s=40&v=4",
-          "name": "Anof-cyber",
-          "url": "https://github.com/Anof-cyber"
+          "avatar": "https://avatars.githubusercontent.com/u/72750828?s=40&v=4",
+          "name": "BernhardJackiewicz",
+          "url": "https://github.com/BernhardJackiewicz"
         },
         {
           "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
@@ -491,46 +400,83 @@
           "url": "https://github.com/claude"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/195818135?s=40&v=4",
-          "name": "1rhino2",
-          "url": "https://github.com/1rhino2"
+          "avatar": "https://avatars.githubusercontent.com/u/144919470?s=40&v=4",
+          "name": "DavidHLP",
+          "url": "https://github.com/DavidHLP"
         }
       ]
     },
     {
-      "title": "git/git",
-      "url": "https://github.com/git/git",
-      "description": "Git Source Code Mirror - This is a publish-only repository but pull requests can be turned into patches to the mailing list via GitGitGadget (https://gitgitgadget.github.io/). Please follow Documentation/SubmittingPatches procedure for any of your improvements.",
+      "title": "open-quantum-safe/liboqs",
+      "url": "https://github.com/open-quantum-safe/liboqs",
+      "description": "C library for prototyping and experimenting with quantum-resistant cryptography",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "64,648",
-      "forks": "28,732",
-      "addStars": "149",
+      "stars": "3,198",
+      "forks": "828",
+      "addStars": "46",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/54884?s=40&v=4",
-          "name": "gitster",
-          "url": "https://github.com/gitster"
+          "avatar": "https://avatars.githubusercontent.com/u/8843219?s=40&v=4",
+          "name": "dstebila",
+          "url": "https://github.com/dstebila"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/45925?s=40&v=4",
-          "name": "peff",
-          "url": "https://github.com/peff"
+          "avatar": "https://avatars.githubusercontent.com/u/16247285?s=40&v=4",
+          "name": "christianpaquin",
+          "url": "https://github.com/christianpaquin"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/127790?s=40&v=4",
-          "name": "dscho",
-          "url": "https://github.com/dscho"
+          "avatar": "https://avatars.githubusercontent.com/u/57787676?s=40&v=4",
+          "name": "baentsch",
+          "url": "https://github.com/baentsch"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/4056630?s=40&v=4",
-          "name": "pks-t",
-          "url": "https://github.com/pks-t"
+          "avatar": "https://avatars.githubusercontent.com/u/39264796?s=40&v=4",
+          "name": "SWilson4",
+          "url": "https://github.com/SWilson4"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/45301?s=40&v=4",
-          "name": "avar",
-          "url": "https://github.com/avar"
+          "avatar": "https://avatars.githubusercontent.com/u/149199?s=40&v=4",
+          "name": "bhess",
+          "url": "https://github.com/bhess"
+        }
+      ]
+    },
+    {
+      "title": "openzfs/zfs",
+      "url": "https://github.com/openzfs/zfs",
+      "description": "OpenZFS on Linux and FreeBSD",
+      "language": "C",
+      "languageColor": "#555555",
+      "stars": "12,613",
+      "forks": "2,116",
+      "addStars": "17",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/148917?s=40&v=4",
+          "name": "behlendorf",
+          "url": "https://github.com/behlendorf"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/130670?s=40&v=4",
+          "name": "robn",
+          "url": "https://github.com/robn"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/6709544?s=40&v=4",
+          "name": "nabijaczleweli",
+          "url": "https://github.com/nabijaczleweli"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/5219480?s=40&v=4",
+          "name": "amotin",
+          "url": "https://github.com/amotin"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1386373?s=40&v=4",
+          "name": "ryao",
+          "url": "https://github.com/ryao"
         }
       ]
     }

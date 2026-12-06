@@ -2,7 +2,7 @@
   "title": "GitHub Scala Languages Monthly Trending",
   "description": "Monthly Trending of Scala Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sun, 06 Dec 2026 07:10:23 GMT",
+  "pubDate": "Sun, 06 Dec 2026 13:07:09 GMT",
   "items": [
     {
       "title": "apache/spark",
@@ -10,8 +10,8 @@
       "description": "Apache Spark - A unified analytics engine for large-scale data processing",
       "language": "Scala",
       "languageColor": "#c22d40",
-      "stars": "44,735",
-      "forks": "29,559",
+      "stars": "44,737",
+      "forks": "29,557",
       "addStars": "394",
       "contributors": [
         {
@@ -38,6 +38,43 @@
           "avatar": "https://avatars.githubusercontent.com/u/3182036?s=40&v=4",
           "name": "cloud-fan",
           "url": "https://github.com/cloud-fan"
+        }
+      ]
+    },
+    {
+      "title": "lichess-org/lila",
+      "url": "https://github.com/lichess-org/lila",
+      "description": "♞ lichess.org: the forever free, adless and open source chess server ♞",
+      "language": "Scala",
+      "languageColor": "#c22d40",
+      "stars": "19,087",
+      "forks": "2,835",
+      "addStars": "163",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/140370?s=40&v=4",
+          "name": "ornicar",
+          "url": "https://github.com/ornicar"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/402777?s=40&v=4",
+          "name": "niklasf",
+          "url": "https://github.com/niklasf"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/437967?s=40&v=4",
+          "name": "lenguyenthanh",
+          "url": "https://github.com/lenguyenthanh"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/271432?s=40&v=4",
+          "name": "fitztrev",
+          "url": "https://github.com/fitztrev"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/19309705?s=40&v=4",
+          "name": "benediktwerner",
+          "url": "https://github.com/benediktwerner"
         }
       ]
     },
@@ -84,7 +121,7 @@
       "description": "Source code for the X Recommendation Algorithm",
       "language": "Scala",
       "languageColor": "#c22d40",
-      "stars": "74,135",
+      "stars": "74,137",
       "forks": "13,220",
       "addStars": "214",
       "contributors": [
@@ -111,7 +148,7 @@
       "description": "State of the Art Natural Language Processing",
       "language": "Scala",
       "languageColor": "#c22d40",
-      "stars": "4,161",
+      "stars": "4,162",
       "forks": "741",
       "addStars": "6",
       "contributors": [
@@ -139,80 +176,6 @@
           "avatar": "https://avatars.githubusercontent.com/u/37355249?s=40&v=4",
           "name": "danilojsl",
           "url": "https://github.com/danilojsl"
-        }
-      ]
-    },
-    {
-      "title": "lichess-org/lila",
-      "url": "https://github.com/lichess-org/lila",
-      "description": "♞ lichess.org: the forever free, adless and open source chess server ♞",
-      "language": "Scala",
-      "languageColor": "#c22d40",
-      "stars": "19,084",
-      "forks": "2,833",
-      "addStars": "163",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/140370?s=40&v=4",
-          "name": "ornicar",
-          "url": "https://github.com/ornicar"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/402777?s=40&v=4",
-          "name": "niklasf",
-          "url": "https://github.com/niklasf"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/437967?s=40&v=4",
-          "name": "lenguyenthanh",
-          "url": "https://github.com/lenguyenthanh"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/271432?s=40&v=4",
-          "name": "fitztrev",
-          "url": "https://github.com/fitztrev"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/19309705?s=40&v=4",
-          "name": "benediktwerner",
-          "url": "https://github.com/benediktwerner"
-        }
-      ]
-    },
-    {
-      "title": "delta-io/delta",
-      "url": "https://github.com/delta-io/delta",
-      "description": "An open-source storage framework that enables building a Lakehouse architecture with compute engines including Spark, PrestoDB, Flink, Trino, and Hive and APIs",
-      "language": "Scala",
-      "languageColor": "#c22d40",
-      "stars": "9,096",
-      "forks": "2,234",
-      "addStars": "40",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/59617782?s=40&v=4",
-          "name": "scottsand-db",
-          "url": "https://github.com/scottsand-db"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/89107911?s=40&v=4",
-          "name": "allisonport-db",
-          "url": "https://github.com/allisonport-db"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1719945?s=40&v=4",
-          "name": "vkorukanti",
-          "url": "https://github.com/vkorukanti"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1000778?s=40&v=4",
-          "name": "zsxwing",
-          "url": "https://github.com/zsxwing"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/2551496?s=40&v=4",
-          "name": "prakharjain09",
-          "url": "https://github.com/prakharjain09"
         }
       ]
     },
@@ -254,6 +217,43 @@
       ]
     },
     {
+      "title": "delta-io/delta",
+      "url": "https://github.com/delta-io/delta",
+      "description": "An open-source storage framework that enables building a Lakehouse architecture with compute engines including Spark, PrestoDB, Flink, Trino, and Hive and APIs",
+      "language": "Scala",
+      "languageColor": "#c22d40",
+      "stars": "9,096",
+      "forks": "2,233",
+      "addStars": "40",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/59617782?s=40&v=4",
+          "name": "scottsand-db",
+          "url": "https://github.com/scottsand-db"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/89107911?s=40&v=4",
+          "name": "allisonport-db",
+          "url": "https://github.com/allisonport-db"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1719945?s=40&v=4",
+          "name": "vkorukanti",
+          "url": "https://github.com/vkorukanti"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1000778?s=40&v=4",
+          "name": "zsxwing",
+          "url": "https://github.com/zsxwing"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/2551496?s=40&v=4",
+          "name": "prakharjain09",
+          "url": "https://github.com/prakharjain09"
+        }
+      ]
+    },
+    {
       "title": "apache/carbondata",
       "url": "https://github.com/apache/carbondata",
       "description": "High performance data store solution",
@@ -287,6 +287,80 @@
           "avatar": "https://avatars.githubusercontent.com/u/8135701?s=40&v=4",
           "name": "gvramana",
           "url": "https://github.com/gvramana"
+        }
+      ]
+    },
+    {
+      "title": "llm4s/llm4s",
+      "url": "https://github.com/llm4s/llm4s",
+      "description": "Scala 3 and JVM toolkit for LLM applications: one client for OpenAI, Anthropic, Gemini, Ollama and more, with agents, tool calling, RAG and MCP",
+      "language": "Scala",
+      "languageColor": "#c22d40",
+      "stars": "285",
+      "forks": "156",
+      "addStars": "9",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/39022252?s=40&v=4",
+          "name": "kannupriyakalra",
+          "url": "https://github.com/kannupriyakalra"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/2352078?s=40&v=4",
+          "name": "rorygraves",
+          "url": "https://github.com/rorygraves"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/595111?s=40&v=4",
+          "name": "vim89",
+          "url": "https://github.com/vim89"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/117119879?s=40&v=4",
+          "name": "Vi-shub",
+          "url": "https://github.com/Vi-shub"
+        }
+      ]
+    },
+    {
+      "title": "apache/gluten",
+      "url": "https://github.com/apache/gluten",
+      "description": "Gluten is a middle layer responsible for offloading JVM-based SQL engines' execution to native engines.",
+      "language": "Scala",
+      "languageColor": "#c22d40",
+      "stars": "1,636",
+      "forks": "691",
+      "addStars": "20",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/11284395?s=40&v=4",
+          "name": "zhztheplayer",
+          "url": "https://github.com/zhztheplayer"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/137994563?s=40&v=4",
+          "name": "GlutenPerfBot",
+          "url": "https://github.com/GlutenPerfBot"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/13806761?s=40&v=4",
+          "name": "philo-he",
+          "url": "https://github.com/philo-he"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/43917?s=40&v=4",
+          "name": "zhouyuan",
+          "url": "https://github.com/zhouyuan"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/52736607?s=40&v=4",
+          "name": "marin-ma",
+          "url": "https://github.com/marin-ma"
         }
       ]
     },
@@ -328,6 +402,38 @@
       ]
     },
     {
+      "title": "apache/datafusion-comet",
+      "url": "https://github.com/apache/datafusion-comet",
+      "description": "Apache DataFusion Comet Spark Accelerator",
+      "language": "Scala",
+      "languageColor": "#c22d40",
+      "stars": "1,331",
+      "forks": "432",
+      "addStars": "18",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/934084?s=40&v=4",
+          "name": "andygrove",
+          "url": "https://github.com/andygrove"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/68855?s=40&v=4",
+          "name": "viirya",
+          "url": "https://github.com/viirya"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/10247224?s=40&v=4",
+          "name": "comphead",
+          "url": "https://github.com/comphead"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/6855576?s=40&v=4",
+          "name": "mbutrovich",
+          "url": "https://github.com/mbutrovich"
+        }
+      ]
+    },
+    {
       "title": "ucb-bar/chipyard",
       "url": "https://github.com/ucb-bar/chipyard",
       "description": "An Agile RISC-V SoC Design Framework with in-order cores, out-of-order cores, accelerators, and more",
@@ -365,113 +471,12 @@
       ]
     },
     {
-      "title": "llm4s/llm4s",
-      "url": "https://github.com/llm4s/llm4s",
-      "description": "Scala 3 and JVM toolkit for LLM applications: one client for OpenAI, Anthropic, Gemini, Ollama and more, with agents, tool calling, RAG and MCP",
-      "language": "Scala",
-      "languageColor": "#c22d40",
-      "stars": "285",
-      "forks": "155",
-      "addStars": "9",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/39022252?s=40&v=4",
-          "name": "kannupriyakalra",
-          "url": "https://github.com/kannupriyakalra"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/2352078?s=40&v=4",
-          "name": "rorygraves",
-          "url": "https://github.com/rorygraves"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/595111?s=40&v=4",
-          "name": "vim89",
-          "url": "https://github.com/vim89"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/117119879?s=40&v=4",
-          "name": "Vi-shub",
-          "url": "https://github.com/Vi-shub"
-        }
-      ]
-    },
-    {
-      "title": "OpenXiangShan/XiangShanLab",
-      "url": "https://github.com/OpenXiangShan/XiangShanLab",
-      "description": "XiangShanLab is the open-source XiangShan ecosystem's entry layer — a learning, practice, and collaboration hub spanning the RISC-V processor core and its specialized domains, making high-performance processor design learnable, doable, and participable, and welcoming collaborators from academia and industry to join real open-source development.",
-      "language": "Scala",
-      "languageColor": "#c22d40",
-      "stars": "66",
-      "forks": "58",
-      "addStars": "5",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/61073069?s=40&v=4",
-          "name": "syhhyl",
-          "url": "https://github.com/syhhyl"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/95285866?s=40&v=4",
-          "name": "TimeFlysLeo",
-          "url": "https://github.com/TimeFlysLeo"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/185732821?s=40&v=4",
-          "name": "HisionWang",
-          "url": "https://github.com/HisionWang"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/197852272?s=40&v=4",
-          "name": "skye1577",
-          "url": "https://github.com/skye1577"
-        }
-      ]
-    },
-    {
-      "title": "apache/datafusion-comet",
-      "url": "https://github.com/apache/datafusion-comet",
-      "description": "Apache DataFusion Comet Spark Accelerator",
-      "language": "Scala",
-      "languageColor": "#c22d40",
-      "stars": "1,331",
-      "forks": "432",
-      "addStars": "18",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/934084?s=40&v=4",
-          "name": "andygrove",
-          "url": "https://github.com/andygrove"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/68855?s=40&v=4",
-          "name": "viirya",
-          "url": "https://github.com/viirya"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/10247224?s=40&v=4",
-          "name": "comphead",
-          "url": "https://github.com/comphead"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/6855576?s=40&v=4",
-          "name": "mbutrovich",
-          "url": "https://github.com/mbutrovich"
-        }
-      ]
-    },
-    {
       "title": "joernio/joern",
       "url": "https://github.com/joernio/joern",
       "description": "Open-source code analysis platform for C/C++/Java/Binary/Javascript/Python/Kotlin based on code property graphs. Discord https://discord.gg/vv4MH284Hc",
       "language": "Scala",
       "languageColor": "#c22d40",
-      "stars": "3,693",
+      "stars": "3,694",
       "forks": "480",
       "addStars": "74",
       "contributors": [
@@ -499,6 +504,43 @@
           "avatar": "https://avatars.githubusercontent.com/u/3519109?s=40&v=4",
           "name": "xavierpinho",
           "url": "https://github.com/xavierpinho"
+        }
+      ]
+    },
+    {
+      "title": "scala/scala3",
+      "url": "https://github.com/scala/scala3",
+      "description": "The Scala 3 compiler, also known as Dotty.",
+      "language": "Scala",
+      "languageColor": "#c22d40",
+      "stars": "6,346",
+      "forks": "1,200",
+      "addStars": "22",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/795990?s=40&v=4",
+          "name": "odersky",
+          "url": "https://github.com/odersky"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/3648029?s=40&v=4",
+          "name": "nicolasstucki",
+          "url": "https://github.com/nicolasstucki"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/63430?s=40&v=4",
+          "name": "smarter",
+          "url": "https://github.com/smarter"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/754633?s=40&v=4",
+          "name": "liufengyun",
+          "url": "https://github.com/liufengyun"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1084930?s=40&v=4",
+          "name": "DarkDimius",
+          "url": "https://github.com/DarkDimius"
         }
       ]
     }

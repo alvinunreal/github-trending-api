@@ -2,53 +2,16 @@
   "title": "GitHub Elixir Languages Weekly Trending",
   "description": "Weekly Trending of Elixir Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sun, 06 Dec 2026 07:10:23 GMT",
+  "pubDate": "Sun, 06 Dec 2026 13:07:09 GMT",
   "items": [
-    {
-      "title": "elixir-lang/elixir",
-      "url": "https://github.com/elixir-lang/elixir",
-      "description": "Simple from zero to scale",
-      "language": "Elixir",
-      "languageColor": "#8847B9",
-      "stars": "26,855",
-      "forks": "3,634",
-      "addStars": "103",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/9582?s=40&v=4",
-          "name": "josevalim",
-          "url": "https://github.com/josevalim"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/9133420?s=40&v=4",
-          "name": "eksperimental",
-          "url": "https://github.com/eksperimental"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/248290?s=40&v=4",
-          "name": "lexmag",
-          "url": "https://github.com/lexmag"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/3890250?s=40&v=4",
-          "name": "whatyouhide",
-          "url": "https://github.com/whatyouhide"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/316890?s=40&v=4",
-          "name": "ericmj",
-          "url": "https://github.com/ericmj"
-        }
-      ]
-    },
     {
       "title": "plausible/analytics",
       "url": "https://github.com/plausible/analytics",
       "description": "Open source, privacy-first web analytics. Lightweight, cookie-free Google Analytics alternative. Self-hosted or cloud.",
       "language": "Elixir",
       "languageColor": "#8847B9",
-      "stars": "30,026",
-      "forks": "1,959",
+      "stars": "30,029",
+      "forks": "1,958",
       "addStars": "69",
       "contributors": [
         {
@@ -80,7 +43,7 @@
       "language": "Elixir",
       "languageColor": "#8847B9",
       "stars": "9,361",
-      "forks": "1,058",
+      "forks": "1,057",
       "addStars": "37",
       "contributors": [
         {
@@ -102,6 +65,75 @@
           "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
           "name": "claude",
           "url": "https://github.com/claude"
+        }
+      ]
+    },
+    {
+      "title": "elixir-lang/elixir",
+      "url": "https://github.com/elixir-lang/elixir",
+      "description": "Simple from zero to scale",
+      "language": "Elixir",
+      "languageColor": "#8847B9",
+      "stars": "26,856",
+      "forks": "3,634",
+      "addStars": "103",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/9582?s=40&v=4",
+          "name": "josevalim",
+          "url": "https://github.com/josevalim"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/9133420?s=40&v=4",
+          "name": "eksperimental",
+          "url": "https://github.com/eksperimental"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/248290?s=40&v=4",
+          "name": "lexmag",
+          "url": "https://github.com/lexmag"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/3890250?s=40&v=4",
+          "name": "whatyouhide",
+          "url": "https://github.com/whatyouhide"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/316890?s=40&v=4",
+          "name": "ericmj",
+          "url": "https://github.com/ericmj"
+        }
+      ]
+    },
+    {
+      "title": "tuist/tuist",
+      "url": "https://github.com/tuist/tuist",
+      "description": "Tuist builds infrastructure for faster, more reliable build and test workflows across developers, CI, and coding agents. Shared cache, tests, and insights that sit alongside your existing CI.",
+      "language": "Elixir",
+      "languageColor": "#8847B9",
+      "stars": "5,872",
+      "forks": "782",
+      "addStars": "5",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/9371695?s=40&v=4",
+          "name": "fortmarek",
+          "url": "https://github.com/fortmarek"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/289058786?s=40&v=4",
+          "name": "ampagent",
+          "url": "https://github.com/ampagent"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/663605?s=40&v=4",
+          "name": "pepicrft",
+          "url": "https://github.com/pepicrft"
         }
       ]
     },
@@ -138,44 +170,12 @@
       ]
     },
     {
-      "title": "tuist/tuist",
-      "url": "https://github.com/tuist/tuist",
-      "description": "Tuist builds infrastructure for faster, more reliable build and test workflows across developers, CI, and coding agents. Shared cache, tests, and insights that sit alongside your existing CI.",
-      "language": "Elixir",
-      "languageColor": "#8847B9",
-      "stars": "5,871",
-      "forks": "782",
-      "addStars": "5",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/9371695?s=40&v=4",
-          "name": "fortmarek",
-          "url": "https://github.com/fortmarek"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/289058786?s=40&v=4",
-          "name": "ampagent",
-          "url": "https://github.com/ampagent"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/663605?s=40&v=4",
-          "name": "pepicrft",
-          "url": "https://github.com/pepicrft"
-        }
-      ]
-    },
-    {
       "title": "phoenixframework/phoenix",
       "url": "https://github.com/phoenixframework/phoenix",
       "description": "Peace of mind from prototype to production",
       "language": "Elixir",
       "languageColor": "#8847B9",
-      "stars": "23,317",
+      "stars": "23,318",
       "forks": "3,150",
       "addStars": "89",
       "contributors": [
@@ -239,6 +239,33 @@
       ]
     },
     {
+      "title": "harmont-dev/hyper",
+      "url": "https://github.com/harmont-dev/hyper",
+      "description": "Distributed Firecracker VM Orchestrator written in Elixir",
+      "language": "Elixir",
+      "languageColor": "#8847B9",
+      "stars": "280",
+      "forks": "22",
+      "addStars": "50",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/15203893?s=40&v=4",
+          "name": "markovejnovic",
+          "url": "https://github.com/markovejnovic"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/629?s=40&v=4",
+          "name": "jrimmer",
+          "url": "https://github.com/jrimmer"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/182409281?s=40&v=4",
+          "name": "Nixon-H",
+          "url": "https://github.com/Nixon-H"
+        }
+      ]
+    },
+    {
       "title": "phoenixframework/phoenix_live_view",
       "url": "https://github.com/phoenixframework/phoenix_live_view",
       "description": "Rich, real-time user experiences with server-rendered HTML",
@@ -276,33 +303,6 @@
       ]
     },
     {
-      "title": "carverauto/serviceradar",
-      "url": "https://github.com/carverauto/serviceradar",
-      "description": "Open-Source Network Management, Monitoring, ITOM, Observability, and Security Analytics",
-      "language": "Elixir",
-      "languageColor": "#8847B9",
-      "stars": "941",
-      "forks": "6",
-      "addStars": "4",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1821930?s=40&v=4",
-          "name": "mfreeman451",
-          "url": "https://github.com/mfreeman451"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/24190940?s=40&v=4",
-          "name": "marvin-hansen",
-          "url": "https://github.com/marvin-hansen"
-        }
-      ]
-    },
-    {
       "title": "firezone/firezone",
       "url": "https://github.com/firezone/firezone",
       "description": "Blazing-fast remote access",
@@ -331,6 +331,33 @@
           "avatar": "https://avatars.githubusercontent.com/u/1877644?s=40&v=4",
           "name": "AndrewDryga",
           "url": "https://github.com/AndrewDryga"
+        }
+      ]
+    },
+    {
+      "title": "carverauto/serviceradar",
+      "url": "https://github.com/carverauto/serviceradar",
+      "description": "Open-Source Network Management, Monitoring, ITOM, Observability, and Security Analytics",
+      "language": "Elixir",
+      "languageColor": "#8847B9",
+      "stars": "941",
+      "forks": "7",
+      "addStars": "4",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1821930?s=40&v=4",
+          "name": "mfreeman451",
+          "url": "https://github.com/mfreeman451"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/24190940?s=40&v=4",
+          "name": "marvin-hansen",
+          "url": "https://github.com/marvin-hansen"
         }
       ]
     },
@@ -372,43 +399,6 @@
       ]
     },
     {
-      "title": "kieraneglin/pinchflat",
-      "url": "https://github.com/kieraneglin/pinchflat",
-      "description": "Your next YouTube media manager",
-      "language": "Elixir",
-      "languageColor": "#8847B9",
-      "stars": "5,491",
-      "forks": "183",
-      "addStars": "13",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/569917?s=40&v=4",
-          "name": "kieraneglin",
-          "url": "https://github.com/kieraneglin"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/64379246?s=40&v=4",
-          "name": "robertkleinschuster",
-          "url": "https://github.com/robertkleinschuster"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/213795?s=40&v=4",
-          "name": "onedr0p",
-          "url": "https://github.com/onedr0p"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/33544?s=40&v=4",
-          "name": "philips",
-          "url": "https://github.com/philips"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/271673?s=40&v=4",
-          "name": "ddacunha",
-          "url": "https://github.com/ddacunha"
-        }
-      ]
-    },
-    {
       "title": "ash-project/ash",
       "url": "https://github.com/ash-project/ash",
       "description": "A declarative, extensible framework for building Elixir applications.",
@@ -437,65 +427,6 @@
           "avatar": "https://avatars.githubusercontent.com/u/543859?s=40&v=4",
           "name": "sevenseacat",
           "url": "https://github.com/sevenseacat"
-        }
-      ]
-    },
-    {
-      "title": "AFK-surf/Comma",
-      "url": "https://github.com/AFK-surf/Comma",
-      "description": "Best free & open source super agent. Always-on, proactive, sessionless. Browser, computer use, files, remote control. Compatible with ChatGPT/codex and claude code. Selfhost your open source alternative to Muse, Dots and Town. Built with Go/Elixir/Lean.",
-      "language": "Elixir",
-      "languageColor": "#8847B9",
-      "stars": "816",
-      "forks": "68",
-      "addStars": "75",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/6104981?s=40&v=4",
-          "name": "losfair",
-          "url": "https://github.com/losfair"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/39363750?s=40&v=4",
-          "name": "CatsJuice",
-          "url": "https://github.com/CatsJuice"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/40333372?s=40&v=4",
-          "name": "zanwei",
-          "url": "https://github.com/zanwei"
-        }
-      ]
-    },
-    {
-      "title": "open-telemetry/opentelemetry-erlang-contrib",
-      "url": "https://github.com/open-telemetry/opentelemetry-erlang-contrib",
-      "description": "OpenTelemetry instrumentation for Erlang & Elixir",
-      "language": "Elixir",
-      "languageColor": "#8847B9",
-      "stars": "220",
-      "forks": "176",
-      "addStars": "1",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/5731285?s=40&v=4",
-          "name": "bryannaegele",
-          "url": "https://github.com/bryannaegele"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/4237280?s=40&v=4",
-          "name": "yordis",
-          "url": "https://github.com/yordis"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/36227?s=40&v=4",
-          "name": "tsloughter",
-          "url": "https://github.com/tsloughter"
         }
       ]
     },
@@ -532,39 +463,39 @@
       ]
     },
     {
-      "title": "livebook-dev/livebook",
-      "url": "https://github.com/livebook-dev/livebook",
-      "description": "Automate code & data workflows with interactive Elixir notebooks",
+      "title": "kieraneglin/pinchflat",
+      "url": "https://github.com/kieraneglin/pinchflat",
+      "description": "Your next YouTube media manager",
       "language": "Elixir",
       "languageColor": "#8847B9",
-      "stars": "5,990",
-      "forks": "540",
+      "stars": "5,490",
+      "forks": "183",
       "addStars": "13",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/17034772?s=40&v=4",
-          "name": "jonatanklosko",
-          "url": "https://github.com/jonatanklosko"
+          "avatar": "https://avatars.githubusercontent.com/u/569917?s=40&v=4",
+          "name": "kieraneglin",
+          "url": "https://github.com/kieraneglin"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/9582?s=40&v=4",
-          "name": "josevalim",
-          "url": "https://github.com/josevalim"
+          "avatar": "https://avatars.githubusercontent.com/u/64379246?s=40&v=4",
+          "name": "robertkleinschuster",
+          "url": "https://github.com/robertkleinschuster"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/6402997?s=40&v=4",
-          "name": "aleDsz",
-          "url": "https://github.com/aleDsz"
+          "avatar": "https://avatars.githubusercontent.com/u/213795?s=40&v=4",
+          "name": "onedr0p",
+          "url": "https://github.com/onedr0p"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/76071?s=40&v=4",
-          "name": "wojtekmach",
-          "url": "https://github.com/wojtekmach"
+          "avatar": "https://avatars.githubusercontent.com/u/33544?s=40&v=4",
+          "name": "philips",
+          "url": "https://github.com/philips"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/2719?s=40&v=4",
-          "name": "hugobarauna",
-          "url": "https://github.com/hugobarauna"
+          "avatar": "https://avatars.githubusercontent.com/u/271673?s=40&v=4",
+          "name": "ddacunha",
+          "url": "https://github.com/ddacunha"
         }
       ]
     }

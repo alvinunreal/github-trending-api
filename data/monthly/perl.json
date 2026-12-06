@@ -2,8 +2,35 @@
   "title": "GitHub Perl Languages Monthly Trending",
   "description": "Monthly Trending of Perl Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sun, 06 Dec 2026 07:10:23 GMT",
+  "pubDate": "Sun, 06 Dec 2026 13:07:09 GMT",
   "items": [
+    {
+      "title": "Meliox/PVE-mods",
+      "url": "https://github.com/Meliox/PVE-mods",
+      "description": "PVE-mods is a Debian package that extends the Proxmox Virtual Environment (PVE) web interface with mods.",
+      "language": "Perl",
+      "languageColor": "#0298c3",
+      "stars": "2,045",
+      "forks": "115",
+      "addStars": "49",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/5264368?s=40&v=4",
+          "name": "Meliox",
+          "url": "https://github.com/Meliox"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/56274896?s=40&v=4",
+          "name": "eremem",
+          "url": "https://github.com/eremem"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/613988?s=40&v=4",
+          "name": "OiCkilL",
+          "url": "https://github.com/OiCkilL"
+        }
+      ]
+    },
     {
       "title": "OpenKore/openkore",
       "url": "https://github.com/OpenKore/openkore",
@@ -48,7 +75,7 @@
       "language": "Perl",
       "languageColor": "#0298c3",
       "stars": "613",
-      "forks": "356",
+      "forks": "357",
       "addStars": "3",
       "contributors": [
         {
@@ -79,34 +106,12 @@
       ]
     },
     {
-      "title": "exiftool/exiftool",
-      "url": "https://github.com/exiftool/exiftool",
-      "description": "ExifTool meta information reader/writer",
-      "language": "Perl",
-      "languageColor": "#0298c3",
-      "stars": "5,360",
-      "forks": "510",
-      "addStars": "127",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/596983?s=40&v=4",
-          "name": "boardhead",
-          "url": "https://github.com/boardhead"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/26515643?s=40&v=4",
-          "name": "r-downing",
-          "url": "https://github.com/r-downing"
-        }
-      ]
-    },
-    {
       "title": "holzschu/a-shell",
       "url": "https://github.com/holzschu/a-shell",
       "description": "A terminal for iOS, with multiple windows",
       "language": "Perl",
       "languageColor": "#0298c3",
-      "stars": "4,065",
+      "stars": "4,066",
       "forks": "235",
       "addStars": "65",
       "contributors": [
@@ -138,13 +143,35 @@
       ]
     },
     {
+      "title": "exiftool/exiftool",
+      "url": "https://github.com/exiftool/exiftool",
+      "description": "ExifTool meta information reader/writer",
+      "language": "Perl",
+      "languageColor": "#0298c3",
+      "stars": "5,361",
+      "forks": "509",
+      "addStars": "127",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/596983?s=40&v=4",
+          "name": "boardhead",
+          "url": "https://github.com/boardhead"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/26515643?s=40&v=4",
+          "name": "r-downing",
+          "url": "https://github.com/r-downing"
+        }
+      ]
+    },
+    {
       "title": "brendangregg/FlameGraph",
       "url": "https://github.com/brendangregg/FlameGraph",
       "description": "Stack trace visualizer",
       "language": "Perl",
       "languageColor": "#0298c3",
-      "stars": "19,862",
-      "forks": "2,107",
+      "stars": "19,864",
+      "forks": "2,106",
       "addStars": "56",
       "contributors": [
         {
@@ -171,6 +198,43 @@
           "avatar": "https://avatars.githubusercontent.com/u/2149217?s=40&v=4",
           "name": "knittl",
           "url": "https://github.com/knittl"
+        }
+      ]
+    },
+    {
+      "title": "AlDanial/cloc",
+      "url": "https://github.com/AlDanial/cloc",
+      "description": "cloc counts blank lines, comment lines, and physical lines of source code in many programming languages.",
+      "language": "Perl",
+      "languageColor": "#0298c3",
+      "stars": "23,711",
+      "forks": "1,129",
+      "addStars": "81",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1459933?s=40&v=4",
+          "name": "AlDanial",
+          "url": "https://github.com/AlDanial"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/7748385?s=40&v=4",
+          "name": "stsnel",
+          "url": "https://github.com/stsnel"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1958551?s=40&v=4",
+          "name": "wonderbird",
+          "url": "https://github.com/wonderbird"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/3129230?s=40&v=4",
+          "name": "jolkdarr",
+          "url": "https://github.com/jolkdarr"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/31558169?s=40&v=4",
+          "name": "DecimalTurn",
+          "url": "https://github.com/DecimalTurn"
         }
       ]
     },
@@ -208,75 +272,6 @@
           "avatar": "https://avatars.githubusercontent.com/u/10560038?s=40&v=4",
           "name": "xiazeyu",
           "url": "https://github.com/xiazeyu"
-        }
-      ]
-    },
-    {
-      "title": "AlDanial/cloc",
-      "url": "https://github.com/AlDanial/cloc",
-      "description": "cloc counts blank lines, comment lines, and physical lines of source code in many programming languages.",
-      "language": "Perl",
-      "languageColor": "#0298c3",
-      "stars": "23,709",
-      "forks": "1,129",
-      "addStars": "81",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1459933?s=40&v=4",
-          "name": "AlDanial",
-          "url": "https://github.com/AlDanial"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/7748385?s=40&v=4",
-          "name": "stsnel",
-          "url": "https://github.com/stsnel"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1958551?s=40&v=4",
-          "name": "wonderbird",
-          "url": "https://github.com/wonderbird"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/3129230?s=40&v=4",
-          "name": "jolkdarr",
-          "url": "https://github.com/jolkdarr"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/31558169?s=40&v=4",
-          "name": "DecimalTurn",
-          "url": "https://github.com/DecimalTurn"
-        }
-      ]
-    },
-    {
-      "title": "netdisco/netdisco",
-      "url": "https://github.com/netdisco/netdisco",
-      "description": "A web-based network management tool.",
-      "language": "Perl",
-      "languageColor": "#0298c3",
-      "stars": "953",
-      "forks": "114",
-      "addStars": "18",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/29653?s=40&v=4",
-          "name": "ollyg",
-          "url": "https://github.com/ollyg"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1408894?s=40&v=4",
-          "name": "jeneric",
-          "url": "https://github.com/jeneric"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/39005454?s=40&v=4",
-          "name": "inphobia",
-          "url": "https://github.com/inphobia"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1247031?s=40&v=4",
-          "name": "rc9000",
-          "url": "https://github.com/rc9000"
         }
       ]
     }
