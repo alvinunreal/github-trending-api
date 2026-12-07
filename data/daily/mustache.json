@@ -2,32 +2,54 @@
   "title": "GitHub Mustache Languages Daily Trending",
   "description": "Daily Trending of Mustache Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Mon, 07 Dec 2026 07:14:29 GMT",
+  "pubDate": "Mon, 07 Dec 2026 13:09:10 GMT",
   "items": [
     {
-      "title": "renovatebot/helm-charts",
-      "url": "https://github.com/renovatebot/helm-charts",
-      "description": "",
+      "title": "prometheus-community/helm-charts",
+      "url": "https://github.com/prometheus-community/helm-charts",
+      "description": "Prometheus community Helm charts",
       "language": "Mustache",
       "languageColor": "#724b3b",
-      "stars": "147",
-      "forks": "83",
+      "stars": "6,238",
+      "forks": "5,416",
       "addStars": "0",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/25180681?s=40&v=4",
-          "name": "renovate-bot",
-          "url": "https://github.com/renovate-bot"
+          "avatar": "https://avatars.githubusercontent.com/u/1069919?s=40&v=4",
+          "name": "monotek",
+          "url": "https://github.com/monotek"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/1798109?s=40&v=4",
-          "name": "viceice",
-          "url": "https://github.com/viceice"
+          "avatar": "https://avatars.githubusercontent.com/u/1560587?s=40&v=4",
+          "name": "jkroepke",
+          "url": "https://github.com/jkroepke"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/1358764?s=40&v=4",
-          "name": "JamieMagee",
-          "url": "https://github.com/JamieMagee"
+          "avatar": "https://avatars.githubusercontent.com/u/47476160?s=40&v=4",
+          "name": "zeritti",
+          "url": "https://github.com/zeritti"
+        }
+      ]
+    },
+    {
+      "title": "thmsgbrt/thmsgbrt",
+      "url": "https://github.com/thmsgbrt/thmsgbrt",
+      "description": "My awesome README.md",
+      "language": "Mustache",
+      "languageColor": "#724b3b",
+      "stars": "540",
+      "forks": "1,420",
+      "addStars": "0",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/16786906?s=40&v=4",
+          "name": "thmsgbrt",
+          "url": "https://github.com/thmsgbrt"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/60965358?s=40&v=4",
+          "name": "Devesh225",
+          "url": "https://github.com/Devesh225"
         }
       ]
     },
@@ -64,88 +86,29 @@
       ]
     },
     {
-      "title": "temporalio/helm-charts",
-      "url": "https://github.com/temporalio/helm-charts",
-      "description": "Temporal Helm charts",
+      "title": "renovatebot/helm-charts",
+      "url": "https://github.com/renovatebot/helm-charts",
+      "description": "",
       "language": "Mustache",
       "languageColor": "#724b3b",
-      "stars": "576",
-      "forks": "466",
+      "stars": "147",
+      "forks": "83",
       "addStars": "0",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/71099796?s=40&v=4",
-          "name": "temporal-data",
-          "url": "https://github.com/temporal-data"
+          "avatar": "https://avatars.githubusercontent.com/u/25180681?s=40&v=4",
+          "name": "renovate-bot",
+          "url": "https://github.com/renovate-bot"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/9563?s=40&v=4",
-          "name": "robholland",
-          "url": "https://github.com/robholland"
+          "avatar": "https://avatars.githubusercontent.com/u/1798109?s=40&v=4",
+          "name": "viceice",
+          "url": "https://github.com/viceice"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/2232524?s=40&v=4",
-          "name": "alexshtin",
-          "url": "https://github.com/alexshtin"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/8762893?s=40&v=4",
-          "name": "wxing1292",
-          "url": "https://github.com/wxing1292"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/5552381?s=40&v=4",
-          "name": "mastermanu",
-          "url": "https://github.com/mastermanu"
-        }
-      ]
-    },
-    {
-      "title": "thmsgbrt/thmsgbrt",
-      "url": "https://github.com/thmsgbrt/thmsgbrt",
-      "description": "My awesome README.md",
-      "language": "Mustache",
-      "languageColor": "#724b3b",
-      "stars": "540",
-      "forks": "1,420",
-      "addStars": "0",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/16786906?s=40&v=4",
-          "name": "thmsgbrt",
-          "url": "https://github.com/thmsgbrt"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/60965358?s=40&v=4",
-          "name": "Devesh225",
-          "url": "https://github.com/Devesh225"
-        }
-      ]
-    },
-    {
-      "title": "prometheus-community/helm-charts",
-      "url": "https://github.com/prometheus-community/helm-charts",
-      "description": "Prometheus community Helm charts",
-      "language": "Mustache",
-      "languageColor": "#724b3b",
-      "stars": "6,238",
-      "forks": "5,416",
-      "addStars": "0",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1069919?s=40&v=4",
-          "name": "monotek",
-          "url": "https://github.com/monotek"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1560587?s=40&v=4",
-          "name": "jkroepke",
-          "url": "https://github.com/jkroepke"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/47476160?s=40&v=4",
-          "name": "zeritti",
-          "url": "https://github.com/zeritti"
+          "avatar": "https://avatars.githubusercontent.com/u/1358764?s=40&v=4",
+          "name": "JamieMagee",
+          "url": "https://github.com/JamieMagee"
         }
       ]
     }

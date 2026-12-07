@@ -2,8 +2,77 @@
   "title": "GitHub Hcl Languages Daily Trending",
   "description": "Daily Trending of Hcl Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Mon, 07 Dec 2026 07:14:29 GMT",
+  "pubDate": "Mon, 07 Dec 2026 13:09:10 GMT",
   "items": [
+    {
+      "title": "semgrep/semgrep-rules",
+      "url": "https://github.com/semgrep/semgrep-rules",
+      "description": "Semgrep Community Edition rules, maintained by Semgrep and the community. Free to use under the Semgrep Rules License.",
+      "language": "HCL",
+      "languageColor": "#844FBA",
+      "stars": "1,320",
+      "forks": "642",
+      "addStars": "0",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/2419690?s=40&v=4",
+          "name": "LewisArdern",
+          "url": "https://github.com/LewisArdern"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/2299241?s=40&v=4",
+          "name": "inkz",
+          "url": "https://github.com/inkz"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/23181670?s=40&v=4",
+          "name": "colleend",
+          "url": "https://github.com/colleend"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/98792107?s=40&v=4",
+          "name": "kurt-r2c",
+          "url": "https://github.com/kurt-r2c"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/3809983?s=40&v=4",
+          "name": "0xDC0DE",
+          "url": "https://github.com/0xDC0DE"
+        }
+      ]
+    },
+    {
+      "title": "RaJiska/terraform-aws-fck-nat",
+      "url": "https://github.com/RaJiska/terraform-aws-fck-nat",
+      "description": "Terraform module for fck-nat",
+      "language": "HCL",
+      "languageColor": "#844FBA",
+      "stars": "175",
+      "forks": "82",
+      "addStars": "0",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/6755943?s=40&v=4",
+          "name": "RaJiska",
+          "url": "https://github.com/RaJiska"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/723090?s=40&v=4",
+          "name": "bobsut",
+          "url": "https://github.com/bobsut"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/25469238?s=40&v=4",
+          "name": "kieranbrown",
+          "url": "https://github.com/kieranbrown"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/194805609?s=40&v=4",
+          "name": "leinad-sch",
+          "url": "https://github.com/leinad-sch"
+        }
+      ]
+    },
     {
       "title": "chainguard-images/images",
       "url": "https://github.com/chainguard-images/images",
@@ -33,38 +102,6 @@
           "avatar": "https://avatars.githubusercontent.com/u/246775?s=40&v=4",
           "name": "amouat",
           "url": "https://github.com/amouat"
-        }
-      ]
-    },
-    {
-      "title": "ministryofjustice/modernisation-platform-environments",
-      "url": "https://github.com/ministryofjustice/modernisation-platform-environments",
-      "description": "Modernisation platform environments • This repository is defined and managed in Terraform",
-      "language": "HCL",
-      "languageColor": "#844FBA",
-      "stars": "52",
-      "forks": "24",
-      "addStars": "0",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/116661071?s=40&v=4",
-          "name": "matt-heery",
-          "url": "https://github.com/matt-heery"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/41325732?s=40&v=4",
-          "name": "ASTRobinson",
-          "url": "https://github.com/ASTRobinson"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/15148673?s=40&v=4",
-          "name": "jacobwoffenden",
-          "url": "https://github.com/jacobwoffenden"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/65237317?s=40&v=4",
-          "name": "drobinson-moj",
-          "url": "https://github.com/drobinson-moj"
         }
       ]
     },
@@ -106,213 +143,6 @@
       ]
     },
     {
-      "title": "ministryofjustice/modernisation-platform",
-      "url": "https://github.com/ministryofjustice/modernisation-platform",
-      "description": "A place for the core work of the Modernisation Platform • This repository is defined and managed in Terraform",
-      "language": "HCL",
-      "languageColor": "#844FBA",
-      "stars": "724",
-      "forks": "281",
-      "addStars": "0",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/41325732?s=40&v=4",
-          "name": "ASTRobinson",
-          "url": "https://github.com/ASTRobinson"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/24830854?s=40&v=4",
-          "name": "davidkelliott",
-          "url": "https://github.com/davidkelliott"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/44971873?s=40&v=4",
-          "name": "markgov",
-          "url": "https://github.com/markgov"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/20768609?s=40&v=4",
-          "name": "mikereiddigital",
-          "url": "https://github.com/mikereiddigital"
-        }
-      ]
-    },
-    {
-      "title": "cloudposse/terraform-aws-tfstate-backend",
-      "url": "https://github.com/cloudposse/terraform-aws-tfstate-backend",
-      "description": "Terraform module that provision an S3 bucket to store the `terraform.tfstate` file and a DynamoDB table to lock the state file to prevent concurrent modifications and state corruption.",
-      "language": "HCL",
-      "languageColor": "#844FBA",
-      "stars": "445",
-      "forks": "187",
-      "addStars": "0",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/11232728?s=40&v=4",
-          "name": "cloudpossebot",
-          "url": "https://github.com/cloudpossebot"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/65916846?s=40&v=4",
-          "name": "actions-user",
-          "url": "https://github.com/actions-user"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/7775707?s=40&v=4",
-          "name": "nitrocode",
-          "url": "https://github.com/nitrocode"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1146619?s=40&v=4",
-          "name": "maximmi",
-          "url": "https://github.com/maximmi"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/58130806?s=40&v=4",
-          "name": "actions-bot",
-          "url": "https://github.com/actions-bot"
-        }
-      ]
-    },
-    {
-      "title": "cloudposse/terraform-yaml-config",
-      "url": "https://github.com/cloudposse/terraform-yaml-config",
-      "description": "Terraform module to convert local and remote YAML configuration templates into Terraform lists and maps",
-      "language": "HCL",
-      "languageColor": "#844FBA",
-      "stars": "83",
-      "forks": "27",
-      "addStars": "0",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/65916846?s=40&v=4",
-          "name": "actions-user",
-          "url": "https://github.com/actions-user"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/52489?s=40&v=4",
-          "name": "osterman",
-          "url": "https://github.com/osterman"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/7356997?s=40&v=4",
-          "name": "aknysh",
-          "url": "https://github.com/aknysh"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/11232728?s=40&v=4",
-          "name": "cloudpossebot",
-          "url": "https://github.com/cloudpossebot"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1146619?s=40&v=4",
-          "name": "maximmi",
-          "url": "https://github.com/maximmi"
-        }
-      ]
-    },
-    {
-      "title": "semgrep/semgrep-rules",
-      "url": "https://github.com/semgrep/semgrep-rules",
-      "description": "Semgrep Community Edition rules, maintained by Semgrep and the community. Free to use under the Semgrep Rules License.",
-      "language": "HCL",
-      "languageColor": "#844FBA",
-      "stars": "1,319",
-      "forks": "642",
-      "addStars": "0",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/2419690?s=40&v=4",
-          "name": "LewisArdern",
-          "url": "https://github.com/LewisArdern"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/2299241?s=40&v=4",
-          "name": "inkz",
-          "url": "https://github.com/inkz"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/23181670?s=40&v=4",
-          "name": "colleend",
-          "url": "https://github.com/colleend"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/98792107?s=40&v=4",
-          "name": "kurt-r2c",
-          "url": "https://github.com/kurt-r2c"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/3809983?s=40&v=4",
-          "name": "0xDC0DE",
-          "url": "https://github.com/0xDC0DE"
-        }
-      ]
-    },
-    {
-      "title": "cloudposse/terraform-aws-ecr",
-      "url": "https://github.com/cloudposse/terraform-aws-ecr",
-      "description": "Terraform Module to manage Docker Container Registries on AWS ECR",
-      "language": "HCL",
-      "languageColor": "#844FBA",
-      "stars": "188",
-      "forks": "130",
-      "addStars": "0",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/65916846?s=40&v=4",
-          "name": "actions-user",
-          "url": "https://github.com/actions-user"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/52489?s=40&v=4",
-          "name": "osterman",
-          "url": "https://github.com/osterman"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/496956?s=40&v=4",
-          "name": "goruha",
-          "url": "https://github.com/goruha"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/7356997?s=40&v=4",
-          "name": "aknysh",
-          "url": "https://github.com/aknysh"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/11232728?s=40&v=4",
-          "name": "cloudpossebot",
-          "url": "https://github.com/cloudpossebot"
-        }
-      ]
-    },
-    {
-      "title": "terraform-google-modules/terraform-google-kms",
-      "url": "https://github.com/terraform-google-modules/terraform-google-kms",
-      "description": "Allows managing a keyring, zero or more keys in the keyring, and IAM role bindings on individual keys",
-      "language": "HCL",
-      "languageColor": "#844FBA",
-      "stars": "64",
-      "forks": "111",
-      "addStars": "0",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/60107303?s=40&v=4",
-          "name": "cloud-foundation-bot",
-          "url": "https://github.com/cloud-foundation-bot"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1627801?s=40&v=4",
-          "name": "morgante",
-          "url": "https://github.com/morgante"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/14035345?s=40&v=4",
-          "name": "apeabody",
-          "url": "https://github.com/apeabody"
-        }
-      ]
-    },
-    {
       "title": "terraform-google-modules/terraform-google-github-actions-runners",
       "url": "https://github.com/terraform-google-modules/terraform-google-github-actions-runners",
       "description": "Creates self-hosted GitHub Actions Runners on Google Cloud",
@@ -340,13 +170,126 @@
       ]
     },
     {
-      "title": "terraform-google-modules/terraform-google-cloud-nat",
-      "url": "https://github.com/terraform-google-modules/terraform-google-cloud-nat",
-      "description": "Creates and configures Cloud NAT",
+      "title": "Azure/terraform-azurerm-avm-res-compute-virtualmachine",
+      "url": "https://github.com/Azure/terraform-azurerm-avm-res-compute-virtualmachine",
+      "description": "Terraform Azure Verified Resource Module for Virtual Machine",
       "language": "HCL",
       "languageColor": "#844FBA",
-      "stars": "98",
-      "forks": "74",
+      "stars": "42",
+      "forks": "63",
+      "addStars": "0",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/134021730?s=40&v=4",
+          "name": "thomascoats",
+          "url": "https://github.com/thomascoats"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/84210452?s=40&v=4",
+          "name": "jchancellor-ms",
+          "url": "https://github.com/jchancellor-ms"
+        }
+      ]
+    },
+    {
+      "title": "bridgecrewio/checkov-action",
+      "url": "https://github.com/bridgecrewio/checkov-action",
+      "description": "This GitHub Action runs Checkov against infrastructure-as-code, open source packages, container images, and CI/CD configurations to identify misconfigurations, vulnerabilities, and license compliance issues.",
+      "language": "HCL",
+      "languageColor": "#844FBA",
+      "stars": "320",
+      "forks": "116",
+      "addStars": "0",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/16308767?s=40&v=4",
+          "name": "nimrodkor",
+          "url": "https://github.com/nimrodkor"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/65916846?s=40&v=4",
+          "name": "actions-user",
+          "url": "https://github.com/actions-user"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/12831217?s=40&v=4",
+          "name": "Saarett",
+          "url": "https://github.com/Saarett"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/6033501?s=40&v=4",
+          "name": "schosterbarak",
+          "url": "https://github.com/schosterbarak"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/33207684?s=40&v=4",
+          "name": "gruebel",
+          "url": "https://github.com/gruebel"
+        }
+      ]
+    },
+    {
+      "title": "ministryofjustice/modernisation-platform-environments",
+      "url": "https://github.com/ministryofjustice/modernisation-platform-environments",
+      "description": "Modernisation platform environments • This repository is defined and managed in Terraform",
+      "language": "HCL",
+      "languageColor": "#844FBA",
+      "stars": "52",
+      "forks": "24",
+      "addStars": "0",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/116661071?s=40&v=4",
+          "name": "matt-heery",
+          "url": "https://github.com/matt-heery"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/41325732?s=40&v=4",
+          "name": "ASTRobinson",
+          "url": "https://github.com/ASTRobinson"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/15148673?s=40&v=4",
+          "name": "jacobwoffenden",
+          "url": "https://github.com/jacobwoffenden"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/65237317?s=40&v=4",
+          "name": "drobinson-moj",
+          "url": "https://github.com/drobinson-moj"
+        }
+      ]
+    },
+    {
+      "title": "Azure/terraform-azurerm-avm-res-keyvault-vault",
+      "url": "https://github.com/Azure/terraform-azurerm-avm-res-keyvault-vault",
+      "description": "Terraform Azure Verified Resource Module for Key Vault",
+      "language": "HCL",
+      "languageColor": "#844FBA",
+      "stars": "50",
+      "forks": "67",
+      "addStars": "0",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/16320656?s=40&v=4",
+          "name": "matt-FFFFFF",
+          "url": "https://github.com/matt-FFFFFF"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/2226434?s=40&v=4",
+          "name": "andyleejordan",
+          "url": "https://github.com/andyleejordan"
+        }
+      ]
+    },
+    {
+      "title": "terraform-google-modules/terraform-google-lb-http",
+      "url": "https://github.com/terraform-google-modules/terraform-google-lb-http",
+      "description": "Creates a global HTTP load balancer for Compute Engine by using forwarding rules",
+      "language": "HCL",
+      "languageColor": "#844FBA",
+      "stars": "354",
+      "forks": "395",
       "addStars": "0",
       "contributors": [
         {
@@ -355,14 +298,51 @@
           "url": "https://github.com/cloud-foundation-bot"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/11587?s=40&v=4",
-          "name": "coryodaniel",
-          "url": "https://github.com/coryodaniel"
+          "avatar": "https://avatars.githubusercontent.com/u/323725?s=40&v=4",
+          "name": "danisla",
+          "url": "https://github.com/danisla"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/10655063?s=40&v=4",
-          "name": "aaron-lane",
-          "url": "https://github.com/aaron-lane"
+          "avatar": "https://avatars.githubusercontent.com/u/1397633?s=40&v=4",
+          "name": "Dev25",
+          "url": "https://github.com/Dev25"
+        }
+      ]
+    },
+    {
+      "title": "cloudposse/terraform-aws-ecs-container-definition",
+      "url": "https://github.com/cloudposse/terraform-aws-ecs-container-definition",
+      "description": "Terraform module to generate well-formed JSON documents (container definitions) that are passed to the aws_ecs_task_definition Terraform resource",
+      "language": "HCL",
+      "languageColor": "#844FBA",
+      "stars": "350",
+      "forks": "238",
+      "addStars": "0",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/7775707?s=40&v=4",
+          "name": "nitrocode",
+          "url": "https://github.com/nitrocode"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/58130806?s=40&v=4",
+          "name": "actions-bot",
+          "url": "https://github.com/actions-bot"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/11232728?s=40&v=4",
+          "name": "cloudpossebot",
+          "url": "https://github.com/cloudpossebot"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/65916846?s=40&v=4",
+          "name": "actions-user",
+          "url": "https://github.com/actions-user"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/52489?s=40&v=4",
+          "name": "osterman",
+          "url": "https://github.com/osterman"
         }
       ]
     }

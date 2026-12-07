@@ -2,89 +2,15 @@
   "title": "GitHub Go Languages Weekly Trending",
   "description": "Weekly Trending of Go Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Mon, 07 Dec 2026 07:14:29 GMT",
+  "pubDate": "Mon, 07 Dec 2026 13:09:10 GMT",
   "items": [
-    {
-      "title": "zzet/gortex",
-      "url": "https://github.com/zzet/gortex",
-      "description": "High-performance code-intelligence engine for AI agents and IDE, supports 257 languages, multi repositories, based on graph, with access via CLI, MCP Server, and API. AI coding agents teammate - expose only needed information, cutting token usage up to 50x. 100% local. Discord: https://discord.gg/39MFHu3J5d",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": "2,850",
-      "forks": "295",
-      "addStars": "373",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/510788?s=40&v=4",
-          "name": "zzet",
-          "url": "https://github.com/zzet"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/29061766?s=40&v=4",
-          "name": "pbednarcik",
-          "url": "https://github.com/pbednarcik"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1138857?s=40&v=4",
-          "name": "peterkc",
-          "url": "https://github.com/peterkc"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/571159?s=40&v=4",
-          "name": "aldarund",
-          "url": "https://github.com/aldarund"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
-        }
-      ]
-    },
-    {
-      "title": "tailscale/tailcat",
-      "url": "https://github.com/tailscale/tailcat",
-      "description": "like netcat, but over Tailscale's data plane, without Tailscale's control plane",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": "12,211",
-      "forks": "583",
-      "addStars": "1,837",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/2621?s=40&v=4",
-          "name": "bradfitz",
-          "url": "https://github.com/bradfitz"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1918?s=40&v=4",
-          "name": "danderson",
-          "url": "https://github.com/danderson"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1079173?s=40&v=4",
-          "name": "andrew-d",
-          "url": "https://github.com/andrew-d"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/348?s=40&v=4",
-          "name": "raggi",
-          "url": "https://github.com/raggi"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/10344482?s=40&v=4",
-          "name": "jwhited",
-          "url": "https://github.com/jwhited"
-        }
-      ]
-    },
     {
       "title": "FiloSottile/age",
       "url": "https://github.com/FiloSottile/age",
       "description": "A simple, modern and secure encryption tool (and Go library) with small explicit keys, no config options, and UNIX-style composability.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "24,801",
+      "stars": "24,821",
       "forks": "708",
       "addStars": "258",
       "contributors": [
@@ -116,13 +42,225 @@
       ]
     },
     {
+      "title": "GopeedLab/gopeed",
+      "url": "https://github.com/GopeedLab/gopeed",
+      "description": "A fast, modern download manager for HTTP, BitTorrent, Magnet, HlS(m3u8), FTP and ed2k. Cross-platform, built with Golang and Flutter.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": "29,131",
+      "forks": "1,918",
+      "addStars": "865",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/13160176?s=40&v=4",
+          "name": "monkeyWie",
+          "url": "https://github.com/monkeyWie"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/85693457?s=40&v=4",
+          "name": "pugaizai",
+          "url": "https://github.com/pugaizai"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/19659202?s=40&v=4",
+          "name": "hugetiny",
+          "url": "https://github.com/hugetiny"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/109361374?s=40&v=4",
+          "name": "ElliotCHEN37",
+          "url": "https://github.com/ElliotCHEN37"
+        }
+      ]
+    },
+    {
+      "title": "Asymptote-Labs/agent-beacon",
+      "url": "https://github.com/Asymptote-Labs/agent-beacon",
+      "description": "The cross-harness, self-improving memory layer for AI agents. Join our community: https://discord.com/invite/zdNChS2fBu",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": "4,139",
+      "forks": "375",
+      "addStars": "508",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/13512741?s=40&v=4",
+          "name": "jqdsouza",
+          "url": "https://github.com/jqdsouza"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/21977216?s=40&v=4",
+          "name": "shukieshah",
+          "url": "https://github.com/shukieshah"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/337744697?s=40&v=4",
+          "name": "kyle-elliott-asymptote",
+          "url": "https://github.com/kyle-elliott-asymptote"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/199161495?s=40&v=4",
+          "name": "cursoragent",
+          "url": "https://github.com/cursoragent"
+        }
+      ]
+    },
+    {
+      "title": "tailscale/tailcat",
+      "url": "https://github.com/tailscale/tailcat",
+      "description": "like netcat, but over Tailscale's data plane, without Tailscale's control plane",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": "12,224",
+      "forks": "583",
+      "addStars": "1,837",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/2621?s=40&v=4",
+          "name": "bradfitz",
+          "url": "https://github.com/bradfitz"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1918?s=40&v=4",
+          "name": "danderson",
+          "url": "https://github.com/danderson"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1079173?s=40&v=4",
+          "name": "andrew-d",
+          "url": "https://github.com/andrew-d"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/348?s=40&v=4",
+          "name": "raggi",
+          "url": "https://github.com/raggi"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/10344482?s=40&v=4",
+          "name": "jwhited",
+          "url": "https://github.com/jwhited"
+        }
+      ]
+    },
+    {
+      "title": "zzet/gortex",
+      "url": "https://github.com/zzet/gortex",
+      "description": "High-performance code-intelligence engine for AI agents and IDE, supports 257 languages, multi repositories, based on graph, with access via CLI, MCP Server, and API. AI coding agents teammate - expose only needed information, cutting token usage up to 50x. 100% local. Discord: https://discord.gg/39MFHu3J5d",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": "2,854",
+      "forks": "296",
+      "addStars": "373",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/510788?s=40&v=4",
+          "name": "zzet",
+          "url": "https://github.com/zzet"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/29061766?s=40&v=4",
+          "name": "pbednarcik",
+          "url": "https://github.com/pbednarcik"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1138857?s=40&v=4",
+          "name": "peterkc",
+          "url": "https://github.com/peterkc"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/571159?s=40&v=4",
+          "name": "aldarund",
+          "url": "https://github.com/aldarund"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        }
+      ]
+    },
+    {
+      "title": "googleapis/mcp-toolbox",
+      "url": "https://github.com/googleapis/mcp-toolbox",
+      "description": "MCP Toolbox for Databases is an open source MCP server for databases.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": "17,148",
+      "forks": "1,840",
+      "addStars": "102",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/45984206?s=40&v=4",
+          "name": "Yuan325",
+          "url": "https://github.com/Yuan325"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/117315983?s=40&v=4",
+          "name": "duwenxin99",
+          "url": "https://github.com/duwenxin99"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/58483338?s=40&v=4",
+          "name": "twishabansal",
+          "url": "https://github.com/twishabansal"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/6519888?s=40&v=4",
+          "name": "averikitsch",
+          "url": "https://github.com/averikitsch"
+        }
+      ]
+    },
+    {
+      "title": "microsoft/TypeScript",
+      "url": "https://github.com/microsoft/TypeScript",
+      "description": "TypeScript is a superset of JavaScript that compiles to clean JavaScript output.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": "112,015",
+      "forks": "14,532",
+      "addStars": "113",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/4226954?s=40&v=4",
+          "name": "ahejlsberg",
+          "url": "https://github.com/ahejlsberg"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/8052792?s=40&v=4",
+          "name": "sheetalkamat",
+          "url": "https://github.com/sheetalkamat"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/972891?s=40&v=4",
+          "name": "DanielRosenwasser",
+          "url": "https://github.com/DanielRosenwasser"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/293473?s=40&v=4",
+          "name": "sandersn",
+          "url": "https://github.com/sandersn"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/8000722?s=40&v=4",
+          "name": "mhegazy",
+          "url": "https://github.com/mhegazy"
+        }
+      ]
+    },
+    {
       "title": "tinygo-org/tinygo",
       "url": "https://github.com/tinygo-org/tinygo",
       "description": "Go compiler for small places. Microcontrollers, WebAssembly (WASM/WASI), and command-line tools. Based on LLVM.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "18,194",
-      "forks": "1,144",
+      "stars": "18,195",
+      "forks": "1,145",
       "addStars": "249",
       "contributors": [
         {
@@ -153,34 +291,39 @@
       ]
     },
     {
-      "title": "googleapis/mcp-toolbox",
-      "url": "https://github.com/googleapis/mcp-toolbox",
-      "description": "MCP Toolbox for Databases is an open source MCP server for databases.",
+      "title": "avelino/awesome-go",
+      "url": "https://github.com/avelino/awesome-go",
+      "description": "A curated list of awesome Go frameworks, libraries and software",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "17,141",
-      "forks": "1,839",
-      "addStars": "102",
+      "stars": "198,026",
+      "forks": "13,838",
+      "addStars": "1,306",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/45984206?s=40&v=4",
-          "name": "Yuan325",
-          "url": "https://github.com/Yuan325"
+          "avatar": "https://avatars.githubusercontent.com/u/31996?s=40&v=4",
+          "name": "avelino",
+          "url": "https://github.com/avelino"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/117315983?s=40&v=4",
-          "name": "duwenxin99",
-          "url": "https://github.com/duwenxin99"
+          "avatar": "https://avatars.githubusercontent.com/u/1128849?s=40&v=4",
+          "name": "mholt",
+          "url": "https://github.com/mholt"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/58483338?s=40&v=4",
-          "name": "twishabansal",
-          "url": "https://github.com/twishabansal"
+          "avatar": "https://avatars.githubusercontent.com/u/9026581?s=40&v=4",
+          "name": "kirillDanshin",
+          "url": "https://github.com/kirillDanshin"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/6519888?s=40&v=4",
-          "name": "averikitsch",
-          "url": "https://github.com/averikitsch"
+          "avatar": "https://avatars.githubusercontent.com/u/1924134?s=40&v=4",
+          "name": "dmitshur",
+          "url": "https://github.com/dmitshur"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/7666955?s=40&v=4",
+          "name": "kazhuravlev",
+          "url": "https://github.com/kazhuravlev"
         }
       ]
     },
@@ -222,39 +365,39 @@
       ]
     },
     {
-      "title": "avelino/awesome-go",
-      "url": "https://github.com/avelino/awesome-go",
-      "description": "A curated list of awesome Go frameworks, libraries and software",
+      "title": "Armur-Ai/Pentest-Swarm-AI",
+      "url": "https://github.com/Armur-Ai/Pentest-Swarm-AI",
+      "description": "Open-source autonomous AI pentester (the open-source XBOW alternative). A swarm of recon, exploit and report agents tests web apps and REST/GraphQL APIs, checks findings with non-LLM verification oracles, and runs on Claude, Gemini, OpenAI-compatible or local Ollama models. Go, AGPL-3.0, alpha.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "197,974",
-      "forks": "13,831",
-      "addStars": "1,306",
+      "stars": "3,444",
+      "forks": "658",
+      "addStars": "98",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/31996?s=40&v=4",
-          "name": "avelino",
-          "url": "https://github.com/avelino"
+          "avatar": "https://avatars.githubusercontent.com/u/26513717?s=40&v=4",
+          "name": "AkhilSharma90",
+          "url": "https://github.com/AkhilSharma90"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/1128849?s=40&v=4",
-          "name": "mholt",
-          "url": "https://github.com/mholt"
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/9026581?s=40&v=4",
-          "name": "kirillDanshin",
-          "url": "https://github.com/kirillDanshin"
+          "avatar": "https://avatars.githubusercontent.com/u/71404936?s=40&v=4",
+          "name": "Kuro0911",
+          "url": "https://github.com/Kuro0911"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/1924134?s=40&v=4",
-          "name": "dmitshur",
-          "url": "https://github.com/dmitshur"
+          "avatar": "https://avatars.githubusercontent.com/u/52309794?s=40&v=4",
+          "name": "siwacarn",
+          "url": "https://github.com/siwacarn"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/7666955?s=40&v=4",
-          "name": "kazhuravlev",
-          "url": "https://github.com/kazhuravlev"
+          "avatar": "https://avatars.githubusercontent.com/u/81256027?s=40&v=4",
+          "name": "bloodgroup-cplusplus",
+          "url": "https://github.com/bloodgroup-cplusplus"
         }
       ]
     },
@@ -265,7 +408,7 @@
       "language": "Go",
       "languageColor": "#00ADD8",
       "stars": "12,435",
-      "forks": "4,403",
+      "forks": "4,407",
       "addStars": "77",
       "contributors": [
         {
@@ -296,263 +439,34 @@
       ]
     },
     {
-      "title": "NdoleStudio/httpsms",
-      "url": "https://github.com/NdoleStudio/httpsms",
-      "description": "Send and receive SMS messages using your Android phone programmatically via a simple HTTP API with end to end encryption supported.",
+      "title": "elboletaire/manga-downloader",
+      "url": "https://github.com/elboletaire/manga-downloader",
+      "description": "📚 Download manga (and comics) from 500+ online reading websites",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "7,200",
-      "forks": "1,260",
-      "addStars": "479",
+      "stars": "918",
+      "forks": "84",
+      "addStars": "288",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/4196457?s=40&v=4",
-          "name": "AchoArnold",
-          "url": "https://github.com/AchoArnold"
+          "avatar": "https://avatars.githubusercontent.com/u/153305?s=40&v=4",
+          "name": "elboletaire",
+          "url": "https://github.com/elboletaire"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/905208?s=40&v=4",
-          "name": "eriksson",
-          "url": "https://github.com/eriksson"
+          "avatar": "https://avatars.githubusercontent.com/u/150288764?s=40&v=4",
+          "name": "lucascatanio",
+          "url": "https://github.com/lucascatanio"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/63409369?s=40&v=4",
-          "name": "whiteboxsolutions",
-          "url": "https://github.com/whiteboxsolutions"
-        }
-      ]
-    },
-    {
-      "title": "skyhook-io/radar",
-      "url": "https://github.com/skyhook-io/radar",
-      "description": "The missing open-source Kubernetes UI with a built-in MCP server for AI agents. See what's broken, why, and what changed. Issues, Topology, event timeline, Helm, GitOps, live service traffic, and cluster audits - all in one Go binary.",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": "4,372",
-      "forks": "288",
-      "addStars": "103",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81293832?s=40&v=4",
-          "name": "nadaverell",
-          "url": "https://github.com/nadaverell"
+          "avatar": "https://avatars.githubusercontent.com/u/48179?s=40&v=4",
+          "name": "gmaples",
+          "url": "https://github.com/gmaples"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/39222286?s=40&v=4",
-          "name": "hisco",
-          "url": "https://github.com/hisco"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/46004678?s=40&v=4",
-          "name": "arlenvasconcelos",
-          "url": "https://github.com/arlenvasconcelos"
-        }
-      ]
-    },
-    {
-      "title": "GopeedLab/gopeed",
-      "url": "https://github.com/GopeedLab/gopeed",
-      "description": "A fast, modern download manager for HTTP, BitTorrent, Magnet, HlS(m3u8), FTP and ed2k. Cross-platform, built with Golang and Flutter.",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": "29,092",
-      "forks": "1,912",
-      "addStars": "865",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/13160176?s=40&v=4",
-          "name": "monkeyWie",
-          "url": "https://github.com/monkeyWie"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/85693457?s=40&v=4",
-          "name": "pugaizai",
-          "url": "https://github.com/pugaizai"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/19659202?s=40&v=4",
-          "name": "hugetiny",
-          "url": "https://github.com/hugetiny"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/109361374?s=40&v=4",
-          "name": "ElliotCHEN37",
-          "url": "https://github.com/ElliotCHEN37"
-        }
-      ]
-    },
-    {
-      "title": "JuliusBrussee/caveman",
-      "url": "https://github.com/JuliusBrussee/caveman",
-      "description": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable.",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": "125,301",
-      "forks": "7,356",
-      "addStars": "1,698",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/104168679?s=40&v=4",
-          "name": "JuliusBrussee",
-          "url": "https://github.com/JuliusBrussee"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/11289396?s=40&v=4",
-          "name": "nikpushkarski",
-          "url": "https://github.com/nikpushkarski"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/26088029?s=40&v=4",
-          "name": "AmirF194",
-          "url": "https://github.com/AmirF194"
-        }
-      ]
-    },
-    {
-      "title": "multica-ai/multica",
-      "url": "https://github.com/multica-ai/multica",
-      "description": "Shared task board where people and AI coding agents work as teammates. Source-available, self-hostable.",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": "59,359",
-      "forks": "7,817",
-      "addStars": "1,005",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/280515704?s=40&v=4",
-          "name": "multica-agent",
-          "url": "https://github.com/multica-agent"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/52446949?s=40&v=4",
-          "name": "Bohan-J",
-          "url": "https://github.com/Bohan-J"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/7857126?s=40&v=4",
-          "name": "forrestchang",
-          "url": "https://github.com/forrestchang"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/145280634?s=40&v=4",
-          "name": "NevilleQingNY",
-          "url": "https://github.com/NevilleQingNY"
-        }
-      ]
-    },
-    {
-      "title": "grafana/grafana",
-      "url": "https://github.com/grafana/grafana",
-      "description": "The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multiple sources like Prometheus, Loki, Elasticsearch, InfluxDB, Postgres and many more.",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": "78,508",
-      "forks": "15,087",
-      "addStars": "233",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/10999?s=40&v=4",
-          "name": "torkelo",
-          "url": "https://github.com/torkelo"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/618863?s=40&v=4",
-          "name": "bergquist",
-          "url": "https://github.com/bergquist"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/705951?s=40&v=4",
-          "name": "ryantxu",
-          "url": "https://github.com/ryantxu"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/20999846?s=40&v=4",
-          "name": "ashharrison90",
-          "url": "https://github.com/ashharrison90"
-        }
-      ]
-    },
-    {
-      "title": "slavakurilyak/awesome-ai-agents",
-      "url": "https://github.com/slavakurilyak/awesome-ai-agents",
-      "description": "Awesome list of 300+ agentic AI resources",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": "3,082",
-      "forks": "811",
-      "addStars": "104",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/6625584?s=40&v=4",
-          "name": "slavakurilyak",
-          "url": "https://github.com/slavakurilyak"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/769950?s=40&v=4",
-          "name": "mintuhouse",
-          "url": "https://github.com/mintuhouse"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/66699813?s=40&v=4",
-          "name": "garroshub",
-          "url": "https://github.com/garroshub"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/177405165?s=40&v=4",
-          "name": "oll4com",
-          "url": "https://github.com/oll4com"
-        }
-      ]
-    },
-    {
-      "title": "gofiber/fiber",
-      "url": "https://github.com/gofiber/fiber",
-      "description": "⚡️ Express inspired web framework written in Go",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": "40,443",
-      "forks": "2,276",
-      "addStars": "96",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/7063188?s=40&v=4",
-          "name": "ReneWerner87",
-          "url": "https://github.com/ReneWerner87"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/25108519?s=40&v=4",
-          "name": "Fenny",
-          "url": "https://github.com/Fenny"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/835733?s=40&v=4",
-          "name": "gaby",
-          "url": "https://github.com/gaby"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
+          "avatar": "https://avatars.githubusercontent.com/u/14952219?s=40&v=4",
+          "name": "radam9",
+          "url": "https://github.com/radam9"
         }
       ]
     },
@@ -563,7 +477,7 @@
       "language": "Go",
       "languageColor": "#00ADD8",
       "stars": "2,301",
-      "forks": "1,146",
+      "forks": "1,151",
       "addStars": "7",
       "contributors": [
         {
@@ -585,6 +499,33 @@
           "avatar": "https://avatars.githubusercontent.com/u/777219?s=40&v=4",
           "name": "jlewi",
           "url": "https://github.com/jlewi"
+        }
+      ]
+    },
+    {
+      "title": "NdoleStudio/httpsms",
+      "url": "https://github.com/NdoleStudio/httpsms",
+      "description": "Send and receive SMS messages using your Android phone programmatically via a simple HTTP API with end to end encryption supported.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": "7,207",
+      "forks": "1,261",
+      "addStars": "479",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/4196457?s=40&v=4",
+          "name": "AchoArnold",
+          "url": "https://github.com/AchoArnold"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/905208?s=40&v=4",
+          "name": "eriksson",
+          "url": "https://github.com/eriksson"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/63409369?s=40&v=4",
+          "name": "whiteboxsolutions",
+          "url": "https://github.com/whiteboxsolutions"
         }
       ]
     }

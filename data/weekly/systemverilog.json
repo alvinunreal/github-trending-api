@@ -2,7 +2,7 @@
   "title": "GitHub Systemverilog Languages Weekly Trending",
   "description": "Weekly Trending of Systemverilog Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Mon, 07 Dec 2026 07:14:29 GMT",
+  "pubDate": "Mon, 07 Dec 2026 13:09:10 GMT",
   "items": [
     {
       "title": "verilator/verilator",
@@ -10,8 +10,8 @@
       "description": "Verilator open-source SystemVerilog simulator and lint system",
       "language": "SystemVerilog",
       "languageColor": "#DAE1C2",
-      "stars": "4,143",
-      "forks": "1,036",
+      "stars": "4,145",
+      "forks": "1,043",
       "addStars": "25",
       "contributors": [
         {
@@ -47,8 +47,8 @@
       "description": "OpenTitan: Open source silicon root of trust",
       "language": "SystemVerilog",
       "languageColor": "#DAE1C2",
-      "stars": "3,815",
-      "forks": "1,185",
+      "stars": "3,817",
+      "forks": "1,186",
       "addStars": "22",
       "contributors": [
         {
@@ -79,44 +79,12 @@
       ]
     },
     {
-      "title": "adam-maj/tiny-gpu",
-      "url": "https://github.com/adam-maj/tiny-gpu",
-      "description": "A minimal GPU design in Verilog to learn how GPUs work from the ground up",
-      "language": "SystemVerilog",
-      "languageColor": "#DAE1C2",
-      "stars": "13,935",
-      "forks": "1,369",
-      "addStars": "80",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/64697628?s=40&v=4",
-          "name": "adam-maj",
-          "url": "https://github.com/adam-maj"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/10238372?s=40&v=4",
-          "name": "ashaltu",
-          "url": "https://github.com/ashaltu"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/22633385?s=40&v=4",
-          "name": "eltociear",
-          "url": "https://github.com/eltociear"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/38108242?s=40&v=4",
-          "name": "xianbaoqian",
-          "url": "https://github.com/xianbaoqian"
-        }
-      ]
-    },
-    {
       "title": "chipsalliance/caliptra-rtl",
       "url": "https://github.com/chipsalliance/caliptra-rtl",
       "description": "HW Design Collateral for Caliptra RoT IP",
       "language": "SystemVerilog",
       "languageColor": "#DAE1C2",
-      "stars": "166",
+      "stars": "168",
       "forks": "112",
       "addStars": "1",
       "contributors": [
@@ -153,7 +121,7 @@
       "description": "Ibex is a small 32-bit RISC-V CPU core with high-level of verification (previously known as zero-riscy)",
       "language": "SystemVerilog",
       "languageColor": "#DAE1C2",
-      "stars": "2,210",
+      "stars": "2,211",
       "forks": "853",
       "addStars": "11",
       "contributors": [
@@ -259,7 +227,7 @@
       "description": "CORE-V Wally is a configurable RISC-V Processor associated with RISC-V System-on-Chip Design textbook. Contains a 5-stage pipeline, support for A, B, C, D, F, M and Q extensions, and optional caches, BP, FPU, VM/MMU, AHB, RAMs, and peripherals.",
       "language": "SystemVerilog",
       "languageColor": "#DAE1C2",
-      "stars": "678",
+      "stars": "679",
       "forks": "609",
       "addStars": "3",
       "contributors": [
@@ -328,12 +296,81 @@
       ]
     },
     {
+      "title": "adam-maj/tiny-gpu",
+      "url": "https://github.com/adam-maj/tiny-gpu",
+      "description": "A minimal GPU design in Verilog to learn how GPUs work from the ground up",
+      "language": "SystemVerilog",
+      "languageColor": "#DAE1C2",
+      "stars": "13,937",
+      "forks": "1,369",
+      "addStars": "80",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/64697628?s=40&v=4",
+          "name": "adam-maj",
+          "url": "https://github.com/adam-maj"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/10238372?s=40&v=4",
+          "name": "ashaltu",
+          "url": "https://github.com/ashaltu"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/22633385?s=40&v=4",
+          "name": "eltociear",
+          "url": "https://github.com/eltociear"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/38108242?s=40&v=4",
+          "name": "xianbaoqian",
+          "url": "https://github.com/xianbaoqian"
+        }
+      ]
+    },
+    {
+      "title": "chipsalliance/adams-bridge",
+      "url": "https://github.com/chipsalliance/adams-bridge",
+      "description": "Post-Quantum Cryptography IP Core (ML-DSA and ML-KEM)",
+      "language": "SystemVerilog",
+      "languageColor": "#DAE1C2",
+      "stars": "76",
+      "forks": "23",
+      "addStars": "3",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/108370498?s=40&v=4",
+          "name": "Nitsirks",
+          "url": "https://github.com/Nitsirks"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/102058313?s=40&v=4",
+          "name": "mojtaba-bisheh",
+          "url": "https://github.com/mojtaba-bisheh"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/63821295?s=40&v=4",
+          "name": "ekarabu",
+          "url": "https://github.com/ekarabu"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/125604693?s=40&v=4",
+          "name": "upadhyayulakiran",
+          "url": "https://github.com/upadhyayulakiran"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/11879229?s=40&v=4",
+          "name": "calebofearth",
+          "url": "https://github.com/calebofearth"
+        }
+      ]
+    },
+    {
       "title": "pulp-platform/axi",
       "url": "https://github.com/pulp-platform/axi",
       "description": "AXI SystemVerilog synthesizable IP modules and verification infrastructure for high-performance on-chip communication",
       "language": "SystemVerilog",
       "languageColor": "#DAE1C2",
-      "stars": "1,780",
+      "stars": "1,781",
       "forks": "384",
       "addStars": "13",
       "contributors": [

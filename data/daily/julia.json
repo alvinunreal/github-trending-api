@@ -2,7 +2,7 @@
   "title": "GitHub Julia Languages Daily Trending",
   "description": "Daily Trending of Julia Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Mon, 07 Dec 2026 07:14:29 GMT",
+  "pubDate": "Mon, 07 Dec 2026 13:09:10 GMT",
   "items": [
     {
       "title": "JuliaLang/julia",
@@ -11,7 +11,7 @@
       "language": "Julia",
       "languageColor": "#a270ba",
       "stars": "49,324",
-      "forks": "5,974",
+      "forks": "5,976",
       "addStars": "3",
       "contributors": [
         {
@@ -79,39 +79,76 @@
       ]
     },
     {
-      "title": "CliMA/Oceananigans.jl",
-      "url": "https://github.com/CliMA/Oceananigans.jl",
-      "description": "🌊 Julia software for fast, friendly, flexible, ocean-flavored fluid dynamics on CPUs and GPUs",
+      "title": "JuliaGraphs/GraphNeuralNetworks.jl",
+      "url": "https://github.com/JuliaGraphs/GraphNeuralNetworks.jl",
+      "description": "Graph Neural Networks in Julia",
       "language": "Julia",
       "languageColor": "#a270ba",
-      "stars": "1,459",
-      "forks": "316",
+      "stars": "315",
+      "forks": "83",
       "addStars": "0",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/20099589?s=40&v=4",
-          "name": "ali-ramadhan",
-          "url": "https://github.com/ali-ramadhan"
+          "avatar": "https://avatars.githubusercontent.com/u/7014210?s=40&v=4",
+          "name": "CarloLucibello",
+          "url": "https://github.com/CarloLucibello"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/15271942?s=40&v=4",
-          "name": "glwagner",
-          "url": "https://github.com/glwagner"
+          "avatar": "https://avatars.githubusercontent.com/u/65721467?s=40&v=4",
+          "name": "aurorarossi",
+          "url": "https://github.com/aurorarossi"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/7112768?s=40&v=4",
-          "name": "navidcy",
-          "url": "https://github.com/navidcy"
+          "avatar": "https://avatars.githubusercontent.com/u/32569566?s=40&v=4",
+          "name": "itsmohitanand",
+          "url": "https://github.com/itsmohitanand"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/33547697?s=40&v=4",
-          "name": "simone-silvestri",
-          "url": "https://github.com/simone-silvestri"
+          "avatar": "https://avatars.githubusercontent.com/u/59335537?s=40&v=4",
+          "name": "rbSparky",
+          "url": "https://github.com/rbSparky"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/13205162?s=40&v=4",
-          "name": "tomchor",
-          "url": "https://github.com/tomchor"
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        }
+      ]
+    },
+    {
+      "title": "SciML/ModelingToolkit.jl",
+      "url": "https://github.com/SciML/ModelingToolkit.jl",
+      "description": "An acausal modeling framework for automatically parallelized scientific machine learning (SciML) in Julia. A computer algebra system for integrated symbolics for physics-informed machine learning and automated transformations of differential equations",
+      "language": "Julia",
+      "languageColor": "#a270ba",
+      "stars": "1,712",
+      "forks": "334",
+      "addStars": "5",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/23384717?s=40&v=4",
+          "name": "AayushSabharwal",
+          "url": "https://github.com/AayushSabharwal"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1814174?s=40&v=4",
+          "name": "ChrisRackauckas",
+          "url": "https://github.com/ChrisRackauckas"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/17304743?s=40&v=4",
+          "name": "YingboMa",
+          "url": "https://github.com/YingboMa"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/54586336?s=40&v=4",
+          "name": "vyudu",
+          "url": "https://github.com/vyudu"
         }
       ]
     },
@@ -121,7 +158,7 @@
       "description": "Powerful convenience for Julia visualizations and data analysis",
       "language": "Julia",
       "languageColor": "#a270ba",
-      "stars": "1,966",
+      "stars": "1,965",
       "forks": "393",
       "addStars": "2",
       "contributors": [
@@ -149,107 +186,6 @@
           "avatar": "https://avatars.githubusercontent.com/u/8429802?s=40&v=4",
           "name": "mkborregaard",
           "url": "https://github.com/mkborregaard"
-        }
-      ]
-    },
-    {
-      "title": "SciML/LinearSolve.jl",
-      "url": "https://github.com/SciML/LinearSolve.jl",
-      "description": "LinearSolve.jl: High-Performance Unified Interface for Linear Solvers in Julia. Easily switch between factorization and Krylov methods, add preconditioners, and all in one interface.",
-      "language": "Julia",
-      "languageColor": "#a270ba",
-      "stars": "303",
-      "forks": "107",
-      "addStars": "0",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1814174?s=40&v=4",
-          "name": "ChrisRackauckas",
-          "url": "https://github.com/ChrisRackauckas"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/224351616?s=40&v=4",
-          "name": "ChrisRackauckas-Claude",
-          "url": "https://github.com/ChrisRackauckas-Claude"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/34165782?s=40&v=4",
-          "name": "jClugstor",
-          "url": "https://github.com/jClugstor"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/87864439?s=40&v=4",
-          "name": "AJ0070",
-          "url": "https://github.com/AJ0070"
-        }
-      ]
-    },
-    {
-      "title": "JuliaPy/CondaPkg.jl",
-      "url": "https://github.com/JuliaPy/CondaPkg.jl",
-      "description": "Add Conda dependencies to your Julia project",
-      "language": "Julia",
-      "languageColor": "#a270ba",
-      "stars": "145",
-      "forks": "24",
-      "addStars": "0",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1844215?s=40&v=4",
-          "name": "cjdoris",
-          "url": "https://github.com/cjdoris"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/13423344?s=40&v=4",
-          "name": "t-bltg",
-          "url": "https://github.com/t-bltg"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/5361518?s=40&v=4",
-          "name": "JamesWrigley",
-          "url": "https://github.com/JamesWrigley"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/36181311?s=40&v=4",
-          "name": "tylerjthomas9",
-          "url": "https://github.com/tylerjthomas9"
-        }
-      ]
-    },
-    {
-      "title": "JuliaGPU/CUDA.jl",
-      "url": "https://github.com/JuliaGPU/CUDA.jl",
-      "description": "CUDA programming in Julia.",
-      "language": "Julia",
-      "languageColor": "#a270ba",
-      "stars": "1,443",
-      "forks": "288",
-      "addStars": "0",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/383068?s=40&v=4",
-          "name": "maleadt",
-          "url": "https://github.com/maleadt"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/828643?s=40&v=4",
-          "name": "kshyatt",
-          "url": "https://github.com/kshyatt"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/2234614?s=40&v=4",
-          "name": "MikeInnes",
-          "url": "https://github.com/MikeInnes"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/145258?s=40&v=4",
-          "name": "vchuravy",
-          "url": "https://github.com/vchuravy"
         }
       ]
     }

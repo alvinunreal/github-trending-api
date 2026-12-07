@@ -3,7 +3,7 @@
     <title>GitHub Nix Languages Monthly Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Monthly Trending of Nix Languages in GitHub</description>
-    <pubDate>Mon, 07 Dec 2026 07:14:29 GMT</pubDate>
+    <pubDate>Mon, 07 Dec 2026 13:09:10 GMT</pubDate>
     <item>
       <title>NixOS/nixpkgs</title>
       <link>https://github.com/NixOS/nixpkgs</link>
@@ -11,8 +11,8 @@
       <guid>https://github.com/NixOS/nixpkgs</guid>
       <language>Nix</language>
       <languageColor>#7e7eff</languageColor>
-      <stars>27,082</stars>
-      <forks>20,982</forks>
+      <stars>27,085</stars>
+      <forks>20,985</forks>
       <addStars>382</addStars>
       <contributors>
         <contributor>
@@ -49,7 +49,7 @@
       <guid>https://github.com/nix-community/home-manager</guid>
       <language>Nix</language>
       <languageColor>#7e7eff</languageColor>
-      <stars>10,599</stars>
+      <stars>10,598</stars>
       <forks>2,536</forks>
       <addStars>122</addStars>
       <contributors>
@@ -81,46 +81,13 @@
       </contributors>
     </item>
     <item>
-      <title>nix-community/nixos-apple-silicon</title>
-      <link>https://github.com/nix-community/nixos-apple-silicon</link>
-      <description>Resources to install NixOS bare metal on Apple Silicon Macs [maintainers=@tpwrules,@flokli,@yuyuyureka]</description>
-      <guid>https://github.com/nix-community/nixos-apple-silicon</guid>
-      <language>Nix</language>
-      <languageColor>#7e7eff</languageColor>
-      <stars>1,741</stars>
-      <forks>178</forks>
-      <addStars>32</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/208010?s=40&amp;v=4</avatar>
-          <name>tpwrules</name>
-          <url>https://github.com/tpwrules</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/183879?s=40&amp;v=4</avatar>
-          <name>flokli</name>
-          <url>https://github.com/flokli</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/193895068?s=40&amp;v=4</avatar>
-          <name>yuyuyureka</name>
-          <url>https://github.com/yuyuyureka</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/78790545?s=40&amp;v=4</avatar>
-          <name>sempiternal-aurora</name>
-          <url>https://github.com/sempiternal-aurora</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
       <title>Mic92/sops-nix</title>
       <link>https://github.com/Mic92/sops-nix</link>
       <description>Atomic secret provisioning for NixOS based on sops</description>
       <guid>https://github.com/Mic92/sops-nix</guid>
       <language>Nix</language>
       <languageColor>#7e7eff</languageColor>
-      <stars>3,325</stars>
+      <stars>3,326</stars>
       <forks>248</forks>
       <addStars>75</addStars>
       <contributors>
@@ -166,6 +133,39 @@
           <avatar>https://avatars.githubusercontent.com/u/10998835?s=40&amp;v=4</avatar>
           <name>doronbehar</name>
           <url>https://github.com/doronbehar</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>nix-darwin/nix-darwin</title>
+      <link>https://github.com/nix-darwin/nix-darwin</link>
+      <description>Manage your macOS using Nix</description>
+      <guid>https://github.com/nix-darwin/nix-darwin</guid>
+      <language>Nix</language>
+      <languageColor>#7e7eff</languageColor>
+      <stars>6,127</stars>
+      <forks>682</forks>
+      <addStars>79</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/689294?s=40&amp;v=4</avatar>
+          <name>LnL7</name>
+          <url>https://github.com/LnL7</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/10492681?s=40&amp;v=4</avatar>
+          <name>Enzime</name>
+          <url>https://github.com/Enzime</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/18535642?s=40&amp;v=4</avatar>
+          <name>emilazy</name>
+          <url>https://github.com/emilazy</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/126339?s=40&amp;v=4</avatar>
+          <name>domenkozar</name>
+          <url>https://github.com/domenkozar</url>
         </contributor>
       </contributors>
     </item>
@@ -231,46 +231,13 @@
       </contributors>
     </item>
     <item>
-      <title>nix-darwin/nix-darwin</title>
-      <link>https://github.com/nix-darwin/nix-darwin</link>
-      <description>Manage your macOS using Nix</description>
-      <guid>https://github.com/nix-darwin/nix-darwin</guid>
-      <language>Nix</language>
-      <languageColor>#7e7eff</languageColor>
-      <stars>6,128</stars>
-      <forks>682</forks>
-      <addStars>79</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/689294?s=40&amp;v=4</avatar>
-          <name>LnL7</name>
-          <url>https://github.com/LnL7</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/10492681?s=40&amp;v=4</avatar>
-          <name>Enzime</name>
-          <url>https://github.com/Enzime</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/18535642?s=40&amp;v=4</avatar>
-          <name>emilazy</name>
-          <url>https://github.com/emilazy</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/126339?s=40&amp;v=4</avatar>
-          <name>domenkozar</name>
-          <url>https://github.com/domenkozar</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
       <title>numtide/llm-agents.nix</title>
       <link>https://github.com/numtide/llm-agents.nix</link>
       <description>Nix packages for AI coding agents and development tools. Automatically updated daily.</description>
       <guid>https://github.com/numtide/llm-agents.nix</guid>
       <language>Nix</language>
       <languageColor>#7e7eff</languageColor>
-      <stars>2,374</stars>
+      <stars>2,376</stars>
       <forks>352</forks>
       <addStars>139</addStars>
       <contributors>
@@ -288,6 +255,29 @@
           <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
           <name>claude</name>
           <url>https://github.com/claude</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>graham33/nixos-dgx-spark</title>
+      <link>https://github.com/graham33/nixos-dgx-spark</link>
+      <description>Use Nix and NixOS on your DGX Spark!</description>
+      <guid>https://github.com/graham33/nixos-dgx-spark</guid>
+      <language>Nix</language>
+      <languageColor>#7e7eff</languageColor>
+      <stars>229</stars>
+      <forks>16</forks>
+      <addStars>7</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
+          <name>claude</name>
+          <url>https://github.com/claude</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/10908649?s=40&amp;v=4</avatar>
+          <name>graham33</name>
+          <url>https://github.com/graham33</url>
         </contributor>
       </contributors>
     </item>

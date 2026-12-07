@@ -3,7 +3,7 @@
     <title>GitHub Assembly Languages Weekly Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Weekly Trending of Assembly Languages in GitHub</description>
-    <pubDate>Mon, 07 Dec 2026 07:14:29 GMT</pubDate>
+    <pubDate>Mon, 07 Dec 2026 13:09:10 GMT</pubDate>
     <item>
       <title>chrislgarry/Apollo-11</title>
       <link>https://github.com/chrislgarry/Apollo-11</link>
@@ -11,7 +11,7 @@
       <guid>https://github.com/chrislgarry/Apollo-11</guid>
       <language>Assembly</language>
       <languageColor>#6E4C13</languageColor>
-      <stars>77,213</stars>
+      <stars>77,218</stars>
       <forks>8,333</forks>
       <addStars>324</addStars>
       <contributors>
@@ -186,8 +186,8 @@
       <guid>https://github.com/briansmith/ring</guid>
       <language>Assembly</language>
       <languageColor>#6E4C13</languageColor>
-      <stars>4,265</stars>
-      <forks>820</forks>
+      <stars>4,268</stars>
+      <forks>821</forks>
       <addStars>82</addStars>
       <contributors>
         <contributor>
@@ -224,7 +224,7 @@
       <guid>https://github.com/ThirteenAG/GTAIV.EFLC.FusionFix</guid>
       <language>Assembly</language>
       <languageColor>#6E4C13</languageColor>
-      <stars>3,775</stars>
+      <stars>3,777</stars>
       <forks>135</forks>
       <addStars>68</addStars>
       <contributors>
@@ -252,34 +252,6 @@
           <avatar>https://avatars.githubusercontent.com/u/41953894?s=40&amp;v=4</avatar>
           <name>sTc2201</name>
           <url>https://github.com/sTc2201</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
-      <title>apache/arrow-go</title>
-      <link>https://github.com/apache/arrow-go</link>
-      <description>Official Go implementation of Apache Arrow</description>
-      <guid>https://github.com/apache/arrow-go</guid>
-      <language>Assembly</language>
-      <languageColor>#6E4C13</languageColor>
-      <stars>429</stars>
-      <forks>196</forks>
-      <addStars>7</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/555095?s=40&amp;v=4</avatar>
-          <name>zeroshade</name>
-          <url>https://github.com/zeroshade</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/1070920?s=40&amp;v=4</avatar>
-          <name>sbinet</name>
-          <url>https://github.com/sbinet</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/12689177?s=40&amp;v=4</avatar>
-          <name>hcrosse</name>
-          <url>https://github.com/hcrosse</url>
         </contributor>
       </contributors>
     </item>
@@ -322,116 +294,30 @@
       </contributors>
     </item>
     <item>
-      <title>riscv-software-src/riscv-tests</title>
-      <link>https://github.com/riscv-software-src/riscv-tests</link>
-      <description/>
-      <guid>https://github.com/riscv-software-src/riscv-tests</guid>
+      <title>apache/arrow-go</title>
+      <link>https://github.com/apache/arrow-go</link>
+      <description>Official Go implementation of Apache Arrow</description>
+      <guid>https://github.com/apache/arrow-go</guid>
       <language>Assembly</language>
       <languageColor>#6E4C13</languageColor>
-      <stars>1,274</stars>
-      <forks>576</forks>
+      <stars>429</stars>
+      <forks>196</forks>
       <addStars>7</addStars>
       <contributors>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/16123885?s=40&amp;v=4</avatar>
-          <name>timsifive</name>
-          <url>https://github.com/timsifive</url>
+          <avatar>https://avatars.githubusercontent.com/u/555095?s=40&amp;v=4</avatar>
+          <name>zeroshade</name>
+          <url>https://github.com/zeroshade</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/1031106?s=40&amp;v=4</avatar>
-          <name>aswaterman</name>
-          <url>https://github.com/aswaterman</url>
+          <avatar>https://avatars.githubusercontent.com/u/1070920?s=40&amp;v=4</avatar>
+          <name>sbinet</name>
+          <url>https://github.com/sbinet</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/703957?s=40&amp;v=4</avatar>
-          <name>yunsup</name>
-          <url>https://github.com/yunsup</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/17858596?s=40&amp;v=4</avatar>
-          <name>mwachs5</name>
-          <url>https://github.com/mwachs5</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/1383006?s=40&amp;v=4</avatar>
-          <name>palmer-dabbelt</name>
-          <url>https://github.com/palmer-dabbelt</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
-      <title>giaf/blasfeo</title>
-      <link>https://github.com/giaf/blasfeo</link>
-      <description>Basic linear algebra subroutines for embedded optimization</description>
-      <guid>https://github.com/giaf/blasfeo</guid>
-      <language>Assembly</language>
-      <languageColor>#6E4C13</languageColor>
-      <stars>428</stars>
-      <forks>105</forks>
-      <addStars>1</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/1334258?s=40&amp;v=4</avatar>
-          <name>giaf</name>
-          <url>https://github.com/giaf</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/746627?s=40&amp;v=4</avatar>
-          <name>tmmsartor</name>
-          <url>https://github.com/tmmsartor</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/16735350?s=40&amp;v=4</avatar>
-          <name>apozharski</name>
-          <url>https://github.com/apozharski</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/1436556?s=40&amp;v=4</avatar>
-          <name>roversch</name>
-          <url>https://github.com/roversch</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/16819325?s=40&amp;v=4</avatar>
-          <name>zanellia</name>
-          <url>https://github.com/zanellia</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
-      <title>BLAKE3-team/BLAKE3</title>
-      <link>https://github.com/BLAKE3-team/BLAKE3</link>
-      <description>the official Rust and C implementations of the BLAKE3 cryptographic hash function</description>
-      <guid>https://github.com/BLAKE3-team/BLAKE3</guid>
-      <language>Assembly</language>
-      <languageColor>#6E4C13</languageColor>
-      <stars>6,562</stars>
-      <forks>504</forks>
-      <addStars>28</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/860932?s=40&amp;v=4</avatar>
-          <name>oconnor663</name>
-          <url>https://github.com/oconnor663</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/1407263?s=40&amp;v=4</avatar>
-          <name>sneves</name>
-          <url>https://github.com/sneves</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/3204810?s=40&amp;v=4</avatar>
-          <name>veorq</name>
-          <url>https://github.com/veorq</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/5796962?s=40&amp;v=4</avatar>
-          <name>BurningEnlightenment</name>
-          <url>https://github.com/BurningEnlightenment</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/13936020?s=40&amp;v=4</avatar>
-          <name>mkrupcale</name>
-          <url>https://github.com/mkrupcale</url>
+          <avatar>https://avatars.githubusercontent.com/u/12689177?s=40&amp;v=4</avatar>
+          <name>hcrosse</name>
+          <url>https://github.com/hcrosse</url>
         </contributor>
       </contributors>
     </item>
@@ -481,7 +367,7 @@
       <language>Assembly</language>
       <languageColor>#6E4C13</languageColor>
       <stars>12,062</stars>
-      <forks>2,119</forks>
+      <forks>2,120</forks>
       <addStars>11</addStars>
       <contributors>
         <contributor>
@@ -508,6 +394,44 @@
           <avatar>https://avatars.githubusercontent.com/u/41156994?s=40&amp;v=4</avatar>
           <name>gnuhead-chieb</name>
           <url>https://github.com/gnuhead-chieb</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>riscv-software-src/riscv-tests</title>
+      <link>https://github.com/riscv-software-src/riscv-tests</link>
+      <description/>
+      <guid>https://github.com/riscv-software-src/riscv-tests</guid>
+      <language>Assembly</language>
+      <languageColor>#6E4C13</languageColor>
+      <stars>1,274</stars>
+      <forks>576</forks>
+      <addStars>7</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/16123885?s=40&amp;v=4</avatar>
+          <name>timsifive</name>
+          <url>https://github.com/timsifive</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/1031106?s=40&amp;v=4</avatar>
+          <name>aswaterman</name>
+          <url>https://github.com/aswaterman</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/703957?s=40&amp;v=4</avatar>
+          <name>yunsup</name>
+          <url>https://github.com/yunsup</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/17858596?s=40&amp;v=4</avatar>
+          <name>mwachs5</name>
+          <url>https://github.com/mwachs5</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/1383006?s=40&amp;v=4</avatar>
+          <name>palmer-dabbelt</name>
+          <url>https://github.com/palmer-dabbelt</url>
         </contributor>
       </contributors>
     </item>
@@ -546,6 +470,44 @@
           <avatar>https://avatars.githubusercontent.com/u/63311?s=40&amp;v=4</avatar>
           <name>compnerd</name>
           <url>https://github.com/compnerd</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>giaf/blasfeo</title>
+      <link>https://github.com/giaf/blasfeo</link>
+      <description>Basic linear algebra subroutines for embedded optimization</description>
+      <guid>https://github.com/giaf/blasfeo</guid>
+      <language>Assembly</language>
+      <languageColor>#6E4C13</languageColor>
+      <stars>428</stars>
+      <forks>105</forks>
+      <addStars>1</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/1334258?s=40&amp;v=4</avatar>
+          <name>giaf</name>
+          <url>https://github.com/giaf</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/746627?s=40&amp;v=4</avatar>
+          <name>tmmsartor</name>
+          <url>https://github.com/tmmsartor</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/16735350?s=40&amp;v=4</avatar>
+          <name>apozharski</name>
+          <url>https://github.com/apozharski</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/1436556?s=40&amp;v=4</avatar>
+          <name>roversch</name>
+          <url>https://github.com/roversch</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/16819325?s=40&amp;v=4</avatar>
+          <name>zanellia</name>
+          <url>https://github.com/zanellia</url>
         </contributor>
       </contributors>
     </item>
@@ -626,40 +588,73 @@
       </contributors>
     </item>
     <item>
-      <title>PRoX2011/x16-PRos</title>
-      <link>https://github.com/PRoX2011/x16-PRos</link>
-      <description>Simple 16 bit (real mode) operating system writen in NASM from scratch</description>
-      <guid>https://github.com/PRoX2011/x16-PRos</guid>
+      <title>minio/minlz</title>
+      <link>https://github.com/minio/minlz</link>
+      <description>MinLZ is a LZ77 compressor, focused on realtime data compression</description>
+      <guid>https://github.com/minio/minlz</guid>
       <language>Assembly</language>
       <languageColor>#6E4C13</languageColor>
-      <stars>789</stars>
-      <forks>57</forks>
-      <addStars>4</addStars>
+      <stars>196</stars>
+      <forks>22</forks>
+      <addStars>11</addStars>
       <contributors>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/168980588?s=40&amp;v=4</avatar>
-          <name>PRoX2011</name>
-          <url>https://github.com/PRoX2011</url>
+          <avatar>https://avatars.githubusercontent.com/u/5663952?s=40&amp;v=4</avatar>
+          <name>klauspost</name>
+          <url>https://github.com/klauspost</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/142213932?s=40&amp;v=4</avatar>
-          <name>desvor58</name>
-          <url>https://github.com/desvor58</url>
+          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
+          <name>claude</name>
+          <url>https://github.com/claude</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/173697764?s=40&amp;v=4</avatar>
-          <name>Loxsete</name>
-          <url>https://github.com/Loxsete</url>
+          <avatar>https://avatars.githubusercontent.com/u/614704?s=40&amp;v=4</avatar>
+          <name>lizthegrey</name>
+          <url>https://github.com/lizthegrey</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/98309267?s=40&amp;v=4</avatar>
-          <name>akbe2020</name>
-          <url>https://github.com/akbe2020</url>
+          <avatar>https://avatars.githubusercontent.com/u/6016937?s=40&amp;v=4</avatar>
+          <name>amstedy</name>
+          <url>https://github.com/amstedy</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>BLAKE3-team/BLAKE3</title>
+      <link>https://github.com/BLAKE3-team/BLAKE3</link>
+      <description>the official Rust and C implementations of the BLAKE3 cryptographic hash function</description>
+      <guid>https://github.com/BLAKE3-team/BLAKE3</guid>
+      <language>Assembly</language>
+      <languageColor>#6E4C13</languageColor>
+      <stars>6,563</stars>
+      <forks>504</forks>
+      <addStars>28</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/860932?s=40&amp;v=4</avatar>
+          <name>oconnor663</name>
+          <url>https://github.com/oconnor663</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/179692930?s=40&amp;v=4</avatar>
-          <name>qwez-dev</name>
-          <url>https://github.com/qwez-dev</url>
+          <avatar>https://avatars.githubusercontent.com/u/1407263?s=40&amp;v=4</avatar>
+          <name>sneves</name>
+          <url>https://github.com/sneves</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/3204810?s=40&amp;v=4</avatar>
+          <name>veorq</name>
+          <url>https://github.com/veorq</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/5796962?s=40&amp;v=4</avatar>
+          <name>BurningEnlightenment</name>
+          <url>https://github.com/BurningEnlightenment</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/13936020?s=40&amp;v=4</avatar>
+          <name>mkrupcale</name>
+          <url>https://github.com/mkrupcale</url>
         </contributor>
       </contributors>
     </item>

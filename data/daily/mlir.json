@@ -2,45 +2,8 @@
   "title": "GitHub Mlir Languages Daily Trending",
   "description": "Daily Trending of Mlir Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Mon, 07 Dec 2026 07:14:29 GMT",
+  "pubDate": "Mon, 07 Dec 2026 13:09:10 GMT",
   "items": [
-    {
-      "title": "triton-lang/triton",
-      "url": "https://github.com/triton-lang/triton",
-      "description": "Development repository for the Triton language and compiler",
-      "language": "MLIR",
-      "languageColor": "#5EC8DB",
-      "stars": "20,708",
-      "forks": "3,488",
-      "addStars": "7",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/614788?s=40&v=4",
-          "name": "ptillet",
-          "url": "https://github.com/ptillet"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/2306281?s=40&v=4",
-          "name": "Jokeren",
-          "url": "https://github.com/Jokeren"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/24322263?s=40&v=4",
-          "name": "ThomasRaoux",
-          "url": "https://github.com/ThomasRaoux"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/13238737?s=40&v=4",
-          "name": "peterbell10",
-          "url": "https://github.com/peterbell10"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/3291265?s=40&v=4",
-          "name": "lezcano",
-          "url": "https://github.com/lezcano"
-        }
-      ]
-    },
     {
       "title": "facebookexperimental/triton",
       "url": "https://github.com/facebookexperimental/triton",
@@ -79,12 +42,49 @@
       ]
     },
     {
+      "title": "triton-lang/triton",
+      "url": "https://github.com/triton-lang/triton",
+      "description": "Development repository for the Triton language and compiler",
+      "language": "MLIR",
+      "languageColor": "#5EC8DB",
+      "stars": "20,709",
+      "forks": "3,489",
+      "addStars": "7",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/614788?s=40&v=4",
+          "name": "ptillet",
+          "url": "https://github.com/ptillet"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/2306281?s=40&v=4",
+          "name": "Jokeren",
+          "url": "https://github.com/Jokeren"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/24322263?s=40&v=4",
+          "name": "ThomasRaoux",
+          "url": "https://github.com/ThomasRaoux"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/13238737?s=40&v=4",
+          "name": "peterbell10",
+          "url": "https://github.com/peterbell10"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/3291265?s=40&v=4",
+          "name": "lezcano",
+          "url": "https://github.com/lezcano"
+        }
+      ]
+    },
+    {
       "title": "intel/intel-xpu-backend-for-triton",
       "url": "https://github.com/intel/intel-xpu-backend-for-triton",
       "description": "OpenAI Triton backend for Intel® GPUs",
       "language": "MLIR",
       "languageColor": "#5EC8DB",
-      "stars": "279",
+      "stars": "280",
       "forks": "122",
       "addStars": "0",
       "contributors": [
@@ -112,43 +112,6 @@
           "avatar": "https://avatars.githubusercontent.com/u/24322263?s=40&v=4",
           "name": "ThomasRaoux",
           "url": "https://github.com/ThomasRaoux"
-        }
-      ]
-    },
-    {
-      "title": "openxla/stablehlo",
-      "url": "https://github.com/openxla/stablehlo",
-      "description": "Backward compatible ML compute opset inspired by HLO/MHLO",
-      "language": "MLIR",
-      "languageColor": "#5EC8DB",
-      "stars": "736",
-      "forks": "245",
-      "addStars": "1",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/3036970?s=40&v=4",
-          "name": "GleasonK",
-          "url": "https://github.com/GleasonK"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/31293323?s=40&v=4",
-          "name": "ghpvnist",
-          "url": "https://github.com/ghpvnist"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/5316885?s=40&v=4",
-          "name": "sdasgup3",
-          "url": "https://github.com/sdasgup3"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/28677454?s=40&v=4",
-          "name": "mlevesquedion",
-          "url": "https://github.com/mlevesquedion"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/154359538?s=40&v=4",
-          "name": "abhigunj",
-          "url": "https://github.com/abhigunj"
         }
       ]
     }

@@ -3,7 +3,7 @@
     <title>GitHub Gdscript Languages Weekly Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Weekly Trending of Gdscript Languages in GitHub</description>
-    <pubDate>Mon, 07 Dec 2026 07:14:29 GMT</pubDate>
+    <pubDate>Mon, 07 Dec 2026 13:09:10 GMT</pubDate>
     <item>
       <title>hi-godot/godot-ai</title>
       <link>https://github.com/hi-godot/godot-ai</link>
@@ -11,7 +11,7 @@
       <guid>https://github.com/hi-godot/godot-ai</guid>
       <language>GDScript</language>
       <languageColor>#355570</languageColor>
-      <stars>3,957</stars>
+      <stars>3,959</stars>
       <forks>214</forks>
       <addStars>207</addStars>
       <contributors>
@@ -44,8 +44,8 @@
       <guid>https://github.com/RodZill4/material-maker</guid>
       <language>GDScript</language>
       <languageColor>#355570</languageColor>
-      <stars>6,405</stars>
-      <forks>431</forks>
+      <stars>6,408</stars>
+      <forks>429</forks>
       <addStars>50</addStars>
       <contributors>
         <contributor>
@@ -76,40 +76,25 @@
       </contributors>
     </item>
     <item>
-      <title>godotengine/godot-demo-projects</title>
-      <link>https://github.com/godotengine/godot-demo-projects</link>
-      <description>Demonstration and Template Projects</description>
-      <guid>https://github.com/godotengine/godot-demo-projects</guid>
+      <title>godot-gdunit-labs/gdUnit4</title>
+      <link>https://github.com/godot-gdunit-labs/gdUnit4</link>
+      <description>Embedded unit testing framework for Godot 4 supporting GDScript and C#. Features test-driven development, embedded test inspector, extensive assertions, mocking, scene testing.</description>
+      <guid>https://github.com/godot-gdunit-labs/gdUnit4</guid>
       <language>GDScript</language>
       <languageColor>#355570</languageColor>
-      <stars>9,881</stars>
-      <forks>2,319</forks>
-      <addStars>26</addStars>
+      <stars>1,335</stars>
+      <forks>84</forks>
+      <addStars>12</addStars>
       <contributors>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/1646875?s=40&amp;v=4</avatar>
-          <name>aaronfranke</name>
-          <url>https://github.com/aaronfranke</url>
+          <avatar>https://avatars.githubusercontent.com/u/347037?s=40&amp;v=4</avatar>
+          <name>MikeSchulze</name>
+          <url>https://github.com/MikeSchulze</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/180032?s=40&amp;v=4</avatar>
-          <name>Calinou</name>
-          <url>https://github.com/Calinou</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/4701338?s=40&amp;v=4</avatar>
-          <name>akien-mga</name>
-          <url>https://github.com/akien-mga</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/6265307?s=40&amp;v=4</avatar>
-          <name>reduz</name>
-          <url>https://github.com/reduz</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/25082678?s=40&amp;v=4</avatar>
-          <name>TwistedTwigleg</name>
-          <url>https://github.com/TwistedTwigleg</url>
+          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
+          <name>claude</name>
+          <url>https://github.com/claude</url>
         </contributor>
       </contributors>
     </item>
@@ -120,7 +105,7 @@
       <guid>https://github.com/dee-dee-catorce/desksaw</guid>
       <language>GDScript</language>
       <languageColor>#355570</languageColor>
-      <stars>248</stars>
+      <stars>252</stars>
       <forks>34</forks>
       <addStars>5</addStars>
       <contributors>
@@ -152,14 +137,52 @@
       </contributors>
     </item>
     <item>
+      <title>godotengine/godot-demo-projects</title>
+      <link>https://github.com/godotengine/godot-demo-projects</link>
+      <description>Demonstration and Template Projects</description>
+      <guid>https://github.com/godotengine/godot-demo-projects</guid>
+      <language>GDScript</language>
+      <languageColor>#355570</languageColor>
+      <stars>9,882</stars>
+      <forks>2,318</forks>
+      <addStars>26</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/1646875?s=40&amp;v=4</avatar>
+          <name>aaronfranke</name>
+          <url>https://github.com/aaronfranke</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/180032?s=40&amp;v=4</avatar>
+          <name>Calinou</name>
+          <url>https://github.com/Calinou</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/4701338?s=40&amp;v=4</avatar>
+          <name>akien-mga</name>
+          <url>https://github.com/akien-mga</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/6265307?s=40&amp;v=4</avatar>
+          <name>reduz</name>
+          <url>https://github.com/reduz</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/25082678?s=40&amp;v=4</avatar>
+          <name>TwistedTwigleg</name>
+          <url>https://github.com/TwistedTwigleg</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
       <title>bitwes/Gut</title>
       <link>https://github.com/bitwes/Gut</link>
       <description>Godot Unit Test. Unit testing tool for Godot Game Engine.</description>
       <guid>https://github.com/bitwes/Gut</guid>
       <language>GDScript</language>
       <languageColor>#355570</languageColor>
-      <stars>2,808</stars>
-      <forks>158</forks>
+      <stars>2,809</stars>
+      <forks>160</forks>
       <addStars>9</addStars>
       <contributors>
         <contributor>
@@ -186,67 +209,6 @@
           <avatar>https://avatars.githubusercontent.com/u/822035?s=40&amp;v=4</avatar>
           <name>bitbrain</name>
           <url>https://github.com/bitbrain</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
-      <title>godot-gdunit-labs/gdUnit4</title>
-      <link>https://github.com/godot-gdunit-labs/gdUnit4</link>
-      <description>Embedded unit testing framework for Godot 4 supporting GDScript and C#. Features test-driven development, embedded test inspector, extensive assertions, mocking, scene testing.</description>
-      <guid>https://github.com/godot-gdunit-labs/gdUnit4</guid>
-      <language>GDScript</language>
-      <languageColor>#355570</languageColor>
-      <stars>1,335</stars>
-      <forks>84</forks>
-      <addStars>12</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/347037?s=40&amp;v=4</avatar>
-          <name>MikeSchulze</name>
-          <url>https://github.com/MikeSchulze</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
-          <name>claude</name>
-          <url>https://github.com/claude</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
-      <title>Orama-Interactive/Pixelorama</title>
-      <link>https://github.com/Orama-Interactive/Pixelorama</link>
-      <description>Unleash your creativity with Pixelorama, a powerful and accessible open-source pixel art multitool. Whether you want to create sprites, tiles, animations, or just express yourself in the language of pixel art, this software will realize your pixel-perfect dreams with a vast toolbox of features. Available on Windows, Linux, macOS and the Web!</description>
-      <guid>https://github.com/Orama-Interactive/Pixelorama</guid>
-      <language>GDScript</language>
-      <languageColor>#355570</languageColor>
-      <stars>11,323</stars>
-      <forks>625</forks>
-      <addStars>81</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/35376950?s=40&amp;v=4</avatar>
-          <name>OverloadedOrama</name>
-          <url>https://github.com/OverloadedOrama</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/77773850?s=40&amp;v=4</avatar>
-          <name>Variable-ind</name>
-          <url>https://github.com/Variable-ind</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/8699302?s=40&amp;v=4</avatar>
-          <name>LoonyMoth</name>
-          <url>https://github.com/LoonyMoth</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/180032?s=40&amp;v=4</avatar>
-          <name>Calinou</name>
-          <url>https://github.com/Calinou</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/58960464?s=40&amp;v=4</avatar>
-          <name>Erevoid</name>
-          <url>https://github.com/Erevoid</url>
         </contributor>
       </contributors>
     </item>

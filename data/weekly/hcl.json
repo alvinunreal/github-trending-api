@@ -2,7 +2,7 @@
   "title": "GitHub Hcl Languages Weekly Trending",
   "description": "Weekly Trending of Hcl Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Mon, 07 Dec 2026 07:14:29 GMT",
+  "pubDate": "Mon, 07 Dec 2026 13:09:10 GMT",
   "items": [
     {
       "title": "terraform-google-modules/terraform-google-kubernetes-engine",
@@ -33,43 +33,6 @@
           "avatar": "https://avatars.githubusercontent.com/u/10655063?s=40&v=4",
           "name": "aaron-lane",
           "url": "https://github.com/aaron-lane"
-        }
-      ]
-    },
-    {
-      "title": "terraform-aws-modules/terraform-aws-vpc",
-      "url": "https://github.com/terraform-aws-modules/terraform-aws-vpc",
-      "description": "Terraform module to create AWS VPC resources 🇺🇦",
-      "language": "HCL",
-      "languageColor": "#844FBA",
-      "stars": "3,288",
-      "forks": "4,621",
-      "addStars": "2",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/393243?s=40&v=4",
-          "name": "antonbabenko",
-          "url": "https://github.com/antonbabenko"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/32174276?s=40&v=4",
-          "name": "semantic-release-bot",
-          "url": "https://github.com/semantic-release-bot"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/10913471?s=40&v=4",
-          "name": "bryantbiggs",
-          "url": "https://github.com/bryantbiggs"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/33663870?s=40&v=4",
-          "name": "DrFaust92",
-          "url": "https://github.com/DrFaust92"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/28572351?s=40&v=4",
-          "name": "betajobot",
-          "url": "https://github.com/betajobot"
         }
       ]
     },
@@ -111,13 +74,87 @@
       ]
     },
     {
+      "title": "terraform-aws-modules/terraform-aws-vpc",
+      "url": "https://github.com/terraform-aws-modules/terraform-aws-vpc",
+      "description": "Terraform module to create AWS VPC resources 🇺🇦",
+      "language": "HCL",
+      "languageColor": "#844FBA",
+      "stars": "3,288",
+      "forks": "4,621",
+      "addStars": "2",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/393243?s=40&v=4",
+          "name": "antonbabenko",
+          "url": "https://github.com/antonbabenko"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/32174276?s=40&v=4",
+          "name": "semantic-release-bot",
+          "url": "https://github.com/semantic-release-bot"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/10913471?s=40&v=4",
+          "name": "bryantbiggs",
+          "url": "https://github.com/bryantbiggs"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/33663870?s=40&v=4",
+          "name": "DrFaust92",
+          "url": "https://github.com/DrFaust92"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/28572351?s=40&v=4",
+          "name": "betajobot",
+          "url": "https://github.com/betajobot"
+        }
+      ]
+    },
+    {
+      "title": "semgrep/semgrep-rules",
+      "url": "https://github.com/semgrep/semgrep-rules",
+      "description": "Semgrep Community Edition rules, maintained by Semgrep and the community. Free to use under the Semgrep Rules License.",
+      "language": "HCL",
+      "languageColor": "#844FBA",
+      "stars": "1,320",
+      "forks": "642",
+      "addStars": "8",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/2419690?s=40&v=4",
+          "name": "LewisArdern",
+          "url": "https://github.com/LewisArdern"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/2299241?s=40&v=4",
+          "name": "inkz",
+          "url": "https://github.com/inkz"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/23181670?s=40&v=4",
+          "name": "colleend",
+          "url": "https://github.com/colleend"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/98792107?s=40&v=4",
+          "name": "kurt-r2c",
+          "url": "https://github.com/kurt-r2c"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/3809983?s=40&v=4",
+          "name": "0xDC0DE",
+          "url": "https://github.com/0xDC0DE"
+        }
+      ]
+    },
+    {
       "title": "terraform-aws-modules/terraform-aws-eks",
       "url": "https://github.com/terraform-aws-modules/terraform-aws-eks",
       "description": "Terraform module to create Amazon Elastic Kubernetes (EKS) resources 🇺🇦",
       "language": "HCL",
       "languageColor": "#844FBA",
-      "stars": "5,017",
-      "forks": "4,416",
+      "stars": "5,018",
+      "forks": "4,417",
       "addStars": "1",
       "contributors": [
         {
@@ -185,51 +222,56 @@
       ]
     },
     {
-      "title": "terraform-google-modules/terraform-google-log-export",
-      "url": "https://github.com/terraform-google-modules/terraform-google-log-export",
-      "description": "Creates log exports at the project, folder, or organization level",
+      "title": "terraform-aws-modules/terraform-aws-lambda",
+      "url": "https://github.com/terraform-aws-modules/terraform-aws-lambda",
+      "description": "Terraform module, which takes care of a lot of AWS Lambda/serverless tasks (build dependencies, packages, updates, deployments) in countless combinations 🇺🇦",
       "language": "HCL",
       "languageColor": "#844FBA",
-      "stars": "108",
-      "forks": "91",
+      "stars": "1,042",
+      "forks": "782",
       "addStars": "0",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/60107303?s=40&v=4",
-          "name": "cloud-foundation-bot",
-          "url": "https://github.com/cloud-foundation-bot"
+          "avatar": "https://avatars.githubusercontent.com/u/393243?s=40&v=4",
+          "name": "antonbabenko",
+          "url": "https://github.com/antonbabenko"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/1627801?s=40&v=4",
-          "name": "morgante",
-          "url": "https://github.com/morgante"
+          "avatar": "https://avatars.githubusercontent.com/u/32174276?s=40&v=4",
+          "name": "semantic-release-bot",
+          "url": "https://github.com/semantic-release-bot"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/10655063?s=40&v=4",
-          "name": "aaron-lane",
-          "url": "https://github.com/aaron-lane"
+          "avatar": "https://avatars.githubusercontent.com/u/14666676?s=40&v=4",
+          "name": "ahlinc",
+          "url": "https://github.com/ahlinc"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/10913471?s=40&v=4",
+          "name": "bryantbiggs",
+          "url": "https://github.com/bryantbiggs"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/318490?s=40&v=4",
+          "name": "pdecat",
+          "url": "https://github.com/pdecat"
         }
       ]
     },
     {
-      "title": "cloudposse/terraform-aws-iam-s3-user",
-      "url": "https://github.com/cloudposse/terraform-aws-iam-s3-user",
-      "description": "Terraform module to provision a basic IAM user with permissions to access S3 resources, e.g. to give the user read/write/delete access to the objects in an S3 bucket",
+      "title": "bridgecrewio/checkov-action",
+      "url": "https://github.com/bridgecrewio/checkov-action",
+      "description": "This GitHub Action runs Checkov against infrastructure-as-code, open source packages, container images, and CI/CD configurations to identify misconfigurations, vulnerabilities, and license compliance issues.",
       "language": "HCL",
       "languageColor": "#844FBA",
-      "stars": "58",
-      "forks": "42",
+      "stars": "320",
+      "forks": "116",
       "addStars": "0",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/11232728?s=40&v=4",
-          "name": "cloudpossebot",
-          "url": "https://github.com/cloudpossebot"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/52489?s=40&v=4",
-          "name": "osterman",
-          "url": "https://github.com/osterman"
+          "avatar": "https://avatars.githubusercontent.com/u/16308767?s=40&v=4",
+          "name": "nimrodkor",
+          "url": "https://github.com/nimrodkor"
         },
         {
           "avatar": "https://avatars.githubusercontent.com/u/65916846?s=40&v=4",
@@ -237,9 +279,19 @@
           "url": "https://github.com/actions-user"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/58130806?s=40&v=4",
-          "name": "actions-bot",
-          "url": "https://github.com/actions-bot"
+          "avatar": "https://avatars.githubusercontent.com/u/12831217?s=40&v=4",
+          "name": "Saarett",
+          "url": "https://github.com/Saarett"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/6033501?s=40&v=4",
+          "name": "schosterbarak",
+          "url": "https://github.com/schosterbarak"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/33207684?s=40&v=4",
+          "name": "gruebel",
+          "url": "https://github.com/gruebel"
         }
       ]
     },
@@ -277,6 +329,38 @@
           "avatar": "https://avatars.githubusercontent.com/u/52489?s=40&v=4",
           "name": "osterman",
           "url": "https://github.com/osterman"
+        }
+      ]
+    },
+    {
+      "title": "cloudposse/terraform-aws-iam-s3-user",
+      "url": "https://github.com/cloudposse/terraform-aws-iam-s3-user",
+      "description": "Terraform module to provision a basic IAM user with permissions to access S3 resources, e.g. to give the user read/write/delete access to the objects in an S3 bucket",
+      "language": "HCL",
+      "languageColor": "#844FBA",
+      "stars": "58",
+      "forks": "42",
+      "addStars": "0",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/11232728?s=40&v=4",
+          "name": "cloudpossebot",
+          "url": "https://github.com/cloudpossebot"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/52489?s=40&v=4",
+          "name": "osterman",
+          "url": "https://github.com/osterman"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/65916846?s=40&v=4",
+          "name": "actions-user",
+          "url": "https://github.com/actions-user"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/58130806?s=40&v=4",
+          "name": "actions-bot",
+          "url": "https://github.com/actions-bot"
         }
       ]
     }

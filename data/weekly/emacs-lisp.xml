@@ -3,83 +3,7 @@
     <title>GitHub Emacs-lisp Languages Weekly Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Weekly Trending of Emacs-lisp Languages in GitHub</description>
-    <pubDate>Mon, 07 Dec 2026 07:14:29 GMT</pubDate>
-    <item>
-      <title>xenodium/agent-shell</title>
-      <link>https://github.com/xenodium/agent-shell</link>
-      <description>Brings your favorite AI agents to Emacs, keeping you at home: familiar buffers and bindings, no terminal emulation. Powered by ACP.</description>
-      <guid>https://github.com/xenodium/agent-shell</guid>
-      <language>Emacs Lisp</language>
-      <languageColor>#c065db</languageColor>
-      <stars>2,137</stars>
-      <forks>275</forks>
-      <addStars>21</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/8107219?s=40&amp;v=4</avatar>
-          <name>xenodium</name>
-          <url>https://github.com/xenodium</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
-          <name>claude</name>
-          <url>https://github.com/claude</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/312540?s=40&amp;v=4</avatar>
-          <name>nhojb</name>
-          <url>https://github.com/nhojb</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/255802?s=40&amp;v=4</avatar>
-          <name>liaowang11</name>
-          <url>https://github.com/liaowang11</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/592734?s=40&amp;v=4</avatar>
-          <name>fritzgrabo</name>
-          <url>https://github.com/fritzgrabo</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
-      <title>seagle0128/doom-modeline</title>
-      <link>https://github.com/seagle0128/doom-modeline</link>
-      <description>A fancy and fast mode-line inspired by minimalism design.</description>
-      <guid>https://github.com/seagle0128/doom-modeline</guid>
-      <language>Emacs Lisp</language>
-      <languageColor>#c065db</languageColor>
-      <stars>1,541</stars>
-      <forks>172</forks>
-      <addStars>1</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/140797?s=40&amp;v=4</avatar>
-          <name>seagle0128</name>
-          <url>https://github.com/seagle0128</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/59777257?s=40&amp;v=4</avatar>
-          <name>dr-scsi</name>
-          <url>https://github.com/dr-scsi</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/510883?s=40&amp;v=4</avatar>
-          <name>hlissner</name>
-          <url>https://github.com/hlissner</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/20887?s=40&amp;v=4</avatar>
-          <name>seanfarley</name>
-          <url>https://github.com/seanfarley</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/516706?s=40&amp;v=4</avatar>
-          <name>marienz</name>
-          <url>https://github.com/marienz</url>
-        </contributor>
-      </contributors>
-    </item>
+    <pubDate>Mon, 07 Dec 2026 13:09:10 GMT</pubDate>
     <item>
       <title>google/styleguide</title>
       <link>https://github.com/google/styleguide</link>
@@ -87,7 +11,7 @@
       <guid>https://github.com/google/styleguide</guid>
       <language>Emacs Lisp</language>
       <languageColor>#c065db</languageColor>
-      <stars>39,910</stars>
+      <stars>39,913</stars>
       <forks>12,915</forks>
       <addStars>32</addStars>
       <contributors>
@@ -148,6 +72,44 @@
           <avatar>https://avatars.githubusercontent.com/u/50191376?s=40&amp;v=4</avatar>
           <name>josephmturner</name>
           <url>https://github.com/josephmturner</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>doomemacs/core</title>
+      <link>https://github.com/doomemacs/core</link>
+      <description>An Emacs framework for the stubborn martian hacker</description>
+      <guid>https://github.com/doomemacs/core</guid>
+      <language>Emacs Lisp</language>
+      <languageColor>#c065db</languageColor>
+      <stars>22,857</stars>
+      <forks>3,135</forks>
+      <addStars>21</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/510883?s=40&amp;v=4</avatar>
+          <name>hlissner</name>
+          <url>https://github.com/hlissner</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/19792685?s=40&amp;v=4</avatar>
+          <name>iyefrat</name>
+          <url>https://github.com/iyefrat</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/20903656?s=40&amp;v=4</avatar>
+          <name>tecosaur</name>
+          <url>https://github.com/tecosaur</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/13229321?s=40&amp;v=4</avatar>
+          <name>patrl</name>
+          <url>https://github.com/patrl</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/2872862?s=40&amp;v=4</avatar>
+          <name>elken</name>
+          <url>https://github.com/elken</url>
         </contributor>
       </contributors>
     </item>

@@ -2,8 +2,45 @@
   "title": "GitHub Elixir Languages Monthly Trending",
   "description": "Monthly Trending of Elixir Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Mon, 07 Dec 2026 07:14:29 GMT",
+  "pubDate": "Mon, 07 Dec 2026 13:09:10 GMT",
   "items": [
+    {
+      "title": "elixir-lang/elixir",
+      "url": "https://github.com/elixir-lang/elixir",
+      "description": "Simple from zero to scale",
+      "language": "Elixir",
+      "languageColor": "#8847B9",
+      "stars": "26,852",
+      "forks": "3,635",
+      "addStars": "220",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/9582?s=40&v=4",
+          "name": "josevalim",
+          "url": "https://github.com/josevalim"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/9133420?s=40&v=4",
+          "name": "eksperimental",
+          "url": "https://github.com/eksperimental"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/248290?s=40&v=4",
+          "name": "lexmag",
+          "url": "https://github.com/lexmag"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/3890250?s=40&v=4",
+          "name": "whatyouhide",
+          "url": "https://github.com/whatyouhide"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/316890?s=40&v=4",
+          "name": "ericmj",
+          "url": "https://github.com/ericmj"
+        }
+      ]
+    },
     {
       "title": "plausible/analytics",
       "url": "https://github.com/plausible/analytics",
@@ -11,7 +48,7 @@
       "language": "Elixir",
       "languageColor": "#8847B9",
       "stars": "30,040",
-      "forks": "1,959",
+      "forks": "1,958",
       "addStars": "306",
       "contributors": [
         {
@@ -42,7 +79,7 @@
       "description": "A self-hosted data logger for your Tesla 🚘 [main maintainer=@JakobLichterfeld]",
       "language": "Elixir",
       "languageColor": "#8847B9",
-      "stars": "9,362",
+      "stars": "9,364",
       "forks": "1,058",
       "addStars": "152",
       "contributors": [
@@ -74,8 +111,8 @@
       "description": "Blockchain explorer for Ethereum based network and a tool for inspecting and analyzing EVM based blockchains.",
       "language": "Elixir",
       "languageColor": "#8847B9",
-      "stars": "4,786",
-      "forks": "3,239",
+      "stars": "4,787",
+      "forks": "3,236",
       "addStars": "26",
       "contributors": [
         {
@@ -97,6 +134,38 @@
           "avatar": "https://avatars.githubusercontent.com/u/298259?s=40&v=4",
           "name": "KronicDeth",
           "url": "https://github.com/KronicDeth"
+        }
+      ]
+    },
+    {
+      "title": "phoenixframework/phoenix",
+      "url": "https://github.com/phoenixframework/phoenix",
+      "description": "Peace of mind from prototype to production",
+      "language": "Elixir",
+      "languageColor": "#8847B9",
+      "stars": "23,317",
+      "forks": "3,151",
+      "addStars": "152",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/576796?s=40&v=4",
+          "name": "chrismccord",
+          "url": "https://github.com/chrismccord"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/9582?s=40&v=4",
+          "name": "josevalim",
+          "url": "https://github.com/josevalim"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/359224?s=40&v=4",
+          "name": "lancehalvorsen",
+          "url": "https://github.com/lancehalvorsen"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/4116351?s=40&v=4",
+          "name": "SteffenDE",
+          "url": "https://github.com/SteffenDE"
         }
       ]
     },
@@ -129,75 +198,6 @@
           "avatar": "https://avatars.githubusercontent.com/u/584378?s=40&v=4",
           "name": "pengx17",
           "url": "https://github.com/pengx17"
-        }
-      ]
-    },
-    {
-      "title": "elixir-lang/elixir",
-      "url": "https://github.com/elixir-lang/elixir",
-      "description": "Simple from zero to scale",
-      "language": "Elixir",
-      "languageColor": "#8847B9",
-      "stars": "26,856",
-      "forks": "3,635",
-      "addStars": "220",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/9582?s=40&v=4",
-          "name": "josevalim",
-          "url": "https://github.com/josevalim"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/9133420?s=40&v=4",
-          "name": "eksperimental",
-          "url": "https://github.com/eksperimental"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/248290?s=40&v=4",
-          "name": "lexmag",
-          "url": "https://github.com/lexmag"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/3890250?s=40&v=4",
-          "name": "whatyouhide",
-          "url": "https://github.com/whatyouhide"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/316890?s=40&v=4",
-          "name": "ericmj",
-          "url": "https://github.com/ericmj"
-        }
-      ]
-    },
-    {
-      "title": "phoenixframework/phoenix",
-      "url": "https://github.com/phoenixframework/phoenix",
-      "description": "Peace of mind from prototype to production",
-      "language": "Elixir",
-      "languageColor": "#8847B9",
-      "stars": "23,315",
-      "forks": "3,150",
-      "addStars": "152",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/576796?s=40&v=4",
-          "name": "chrismccord",
-          "url": "https://github.com/chrismccord"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/9582?s=40&v=4",
-          "name": "josevalim",
-          "url": "https://github.com/josevalim"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/359224?s=40&v=4",
-          "name": "lancehalvorsen",
-          "url": "https://github.com/lancehalvorsen"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/4116351?s=40&v=4",
-          "name": "SteffenDE",
-          "url": "https://github.com/SteffenDE"
         }
       ]
     },
@@ -245,7 +245,7 @@
       "language": "Elixir",
       "languageColor": "#8847B9",
       "stars": "1,788",
-      "forks": "248",
+      "forks": "245",
       "addStars": "10",
       "contributors": [
         {
@@ -272,43 +272,6 @@
           "avatar": "https://avatars.githubusercontent.com/u/55809?s=40&v=4",
           "name": "scohen",
           "url": "https://github.com/scohen"
-        }
-      ]
-    },
-    {
-      "title": "Tymeslot/tymeslot",
-      "url": "https://github.com/Tymeslot/tymeslot",
-      "description": "Open-source meeting scheduling platform built with Elixir/Phoenix LiveView. Self-host or use the managed cloud at tymeslot.app.",
-      "language": "Elixir",
-      "languageColor": "#8847B9",
-      "stars": "335",
-      "forks": "73",
-      "addStars": "36",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/24662784?s=40&v=4",
-          "name": "wahve3",
-          "url": "https://github.com/wahve3"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/3321655?s=40&v=4",
-          "name": "jacotec",
-          "url": "https://github.com/jacotec"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/105296759?s=40&v=4",
-          "name": "j-cvx",
-          "url": "https://github.com/j-cvx"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/36459148?s=40&v=4",
-          "name": "evoludigit",
-          "url": "https://github.com/evoludigit"
         }
       ]
     },
@@ -350,12 +313,49 @@
       ]
     },
     {
+      "title": "Tymeslot/tymeslot",
+      "url": "https://github.com/Tymeslot/tymeslot",
+      "description": "Open-source meeting scheduling platform built with Elixir/Phoenix LiveView. Self-host or use the managed cloud at tymeslot.app.",
+      "language": "Elixir",
+      "languageColor": "#8847B9",
+      "stars": "335",
+      "forks": "73",
+      "addStars": "36",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/24662784?s=40&v=4",
+          "name": "wahve3",
+          "url": "https://github.com/wahve3"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/3321655?s=40&v=4",
+          "name": "jacotec",
+          "url": "https://github.com/jacotec"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/105296759?s=40&v=4",
+          "name": "j-cvx",
+          "url": "https://github.com/j-cvx"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/36459148?s=40&v=4",
+          "name": "evoludigit",
+          "url": "https://github.com/evoludigit"
+        }
+      ]
+    },
+    {
       "title": "firezone/firezone",
       "url": "https://github.com/firezone/firezone",
       "description": "Blazing-fast remote access",
       "language": "Elixir",
       "languageColor": "#8847B9",
-      "stars": "9,218",
+      "stars": "9,219",
       "forks": "469",
       "addStars": "56",
       "contributors": [

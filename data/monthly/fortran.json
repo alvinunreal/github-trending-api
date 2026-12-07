@@ -2,7 +2,7 @@
   "title": "GitHub Fortran Languages Monthly Trending",
   "description": "Monthly Trending of Fortran Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Mon, 07 Dec 2026 07:14:29 GMT",
+  "pubDate": "Mon, 07 Dec 2026 13:09:10 GMT",
   "items": [
     {
       "title": "JuliaPackaging/Yggdrasil",
@@ -11,7 +11,7 @@
       "language": "Fortran",
       "languageColor": "#4d41b1",
       "stars": "410",
-      "forks": "813",
+      "forks": "815",
       "addStars": "3",
       "contributors": [
         {
@@ -38,43 +38,6 @@
           "avatar": "https://avatars.githubusercontent.com/u/145258?s=40&v=4",
           "name": "vchuravy",
           "url": "https://github.com/vchuravy"
-        }
-      ]
-    },
-    {
-      "title": "ElmerCSC/elmerfem",
-      "url": "https://github.com/ElmerCSC/elmerfem",
-      "description": "Official git repository of Elmer FEM software",
-      "language": "Fortran",
-      "languageColor": "#4d41b1",
-      "stars": "1,811",
-      "forks": "421",
-      "addStars": "56",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/6664192?s=40&v=4",
-          "name": "raback",
-          "url": "https://github.com/raback"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/10917604?s=40&v=4",
-          "name": "mmalinen",
-          "url": "https://github.com/mmalinen"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/10937930?s=40&v=4",
-          "name": "juharu",
-          "url": "https://github.com/juharu"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/975622?s=40&v=4",
-          "name": "ettaka",
-          "url": "https://github.com/ettaka"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/7487289?s=40&v=4",
-          "name": "juhanikataja",
-          "url": "https://github.com/juhanikataja"
         }
       ]
     },
@@ -116,12 +79,49 @@
       ]
     },
     {
+      "title": "ElmerCSC/elmerfem",
+      "url": "https://github.com/ElmerCSC/elmerfem",
+      "description": "Official git repository of Elmer FEM software",
+      "language": "Fortran",
+      "languageColor": "#4d41b1",
+      "stars": "1,812",
+      "forks": "422",
+      "addStars": "56",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/6664192?s=40&v=4",
+          "name": "raback",
+          "url": "https://github.com/raback"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/10917604?s=40&v=4",
+          "name": "mmalinen",
+          "url": "https://github.com/mmalinen"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/10937930?s=40&v=4",
+          "name": "juharu",
+          "url": "https://github.com/juharu"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/975622?s=40&v=4",
+          "name": "ettaka",
+          "url": "https://github.com/ettaka"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/7487289?s=40&v=4",
+          "name": "juhanikataja",
+          "url": "https://github.com/juhanikataja"
+        }
+      ]
+    },
+    {
       "title": "wrf-model/WRF",
       "url": "https://github.com/wrf-model/WRF",
       "description": "The official repository for the Weather Research and Forecasting (WRF) model",
       "language": "Fortran",
       "languageColor": "#4d41b1",
-      "stars": "1,823",
+      "stars": "1,824",
       "forks": "911",
       "addStars": "26",
       "contributors": [

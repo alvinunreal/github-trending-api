@@ -3,7 +3,40 @@
     <title>GitHub Zig Languages Weekly Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Weekly Trending of Zig Languages in GitHub</description>
-    <pubDate>Mon, 07 Dec 2026 07:14:29 GMT</pubDate>
+    <pubDate>Mon, 07 Dec 2026 13:09:10 GMT</pubDate>
+    <item>
+      <title>ddalcu/mlx-serve</title>
+      <link>https://github.com/ddalcu/mlx-serve</link>
+      <description>Native LLM inference server for Apple Silicon. OpenAI + Anthropic API compatible. No Python. Zig backend, Swift frontend macOS app with chat, music, voice, video generation.</description>
+      <guid>https://github.com/ddalcu/mlx-serve</guid>
+      <language>Zig</language>
+      <languageColor>#ec915c</languageColor>
+      <stars>2,780</stars>
+      <forks>326</forks>
+      <addStars>97</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/869085?s=40&amp;v=4</avatar>
+          <name>ddalcu</name>
+          <url>https://github.com/ddalcu</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/1197375?s=40&amp;v=4</avatar>
+          <name>STRML</name>
+          <url>https://github.com/STRML</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/197176783?s=40&amp;v=4</avatar>
+          <name>beamivalice</name>
+          <url>https://github.com/beamivalice</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/1033716?s=40&amp;v=4</avatar>
+          <name>lborloz</name>
+          <url>https://github.com/lborloz</url>
+        </contributor>
+      </contributors>
+    </item>
     <item>
       <title>beamivalice/sushi</title>
       <link>https://github.com/beamivalice/sushi</link>
@@ -11,7 +44,7 @@
       <guid>https://github.com/beamivalice/sushi</guid>
       <language>Zig</language>
       <languageColor>#ec915c</languageColor>
-      <stars>636</stars>
+      <stars>637</stars>
       <forks>61</forks>
       <addStars>91</addStars>
       <contributors>
@@ -39,44 +72,6 @@
           <avatar>https://avatars.githubusercontent.com/u/1130966?s=40&amp;v=4</avatar>
           <name>rdbell</name>
           <url>https://github.com/rdbell</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
-      <title>ziglang/zig</title>
-      <link>https://github.com/ziglang/zig</link>
-      <description>Moved to Codeberg</description>
-      <guid>https://github.com/ziglang/zig</guid>
-      <language>Zig</language>
-      <languageColor>#ec915c</languageColor>
-      <stars>43,609</stars>
-      <forks>3,110</forks>
-      <addStars>159</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/106511?s=40&amp;v=4</avatar>
-          <name>andrewrk</name>
-          <url>https://github.com/andrewrk</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/1519747?s=40&amp;v=4</avatar>
-          <name>kubkon</name>
-          <url>https://github.com/kubkon</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/44076?s=40&amp;v=4</avatar>
-          <name>alexrp</name>
-          <url>https://github.com/alexrp</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/15308111?s=40&amp;v=4</avatar>
-          <name>Vexu</name>
-          <url>https://github.com/Vexu</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/15544577?s=40&amp;v=4</avatar>
-          <name>jacobly0</name>
-          <url>https://github.com/jacobly0</url>
         </contributor>
       </contributors>
     </item>
@@ -119,35 +114,40 @@
       </contributors>
     </item>
     <item>
-      <title>ddalcu/mlx-serve</title>
-      <link>https://github.com/ddalcu/mlx-serve</link>
-      <description>Native LLM inference server for Apple Silicon. OpenAI + Anthropic API compatible. No Python. Zig backend, Swift frontend macOS app with chat, music, voice, video generation.</description>
-      <guid>https://github.com/ddalcu/mlx-serve</guid>
+      <title>ziglang/zig</title>
+      <link>https://github.com/ziglang/zig</link>
+      <description>Moved to Codeberg</description>
+      <guid>https://github.com/ziglang/zig</guid>
       <language>Zig</language>
       <languageColor>#ec915c</languageColor>
-      <stars>2,778</stars>
-      <forks>329</forks>
-      <addStars>97</addStars>
+      <stars>43,613</stars>
+      <forks>3,108</forks>
+      <addStars>159</addStars>
       <contributors>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/869085?s=40&amp;v=4</avatar>
-          <name>ddalcu</name>
-          <url>https://github.com/ddalcu</url>
+          <avatar>https://avatars.githubusercontent.com/u/106511?s=40&amp;v=4</avatar>
+          <name>andrewrk</name>
+          <url>https://github.com/andrewrk</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/1197375?s=40&amp;v=4</avatar>
-          <name>STRML</name>
-          <url>https://github.com/STRML</url>
+          <avatar>https://avatars.githubusercontent.com/u/1519747?s=40&amp;v=4</avatar>
+          <name>kubkon</name>
+          <url>https://github.com/kubkon</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/197176783?s=40&amp;v=4</avatar>
-          <name>beamivalice</name>
-          <url>https://github.com/beamivalice</url>
+          <avatar>https://avatars.githubusercontent.com/u/44076?s=40&amp;v=4</avatar>
+          <name>alexrp</name>
+          <url>https://github.com/alexrp</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/1033716?s=40&amp;v=4</avatar>
-          <name>lborloz</name>
-          <url>https://github.com/lborloz</url>
+          <avatar>https://avatars.githubusercontent.com/u/15308111?s=40&amp;v=4</avatar>
+          <name>Vexu</name>
+          <url>https://github.com/Vexu</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/15544577?s=40&amp;v=4</avatar>
+          <name>jacobly0</name>
+          <url>https://github.com/jacobly0</url>
         </contributor>
       </contributors>
     </item>
@@ -190,44 +190,6 @@
       </contributors>
     </item>
     <item>
-      <title>tigerbeetle/tigerbeetle</title>
-      <link>https://github.com/tigerbeetle/tigerbeetle</link>
-      <description>The financial transactions database designed for mission critical safety and performance.</description>
-      <guid>https://github.com/tigerbeetle/tigerbeetle</guid>
-      <language>Zig</language>
-      <languageColor>#ec915c</languageColor>
-      <stars>17,638</stars>
-      <forks>951</forks>
-      <addStars>121</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/461112?s=40&amp;v=4</avatar>
-          <name>sentientwaffle</name>
-          <url>https://github.com/sentientwaffle</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/1711539?s=40&amp;v=4</avatar>
-          <name>matklad</name>
-          <url>https://github.com/matklad</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/5728002?s=40&amp;v=4</avatar>
-          <name>batiati</name>
-          <url>https://github.com/batiati</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/703017?s=40&amp;v=4</avatar>
-          <name>cb22</name>
-          <url>https://github.com/cb22</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/473672?s=40&amp;v=4</avatar>
-          <name>fabioarnold</name>
-          <url>https://github.com/fabioarnold</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
       <title>roc-lang/roc</title>
       <link>https://github.com/roc-lang/roc</link>
       <description>A fast, friendly, functional language.</description>
@@ -266,14 +228,52 @@
       </contributors>
     </item>
     <item>
+      <title>tigerbeetle/tigerbeetle</title>
+      <link>https://github.com/tigerbeetle/tigerbeetle</link>
+      <description>The financial transactions database designed for mission critical safety and performance.</description>
+      <guid>https://github.com/tigerbeetle/tigerbeetle</guid>
+      <language>Zig</language>
+      <languageColor>#ec915c</languageColor>
+      <stars>17,645</stars>
+      <forks>952</forks>
+      <addStars>121</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/461112?s=40&amp;v=4</avatar>
+          <name>sentientwaffle</name>
+          <url>https://github.com/sentientwaffle</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/1711539?s=40&amp;v=4</avatar>
+          <name>matklad</name>
+          <url>https://github.com/matklad</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/5728002?s=40&amp;v=4</avatar>
+          <name>batiati</name>
+          <url>https://github.com/batiati</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/703017?s=40&amp;v=4</avatar>
+          <name>cb22</name>
+          <url>https://github.com/cb22</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/473672?s=40&amp;v=4</avatar>
+          <name>fabioarnold</name>
+          <url>https://github.com/fabioarnold</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
       <title>Seafoam-Labs/Shelly-ALPM</title>
       <link>https://github.com/Seafoam-Labs/Shelly-ALPM</link>
       <description>Pacman alternative for ArchLinux, designed with you in mind.</description>
       <guid>https://github.com/Seafoam-Labs/Shelly-ALPM</guid>
       <language>Zig</language>
       <languageColor>#ec915c</languageColor>
-      <stars>1,314</stars>
-      <forks>131</forks>
+      <stars>1,316</stars>
+      <forks>130</forks>
       <addStars>13</addStars>
       <contributors>
         <contributor>
@@ -310,7 +310,7 @@
       <guid>https://github.com/zigtools/zls</guid>
       <language>Zig</language>
       <languageColor>#ec915c</languageColor>
-      <stars>5,466</stars>
+      <stars>5,472</stars>
       <forks>487</forks>
       <addStars>69</addStars>
       <contributors>
@@ -418,6 +418,34 @@
       </contributors>
     </item>
     <item>
+      <title>ghostty-org/ghostty</title>
+      <link>https://github.com/ghostty-org/ghostty</link>
+      <description>👻 Ghostty is a fast, feature-rich, and cross-platform terminal emulator that uses platform-native UI and GPU acceleration.</description>
+      <guid>https://github.com/ghostty-org/ghostty</guid>
+      <language>Zig</language>
+      <languageColor>#ec915c</languageColor>
+      <stars>64,999</stars>
+      <forks>4,029</forks>
+      <addStars>405</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/1299?s=40&amp;v=4</avatar>
+          <name>mitchellh</name>
+          <url>https://github.com/mitchellh</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/740022?s=40&amp;v=4</avatar>
+          <name>jcollie</name>
+          <url>https://github.com/jcollie</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/7241851?s=40&amp;v=4</avatar>
+          <name>qwerasd205</name>
+          <url>https://github.com/qwerasd205</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
       <title>karlseguin/websocket.zig</title>
       <link>https://github.com/karlseguin/websocket.zig</link>
       <description>A websocket implementation for zig</description>
@@ -456,68 +484,40 @@
       </contributors>
     </item>
     <item>
-      <title>ghostty-org/ghostty</title>
-      <link>https://github.com/ghostty-org/ghostty</link>
-      <description>👻 Ghostty is a fast, feature-rich, and cross-platform terminal emulator that uses platform-native UI and GPU acceleration.</description>
-      <guid>https://github.com/ghostty-org/ghostty</guid>
+      <title>ashhart/TensorFold</title>
+      <link>https://github.com/ashhart/TensorFold</link>
+      <description>LLM Inference Engine for Metal, CUDA and Vulkan.</description>
+      <guid>https://github.com/ashhart/TensorFold</guid>
       <language>Zig</language>
       <languageColor>#ec915c</languageColor>
-      <stars>64,984</stars>
-      <forks>4,026</forks>
-      <addStars>405</addStars>
+      <stars>2,643</stars>
+      <forks>565</forks>
+      <addStars>101</addStars>
       <contributors>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/1299?s=40&amp;v=4</avatar>
-          <name>mitchellh</name>
-          <url>https://github.com/mitchellh</url>
+          <avatar>https://avatars.githubusercontent.com/u/71890694?s=40&amp;v=4</avatar>
+          <name>ashhart</name>
+          <url>https://github.com/ashhart</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/740022?s=40&amp;v=4</avatar>
-          <name>jcollie</name>
-          <url>https://github.com/jcollie</url>
+          <avatar>https://avatars.githubusercontent.com/u/600316?s=40&amp;v=4</avatar>
+          <name>jschmied</name>
+          <url>https://github.com/jschmied</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/7241851?s=40&amp;v=4</avatar>
-          <name>qwerasd205</name>
-          <url>https://github.com/qwerasd205</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
-      <title>vercel-labs/native</title>
-      <link>https://github.com/vercel-labs/native</link>
-      <description>Toolkit for building native desktop apps</description>
-      <guid>https://github.com/vercel-labs/native</guid>
-      <language>Zig</language>
-      <languageColor>#ec915c</languageColor>
-      <stars>7,876</stars>
-      <forks>336</forks>
-      <addStars>17</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/366502?s=40&amp;v=4</avatar>
-          <name>ctate</name>
-          <url>https://github.com/ctate</url>
+          <avatar>https://avatars.githubusercontent.com/u/288991054?s=40&amp;v=4</avatar>
+          <name>BobClawblaw</name>
+          <url>https://github.com/BobClawblaw</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/25853688?s=40&amp;v=4</avatar>
-          <name>sepehr-safari</name>
-          <url>https://github.com/sepehr-safari</url>
+          <avatar>https://avatars.githubusercontent.com/u/106273?s=40&amp;v=4</avatar>
+          <name>laudney</name>
+          <url>https://github.com/laudney</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/77928693?s=40&amp;v=4</avatar>
-          <name>MohakBajaj</name>
-          <url>https://github.com/MohakBajaj</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/44260523?s=40&amp;v=4</avatar>
-          <name>WhiteHades</name>
-          <url>https://github.com/WhiteHades</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/51397083?s=40&amp;v=4</avatar>
-          <name>Railly</name>
-          <url>https://github.com/Railly</url>
+          <avatar>https://avatars.githubusercontent.com/u/15323295?s=40&amp;v=4</avatar>
+          <name>BlivionIaG</name>
+          <url>https://github.com/BlivionIaG</url>
         </contributor>
       </contributors>
     </item>
@@ -560,35 +560,40 @@
       </contributors>
     </item>
     <item>
-      <title>mitchellh/libxev</title>
-      <link>https://github.com/mitchellh/libxev</link>
-      <description>libxev is a cross-platform, high-performance event loop that provides abstractions for non-blocking IO, timers, events, and more and works on Linux (io_uring or epoll), macOS (kqueue), and Wasm + WASI. Available as both a Zig and C API.</description>
-      <guid>https://github.com/mitchellh/libxev</guid>
+      <title>vercel-labs/native</title>
+      <link>https://github.com/vercel-labs/native</link>
+      <description>Toolkit for building native desktop apps</description>
+      <guid>https://github.com/vercel-labs/native</guid>
       <language>Zig</language>
       <languageColor>#ec915c</languageColor>
-      <stars>3,622</stars>
-      <forks>275</forks>
-      <addStars>9</addStars>
+      <stars>7,876</stars>
+      <forks>336</forks>
+      <addStars>17</addStars>
       <contributors>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/1299?s=40&amp;v=4</avatar>
-          <name>mitchellh</name>
-          <url>https://github.com/mitchellh</url>
+          <avatar>https://avatars.githubusercontent.com/u/366502?s=40&amp;v=4</avatar>
+          <name>ctate</name>
+          <url>https://github.com/ctate</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/1839807?s=40&amp;v=4</avatar>
-          <name>Corendos</name>
-          <url>https://github.com/Corendos</url>
+          <avatar>https://avatars.githubusercontent.com/u/25853688?s=40&amp;v=4</avatar>
+          <name>sepehr-safari</name>
+          <url>https://github.com/sepehr-safari</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/26132682?s=40&amp;v=4</avatar>
-          <name>charlesrocket</name>
-          <url>https://github.com/charlesrocket</url>
+          <avatar>https://avatars.githubusercontent.com/u/77928693?s=40&amp;v=4</avatar>
+          <name>MohakBajaj</name>
+          <url>https://github.com/MohakBajaj</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/35909?s=40&amp;v=4</avatar>
-          <name>ianic</name>
-          <url>https://github.com/ianic</url>
+          <avatar>https://avatars.githubusercontent.com/u/44260523?s=40&amp;v=4</avatar>
+          <name>WhiteHades</name>
+          <url>https://github.com/WhiteHades</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/51397083?s=40&amp;v=4</avatar>
+          <name>Railly</name>
+          <url>https://github.com/Railly</url>
         </contributor>
       </contributors>
     </item>

@@ -2,7 +2,7 @@
   "title": "GitHub C Languages Monthly Trending",
   "description": "Monthly Trending of C Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Mon, 07 Dec 2026 07:14:29 GMT",
+  "pubDate": "Mon, 07 Dec 2026 13:09:10 GMT",
   "items": [
     {
       "title": "nginx/nginx",
@@ -10,8 +10,8 @@
       "description": "The official NGINX Open Source repository.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "34,421",
-      "forks": "8,741",
+      "stars": "34,428",
+      "forks": "8,693",
       "addStars": "2,476",
       "contributors": [
         {
@@ -47,8 +47,8 @@
       "description": "Zstandard - Fast real-time compression algorithm",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "28,512",
-      "forks": "2,738",
+      "stars": "28,517",
+      "forks": "2,740",
       "addStars": "370",
       "contributors": [
         {
@@ -84,7 +84,7 @@
       "description": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "1,784",
+      "stars": "1,788",
       "forks": "161",
       "addStars": "988",
       "contributors": [
@@ -116,50 +116,13 @@
       ]
     },
     {
-      "title": "openssl/openssl",
-      "url": "https://github.com/openssl/openssl",
-      "description": "General purpose TLS and crypto library",
-      "language": "C",
-      "languageColor": "#555555",
-      "stars": "31,652",
-      "forks": "11,689",
-      "addStars": "460",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/698918?s=40&v=4",
-          "name": "levitte",
-          "url": "https://github.com/levitte"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/7422273?s=40&v=4",
-          "name": "mattcaswell",
-          "url": "https://github.com/mattcaswell"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/9038069?s=40&v=4",
-          "name": "dot-asm",
-          "url": "https://github.com/dot-asm"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/17916609?s=40&v=4",
-          "name": "paulidale",
-          "url": "https://github.com/paulidale"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/6590984?s=40&v=4",
-          "name": "snhenson",
-          "url": "https://github.com/snhenson"
-        }
-      ]
-    },
-    {
       "title": "obsproject/obs-studio",
       "url": "https://github.com/obsproject/obs-studio",
       "description": "OBS Studio - Free and open source software for live streaming and screen recording",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "80,648",
-      "forks": "11,504",
+      "stars": "80,651",
+      "forks": "11,505",
       "addStars": "2,403",
       "contributors": [
         {
@@ -195,8 +158,8 @@
       "description": "anti-dpi software",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "6,644",
-      "forks": "315",
+      "stars": "6,654",
+      "forks": "317",
       "addStars": "748",
       "contributors": [
         {
@@ -232,7 +195,7 @@
       "description": "For developers, who are building real-time data-driven applications, Redis is the preferred, fastest, and most feature-rich cache, data structure server, and document and vector query engine.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "78,043",
+      "stars": "78,023",
       "forks": "24,992",
       "addStars": "1,690",
       "contributors": [
@@ -269,8 +232,8 @@
       "description": "🦊 Anti-detect browser",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "14,251",
-      "forks": "1,269",
+      "stars": "14,261",
+      "forks": "1,270",
       "addStars": "1,198",
       "contributors": [
         {
@@ -306,8 +269,8 @@
       "description": "A command line tool and library for transferring data with URL syntax, supporting DICT, FILE, FTP, FTPS, GOPHER, GOPHERS, HTTP, HTTPS, IMAP, IMAPS, LDAP, LDAPS, MQTT, MQTTS, POP3, POP3S, RTSP, SCP, SFTP, SMTP, SMTPS, TELNET, TFTP, WS and WSS. libcurl offers a myriad of powerful features",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "43,839",
-      "forks": "7,582",
+      "stars": "43,842",
+      "forks": "7,583",
       "addStars": "660",
       "contributors": [
         {
@@ -343,8 +306,8 @@
       "description": "Display and control your Android device",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "156,765",
-      "forks": "14,362",
+      "stars": "156,780",
+      "forks": "14,364",
       "addStars": "2,809",
       "contributors": [
         {
@@ -375,61 +338,39 @@
       ]
     },
     {
-      "title": "valkey-io/valkey",
-      "url": "https://github.com/valkey-io/valkey",
-      "description": "A flexible distributed key-value database that is optimized for caching and other realtime workloads.",
+      "title": "openssl/openssl",
+      "url": "https://github.com/openssl/openssl",
+      "description": "General purpose TLS and crypto library",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "28,045",
-      "forks": "1,536",
-      "addStars": "473",
+      "stars": "31,654",
+      "forks": "11,694",
+      "addStars": "460",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/65632?s=40&v=4",
-          "name": "antirez",
-          "url": "https://github.com/antirez"
+          "avatar": "https://avatars.githubusercontent.com/u/698918?s=40&v=4",
+          "name": "levitte",
+          "url": "https://github.com/levitte"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/22811481?s=40&v=4",
-          "name": "enjoy-binbin",
-          "url": "https://github.com/enjoy-binbin"
+          "avatar": "https://avatars.githubusercontent.com/u/7422273?s=40&v=4",
+          "name": "mattcaswell",
+          "url": "https://github.com/mattcaswell"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/7045099?s=40&v=4",
-          "name": "oranagra",
-          "url": "https://github.com/oranagra"
+          "avatar": "https://avatars.githubusercontent.com/u/9038069?s=40&v=4",
+          "name": "dot-asm",
+          "url": "https://github.com/dot-asm"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/9845?s=40&v=4",
-          "name": "pietern",
-          "url": "https://github.com/pietern"
+          "avatar": "https://avatars.githubusercontent.com/u/17916609?s=40&v=4",
+          "name": "paulidale",
+          "url": "https://github.com/paulidale"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/34459052?s=40&v=4",
-          "name": "madolson",
-          "url": "https://github.com/madolson"
-        }
-      ]
-    },
-    {
-      "title": "V4bel/dirtyfrag",
-      "url": "https://github.com/V4bel/dirtyfrag",
-      "description": "",
-      "language": "C",
-      "languageColor": "#555555",
-      "stars": "5,380",
-      "forks": "836",
-      "addStars": "160",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/42788779?s=40&v=4",
-          "name": "V4bel",
-          "url": "https://github.com/V4bel"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/6752679?s=40&v=4",
-          "name": "Nriver",
-          "url": "https://github.com/Nriver"
+          "avatar": "https://avatars.githubusercontent.com/u/6590984?s=40&v=4",
+          "name": "snhenson",
+          "url": "https://github.com/snhenson"
         }
       ]
     },
@@ -439,8 +380,8 @@
       "description": "Microsoft PowerToys is a collection of utilities that supercharge productivity and customization on Windows",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "141,863",
-      "forks": "8,780",
+      "stars": "141,875",
+      "forks": "8,783",
       "addStars": "1,543",
       "contributors": [
         {
@@ -471,39 +412,135 @@
       ]
     },
     {
-      "title": "meshcore-dev/MeshCore",
-      "url": "https://github.com/meshcore-dev/MeshCore",
-      "description": "A new lightweight, hybrid routing mesh protocol for packet radios",
+      "title": "valkey-io/valkey",
+      "url": "https://github.com/valkey-io/valkey",
+      "description": "A flexible distributed key-value database that is optimized for caching and other realtime workloads.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "4,228",
-      "forks": "1,718",
-      "addStars": "222",
+      "stars": "28,048",
+      "forks": "1,538",
+      "addStars": "473",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/172365781?s=40&v=4",
-          "name": "ripplebiz",
-          "url": "https://github.com/ripplebiz"
+          "avatar": "https://avatars.githubusercontent.com/u/65632?s=40&v=4",
+          "name": "antirez",
+          "url": "https://github.com/antirez"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/3173581?s=40&v=4",
-          "name": "liamcottle",
-          "url": "https://github.com/liamcottle"
+          "avatar": "https://avatars.githubusercontent.com/u/22811481?s=40&v=4",
+          "name": "enjoy-binbin",
+          "url": "https://github.com/enjoy-binbin"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/4464292?s=40&v=4",
-          "name": "fdlamotte",
-          "url": "https://github.com/fdlamotte"
+          "avatar": "https://avatars.githubusercontent.com/u/7045099?s=40&v=4",
+          "name": "oranagra",
+          "url": "https://github.com/oranagra"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/37787853?s=40&v=4",
-          "name": "oltaco",
-          "url": "https://github.com/oltaco"
+          "avatar": "https://avatars.githubusercontent.com/u/9845?s=40&v=4",
+          "name": "pietern",
+          "url": "https://github.com/pietern"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/1572066?s=40&v=4",
-          "name": "recrof",
-          "url": "https://github.com/recrof"
+          "avatar": "https://avatars.githubusercontent.com/u/34459052?s=40&v=4",
+          "name": "madolson",
+          "url": "https://github.com/madolson"
+        }
+      ]
+    },
+    {
+      "title": "madler/zlib",
+      "url": "https://github.com/madler/zlib",
+      "description": "A massively spiffy yet delicately unobtrusive compression library.",
+      "language": "C",
+      "languageColor": "#555555",
+      "stars": "7,341",
+      "forks": "2,937",
+      "addStars": "153",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/240717?s=40&v=4",
+          "name": "madler",
+          "url": "https://github.com/madler"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1364432?s=40&v=4",
+          "name": "nmoinvaz",
+          "url": "https://github.com/nmoinvaz"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/58823072?s=40&v=4",
+          "name": "reytchison",
+          "url": "https://github.com/reytchison"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/69324626?s=40&v=4",
+          "name": "Chi-Iroh",
+          "url": "https://github.com/Chi-Iroh"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/3234522?s=40&v=4",
+          "name": "DimitriPapadopoulos",
+          "url": "https://github.com/DimitriPapadopoulos"
+        }
+      ]
+    },
+    {
+      "title": "flipperdevices/flipperzero-firmware",
+      "url": "https://github.com/flipperdevices/flipperzero-firmware",
+      "description": "Flipper Zero firmware source code",
+      "language": "C",
+      "languageColor": "#555555",
+      "stars": "17,121",
+      "forks": "3,579",
+      "addStars": "293",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1633132?s=40&v=4",
+          "name": "skotopes",
+          "url": "https://github.com/skotopes"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/277532?s=40&v=4",
+          "name": "hedger",
+          "url": "https://github.com/hedger"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/4784169?s=40&v=4",
+          "name": "DrZlo13",
+          "url": "https://github.com/DrZlo13"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/44112859?s=40&v=4",
+          "name": "gornekich",
+          "url": "https://github.com/gornekich"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/12886640?s=40&v=4",
+          "name": "glitchcore",
+          "url": "https://github.com/glitchcore"
+        }
+      ]
+    },
+    {
+      "title": "V4bel/dirtyfrag",
+      "url": "https://github.com/V4bel/dirtyfrag",
+      "description": "",
+      "language": "C",
+      "languageColor": "#555555",
+      "stars": "5,381",
+      "forks": "836",
+      "addStars": "160",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/42788779?s=40&v=4",
+          "name": "V4bel",
+          "url": "https://github.com/V4bel"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/6752679?s=40&v=4",
+          "name": "Nriver",
+          "url": "https://github.com/Nriver"
         }
       ]
     }

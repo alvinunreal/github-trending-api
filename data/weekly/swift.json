@@ -2,7 +2,7 @@
   "title": "GitHub Swift Languages Weekly Trending",
   "description": "Weekly Trending of Swift Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Mon, 07 Dec 2026 07:14:29 GMT",
+  "pubDate": "Mon, 07 Dec 2026 13:09:10 GMT",
   "items": [
     {
       "title": "swiftlang/swift",
@@ -10,8 +10,8 @@
       "description": "The Swift Programming Language",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "70,677",
-      "forks": "11,204",
+      "stars": "70,678",
+      "forks": "11,154",
       "addStars": "62",
       "contributors": [
         {
@@ -47,8 +47,8 @@
       "description": "Telegram-iOS",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "9,595",
-      "forks": "3,492",
+      "stars": "9,600",
+      "forks": "3,498",
       "addStars": "96",
       "contributors": [
         {
@@ -79,13 +79,45 @@
       ]
     },
     {
+      "title": "osaurus-ai/osaurus",
+      "url": "https://github.com/osaurus-ai/osaurus",
+      "description": "Own your AI. The open-source agent harness for macOS. Run local or cloud models with persistent memory, skills, tools, and autonomous execution. Built in Swift.",
+      "language": "Swift",
+      "languageColor": "#F05138",
+      "stars": "8,275",
+      "forks": "503",
+      "addStars": "62",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/189663?s=40&v=4",
+          "name": "tpae",
+          "url": "https://github.com/tpae"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/138501656?s=40&v=4",
+          "name": "jjang-ai",
+          "url": "https://github.com/jjang-ai"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/61781996?s=40&v=4",
+          "name": "RaajeevChandran",
+          "url": "https://github.com/RaajeevChandran"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/264272563?s=40&v=4",
+          "name": "mimeding",
+          "url": "https://github.com/mimeding"
+        }
+      ]
+    },
+    {
       "title": "jaywcjlove/awesome-mac",
       "url": "https://github.com/jaywcjlove/awesome-mac",
       "description": " This project is dedicated to collecting high-quality macOS software and organizing them systematically by different categories for easy search and use.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "120,379",
-      "forks": "11,038",
+      "stars": "120,400",
+      "forks": "11,055",
       "addStars": "556",
       "contributors": [
         {
@@ -117,7 +149,7 @@
       "language": "Swift",
       "languageColor": "#F05138",
       "stars": "789",
-      "forks": "112",
+      "forks": "113",
       "addStars": "60",
       "contributors": [
         {
@@ -148,34 +180,76 @@
       ]
     },
     {
-      "title": "github/CopilotForXcode",
-      "url": "https://github.com/github/CopilotForXcode",
-      "description": "AI coding assistant for Xcode",
+      "title": "Lakr233/vphone-cli",
+      "url": "https://github.com/Lakr233/vphone-cli",
+      "description": "Run a virtual iPhone on an Apple Silicon Mac.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "6,428",
-      "forks": "2,129",
-      "addStars": "21",
+      "stars": "17,306",
+      "forks": "2,028",
+      "addStars": "225",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/65916846?s=40&v=4",
-          "name": "actions-user",
-          "url": "https://github.com/actions-user"
+          "avatar": "https://avatars.githubusercontent.com/u/25259084?s=40&v=4",
+          "name": "Lakr233",
+          "url": "https://github.com/Lakr233"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/18088142?s=40&v=4",
-          "name": "CroffZ",
-          "url": "https://github.com/CroffZ"
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/1682753?s=40&v=4",
-          "name": "devm33",
-          "url": "https://github.com/devm33"
+          "avatar": "https://avatars.githubusercontent.com/u/13096985?s=40&v=4",
+          "name": "0xJacky",
+          "url": "https://github.com/0xJacky"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/1051453?s=40&v=4",
-          "name": "eliperkins",
-          "url": "https://github.com/eliperkins"
+          "avatar": "https://avatars.githubusercontent.com/u/19415570?s=40&v=4",
+          "name": "zqxwce",
+          "url": "https://github.com/zqxwce"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/22845248?s=40&v=4",
+          "name": "mpass99",
+          "url": "https://github.com/mpass99"
+        }
+      ]
+    },
+    {
+      "title": "permissionlesstech/bitchat",
+      "url": "https://github.com/permissionlesstech/bitchat",
+      "description": "bluetooth mesh chat, IRC vibes",
+      "language": "Swift",
+      "languageColor": "#F05138",
+      "stars": "37,277",
+      "forks": "5,898",
+      "addStars": "75",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/212554440?s=40&v=4",
+          "name": "jackjackbits",
+          "url": "https://github.com/jackjackbits"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/10034393?s=40&v=4",
+          "name": "jozanek",
+          "url": "https://github.com/jozanek"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/2553451?s=40&v=4",
+          "name": "qalandarov",
+          "url": "https://github.com/qalandarov"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/134995372?s=40&v=4",
+          "name": "chessing234",
+          "url": "https://github.com/chessing234"
         }
       ]
     },
@@ -185,7 +259,7 @@
       "description": "Show usage stats for OpenAI Codex and Claude Code, without having to login.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "23,619",
+      "stars": "23,622",
       "forks": "2,303",
       "addStars": "186",
       "contributors": [
@@ -217,108 +291,39 @@
       ]
     },
     {
-      "title": "permissionlesstech/bitchat",
-      "url": "https://github.com/permissionlesstech/bitchat",
-      "description": "bluetooth mesh chat, IRC vibes",
+      "title": "openai/tart",
+      "url": "https://github.com/openai/tart",
+      "description": "macOS and Linux VMs on Apple Silicon to use in CI and other automations",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "37,274",
-      "forks": "5,897",
-      "addStars": "75",
+      "stars": "8,193",
+      "forks": "463",
+      "addStars": "109",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/212554440?s=40&v=4",
-          "name": "jackjackbits",
-          "url": "https://github.com/jackjackbits"
+          "avatar": "https://avatars.githubusercontent.com/u/85709?s=40&v=4",
+          "name": "edigaryev",
+          "url": "https://github.com/edigaryev"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
+          "avatar": "https://avatars.githubusercontent.com/u/989066?s=40&v=4",
+          "name": "fkorotkov",
+          "url": "https://github.com/fkorotkov"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/10034393?s=40&v=4",
-          "name": "jozanek",
-          "url": "https://github.com/jozanek"
+          "avatar": "https://avatars.githubusercontent.com/u/153109197?s=40&v=4",
+          "name": "LittleYier",
+          "url": "https://github.com/LittleYier"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/2553451?s=40&v=4",
-          "name": "qalandarov",
-          "url": "https://github.com/qalandarov"
+          "avatar": "https://avatars.githubusercontent.com/u/309892779?s=40&v=4",
+          "name": "yzhuang-oai",
+          "url": "https://github.com/yzhuang-oai"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/134995372?s=40&v=4",
-          "name": "chessing234",
-          "url": "https://github.com/chessing234"
-        }
-      ]
-    },
-    {
-      "title": "osaurus-ai/osaurus",
-      "url": "https://github.com/osaurus-ai/osaurus",
-      "description": "Own your AI. The open-source agent harness for macOS. Run local or cloud models with persistent memory, skills, tools, and autonomous execution. Built in Swift.",
-      "language": "Swift",
-      "languageColor": "#F05138",
-      "stars": "8,274",
-      "forks": "503",
-      "addStars": "62",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/189663?s=40&v=4",
-          "name": "tpae",
-          "url": "https://github.com/tpae"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/138501656?s=40&v=4",
-          "name": "jjang-ai",
-          "url": "https://github.com/jjang-ai"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/61781996?s=40&v=4",
-          "name": "RaajeevChandran",
-          "url": "https://github.com/RaajeevChandran"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/264272563?s=40&v=4",
-          "name": "mimeding",
-          "url": "https://github.com/mimeding"
-        }
-      ]
-    },
-    {
-      "title": "vsouza/awesome-ios",
-      "url": "https://github.com/vsouza/awesome-ios",
-      "description": "A curated list of awesome iOS ecosystem, including Objective-C and Swift Projects",
-      "language": "Swift",
-      "languageColor": "#F05138",
-      "stars": "54,230",
-      "forks": "7,028",
-      "addStars": "90",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/6511079?s=40&v=4",
-          "name": "lfarah",
-          "url": "https://github.com/lfarah"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/484656?s=40&v=4",
-          "name": "vsouza",
-          "url": "https://github.com/vsouza"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/4723115?s=40&v=4",
-          "name": "dkhamsing",
-          "url": "https://github.com/dkhamsing"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/77198?s=40&v=4",
-          "name": "heyvito",
-          "url": "https://github.com/heyvito"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/10736853?s=40&v=4",
-          "name": "naeemshaikh90",
-          "url": "https://github.com/naeemshaikh90"
+          "avatar": "https://avatars.githubusercontent.com/u/7536?s=40&v=4",
+          "name": "torarnv",
+          "url": "https://github.com/torarnv"
         }
       ]
     },
@@ -360,43 +365,6 @@
       ]
     },
     {
-      "title": "Aidoku/Aidoku",
-      "url": "https://github.com/Aidoku/Aidoku",
-      "description": "Manga reading app for iOS, iPadOS, and macOS",
-      "language": "Swift",
-      "languageColor": "#F05138",
-      "stars": "4,866",
-      "forks": "354",
-      "addStars": "45",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/11185448?s=40&v=4",
-          "name": "Skittyblock",
-          "url": "https://github.com/Skittyblock"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1607653?s=40&v=4",
-          "name": "weblate",
-          "url": "https://github.com/weblate"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/64679454?s=40&v=4",
-          "name": "aphronyx",
-          "url": "https://github.com/aphronyx"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/8082010?s=40&v=4",
-          "name": "kingbri1",
-          "url": "https://github.com/kingbri1"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/61936050?s=40&v=4",
-          "name": "dyphire",
-          "url": "https://github.com/dyphire"
-        }
-      ]
-    },
-    {
       "title": "duckduckgo/apple-browsers",
       "url": "https://github.com/duckduckgo/apple-browsers",
       "description": "DuckDuckGo iOS & macOS browsers",
@@ -434,39 +402,108 @@
       ]
     },
     {
-      "title": "driceroland/Search",
-      "url": "https://github.com/driceroland/Search",
-      "description": "A small, fast WebKit browser for macOS, by Office Commun.",
+      "title": "github/CopilotForXcode",
+      "url": "https://github.com/github/CopilotForXcode",
+      "description": "AI coding assistant for Xcode",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "4,623",
-      "forks": "545",
-      "addStars": "217",
+      "stars": "6,427",
+      "forks": "2,129",
+      "addStars": "21",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
+          "avatar": "https://avatars.githubusercontent.com/u/65916846?s=40&v=4",
+          "name": "actions-user",
+          "url": "https://github.com/actions-user"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/74648512?s=40&v=4",
-          "name": "driceroland",
-          "url": "https://github.com/driceroland"
+          "avatar": "https://avatars.githubusercontent.com/u/18088142?s=40&v=4",
+          "name": "CroffZ",
+          "url": "https://github.com/CroffZ"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/19518661?s=40&v=4",
-          "name": "oddharsh",
-          "url": "https://github.com/oddharsh"
+          "avatar": "https://avatars.githubusercontent.com/u/1682753?s=40&v=4",
+          "name": "devm33",
+          "url": "https://github.com/devm33"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/76271600?s=40&v=4",
-          "name": "ubeann",
-          "url": "https://github.com/ubeann"
+          "avatar": "https://avatars.githubusercontent.com/u/1051453?s=40&v=4",
+          "name": "eliperkins",
+          "url": "https://github.com/eliperkins"
+        }
+      ]
+    },
+    {
+      "title": "Aidoku/Aidoku",
+      "url": "https://github.com/Aidoku/Aidoku",
+      "description": "Manga reading app for iOS, iPadOS, and macOS",
+      "language": "Swift",
+      "languageColor": "#F05138",
+      "stars": "4,868",
+      "forks": "355",
+      "addStars": "45",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/11185448?s=40&v=4",
+          "name": "Skittyblock",
+          "url": "https://github.com/Skittyblock"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/183273290?s=40&v=4",
-          "name": "aaravmaloo",
-          "url": "https://github.com/aaravmaloo"
+          "avatar": "https://avatars.githubusercontent.com/u/1607653?s=40&v=4",
+          "name": "weblate",
+          "url": "https://github.com/weblate"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/64679454?s=40&v=4",
+          "name": "aphronyx",
+          "url": "https://github.com/aphronyx"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/8082010?s=40&v=4",
+          "name": "kingbri1",
+          "url": "https://github.com/kingbri1"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/61936050?s=40&v=4",
+          "name": "dyphire",
+          "url": "https://github.com/dyphire"
+        }
+      ]
+    },
+    {
+      "title": "youshen2/MeloX",
+      "url": "https://github.com/youshen2/MeloX",
+      "description": "专为 iOS 和 MacOS 原生开发的第三方网易云客户端，使用 SwiftUI 并基于液体玻璃设计，参考 iOS 26.6 / MacOS 26.6 版 Apple Music 的 UI 并提供特色功能。 / A native third-party NetEase Cloud Music client for iOS and macOS, built with SwiftUI and Liquid Glass, inspired by Apple Music on iOS 26.6 and macOS 26.6, with unique features of its own.",
+      "language": "Swift",
+      "languageColor": "#F05138",
+      "stars": "680",
+      "forks": "68",
+      "addStars": "193",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/178326018?s=40&v=4",
+          "name": "youshen2",
+          "url": "https://github.com/youshen2"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/192561141?s=40&v=4",
+          "name": "Ranco7",
+          "url": "https://github.com/Ranco7"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/119995421?s=40&v=4",
+          "name": "Hurt-In-Dream",
+          "url": "https://github.com/Hurt-In-Dream"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/199161495?s=40&v=4",
+          "name": "cursoragent",
+          "url": "https://github.com/cursoragent"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/74053919?s=40&v=4",
+          "name": "takoyakiwhite",
+          "url": "https://github.com/takoyakiwhite"
         }
       ]
     }

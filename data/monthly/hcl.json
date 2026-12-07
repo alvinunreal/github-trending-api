@@ -2,7 +2,7 @@
   "title": "GitHub Hcl Languages Monthly Trending",
   "description": "Monthly Trending of Hcl Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Mon, 07 Dec 2026 07:14:29 GMT",
+  "pubDate": "Mon, 07 Dec 2026 13:09:10 GMT",
   "items": [
     {
       "title": "terraform-google-modules/terraform-google-kubernetes-engine",
@@ -33,6 +33,43 @@
           "avatar": "https://avatars.githubusercontent.com/u/10655063?s=40&v=4",
           "name": "aaron-lane",
           "url": "https://github.com/aaron-lane"
+        }
+      ]
+    },
+    {
+      "title": "semgrep/semgrep-rules",
+      "url": "https://github.com/semgrep/semgrep-rules",
+      "description": "Semgrep Community Edition rules, maintained by Semgrep and the community. Free to use under the Semgrep Rules License.",
+      "language": "HCL",
+      "languageColor": "#844FBA",
+      "stars": "1,320",
+      "forks": "642",
+      "addStars": "29",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/2419690?s=40&v=4",
+          "name": "LewisArdern",
+          "url": "https://github.com/LewisArdern"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/2299241?s=40&v=4",
+          "name": "inkz",
+          "url": "https://github.com/inkz"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/23181670?s=40&v=4",
+          "name": "colleend",
+          "url": "https://github.com/colleend"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/98792107?s=40&v=4",
+          "name": "kurt-r2c",
+          "url": "https://github.com/kurt-r2c"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/3809983?s=40&v=4",
+          "name": "0xDC0DE",
+          "url": "https://github.com/0xDC0DE"
         }
       ]
     },
@@ -70,43 +107,6 @@
           "avatar": "https://avatars.githubusercontent.com/u/28572351?s=40&v=4",
           "name": "betajobot",
           "url": "https://github.com/betajobot"
-        }
-      ]
-    },
-    {
-      "title": "semgrep/semgrep-rules",
-      "url": "https://github.com/semgrep/semgrep-rules",
-      "description": "Semgrep Community Edition rules, maintained by Semgrep and the community. Free to use under the Semgrep Rules License.",
-      "language": "HCL",
-      "languageColor": "#844FBA",
-      "stars": "1,319",
-      "forks": "642",
-      "addStars": "29",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/2419690?s=40&v=4",
-          "name": "LewisArdern",
-          "url": "https://github.com/LewisArdern"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/2299241?s=40&v=4",
-          "name": "inkz",
-          "url": "https://github.com/inkz"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/23181670?s=40&v=4",
-          "name": "colleend",
-          "url": "https://github.com/colleend"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/98792107?s=40&v=4",
-          "name": "kurt-r2c",
-          "url": "https://github.com/kurt-r2c"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/3809983?s=40&v=4",
-          "name": "0xDC0DE",
-          "url": "https://github.com/0xDC0DE"
         }
       ]
     },
@@ -153,8 +153,8 @@
       "description": "Terraform module to create Amazon Elastic Kubernetes (EKS) resources 🇺🇦",
       "language": "HCL",
       "languageColor": "#844FBA",
-      "stars": "5,017",
-      "forks": "4,416",
+      "stars": "5,018",
+      "forks": "4,417",
       "addStars": "8",
       "contributors": [
         {
@@ -185,34 +185,39 @@
       ]
     },
     {
-      "title": "terraform-google-modules/terraform-google-project-factory",
-      "url": "https://github.com/terraform-google-modules/terraform-google-project-factory",
-      "description": "Creates an opinionated Google Cloud project by using Shared VPC, IAM, and Google Cloud APIs",
+      "title": "terraform-aws-modules/terraform-aws-lambda",
+      "url": "https://github.com/terraform-aws-modules/terraform-aws-lambda",
+      "description": "Terraform module, which takes care of a lot of AWS Lambda/serverless tasks (build dependencies, packages, updates, deployments) in countless combinations 🇺🇦",
       "language": "HCL",
       "languageColor": "#844FBA",
-      "stars": "972",
-      "forks": "588",
-      "addStars": "6",
+      "stars": "1,042",
+      "forks": "782",
+      "addStars": "2",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/10655063?s=40&v=4",
-          "name": "aaron-lane",
-          "url": "https://github.com/aaron-lane"
+          "avatar": "https://avatars.githubusercontent.com/u/393243?s=40&v=4",
+          "name": "antonbabenko",
+          "url": "https://github.com/antonbabenko"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/1627801?s=40&v=4",
-          "name": "morgante",
-          "url": "https://github.com/morgante"
+          "avatar": "https://avatars.githubusercontent.com/u/32174276?s=40&v=4",
+          "name": "semantic-release-bot",
+          "url": "https://github.com/semantic-release-bot"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/172194?s=40&v=4",
-          "name": "adrienthebo",
-          "url": "https://github.com/adrienthebo"
+          "avatar": "https://avatars.githubusercontent.com/u/14666676?s=40&v=4",
+          "name": "ahlinc",
+          "url": "https://github.com/ahlinc"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/60107303?s=40&v=4",
-          "name": "cloud-foundation-bot",
-          "url": "https://github.com/cloud-foundation-bot"
+          "avatar": "https://avatars.githubusercontent.com/u/10913471?s=40&v=4",
+          "name": "bryantbiggs",
+          "url": "https://github.com/bryantbiggs"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/318490?s=40&v=4",
+          "name": "pdecat",
+          "url": "https://github.com/pdecat"
         }
       ]
     },
@@ -250,6 +255,38 @@
           "avatar": "https://avatars.githubusercontent.com/u/69476188?s=40&v=4",
           "name": "magreenbaum",
           "url": "https://github.com/magreenbaum"
+        }
+      ]
+    },
+    {
+      "title": "terraform-google-modules/terraform-google-project-factory",
+      "url": "https://github.com/terraform-google-modules/terraform-google-project-factory",
+      "description": "Creates an opinionated Google Cloud project by using Shared VPC, IAM, and Google Cloud APIs",
+      "language": "HCL",
+      "languageColor": "#844FBA",
+      "stars": "972",
+      "forks": "588",
+      "addStars": "6",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/10655063?s=40&v=4",
+          "name": "aaron-lane",
+          "url": "https://github.com/aaron-lane"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1627801?s=40&v=4",
+          "name": "morgante",
+          "url": "https://github.com/morgante"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/172194?s=40&v=4",
+          "name": "adrienthebo",
+          "url": "https://github.com/adrienthebo"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/60107303?s=40&v=4",
+          "name": "cloud-foundation-bot",
+          "url": "https://github.com/cloud-foundation-bot"
         }
       ]
     },

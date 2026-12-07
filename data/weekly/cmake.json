@@ -2,7 +2,7 @@
   "title": "GitHub Cmake Languages Weekly Trending",
   "description": "Weekly Trending of Cmake Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Mon, 07 Dec 2026 07:14:29 GMT",
+  "pubDate": "Mon, 07 Dec 2026 13:09:10 GMT",
   "items": [
     {
       "title": "microsoft/vcpkg",
@@ -10,8 +10,8 @@
       "description": "C++ Library Manager for Windows, Linux, and MacOS",
       "language": "CMake",
       "languageColor": "#DA3434",
-      "stars": "27,664",
-      "forks": "7,846",
+      "stars": "27,666",
+      "forks": "7,848",
       "addStars": "16",
       "contributors": [
         {
@@ -79,6 +79,43 @@
       ]
     },
     {
+      "title": "shinchiro/mpv-winbuild-cmake",
+      "url": "https://github.com/shinchiro/mpv-winbuild-cmake",
+      "description": "CMake-based MinGW-w64 Cross Toolchain",
+      "language": "CMake",
+      "languageColor": "#DA3434",
+      "stars": "1,941",
+      "forks": "289",
+      "addStars": "24",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/9623615?s=40&v=4",
+          "name": "shinchiro",
+          "url": "https://github.com/shinchiro"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/11155705?s=40&v=4",
+          "name": "zhongfly",
+          "url": "https://github.com/zhongfly"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/17702502?s=40&v=4",
+          "name": "myfreeer",
+          "url": "https://github.com/myfreeer"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/4589807?s=40&v=4",
+          "name": "NotTsunami",
+          "url": "https://github.com/NotTsunami"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/41094733?s=40&v=4",
+          "name": "hooke007",
+          "url": "https://github.com/hooke007"
+        }
+      ]
+    },
+    {
       "title": "arsenm/sanitizers-cmake",
       "url": "https://github.com/arsenm/sanitizers-cmake",
       "description": "CMake modules to help use sanitizers",
@@ -112,43 +149,6 @@
           "avatar": "https://avatars.githubusercontent.com/u/30975249?s=40&v=4",
           "name": "purple-lazy",
           "url": "https://github.com/purple-lazy"
-        }
-      ]
-    },
-    {
-      "title": "shinchiro/mpv-winbuild-cmake",
-      "url": "https://github.com/shinchiro/mpv-winbuild-cmake",
-      "description": "CMake-based MinGW-w64 Cross Toolchain",
-      "language": "CMake",
-      "languageColor": "#DA3434",
-      "stars": "1,941",
-      "forks": "288",
-      "addStars": "24",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/9623615?s=40&v=4",
-          "name": "shinchiro",
-          "url": "https://github.com/shinchiro"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/11155705?s=40&v=4",
-          "name": "zhongfly",
-          "url": "https://github.com/zhongfly"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/17702502?s=40&v=4",
-          "name": "myfreeer",
-          "url": "https://github.com/myfreeer"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/4589807?s=40&v=4",
-          "name": "NotTsunami",
-          "url": "https://github.com/NotTsunami"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/41094733?s=40&v=4",
-          "name": "hooke007",
-          "url": "https://github.com/hooke007"
         }
       ]
     },
@@ -190,6 +190,33 @@
       ]
     },
     {
+      "title": "tier4/tier4_autoware_msgs",
+      "url": "https://github.com/tier4/tier4_autoware_msgs",
+      "description": "TIER IV's extension messages for Autoware",
+      "language": "CMake",
+      "languageColor": "#DA3434",
+      "stars": "22",
+      "forks": "62",
+      "addStars": "0",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/43976882?s=40&v=4",
+          "name": "isamu-takagi",
+          "url": "https://github.com/isamu-takagi"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/31987104?s=40&v=4",
+          "name": "kenji-miyake",
+          "url": "https://github.com/kenji-miyake"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/43976834?s=40&v=4",
+          "name": "mitsudome-r",
+          "url": "https://github.com/mitsudome-r"
+        }
+      ]
+    },
+    {
       "title": "boostorg/cmake",
       "url": "https://github.com/boostorg/cmake",
       "description": "CMake support infrastructure Boost submodule",
@@ -227,60 +254,6 @@
       ]
     },
     {
-      "title": "tier4/tier4_autoware_msgs",
-      "url": "https://github.com/tier4/tier4_autoware_msgs",
-      "description": "TIER IV's extension messages for Autoware",
-      "language": "CMake",
-      "languageColor": "#DA3434",
-      "stars": "22",
-      "forks": "62",
-      "addStars": "0",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/43976882?s=40&v=4",
-          "name": "isamu-takagi",
-          "url": "https://github.com/isamu-takagi"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/31987104?s=40&v=4",
-          "name": "kenji-miyake",
-          "url": "https://github.com/kenji-miyake"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/43976834?s=40&v=4",
-          "name": "mitsudome-r",
-          "url": "https://github.com/mitsudome-r"
-        }
-      ]
-    },
-    {
-      "title": "steinbergmedia/vst3sdk",
-      "url": "https://github.com/steinbergmedia/vst3sdk",
-      "description": "VST 3 Plug-In SDK",
-      "language": "CMake",
-      "languageColor": "#DA3434",
-      "stars": "2,417",
-      "forks": "241",
-      "addStars": "6",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/16340258?s=40&v=4",
-          "name": "ygrabit",
-          "url": "https://github.com/ygrabit"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/5485512?s=40&v=4",
-          "name": "scheffle",
-          "url": "https://github.com/scheffle"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/22274925?s=40&v=4",
-          "name": "Msixty7",
-          "url": "https://github.com/Msixty7"
-        }
-      ]
-    },
-    {
       "title": "autowarefoundation/autoware_msgs",
       "url": "https://github.com/autowarefoundation/autoware_msgs",
       "description": "",
@@ -299,6 +272,33 @@
           "avatar": "https://avatars.githubusercontent.com/u/10751153?s=40&v=4",
           "name": "xmfcx",
           "url": "https://github.com/xmfcx"
+        }
+      ]
+    },
+    {
+      "title": "steinbergmedia/vst3sdk",
+      "url": "https://github.com/steinbergmedia/vst3sdk",
+      "description": "VST 3 Plug-In SDK",
+      "language": "CMake",
+      "languageColor": "#DA3434",
+      "stars": "2,417",
+      "forks": "240",
+      "addStars": "6",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/16340258?s=40&v=4",
+          "name": "ygrabit",
+          "url": "https://github.com/ygrabit"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/5485512?s=40&v=4",
+          "name": "scheffle",
+          "url": "https://github.com/scheffle"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/22274925?s=40&v=4",
+          "name": "Msixty7",
+          "url": "https://github.com/Msixty7"
         }
       ]
     }

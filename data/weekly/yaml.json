@@ -2,7 +2,7 @@
   "title": "GitHub Yaml Languages Weekly Trending",
   "description": "Weekly Trending of Yaml Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Mon, 07 Dec 2026 07:14:29 GMT",
+  "pubDate": "Mon, 07 Dec 2026 13:09:10 GMT",
   "items": [
     {
       "title": "aquaproj/aqua-registry",
@@ -11,7 +11,7 @@
       "language": "YAML",
       "languageColor": "#cb171e",
       "stars": "436",
-      "forks": "471",
+      "forks": "472",
       "addStars": "2",
       "contributors": [
         {
@@ -50,6 +50,33 @@
           "avatar": "https://avatars.githubusercontent.com/u/25180681?s=40&v=4",
           "name": "renovate-bot",
           "url": "https://github.com/renovate-bot"
+        }
+      ]
+    },
+    {
+      "title": "joryirving/home-ops",
+      "url": "https://github.com/joryirving/home-ops",
+      "description": "Wife tolerated HomeOps driven by Kubernetes, and Gitops via Flux.",
+      "language": "YAML",
+      "languageColor": "#cb171e",
+      "stars": "234",
+      "forks": "11",
+      "addStars": "1",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/46251616?s=40&v=4",
+          "name": "joryirving",
+          "url": "https://github.com/joryirving"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/263493777?s=40&v=4",
+          "name": "itsmiso-ai",
+          "url": "https://github.com/itsmiso-ai"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/213795?s=40&v=4",
+          "name": "onedr0p",
+          "url": "https://github.com/onedr0p"
         }
       ]
     },
@@ -155,76 +182,12 @@
       ]
     },
     {
-      "title": "KSP-CKAN/NetKAN",
-      "url": "https://github.com/KSP-CKAN/NetKAN",
-      "description": "Metadata files used by the NetKAN/CKAN indexer for KSP",
-      "language": "YAML",
-      "languageColor": "#cb171e",
-      "stars": "94",
-      "forks": "468",
-      "addStars": "1",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1559108?s=40&v=4",
-          "name": "HebaruSan",
-          "url": "https://github.com/HebaruSan"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/10268727?s=40&v=4",
-          "name": "netkan-bot",
-          "url": "https://github.com/netkan-bot"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/10254092?s=40&v=4",
-          "name": "Dazpoet",
-          "url": "https://github.com/Dazpoet"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1630166?s=40&v=4",
-          "name": "linuxgurugamer",
-          "url": "https://github.com/linuxgurugamer"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/2109967?s=40&v=4",
-          "name": "politas",
-          "url": "https://github.com/politas"
-        }
-      ]
-    },
-    {
-      "title": "joryirving/home-ops",
-      "url": "https://github.com/joryirving/home-ops",
-      "description": "Wife tolerated HomeOps driven by Kubernetes, and Gitops via Flux.",
-      "language": "YAML",
-      "languageColor": "#cb171e",
-      "stars": "234",
-      "forks": "11",
-      "addStars": "1",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/46251616?s=40&v=4",
-          "name": "joryirving",
-          "url": "https://github.com/joryirving"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/263493777?s=40&v=4",
-          "name": "itsmiso-ai",
-          "url": "https://github.com/itsmiso-ai"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/213795?s=40&v=4",
-          "name": "onedr0p",
-          "url": "https://github.com/onedr0p"
-        }
-      ]
-    },
-    {
       "title": "GTFOBins/GTFOBins.github.io",
       "url": "https://github.com/GTFOBins/GTFOBins.github.io",
       "description": "GTFOBins is a curated list of Unix-like executables that can be used to bypass local security restrictions in misconfigured systems.",
       "language": "YAML",
       "languageColor": "#cb171e",
-      "stars": "13,938",
+      "stars": "13,939",
       "forks": "1,740",
       "addStars": "17",
       "contributors": [

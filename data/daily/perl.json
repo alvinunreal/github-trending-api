@@ -2,7 +2,7 @@
   "title": "GitHub Perl Languages Daily Trending",
   "description": "Daily Trending of Perl Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Mon, 07 Dec 2026 07:14:29 GMT",
+  "pubDate": "Mon, 07 Dec 2026 13:09:10 GMT",
   "items": [
     {
       "title": "LMS-Community/slimserver",
@@ -42,39 +42,61 @@
       ]
     },
     {
-      "title": "xcat2/xcat-core",
-      "url": "https://github.com/xcat2/xcat-core",
-      "description": "Code repo for xCAT core packages",
+      "title": "exiftool/exiftool",
+      "url": "https://github.com/exiftool/exiftool",
+      "description": "ExifTool meta information reader/writer",
       "language": "Perl",
       "languageColor": "#0298c3",
-      "stars": "402",
-      "forks": "183",
-      "addStars": "0",
+      "stars": "5,369",
+      "forks": "510",
+      "addStars": "6",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/2031761?s=40&v=4",
-          "name": "viniciusferrao",
-          "url": "https://github.com/viniciusferrao"
+          "avatar": "https://avatars.githubusercontent.com/u/596983?s=40&v=4",
+          "name": "boardhead",
+          "url": "https://github.com/boardhead"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/392820?s=40&v=4",
-          "name": "dhilst",
-          "url": "https://github.com/dhilst"
+          "avatar": "https://avatars.githubusercontent.com/u/26515643?s=40&v=4",
+          "name": "r-downing",
+          "url": "https://github.com/r-downing"
+        }
+      ]
+    },
+    {
+      "title": "holzschu/a-shell",
+      "url": "https://github.com/holzschu/a-shell",
+      "description": "A terminal for iOS, with multiple windows",
+      "language": "Perl",
+      "languageColor": "#0298c3",
+      "stars": "4,072",
+      "forks": "235",
+      "addStars": "6",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1814380?s=40&v=4",
+          "name": "N-Holzschuch",
+          "url": "https://github.com/N-Holzschuch"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/16106630?s=40&v=4",
-          "name": "gurevichmark",
-          "url": "https://github.com/gurevichmark"
+          "avatar": "https://avatars.githubusercontent.com/u/47463752?s=40&v=4",
+          "name": "demrom",
+          "url": "https://github.com/demrom"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/10049070?s=40&v=4",
-          "name": "whowutwut",
-          "url": "https://github.com/whowutwut"
+          "avatar": "https://avatars.githubusercontent.com/u/8070736?s=40&v=4",
+          "name": "holzschu",
+          "url": "https://github.com/holzschu"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/5668922?s=40&v=4",
-          "name": "immarvin",
-          "url": "https://github.com/immarvin"
+          "avatar": "https://avatars.githubusercontent.com/u/46334387?s=40&v=4",
+          "name": "personalizedrefrigerator",
+          "url": "https://github.com/personalizedrefrigerator"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/601636?s=40&v=4",
+          "name": "kkebo",
+          "url": "https://github.com/kkebo"
         }
       ]
     },
@@ -116,108 +138,12 @@
       ]
     },
     {
-      "title": "yaml/yaml-test-suite",
-      "url": "https://github.com/yaml/yaml-test-suite",
-      "description": "Comprehensive, language independent Test Suite for YAML",
-      "language": "Perl",
-      "languageColor": "#0298c3",
-      "stars": "276",
-      "forks": "107",
-      "addStars": "0",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/21826?s=40&v=4",
-          "name": "ingydotnet",
-          "url": "https://github.com/ingydotnet"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/688850?s=40&v=4",
-          "name": "perlpunk",
-          "url": "https://github.com/perlpunk"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/791710?s=40&v=4",
-          "name": "flyx",
-          "url": "https://github.com/flyx"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/617000?s=40&v=4",
-          "name": "eemeli",
-          "url": "https://github.com/eemeli"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/66491?s=40&v=4",
-          "name": "rogpeppe",
-          "url": "https://github.com/rogpeppe"
-        }
-      ]
-    },
-    {
-      "title": "exiftool/exiftool",
-      "url": "https://github.com/exiftool/exiftool",
-      "description": "ExifTool meta information reader/writer",
-      "language": "Perl",
-      "languageColor": "#0298c3",
-      "stars": "5,367",
-      "forks": "510",
-      "addStars": "6",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/596983?s=40&v=4",
-          "name": "boardhead",
-          "url": "https://github.com/boardhead"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/26515643?s=40&v=4",
-          "name": "r-downing",
-          "url": "https://github.com/r-downing"
-        }
-      ]
-    },
-    {
-      "title": "AlDanial/cloc",
-      "url": "https://github.com/AlDanial/cloc",
-      "description": "cloc counts blank lines, comment lines, and physical lines of source code in many programming languages.",
-      "language": "Perl",
-      "languageColor": "#0298c3",
-      "stars": "23,710",
-      "forks": "1,129",
-      "addStars": "2",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1459933?s=40&v=4",
-          "name": "AlDanial",
-          "url": "https://github.com/AlDanial"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/7748385?s=40&v=4",
-          "name": "stsnel",
-          "url": "https://github.com/stsnel"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1958551?s=40&v=4",
-          "name": "wonderbird",
-          "url": "https://github.com/wonderbird"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/3129230?s=40&v=4",
-          "name": "jolkdarr",
-          "url": "https://github.com/jolkdarr"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/31558169?s=40&v=4",
-          "name": "DecimalTurn",
-          "url": "https://github.com/DecimalTurn"
-        }
-      ]
-    },
-    {
       "title": "brendangregg/FlameGraph",
       "url": "https://github.com/brendangregg/FlameGraph",
       "description": "Stack trace visualizer",
       "language": "Perl",
       "languageColor": "#0298c3",
-      "stars": "19,864",
+      "stars": "19,865",
       "forks": "2,106",
       "addStars": "2",
       "contributors": [
@@ -245,6 +171,43 @@
           "avatar": "https://avatars.githubusercontent.com/u/2149217?s=40&v=4",
           "name": "knittl",
           "url": "https://github.com/knittl"
+        }
+      ]
+    },
+    {
+      "title": "xcat2/xcat-core",
+      "url": "https://github.com/xcat2/xcat-core",
+      "description": "Code repo for xCAT core packages",
+      "language": "Perl",
+      "languageColor": "#0298c3",
+      "stars": "402",
+      "forks": "183",
+      "addStars": "0",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/2031761?s=40&v=4",
+          "name": "viniciusferrao",
+          "url": "https://github.com/viniciusferrao"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/392820?s=40&v=4",
+          "name": "dhilst",
+          "url": "https://github.com/dhilst"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/16106630?s=40&v=4",
+          "name": "gurevichmark",
+          "url": "https://github.com/gurevichmark"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/10049070?s=40&v=4",
+          "name": "whowutwut",
+          "url": "https://github.com/whowutwut"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/5668922?s=40&v=4",
+          "name": "immarvin",
+          "url": "https://github.com/immarvin"
         }
       ]
     }

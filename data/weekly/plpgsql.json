@@ -2,8 +2,45 @@
   "title": "GitHub Plpgsql Languages Weekly Trending",
   "description": "Weekly Trending of Plpgsql Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Mon, 07 Dec 2026 07:14:29 GMT",
+  "pubDate": "Mon, 07 Dec 2026 13:09:10 GMT",
   "items": [
+    {
+      "title": "supabase/vault",
+      "url": "https://github.com/supabase/vault",
+      "description": "Extension for storing encrypted secrets in the Vault",
+      "language": "PLpgSQL",
+      "languageColor": "#336790",
+      "stars": "241",
+      "forks": "18",
+      "addStars": "1",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/46945903?s=40&v=4",
+          "name": "AndrewJackson2020",
+          "url": "https://github.com/AndrewJackson2020"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/123017?s=40&v=4",
+          "name": "michelp",
+          "url": "https://github.com/michelp"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/31685197?s=40&v=4",
+          "name": "soedirgo",
+          "url": "https://github.com/soedirgo"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/4200832?s=40&v=4",
+          "name": "staaldraad",
+          "url": "https://github.com/staaldraad"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1666073?s=40&v=4",
+          "name": "imor",
+          "url": "https://github.com/imor"
+        }
+      ]
+    },
     {
       "title": "theory/pgtap",
       "url": "https://github.com/theory/pgtap",
@@ -38,6 +75,38 @@
           "avatar": "https://avatars.githubusercontent.com/u/813664?s=40&v=4",
           "name": "fluca1978",
           "url": "https://github.com/fluca1978"
+        }
+      ]
+    },
+    {
+      "title": "GoogleCloudPlatform/alloydb-plugin",
+      "url": "https://github.com/GoogleCloudPlatform/alloydb-plugin",
+      "description": "Skills for AlloyDB",
+      "language": "PLpgSQL",
+      "languageColor": "#336790",
+      "stars": "25",
+      "forks": "8",
+      "addStars": "0",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/6519888?s=40&v=4",
+          "name": "averikitsch",
+          "url": "https://github.com/averikitsch"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/58483338?s=40&v=4",
+          "name": "twishabansal",
+          "url": "https://github.com/twishabansal"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/25180681?s=40&v=4",
+          "name": "renovate-bot",
+          "url": "https://github.com/renovate-bot"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/45984206?s=40&v=4",
+          "name": "Yuan325",
+          "url": "https://github.com/Yuan325"
         }
       ]
     },
@@ -79,71 +148,71 @@
       ]
     },
     {
-      "title": "GoogleCloudPlatform/alloydb-plugin",
-      "url": "https://github.com/GoogleCloudPlatform/alloydb-plugin",
-      "description": "Skills for AlloyDB",
+      "title": "pgpartman/pg_partman",
+      "url": "https://github.com/pgpartman/pg_partman",
+      "description": "Partition management extension for PostgreSQL",
       "language": "PLpgSQL",
       "languageColor": "#336790",
-      "stars": "25",
-      "forks": "8",
-      "addStars": "0",
+      "stars": "2,859",
+      "forks": "324",
+      "addStars": "2",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/6519888?s=40&v=4",
-          "name": "averikitsch",
-          "url": "https://github.com/averikitsch"
+          "avatar": "https://avatars.githubusercontent.com/u/825402?s=40&v=4",
+          "name": "keithf4",
+          "url": "https://github.com/keithf4"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/58483338?s=40&v=4",
-          "name": "twishabansal",
-          "url": "https://github.com/twishabansal"
+          "avatar": "https://avatars.githubusercontent.com/u/125331?s=40&v=4",
+          "name": "jcoleman",
+          "url": "https://github.com/jcoleman"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/25180681?s=40&v=4",
-          "name": "renovate-bot",
-          "url": "https://github.com/renovate-bot"
+          "avatar": "https://avatars.githubusercontent.com/u/46604?s=40&v=4",
+          "name": "theory",
+          "url": "https://github.com/theory"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/45984206?s=40&v=4",
-          "name": "Yuan325",
-          "url": "https://github.com/Yuan325"
+          "avatar": "https://avatars.githubusercontent.com/u/4621?s=40&v=4",
+          "name": "bradediger",
+          "url": "https://github.com/bradediger"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/24803131?s=40&v=4",
+          "name": "vitaly-burovoy",
+          "url": "https://github.com/vitaly-burovoy"
         }
       ]
     },
     {
-      "title": "supabase/vault",
-      "url": "https://github.com/supabase/vault",
-      "description": "Extension for storing encrypted secrets in the Vault",
+      "title": "DataDog/storedog",
+      "url": "https://github.com/DataDog/storedog",
+      "description": "",
       "language": "PLpgSQL",
       "languageColor": "#336790",
-      "stars": "241",
-      "forks": "18",
-      "addStars": "1",
+      "stars": "32",
+      "forks": "41",
+      "addStars": "0",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/46945903?s=40&v=4",
-          "name": "AndrewJackson2020",
-          "url": "https://github.com/AndrewJackson2020"
+          "avatar": "https://avatars.githubusercontent.com/u/77298184?s=40&v=4",
+          "name": "spottsdd",
+          "url": "https://github.com/spottsdd"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/123017?s=40&v=4",
-          "name": "michelp",
-          "url": "https://github.com/michelp"
+          "avatar": "https://avatars.githubusercontent.com/u/29441497?s=40&v=4",
+          "name": "arosenkranz",
+          "url": "https://github.com/arosenkranz"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/31685197?s=40&v=4",
-          "name": "soedirgo",
-          "url": "https://github.com/soedirgo"
+          "avatar": "https://avatars.githubusercontent.com/u/63879468?s=40&v=4",
+          "name": "devindford",
+          "url": "https://github.com/devindford"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/4200832?s=40&v=4",
-          "name": "staaldraad",
-          "url": "https://github.com/staaldraad"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1666073?s=40&v=4",
-          "name": "imor",
-          "url": "https://github.com/imor"
+          "avatar": "https://avatars.githubusercontent.com/u/9119168?s=40&v=4",
+          "name": "stanleegoodspeed",
+          "url": "https://github.com/stanleegoodspeed"
         }
       ]
     }
