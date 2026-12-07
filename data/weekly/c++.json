@@ -2,7 +2,7 @@
   "title": "GitHub C++ Languages Weekly Trending",
   "description": "Weekly Trending of C++ Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sun, 06 Dec 2026 19:08:40 GMT",
+  "pubDate": "Mon, 07 Dec 2026 01:06:40 GMT",
   "items": [
     {
       "title": "kunkundi/crossdesk",
@@ -10,9 +10,9 @@
       "description": "A lightweight, cross-platform remote desktop software with support for Web Client access | 一款支持 Web 客户端访问的轻量级跨平台远程桌面软件。",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "12,039",
-      "forks": "1,337",
-      "addStars": "2,930",
+      "stars": "12,065",
+      "forks": "1,340",
+      "addStars": "2,822",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/29698109?s=40&v=4",
@@ -25,6 +25,11 @@
           "url": "https://github.com/pzcn"
         },
         {
+          "avatar": "https://avatars.githubusercontent.com/u/108178985?s=40&v=4",
+          "name": "kaipol",
+          "url": "https://github.com/kaipol"
+        },
+        {
           "avatar": "https://avatars.githubusercontent.com/u/137127498?s=40&v=4",
           "name": "Altairpaca",
           "url": "https://github.com/Altairpaca"
@@ -33,11 +38,6 @@
           "avatar": "https://avatars.githubusercontent.com/u/20720673?s=40&v=4",
           "name": "jihtsan",
           "url": "https://github.com/jihtsan"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/108178985?s=40&v=4",
-          "name": "kaipol",
-          "url": "https://github.com/kaipol"
         }
       ]
     },
@@ -47,9 +47,9 @@
       "description": "Bitcoin Core integration/staging tree",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "91,594",
-      "forks": "39,697",
-      "addStars": "496",
+      "stars": "91,697",
+      "forks": "39,718",
+      "addStars": "724",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/126646?s=40&v=4",
@@ -79,14 +79,51 @@
       ]
     },
     {
+      "title": "jesdga95/basalt",
+      "url": "https://github.com/jesdga95/basalt",
+      "description": "Local inference engine optimized for NVIDIA Blackwell",
+      "language": "C++",
+      "languageColor": "#f34b7d",
+      "stars": "3,415",
+      "forks": "619",
+      "addStars": "973",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/778141?s=40&v=4",
+          "name": "jesdga95",
+          "url": "https://github.com/jesdga95"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1180939?s=40&v=4",
+          "name": "giveen",
+          "url": "https://github.com/giveen"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/38882457?s=40&v=4",
+          "name": "xyehya",
+          "url": "https://github.com/xyehya"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/306474620?s=40&v=4",
+          "name": "florian862-art",
+          "url": "https://github.com/florian862-art"
+        }
+      ]
+    },
+    {
       "title": "throneproj/Throne",
       "url": "https://github.com/throneproj/Throne",
       "description": "Cross-platform GUI proxy utility (Empowered by sing-box)",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "8,669",
+      "stars": "8,672",
       "forks": "580",
-      "addStars": "513",
+      "addStars": "550",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/80265960?s=40&v=4",
@@ -121,9 +158,9 @@
       "description": "Run MoE models bigger than your RAM. Frontier-size MoE on a phone, laptop, edge. Lossless, on stock llama.cpp. An adaptive streaming optimizer. Any hardware, any OS, any model, any quantization, behind a local OpenAI-compatible server.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "1,421",
-      "forks": "146",
-      "addStars": "185",
+      "stars": "1,433",
+      "forks": "148",
+      "addStars": "176",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/74499579?s=40&v=4",
@@ -153,9 +190,9 @@
       "description": "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "13,813",
-      "forks": "4,102",
-      "addStars": "809",
+      "stars": "13,814",
+      "forks": "4,103",
+      "addStars": "691",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/2566854?s=40&v=4",
@@ -185,9 +222,9 @@
       "description": "FlashMLA: Efficient Multi-head Latent Attention Kernels",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "13,344",
+      "stars": "13,345",
       "forks": "1,297",
-      "addStars": "41",
+      "addStars": "36",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/31004720?s=40&v=4",
@@ -222,9 +259,9 @@
       "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "53,428",
-      "forks": "6,157",
-      "addStars": "3,545",
+      "stars": "53,892",
+      "forks": "6,211",
+      "addStars": "4,377",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/86886444?s=40&v=4",
@@ -259,9 +296,9 @@
       "description": "Tesla Mod — Flipper Zero & ESP32. Nag killer, FSD region unlock, track mode, BMS dashboard, blind spot alert, high beam strobe, CAN capture, steering mode + more. Works via OBD-II or X179 connector.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "1,860",
+      "stars": "1,863",
       "forks": "552",
-      "addStars": "353",
+      "addStars": "345",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/4160414?s=40&v=4",
@@ -296,9 +333,9 @@
       "description": "A free and strong UCI chess engine",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "17,642",
-      "forks": "3,224",
-      "addStars": "107",
+      "stars": "17,644",
+      "forks": "3,225",
+      "addStars": "109",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/1099265?s=40&v=4",
@@ -333,9 +370,9 @@
       "description": "The JavaScript / Wasm runtime that powers Cloudflare Workers",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "9,646",
-      "forks": "862",
-      "addStars": "336",
+      "stars": "9,657",
+      "forks": "864",
+      "addStars": "350",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/439929?s=40&v=4",
@@ -370,9 +407,9 @@
       "description": "Mesh optimization library that makes meshes smaller and faster to render",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "9,153",
-      "forks": "787",
-      "addStars": "127",
+      "stars": "9,161",
+      "forks": "789",
+      "addStars": "183",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/1106629?s=40&v=4",
@@ -409,7 +446,7 @@
       "languageColor": "#f34b7d",
       "stars": "18,232",
       "forks": "3,203",
-      "addStars": "18",
+      "addStars": "17",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/761129?s=40&v=4",
@@ -439,9 +476,9 @@
       "description": "DuckDB is a high-performance analytical database system",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "43,799",
+      "stars": "43,803",
       "forks": "4,261",
-      "addStars": "354",
+      "addStars": "351",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/3978469?s=40&v=4",
@@ -476,9 +513,9 @@
       "description": "A multi core friendly rigid body physics and collision detection library. Written in C++. Suitable for games and VR applications. Used by Horizon Forbidden West and Death Stranding 2.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "12,801",
+      "stars": "12,809",
       "forks": "1,112",
-      "addStars": "234",
+      "addStars": "244",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/1621693?s=40&v=4",
@@ -508,9 +545,9 @@
       "description": "Self-hosted game stream host for Moonlight.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "44,466",
-      "forks": "2,525",
-      "addStars": "389",
+      "stars": "44,475",
+      "forks": "2,526",
+      "addStars": "408",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/42013603?s=40&v=4",
@@ -535,7 +572,7 @@
       "description": "A high-performance communication library for machine learning training and inference on Huawei Ascend NPUs.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "371",
+      "stars": "372",
       "forks": "83",
       "addStars": "22",
       "contributors": [
@@ -574,7 +611,7 @@
       "languageColor": "#f34b7d",
       "stars": "14,508",
       "forks": "2,584",
-      "addStars": "37",
+      "addStars": "39",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/4030234?s=40&v=4",

@@ -2,7 +2,7 @@
   "title": "GitHub C++ Languages Daily Trending",
   "description": "Daily Trending of C++ Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sun, 06 Dec 2026 19:08:40 GMT",
+  "pubDate": "Mon, 07 Dec 2026 01:06:40 GMT",
   "items": [
     {
       "title": "Niko1221/Strata",
@@ -10,9 +10,9 @@
       "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "53,428",
-      "forks": "6,157",
-      "addStars": "1,171",
+      "stars": "53,891",
+      "forks": "6,211",
+      "addStars": "1,170",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/86886444?s=40&v=4",
@@ -47,8 +47,8 @@
       "description": "Bitcoin Core integration/staging tree",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "91,594",
-      "forks": "39,697",
+      "stars": "91,697",
+      "forks": "39,718",
       "addStars": "276",
       "contributors": [
         {
@@ -79,14 +79,51 @@
       ]
     },
     {
+      "title": "jesdga95/basalt",
+      "url": "https://github.com/jesdga95/basalt",
+      "description": "Local inference engine optimized for NVIDIA Blackwell",
+      "language": "C++",
+      "languageColor": "#f34b7d",
+      "stars": "3,415",
+      "forks": "619",
+      "addStars": "304",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/778141?s=40&v=4",
+          "name": "jesdga95",
+          "url": "https://github.com/jesdga95"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1180939?s=40&v=4",
+          "name": "giveen",
+          "url": "https://github.com/giveen"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/38882457?s=40&v=4",
+          "name": "xyehya",
+          "url": "https://github.com/xyehya"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/306474620?s=40&v=4",
+          "name": "florian862-art",
+          "url": "https://github.com/florian862-art"
+        }
+      ]
+    },
+    {
       "title": "ggml-org/llama.cpp",
       "url": "https://github.com/ggml-org/llama.cpp",
       "description": "LLM inference in C/C++",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "137,900",
-      "forks": "26,726",
-      "addStars": "456",
+      "stars": "137,944",
+      "forks": "26,737",
+      "addStars": "416",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/1991296?s=40&v=4",
@@ -121,9 +158,9 @@
       "description": "A local inference engine for Apple silicon, built around the model.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "3,414",
-      "forks": "327",
-      "addStars": "95",
+      "stars": "3,431",
+      "forks": "328",
+      "addStars": "116",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/141193260?s=40&v=4",
@@ -158,9 +195,9 @@
       "description": "A Pokemon Gen-1 Tamagotchi for the Waveshare ESP32-S3-Touch-AMOLED-1.75 round display — open firmware + one-click web installer. Case remixed from yoyothechicken's Pokeball.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "382",
+      "stars": "383",
       "forks": "184",
-      "addStars": "5",
+      "addStars": "4",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/7604685?s=40&v=4",
@@ -195,7 +232,7 @@
       "description": "Audio Plugin for Audio to MIDI transcription using deep learning.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "3,642",
+      "stars": "3,647",
       "forks": "272",
       "addStars": "26",
       "contributors": [
@@ -232,9 +269,9 @@
       "description": "A fast usermode x86 and x86-64 emulator for Arm64 Linux",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "8,491",
-      "forks": "514",
-      "addStars": "5",
+      "stars": "8,492",
+      "forks": "515",
+      "addStars": "8",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/1018829?s=40&v=4",
@@ -269,9 +306,9 @@
       "description": "Run MoE models bigger than your RAM. Frontier-size MoE on a phone, laptop, edge. Lossless, on stock llama.cpp. An adaptive streaming optimizer. Any hardware, any OS, any model, any quantization, behind a local OpenAI-compatible server.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "1,421",
-      "forks": "146",
-      "addStars": "24",
+      "stars": "1,433",
+      "forks": "148",
+      "addStars": "22",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/74499579?s=40&v=4",
@@ -301,9 +338,9 @@
       "description": "Cataclysm - Dark Days Ahead. A turn-based survival game set in a post-apocalyptic world.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "13,621",
-      "forks": "4,766",
-      "addStars": "10",
+      "stars": "13,623",
+      "forks": "4,767",
+      "addStars": "9",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/16213433?s=40&v=4",
@@ -338,7 +375,7 @@
       "description": "Fast and minimalist 3D viewer.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "5,164",
+      "stars": "5,165",
       "forks": "523",
       "addStars": "14",
       "contributors": [
