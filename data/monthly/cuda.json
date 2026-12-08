@@ -2,15 +2,52 @@
   "title": "GitHub Cuda Languages Monthly Trending",
   "description": "Monthly Trending of Cuda Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Tue, 08 Dec 2026 07:11:04 GMT",
+  "pubDate": "Tue, 08 Dec 2026 13:08:15 GMT",
   "items": [
+    {
+      "title": "HenryNdubuaku/intelligent-systems-compendium",
+      "url": "https://github.com/HenryNdubuaku/intelligent-systems-compendium",
+      "description": "Become a cracked researcher/engineer with this unconventional textbook covering maths, computing, cognition, ML and Neuro.",
+      "language": "Cuda",
+      "languageColor": "#3A4E3A",
+      "stars": "7,831",
+      "forks": "973",
+      "addStars": "150",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/26547576?s=40&v=4",
+          "name": "HenryNdubuaku",
+          "url": "https://github.com/HenryNdubuaku"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/68513852?s=40&v=4",
+          "name": "KDachev4",
+          "url": "https://github.com/KDachev4"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/18315?s=40&v=4",
+          "name": "hemanth",
+          "url": "https://github.com/hemanth"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/76952202?s=40&v=4",
+          "name": "shmWorks",
+          "url": "https://github.com/shmWorks"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/100251269?s=40&v=4",
+          "name": "nitturkaryash",
+          "url": "https://github.com/nitturkaryash"
+        }
+      ]
+    },
     {
       "title": "karpathy/llm.c",
       "url": "https://github.com/karpathy/llm.c",
       "description": "LLM training in simple, raw C/CUDA",
       "language": "Cuda",
       "languageColor": "#3A4E3A",
-      "stars": "31,644",
+      "stars": "31,645",
       "forks": "3,850",
       "addStars": "271",
       "contributors": [
@@ -47,8 +84,8 @@
       "description": "FlashInfer: Kernel Library for LLM Serving",
       "language": "Cuda",
       "languageColor": "#3A4E3A",
-      "stars": "7,075",
-      "forks": "1,914",
+      "stars": "7,077",
+      "forks": "1,917",
       "addStars": "209",
       "contributors": [
         {
@@ -75,43 +112,6 @@
           "avatar": "https://avatars.githubusercontent.com/u/43616432?s=40&v=4",
           "name": "bkryu",
           "url": "https://github.com/bkryu"
-        }
-      ]
-    },
-    {
-      "title": "HenryNdubuaku/intelligent-systems-compendium",
-      "url": "https://github.com/HenryNdubuaku/intelligent-systems-compendium",
-      "description": "Become a cracked researcher/engineer with this unconventional textbook covering maths, computing, cognition, ML and Neuro.",
-      "language": "Cuda",
-      "languageColor": "#3A4E3A",
-      "stars": "7,830",
-      "forks": "972",
-      "addStars": "150",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/26547576?s=40&v=4",
-          "name": "HenryNdubuaku",
-          "url": "https://github.com/HenryNdubuaku"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/68513852?s=40&v=4",
-          "name": "KDachev4",
-          "url": "https://github.com/KDachev4"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/18315?s=40&v=4",
-          "name": "hemanth",
-          "url": "https://github.com/hemanth"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/76952202?s=40&v=4",
-          "name": "shmWorks",
-          "url": "https://github.com/shmWorks"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/100251269?s=40&v=4",
-          "name": "nitturkaryash",
-          "url": "https://github.com/nitturkaryash"
         }
       ]
     },
@@ -153,49 +153,12 @@
       ]
     },
     {
-      "title": "mirage-project/mirage",
-      "url": "https://github.com/mirage-project/mirage",
-      "description": "Mirage Persistent Kernel: Compiling LLMs into a MegaKernel",
-      "language": "Cuda",
-      "languageColor": "#3A4E3A",
-      "stars": "2,655",
-      "forks": "285",
-      "addStars": "57",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1669058?s=40&v=4",
-          "name": "jiazhihao",
-          "url": "https://github.com/jiazhihao"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/82456363?s=40&v=4",
-          "name": "yzhou442",
-          "url": "https://github.com/yzhou442"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/99570243?s=40&v=4",
-          "name": "xinhaoc",
-          "url": "https://github.com/xinhaoc"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/48128384?s=40&v=4",
-          "name": "wmdi",
-          "url": "https://github.com/wmdi"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/145248565?s=40&v=4",
-          "name": "undefined-c0der",
-          "url": "https://github.com/undefined-c0der"
-        }
-      ]
-    },
-    {
       "title": "NVIDIA/cuvs",
       "url": "https://github.com/NVIDIA/cuvs",
       "description": "cuVS - a library for vector search and clustering on the GPU",
       "language": "Cuda",
       "languageColor": "#3A4E3A",
-      "stars": "914",
+      "stars": "915",
       "forks": "276",
       "addStars": "24",
       "contributors": [
@@ -269,7 +232,7 @@
       "description": "DeepGEMM: clean and efficient BLAS kernel library on GPU",
       "language": "Cuda",
       "languageColor": "#3A4E3A",
-      "stars": "9,266",
+      "stars": "9,267",
       "forks": "1,584",
       "addStars": "116",
       "contributors": [
@@ -306,7 +269,7 @@
       "description": "GPU accelerated decision optimization",
       "language": "Cuda",
       "languageColor": "#3A4E3A",
-      "stars": "1,145",
+      "stars": "1,146",
       "forks": "269",
       "addStars": "46",
       "contributors": [
@@ -338,13 +301,50 @@
       ]
     },
     {
+      "title": "mirage-project/mirage",
+      "url": "https://github.com/mirage-project/mirage",
+      "description": "Mirage Persistent Kernel: Compiling LLMs into a MegaKernel",
+      "language": "Cuda",
+      "languageColor": "#3A4E3A",
+      "stars": "2,655",
+      "forks": "285",
+      "addStars": "57",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1669058?s=40&v=4",
+          "name": "jiazhihao",
+          "url": "https://github.com/jiazhihao"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/82456363?s=40&v=4",
+          "name": "yzhou442",
+          "url": "https://github.com/yzhou442"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/99570243?s=40&v=4",
+          "name": "xinhaoc",
+          "url": "https://github.com/xinhaoc"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/48128384?s=40&v=4",
+          "name": "wmdi",
+          "url": "https://github.com/wmdi"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/145248565?s=40&v=4",
+          "name": "undefined-c0der",
+          "url": "https://github.com/undefined-c0der"
+        }
+      ]
+    },
+    {
       "title": "thu-ml/SageAttention",
       "url": "https://github.com/thu-ml/SageAttention",
       "description": "[ICLR2025, ICML2025, NeurIPS2025 Spotlight] Quantized Attention achieves speedup of 2-5x compared to FlashAttention, without losing end-to-end metrics across language, image, and video models.",
       "language": "Cuda",
       "languageColor": "#3A4E3A",
-      "stars": "4,038",
-      "forks": "575",
+      "stars": "4,039",
+      "forks": "576",
       "addStars": "46",
       "contributors": [
         {

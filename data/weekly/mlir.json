@@ -2,79 +2,42 @@
   "title": "GitHub Mlir Languages Weekly Trending",
   "description": "Weekly Trending of Mlir Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Tue, 08 Dec 2026 07:11:04 GMT",
+  "pubDate": "Tue, 08 Dec 2026 13:08:15 GMT",
   "items": [
     {
-      "title": "triton-lang/triton-ascend",
-      "url": "https://github.com/triton-lang/triton-ascend",
-      "description": "Triton language and compiler for Huawei Ascend NPU",
+      "title": "facebookexperimental/triton",
+      "url": "https://github.com/facebookexperimental/triton",
+      "description": "Github mirror of trition-lang/triton repo.",
       "language": "MLIR",
       "languageColor": "#5EC8DB",
-      "stars": "231",
-      "forks": "335",
-      "addStars": "5",
+      "stars": "214",
+      "forks": "95",
+      "addStars": "3",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/27532842?s=40&v=4",
-          "name": "hongziqi",
-          "url": "https://github.com/hongziqi"
+          "avatar": "https://avatars.githubusercontent.com/u/24850433?s=40&v=4",
+          "name": "agron911",
+          "url": "https://github.com/agron911"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/2306281?s=40&v=4",
-          "name": "Jokeren",
-          "url": "https://github.com/Jokeren"
+          "avatar": "https://avatars.githubusercontent.com/u/28767570?s=40&v=4",
+          "name": "njriasan",
+          "url": "https://github.com/njriasan"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/24322263?s=40&v=4",
-          "name": "ThomasRaoux",
-          "url": "https://github.com/ThomasRaoux"
+          "avatar": "https://avatars.githubusercontent.com/u/15899383?s=40&v=4",
+          "name": "htyu",
+          "url": "https://github.com/htyu"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/150663?s=40&v=4",
-          "name": "jlebar",
-          "url": "https://github.com/jlebar"
+          "avatar": "https://avatars.githubusercontent.com/u/15016832?s=40&v=4",
+          "name": "Mogball",
+          "url": "https://github.com/Mogball"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/13238737?s=40&v=4",
-          "name": "peterbell10",
-          "url": "https://github.com/peterbell10"
-        }
-      ]
-    },
-    {
-      "title": "triton-lang/triton",
-      "url": "https://github.com/triton-lang/triton",
-      "description": "Development repository for the Triton language and compiler",
-      "language": "MLIR",
-      "languageColor": "#5EC8DB",
-      "stars": "20,711",
-      "forks": "3,491",
-      "addStars": "49",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/614788?s=40&v=4",
-          "name": "ptillet",
-          "url": "https://github.com/ptillet"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/2306281?s=40&v=4",
-          "name": "Jokeren",
-          "url": "https://github.com/Jokeren"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/24322263?s=40&v=4",
-          "name": "ThomasRaoux",
-          "url": "https://github.com/ThomasRaoux"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/13238737?s=40&v=4",
-          "name": "peterbell10",
-          "url": "https://github.com/peterbell10"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/3291265?s=40&v=4",
-          "name": "lezcano",
-          "url": "https://github.com/lezcano"
+          "avatar": "https://avatars.githubusercontent.com/u/3125337?s=40&v=4",
+          "name": "dshi7",
+          "url": "https://github.com/dshi7"
         }
       ]
     },
@@ -143,71 +106,39 @@
       ]
     },
     {
-      "title": "EnzymeAD/Enzyme-JAX",
-      "url": "https://github.com/EnzymeAD/Enzyme-JAX",
-      "description": "Custom Bindings for Enzyme Automatic Differentiation Tool and Interfacing with JAX.",
+      "title": "triton-lang/triton-ascend",
+      "url": "https://github.com/triton-lang/triton-ascend",
+      "description": "Triton language and compiler for Huawei Ascend NPU",
       "language": "MLIR",
       "languageColor": "#5EC8DB",
-      "stars": "141",
-      "forks": "63",
-      "addStars": "0",
+      "stars": "231",
+      "forks": "336",
+      "addStars": "5",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/1260124?s=40&v=4",
-          "name": "wsmoses",
-          "url": "https://github.com/wsmoses"
+          "avatar": "https://avatars.githubusercontent.com/u/27532842?s=40&v=4",
+          "name": "hongziqi",
+          "url": "https://github.com/hongziqi"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
+          "avatar": "https://avatars.githubusercontent.com/u/2306281?s=40&v=4",
+          "name": "Jokeren",
+          "url": "https://github.com/Jokeren"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/30564094?s=40&v=4",
-          "name": "avik-pal",
-          "url": "https://github.com/avik-pal"
+          "avatar": "https://avatars.githubusercontent.com/u/24322263?s=40&v=4",
+          "name": "ThomasRaoux",
+          "url": "https://github.com/ThomasRaoux"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/9824244?s=40&v=4",
-          "name": "Pangoraw",
-          "url": "https://github.com/Pangoraw"
-        }
-      ]
-    },
-    {
-      "title": "facebookexperimental/triton",
-      "url": "https://github.com/facebookexperimental/triton",
-      "description": "Github mirror of trition-lang/triton repo.",
-      "language": "MLIR",
-      "languageColor": "#5EC8DB",
-      "stars": "214",
-      "forks": "95",
-      "addStars": "3",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/24850433?s=40&v=4",
-          "name": "agron911",
-          "url": "https://github.com/agron911"
+          "avatar": "https://avatars.githubusercontent.com/u/150663?s=40&v=4",
+          "name": "jlebar",
+          "url": "https://github.com/jlebar"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/28767570?s=40&v=4",
-          "name": "njriasan",
-          "url": "https://github.com/njriasan"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/15899383?s=40&v=4",
-          "name": "htyu",
-          "url": "https://github.com/htyu"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/15016832?s=40&v=4",
-          "name": "Mogball",
-          "url": "https://github.com/Mogball"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/3125337?s=40&v=4",
-          "name": "dshi7",
-          "url": "https://github.com/dshi7"
+          "avatar": "https://avatars.githubusercontent.com/u/13238737?s=40&v=4",
+          "name": "peterbell10",
+          "url": "https://github.com/peterbell10"
         }
       ]
     },
@@ -249,39 +180,71 @@
       ]
     },
     {
-      "title": "onnx/onnx-mlir",
-      "url": "https://github.com/onnx/onnx-mlir",
-      "description": "Representation and Reference Lowering of ONNX Models in MLIR Compiler Infrastructure",
+      "title": "EnzymeAD/Enzyme-JAX",
+      "url": "https://github.com/EnzymeAD/Enzyme-JAX",
+      "description": "Custom Bindings for Enzyme Automatic Differentiation Tool and Interfacing with JAX.",
       "language": "MLIR",
       "languageColor": "#5EC8DB",
-      "stars": "1,080",
-      "forks": "461",
-      "addStars": "4",
+      "stars": "141",
+      "forks": "63",
+      "addStars": "0",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/1230113?s=40&v=4",
-          "name": "tungld",
-          "url": "https://github.com/tungld"
+          "avatar": "https://avatars.githubusercontent.com/u/1260124?s=40&v=4",
+          "name": "wsmoses",
+          "url": "https://github.com/wsmoses"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/7581397?s=40&v=4",
-          "name": "AlexandreEichenberger",
-          "url": "https://github.com/AlexandreEichenberger"
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/29127324?s=40&v=4",
-          "name": "chentong319",
-          "url": "https://github.com/chentong319"
+          "avatar": "https://avatars.githubusercontent.com/u/30564094?s=40&v=4",
+          "name": "avik-pal",
+          "url": "https://github.com/avik-pal"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/6410074?s=40&v=4",
-          "name": "tjingrant",
-          "url": "https://github.com/tjingrant"
+          "avatar": "https://avatars.githubusercontent.com/u/9824244?s=40&v=4",
+          "name": "Pangoraw",
+          "url": "https://github.com/Pangoraw"
+        }
+      ]
+    },
+    {
+      "title": "triton-lang/triton",
+      "url": "https://github.com/triton-lang/triton",
+      "description": "Development repository for the Triton language and compiler",
+      "language": "MLIR",
+      "languageColor": "#5EC8DB",
+      "stars": "20,714",
+      "forks": "3,491",
+      "addStars": "49",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/614788?s=40&v=4",
+          "name": "ptillet",
+          "url": "https://github.com/ptillet"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/1168486?s=40&v=4",
-          "name": "doru1004",
-          "url": "https://github.com/doru1004"
+          "avatar": "https://avatars.githubusercontent.com/u/2306281?s=40&v=4",
+          "name": "Jokeren",
+          "url": "https://github.com/Jokeren"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/24322263?s=40&v=4",
+          "name": "ThomasRaoux",
+          "url": "https://github.com/ThomasRaoux"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/13238737?s=40&v=4",
+          "name": "peterbell10",
+          "url": "https://github.com/peterbell10"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/3291265?s=40&v=4",
+          "name": "lezcano",
+          "url": "https://github.com/lezcano"
         }
       ]
     }
