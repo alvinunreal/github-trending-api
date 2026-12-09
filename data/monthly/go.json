@@ -2,7 +2,7 @@
   "title": "GitHub Go Languages Monthly Trending",
   "description": "Monthly Trending of Go Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Tue, 08 Dec 2026 19:08:58 GMT",
+  "pubDate": "Wed, 09 Dec 2026 01:06:21 GMT",
   "items": [
     {
       "title": "jiwoochris/artex-global",
@@ -10,9 +10,9 @@
       "description": "Global edition of ARTEX — an LLM multi-agent autonomous penetration-testing framework. English default, switchable to Korean/Chinese/Spanish/Japanese. For authorized, defensive and detection use only. (upstream: Autumn-27/ARTEX, AGPL-3.0)",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "6,143",
-      "forks": "4,464",
-      "addStars": "3,264",
+      "stars": "6,148",
+      "forks": "4,468",
+      "addStars": "3,273",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
@@ -47,9 +47,9 @@
       "description": "GitHub’s official command line tool",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "47,609",
-      "forks": "9,492",
-      "addStars": "837",
+      "stars": "47,619",
+      "forks": "9,496",
+      "addStars": "863",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/887?s=40&v=4",
@@ -84,9 +84,9 @@
       "description": "The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multiple sources like Prometheus, Loki, Elasticsearch, InfluxDB, Postgres and many more.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "78,544",
-      "forks": "15,107",
-      "addStars": "1,043",
+      "stars": "78,552",
+      "forks": "15,111",
+      "addStars": "1,059",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/10999?s=40&v=4",
@@ -116,9 +116,9 @@
       "description": "Secure, Fast, and Extensible Sandbox runtime for AI agents.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "18,253",
+      "stars": "18,259",
       "forks": "1,797",
-      "addStars": "1,777",
+      "addStars": "1,638",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/62273713?s=40&v=4",
@@ -153,9 +153,9 @@
       "description": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "125,611",
-      "forks": "7,371",
-      "addStars": "7,840",
+      "stars": "125,645",
+      "forks": "7,377",
+      "addStars": "7,845",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/104168679?s=40&v=4",
@@ -185,9 +185,9 @@
       "description": "The easiest, most secure way to use WireGuard and 2FA.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "40,572",
-      "forks": "3,667",
-      "addStars": "1,845",
+      "stars": "40,592",
+      "forks": "3,666",
+      "addStars": "1,892",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/2621?s=40&v=4",
@@ -222,9 +222,9 @@
       "description": "The Cloud Native Application Proxy",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "66,059",
+      "stars": "66,063",
       "forks": "6,349",
-      "addStars": "678",
+      "addStars": "702",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/5674651?s=40&v=4",
@@ -254,14 +254,51 @@
       ]
     },
     {
+      "title": "BaaRai/ARTEX",
+      "url": "https://github.com/BaaRai/ARTEX",
+      "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": "34,899",
+      "forks": "12,616",
+      "addStars": "33,428",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/130491490?s=40&v=4",
+          "name": "BaaRai",
+          "url": "https://github.com/BaaRai"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/53844290?s=40&v=4",
+          "name": "Autumn-27",
+          "url": "https://github.com/Autumn-27"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/184964491?s=40&v=4",
+          "name": "Coff0xc",
+          "url": "https://github.com/Coff0xc"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/26845888?s=40&v=4",
+          "name": "neouks",
+          "url": "https://github.com/neouks"
+        }
+      ]
+    },
+    {
       "title": "docker/compose",
       "url": "https://github.com/docker/compose",
       "description": "Define and run multi-container applications with Docker",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "39,319",
-      "forks": "6,017",
-      "addStars": "1,855",
+      "stars": "39,321",
+      "forks": "6,018",
+      "addStars": "1,851",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/132757?s=40&v=4",
@@ -291,9 +328,9 @@
       "description": "Agent Substrate: the core system",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "8,875",
+      "stars": "8,877",
       "forks": "1,000",
-      "addStars": "2,698",
+      "addStars": "2,691",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/917931?s=40&v=4",
@@ -328,9 +365,9 @@
       "description": "An (experimental) CLI for the Gemini API",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "4,994",
-      "forks": "353",
-      "addStars": "4,535",
+      "stars": "5,004",
+      "forks": "357",
+      "addStars": "4,549",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/32632186?s=40&v=4",
@@ -365,9 +402,9 @@
       "description": "Modern Docker Management, Designed for Everyone",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "10,921",
-      "forks": "531",
-      "addStars": "2,748",
+      "stars": "10,927",
+      "forks": "532",
+      "addStars": "2,745",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/25576967?s=40&v=4",
@@ -397,9 +434,9 @@
       "description": "like netcat, but over Tailscale's data plane, without Tailscale's control plane",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "12,323",
+      "stars": "12,332",
       "forks": "596",
-      "addStars": "3,539",
+      "addStars": "3,604",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/2621?s=40&v=4",
@@ -434,9 +471,9 @@
       "description": "Find secrets with Gitleaks 🔑",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "31,662",
+      "stars": "31,664",
       "forks": "2,468",
-      "addStars": "923",
+      "addStars": "940",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/15034943?s=40&v=4",
@@ -466,14 +503,51 @@
       ]
     },
     {
+      "title": "RuoJi6/ARTEX",
+      "url": "https://github.com/RuoJi6/ARTEX",
+      "description": "Autumn-27/ARTEX 原始仓库开发者，现继续维护开源版本。Original repo developer of Autumn-27/ARTEX, now continuing the open-source version.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": "3,450",
+      "forks": "2,010",
+      "addStars": "2,049",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/79234113?s=40&v=4",
+          "name": "RuoJi6",
+          "url": "https://github.com/RuoJi6"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/53844290?s=40&v=4",
+          "name": "Autumn-27",
+          "url": "https://github.com/Autumn-27"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/26845888?s=40&v=4",
+          "name": "neouks",
+          "url": "https://github.com/neouks"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/59011386?s=40&v=4",
+          "name": "lucksec",
+          "url": "https://github.com/lucksec"
+        }
+      ]
+    },
+    {
       "title": "multica-ai/multica",
       "url": "https://github.com/multica-ai/multica",
       "description": "The team workspace for coding agents. Connect Antigravity, Claude Code, Codex, and more to one shared board. Self-hostable.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "59,579",
-      "forks": "7,841",
-      "addStars": "4,437",
+      "stars": "59,595",
+      "forks": "7,843",
+      "addStars": "4,515",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/280515704?s=40&v=4",
@@ -508,9 +582,9 @@
       "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "189,619",
-      "forks": "19,476",
-      "addStars": "4,205",
+      "stars": "189,647",
+      "forks": "19,480",
+      "addStars": "4,229",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/2372640?s=40&v=4",
@@ -545,9 +619,9 @@
       "description": "Agent Mesh",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "1,905",
+      "stars": "1,907",
       "forks": "261",
-      "addStars": "726",
+      "addStars": "731",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/6450081?s=40&v=4",
@@ -572,9 +646,9 @@
       "description": "An open source, self-hosted implementation of the Tailscale control server",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "46,657",
-      "forks": "2,709",
-      "addStars": "1,217",
+      "stars": "46,664",
+      "forks": "2,711",
+      "addStars": "1,261",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/98431?s=40&v=4",
@@ -599,9 +673,9 @@
       "description": "Full-stack observability · Metrics · Logs · Traces · Flows · Topology · Infrastructure · APM · NPM · DBM · RUM · Synthetics · Cloud · AI SRE · OpenTelemetry · SNMP · NetFlow/IPFIX/sFlow · IPMI · Redfish · 2000+ integrations",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "81,829",
-      "forks": "6,763",
-      "addStars": "620",
+      "stars": "81,833",
+      "forks": "6,766",
+      "addStars": "632",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/2662304?s=40&v=4",
@@ -637,8 +711,8 @@
       "language": "Go",
       "languageColor": "#00ADD8",
       "stars": "72,382",
-      "forks": "19,330",
-      "addStars": "216",
+      "forks": "19,331",
+      "addStars": "228",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/1804568?s=40&v=4",
@@ -673,9 +747,9 @@
       "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "40,095",
-      "forks": "1,013",
-      "addStars": "1,043",
+      "stars": "40,101",
+      "forks": "1,014",
+      "addStars": "1,037",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/2253692?s=40&v=4",
