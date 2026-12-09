@@ -2,7 +2,7 @@
   "title": "GitHub Perl Languages Monthly Trending",
   "description": "Monthly Trending of Perl Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Wed, 09 Dec 2026 07:13:22 GMT",
+  "pubDate": "Wed, 09 Dec 2026 13:09:46 GMT",
   "items": [
     {
       "title": "Meliox/PVE-mods",
@@ -11,7 +11,7 @@
       "language": "Perl",
       "languageColor": "#0298c3",
       "stars": "2,049",
-      "forks": "115",
+      "forks": "116",
       "addStars": "48",
       "contributors": [
         {
@@ -69,6 +69,28 @@
       ]
     },
     {
+      "title": "exiftool/exiftool",
+      "url": "https://github.com/exiftool/exiftool",
+      "description": "ExifTool meta information reader/writer",
+      "language": "Perl",
+      "languageColor": "#0298c3",
+      "stars": "5,376",
+      "forks": "510",
+      "addStars": "138",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/596983?s=40&v=4",
+          "name": "boardhead",
+          "url": "https://github.com/boardhead"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/26515643?s=40&v=4",
+          "name": "r-downing",
+          "url": "https://github.com/r-downing"
+        }
+      ]
+    },
+    {
       "title": "docker-library/repo-info",
       "url": "https://github.com/docker-library/repo-info",
       "description": "Extended information (especially license and layer details) about the published Official Images",
@@ -102,28 +124,6 @@
           "avatar": "https://avatars.githubusercontent.com/u/157178321?s=40&v=4",
           "name": "tianon-sso",
           "url": "https://github.com/tianon-sso"
-        }
-      ]
-    },
-    {
-      "title": "exiftool/exiftool",
-      "url": "https://github.com/exiftool/exiftool",
-      "description": "ExifTool meta information reader/writer",
-      "language": "Perl",
-      "languageColor": "#0298c3",
-      "stars": "5,376",
-      "forks": "510",
-      "addStars": "138",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/596983?s=40&v=4",
-          "name": "boardhead",
-          "url": "https://github.com/boardhead"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/26515643?s=40&v=4",
-          "name": "r-downing",
-          "url": "https://github.com/r-downing"
         }
       ]
     },
@@ -207,7 +207,7 @@
       "description": "cloc counts blank lines, comment lines, and physical lines of source code in many programming languages.",
       "language": "Perl",
       "languageColor": "#0298c3",
-      "stars": "23,713",
+      "stars": "23,714",
       "forks": "1,129",
       "addStars": "80",
       "contributors": [
@@ -244,7 +244,7 @@
       "description": "Web application for archival and reading of manga/doujinshi. Lightweight and Docker-ready for NAS/servers.",
       "language": "Perl",
       "languageColor": "#0298c3",
-      "stars": "3,168",
+      "stars": "3,169",
       "forks": "238",
       "addStars": "33",
       "contributors": [
@@ -272,6 +272,33 @@
           "avatar": "https://avatars.githubusercontent.com/u/10560038?s=40&v=4",
           "name": "xiazeyu",
           "url": "https://github.com/xiazeyu"
+        }
+      ]
+    },
+    {
+      "title": "en-wl/wordlist",
+      "url": "https://github.com/en-wl/wordlist",
+      "description": "English Speller Database (ESDB)",
+      "language": "Perl",
+      "languageColor": "#0298c3",
+      "stars": "575",
+      "forks": "103",
+      "addStars": "12",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1271492?s=40&v=4",
+          "name": "kevina",
+          "url": "https://github.com/kevina"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/3234522?s=40&v=4",
+          "name": "DimitriPapadopoulos",
+          "url": "https://github.com/DimitriPapadopoulos"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/533619?s=40&v=4",
+          "name": "hippietrail",
+          "url": "https://github.com/hippietrail"
         }
       ]
     },

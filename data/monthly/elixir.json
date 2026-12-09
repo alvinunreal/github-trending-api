@@ -2,53 +2,16 @@
   "title": "GitHub Elixir Languages Monthly Trending",
   "description": "Monthly Trending of Elixir Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Wed, 09 Dec 2026 07:13:22 GMT",
+  "pubDate": "Wed, 09 Dec 2026 13:09:46 GMT",
   "items": [
-    {
-      "title": "elixir-lang/elixir",
-      "url": "https://github.com/elixir-lang/elixir",
-      "description": "Simple from zero to scale",
-      "language": "Elixir",
-      "languageColor": "#8847B9",
-      "stars": "26,857",
-      "forks": "3,639",
-      "addStars": "219",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/9582?s=40&v=4",
-          "name": "josevalim",
-          "url": "https://github.com/josevalim"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/9133420?s=40&v=4",
-          "name": "eksperimental",
-          "url": "https://github.com/eksperimental"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/248290?s=40&v=4",
-          "name": "lexmag",
-          "url": "https://github.com/lexmag"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/3890250?s=40&v=4",
-          "name": "whatyouhide",
-          "url": "https://github.com/whatyouhide"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/316890?s=40&v=4",
-          "name": "ericmj",
-          "url": "https://github.com/ericmj"
-        }
-      ]
-    },
     {
       "title": "plausible/analytics",
       "url": "https://github.com/plausible/analytics",
       "description": "Open source, privacy-first web analytics. Lightweight, cookie-free Google Analytics alternative. Self-hosted or cloud.",
       "language": "Elixir",
       "languageColor": "#8847B9",
-      "stars": "30,067",
-      "forks": "1,965",
+      "stars": "30,069",
+      "forks": "1,966",
       "addStars": "316",
       "contributors": [
         {
@@ -79,7 +42,7 @@
       "description": "A self-hosted data logger for your Tesla 🚘 [main maintainer=@JakobLichterfeld]",
       "language": "Elixir",
       "languageColor": "#8847B9",
-      "stars": "9,372",
+      "stars": "9,374",
       "forks": "1,058",
       "addStars": "155",
       "contributors": [
@@ -111,8 +74,8 @@
       "description": "Blockchain explorer for Ethereum based network and a tool for inspecting and analyzing EVM based blockchains.",
       "language": "Elixir",
       "languageColor": "#8847B9",
-      "stars": "4,793",
-      "forks": "3,236",
+      "stars": "4,794",
+      "forks": "3,235",
       "addStars": "30",
       "contributors": [
         {
@@ -134,6 +97,43 @@
           "avatar": "https://avatars.githubusercontent.com/u/298259?s=40&v=4",
           "name": "KronicDeth",
           "url": "https://github.com/KronicDeth"
+        }
+      ]
+    },
+    {
+      "title": "elixir-lang/elixir",
+      "url": "https://github.com/elixir-lang/elixir",
+      "description": "Simple from zero to scale",
+      "language": "Elixir",
+      "languageColor": "#8847B9",
+      "stars": "26,859",
+      "forks": "3,640",
+      "addStars": "219",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/9582?s=40&v=4",
+          "name": "josevalim",
+          "url": "https://github.com/josevalim"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/9133420?s=40&v=4",
+          "name": "eksperimental",
+          "url": "https://github.com/eksperimental"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/248290?s=40&v=4",
+          "name": "lexmag",
+          "url": "https://github.com/lexmag"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/3890250?s=40&v=4",
+          "name": "whatyouhide",
+          "url": "https://github.com/whatyouhide"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/316890?s=40&v=4",
+          "name": "ericmj",
+          "url": "https://github.com/ericmj"
         }
       ]
     },
@@ -207,43 +207,6 @@
       ]
     },
     {
-      "title": "elixir-lsp/elixir-ls",
-      "url": "https://github.com/elixir-lsp/elixir-ls",
-      "description": "A frontend-independent IDE \"smartness\" server for Elixir. Implements the \"Language Server Protocol\" standard and provides debugger support via the \"Debug Adapter Protocol\"",
-      "language": "Elixir",
-      "languageColor": "#8847B9",
-      "stars": "1,788",
-      "forks": "235",
-      "addStars": "10",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1078186?s=40&v=4",
-          "name": "lukaszsamson",
-          "url": "https://github.com/lukaszsamson"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/9973?s=40&v=4",
-          "name": "axelson",
-          "url": "https://github.com/axelson"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/547940?s=40&v=4",
-          "name": "JakeBecker",
-          "url": "https://github.com/JakeBecker"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/55809?s=40&v=4",
-          "name": "scohen",
-          "url": "https://github.com/scohen"
-        }
-      ]
-    },
-    {
       "title": "Tymeslot/tymeslot",
       "url": "https://github.com/Tymeslot/tymeslot",
       "description": "Open-source meeting scheduling platform built with Elixir/Phoenix LiveView. Self-host or use the managed cloud at tymeslot.app.",
@@ -277,6 +240,43 @@
           "avatar": "https://avatars.githubusercontent.com/u/1089554?s=40&v=4",
           "name": "pooh-bear",
           "url": "https://github.com/pooh-bear"
+        }
+      ]
+    },
+    {
+      "title": "elixir-lsp/elixir-ls",
+      "url": "https://github.com/elixir-lsp/elixir-ls",
+      "description": "A frontend-independent IDE \"smartness\" server for Elixir. Implements the \"Language Server Protocol\" standard and provides debugger support via the \"Debug Adapter Protocol\"",
+      "language": "Elixir",
+      "languageColor": "#8847B9",
+      "stars": "1,788",
+      "forks": "233",
+      "addStars": "10",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1078186?s=40&v=4",
+          "name": "lukaszsamson",
+          "url": "https://github.com/lukaszsamson"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/9973?s=40&v=4",
+          "name": "axelson",
+          "url": "https://github.com/axelson"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/547940?s=40&v=4",
+          "name": "JakeBecker",
+          "url": "https://github.com/JakeBecker"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/55809?s=40&v=4",
+          "name": "scohen",
+          "url": "https://github.com/scohen"
         }
       ]
     },
@@ -355,7 +355,7 @@
       "description": "Best free & open source super agent. Always-on, proactive, sessionless. Browser, computer use, files, remote control. Compatible with ChatGPT/codex and claude code. Selfhost your open source alternative to Muse, Dots and Town. Built with Go/Elixir/Lean.",
       "language": "Elixir",
       "languageColor": "#8847B9",
-      "stars": "823",
+      "stars": "826",
       "forks": "69",
       "addStars": "277",
       "contributors": [
@@ -378,6 +378,43 @@
           "avatar": "https://avatars.githubusercontent.com/u/584378?s=40&v=4",
           "name": "pengx17",
           "url": "https://github.com/pengx17"
+        }
+      ]
+    },
+    {
+      "title": "phoenixframework/phoenix_live_view",
+      "url": "https://github.com/phoenixframework/phoenix_live_view",
+      "description": "Rich, real-time user experiences with server-rendered HTML",
+      "language": "Elixir",
+      "languageColor": "#8847B9",
+      "stars": "6,841",
+      "forks": "1,076",
+      "addStars": "12",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/576796?s=40&v=4",
+          "name": "chrismccord",
+          "url": "https://github.com/chrismccord"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/9582?s=40&v=4",
+          "name": "josevalim",
+          "url": "https://github.com/josevalim"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/4116351?s=40&v=4",
+          "name": "SteffenDE",
+          "url": "https://github.com/SteffenDE"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/168677?s=40&v=4",
+          "name": "mcrumm",
+          "url": "https://github.com/mcrumm"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/7374640?s=40&v=4",
+          "name": "snewcomer",
+          "url": "https://github.com/snewcomer"
         }
       ]
     }

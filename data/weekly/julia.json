@@ -2,7 +2,7 @@
   "title": "GitHub Julia Languages Weekly Trending",
   "description": "Weekly Trending of Julia Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Wed, 09 Dec 2026 07:13:22 GMT",
+  "pubDate": "Wed, 09 Dec 2026 13:09:46 GMT",
   "items": [
     {
       "title": "JuliaRegistries/General",
@@ -42,80 +42,6 @@
       ]
     },
     {
-      "title": "JuliaLang/julia",
-      "url": "https://github.com/JuliaLang/julia",
-      "description": "The Julia Programming Language",
-      "language": "Julia",
-      "languageColor": "#a270ba",
-      "stars": "49,331",
-      "forks": "5,977",
-      "addStars": "24",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/744556?s=40&v=4",
-          "name": "JeffBezanson",
-          "url": "https://github.com/JeffBezanson"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/330950?s=40&v=4",
-          "name": "vtjnash",
-          "url": "https://github.com/vtjnash"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/153596?s=40&v=4",
-          "name": "StefanKarpinski",
-          "url": "https://github.com/StefanKarpinski"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/744411?s=40&v=4",
-          "name": "ViralBShah",
-          "url": "https://github.com/ViralBShah"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1291671?s=40&v=4",
-          "name": "Keno",
-          "url": "https://github.com/Keno"
-        }
-      ]
-    },
-    {
-      "title": "trixi-framework/Trixi.jl",
-      "url": "https://github.com/trixi-framework/Trixi.jl",
-      "description": "Trixi.jl: Adaptive high-order numerical simulations of conservation laws in Julia",
-      "language": "Julia",
-      "languageColor": "#a270ba",
-      "stars": "739",
-      "forks": "175",
-      "addStars": "1",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/12693098?s=40&v=4",
-          "name": "ranocha",
-          "url": "https://github.com/ranocha"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/3637659?s=40&v=4",
-          "name": "sloede",
-          "url": "https://github.com/sloede"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/75639095?s=40&v=4",
-          "name": "DanielDoehring",
-          "url": "https://github.com/DanielDoehring"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/25242486?s=40&v=4",
-          "name": "andrewwinters5000",
-          "url": "https://github.com/andrewwinters5000"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/51029046?s=40&v=4",
-          "name": "JoshuaLampert",
-          "url": "https://github.com/JoshuaLampert"
-        }
-      ]
-    },
-    {
       "title": "aviatesk/JETLS.jl",
       "url": "https://github.com/aviatesk/JETLS.jl",
       "description": "A new language server for Julia, enabling modern, compiler-powered tooling.",
@@ -148,34 +74,39 @@
       ]
     },
     {
-      "title": "JuliaGPU/CUDA.jl",
-      "url": "https://github.com/JuliaGPU/CUDA.jl",
-      "description": "CUDA programming in Julia.",
+      "title": "JuliaLang/julia",
+      "url": "https://github.com/JuliaLang/julia",
+      "description": "The Julia Programming Language",
       "language": "Julia",
       "languageColor": "#a270ba",
-      "stars": "1,443",
-      "forks": "288",
-      "addStars": "1",
+      "stars": "49,330",
+      "forks": "5,977",
+      "addStars": "24",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/383068?s=40&v=4",
-          "name": "maleadt",
-          "url": "https://github.com/maleadt"
+          "avatar": "https://avatars.githubusercontent.com/u/744556?s=40&v=4",
+          "name": "JeffBezanson",
+          "url": "https://github.com/JeffBezanson"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/828643?s=40&v=4",
-          "name": "kshyatt",
-          "url": "https://github.com/kshyatt"
+          "avatar": "https://avatars.githubusercontent.com/u/330950?s=40&v=4",
+          "name": "vtjnash",
+          "url": "https://github.com/vtjnash"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/2234614?s=40&v=4",
-          "name": "MikeInnes",
-          "url": "https://github.com/MikeInnes"
+          "avatar": "https://avatars.githubusercontent.com/u/153596?s=40&v=4",
+          "name": "StefanKarpinski",
+          "url": "https://github.com/StefanKarpinski"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/145258?s=40&v=4",
-          "name": "vchuravy",
-          "url": "https://github.com/vchuravy"
+          "avatar": "https://avatars.githubusercontent.com/u/744411?s=40&v=4",
+          "name": "ViralBShah",
+          "url": "https://github.com/ViralBShah"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1291671?s=40&v=4",
+          "name": "Keno",
+          "url": "https://github.com/Keno"
         }
       ]
     },
@@ -213,6 +144,75 @@
           "avatar": "https://avatars.githubusercontent.com/u/13205162?s=40&v=4",
           "name": "tomchor",
           "url": "https://github.com/tomchor"
+        }
+      ]
+    },
+    {
+      "title": "JuliaGPU/CUDA.jl",
+      "url": "https://github.com/JuliaGPU/CUDA.jl",
+      "description": "CUDA programming in Julia.",
+      "language": "Julia",
+      "languageColor": "#a270ba",
+      "stars": "1,443",
+      "forks": "288",
+      "addStars": "1",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/383068?s=40&v=4",
+          "name": "maleadt",
+          "url": "https://github.com/maleadt"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/828643?s=40&v=4",
+          "name": "kshyatt",
+          "url": "https://github.com/kshyatt"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/2234614?s=40&v=4",
+          "name": "MikeInnes",
+          "url": "https://github.com/MikeInnes"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/145258?s=40&v=4",
+          "name": "vchuravy",
+          "url": "https://github.com/vchuravy"
+        }
+      ]
+    },
+    {
+      "title": "trixi-framework/Trixi.jl",
+      "url": "https://github.com/trixi-framework/Trixi.jl",
+      "description": "Trixi.jl: Adaptive high-order numerical simulations of conservation laws in Julia",
+      "language": "Julia",
+      "languageColor": "#a270ba",
+      "stars": "739",
+      "forks": "175",
+      "addStars": "1",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/12693098?s=40&v=4",
+          "name": "ranocha",
+          "url": "https://github.com/ranocha"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/3637659?s=40&v=4",
+          "name": "sloede",
+          "url": "https://github.com/sloede"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/75639095?s=40&v=4",
+          "name": "DanielDoehring",
+          "url": "https://github.com/DanielDoehring"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/25242486?s=40&v=4",
+          "name": "andrewwinters5000",
+          "url": "https://github.com/andrewwinters5000"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/51029046?s=40&v=4",
+          "name": "JoshuaLampert",
+          "url": "https://github.com/JoshuaLampert"
         }
       ]
     }
