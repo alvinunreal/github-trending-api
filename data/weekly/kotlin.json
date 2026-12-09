@@ -2,7 +2,7 @@
   "title": "GitHub Kotlin Languages Weekly Trending",
   "description": "Weekly Trending of Kotlin Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Wed, 09 Dec 2026 13:09:46 GMT",
+  "pubDate": "Wed, 09 Dec 2026 19:09:34 GMT",
   "items": [
     {
       "title": "sudiptacmd/homedroid",
@@ -10,8 +10,8 @@
       "description": "Turn an old Android phone into a home server: SSH, web hosting, Jellyfin with hardware transcoding, Immich, qBittorrent, Home Assistant and a web dashboard. No root.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "2,025",
-      "forks": "171",
+      "stars": "2,157",
+      "forks": "180",
       "addStars": "1,400",
       "contributors": [
         {
@@ -42,8 +42,8 @@
       "description": "A modern, cool, sleek music player. made with <3",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "5,346",
-      "forks": "208",
+      "stars": "5,529",
+      "forks": "212",
       "addStars": "1,596",
       "contributors": [
         {
@@ -79,7 +79,7 @@
       "description": "A feature-rich Shizuku fork with improved setup, reliability, UI, and additional start methods.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "3,454",
+      "stars": "3,476",
       "forks": "123",
       "addStars": "676",
       "contributors": [
@@ -111,8 +111,8 @@
       "description": "Agentic Android launcher: build your own apps and widgets with AI agents, Omarchy themes, Arch Linux without root",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "1,200",
-      "forks": "214",
+      "stars": "1,248",
+      "forks": "215",
       "addStars": "273",
       "contributors": [
         {
@@ -143,13 +143,50 @@
       ]
     },
     {
+      "title": "justshivv/Opentune",
+      "url": "https://github.com/justshivv/Opentune",
+      "description": "A free, open-source Android music app with no ads, synced lyrics, background playback, and customisable themes.",
+      "language": "Kotlin",
+      "languageColor": "#A97BFF",
+      "stars": "1,018",
+      "forks": "96",
+      "addStars": "390",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/78946189?s=40&v=4",
+          "name": "justshivv",
+          "url": "https://github.com/justshivv"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/122277259?s=40&v=4",
+          "name": "aerluc",
+          "url": "https://github.com/aerluc"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/138662351?s=40&v=4",
+          "name": "JelenXP",
+          "url": "https://github.com/JelenXP"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/8469015?s=40&v=4",
+          "name": "ThEMarD",
+          "url": "https://github.com/ThEMarD"
+        }
+      ]
+    },
+    {
       "title": "google-ai-edge/gallery",
       "url": "https://github.com/google-ai-edge/gallery",
       "description": "A gallery that showcases on-device ML/GenAI use cases and allows people to try and use models locally.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "25,663",
-      "forks": "2,897",
+      "stars": "25,665",
+      "forks": "2,896",
       "addStars": "127",
       "contributors": [
         {
@@ -180,8 +217,8 @@
       "description": "优雅、易用、高性能的 PikPak 客户端 | An elegant, easy-to-use, high-performance PikPak client",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "1,736",
-      "forks": "83",
+      "stars": "1,753",
+      "forks": "85",
       "addStars": "449",
       "contributors": [
         {
@@ -217,7 +254,7 @@
       "description": "Android GUI proxy utility (Empowered by sing-box)",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "1,300",
+      "stars": "1,302",
       "forks": "99",
       "addStars": "178",
       "contributors": [
@@ -254,7 +291,7 @@
       "description": "微信聊天记录一键转发到 AI Agent 与 Obsidian 的原生 macOS 工具",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "2,774",
+      "stars": "2,780",
       "forks": "620",
       "addStars": "218",
       "contributors": [
@@ -286,8 +323,8 @@
       "description": "Turn a private Telegram channel into your personal cloud drive. Android, Windows, Linux and macOS, auto backup, optional E2E encryption, built-in file manager and player.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "701",
-      "forks": "88",
+      "stars": "704",
+      "forks": "87",
       "addStars": "85",
       "contributors": [
         {
@@ -323,7 +360,7 @@
       "description": "A free, open-source YouTube Music client for Android.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "3,135",
+      "stars": "3,138",
       "forks": "328",
       "addStars": "217",
       "contributors": [
@@ -350,8 +387,8 @@
       "description": "短信转发器——监控Android手机短信、来电、APP通知，并根据指定规则转发到其他手机：钉钉群自定义机器人、钉钉企业内机器人、企业微信群机器人、飞书机器人、企业微信应用消息、邮箱、bark、webhook、Telegram机器人、Server酱、PushPlus、手机短信等。包括主动控制服务端与客户端，让你轻松远程发短信、查短信、查通话、查话簿、查电量等。（V3.0 新增）PS.这个APK主要是学习与自用，如有BUG请提ISSUE，同时欢迎大家提PR指正",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "29,407",
-      "forks": "3,580",
+      "stars": "29,410",
+      "forks": "3,581",
       "addStars": "232",
       "contributors": [
         {
