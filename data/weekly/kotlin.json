@@ -2,7 +2,7 @@
   "title": "GitHub Kotlin Languages Weekly Trending",
   "description": "Weekly Trending of Kotlin Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Thu, 10 Dec 2026 07:13:56 GMT",
+  "pubDate": "Thu, 10 Dec 2026 13:10:10 GMT",
   "items": [
     {
       "title": "sudiptacmd/homedroid",
@@ -10,8 +10,8 @@
       "description": "Turn an old Android phone into a home server: SSH, web hosting, Jellyfin with hardware transcoding, Immich, qBittorrent, Home Assistant and a web dashboard. No root.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "2,305",
-      "forks": "189",
+      "stars": "2,400",
+      "forks": "196",
       "addStars": "1,459",
       "contributors": [
         {
@@ -47,8 +47,8 @@
       "description": "A modern, cool, sleek music player. made with <3",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "5,726",
-      "forks": "222",
+      "stars": "5,802",
+      "forks": "224",
       "addStars": "2,031",
       "contributors": [
         {
@@ -79,45 +79,13 @@
       ]
     },
     {
-      "title": "rushiranpise/Shizuku-Next",
-      "url": "https://github.com/rushiranpise/Shizuku-Next",
-      "description": "A feature-rich Shizuku fork with improved setup, reliability, UI, and additional start methods.",
-      "language": "Kotlin",
-      "languageColor": "#A97BFF",
-      "stars": "3,497",
-      "forks": "123",
-      "addStars": "730",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/12999176?s=40&v=4",
-          "name": "RikkaW",
-          "url": "https://github.com/RikkaW"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/37355997?s=40&v=4",
-          "name": "rushiranpise",
-          "url": "https://github.com/rushiranpise"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/80229487?s=40&v=4",
-          "name": "thedjchi",
-          "url": "https://github.com/thedjchi"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
-        }
-      ]
-    },
-    {
       "title": "SimonSchubert/omalauncher",
       "url": "https://github.com/SimonSchubert/omalauncher",
       "description": "Agentic Android launcher: build your own apps and widgets with AI agents, Omarchy themes, Arch Linux without root",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "1,288",
-      "forks": "220",
+      "stars": "1,301",
+      "forks": "221",
       "addStars": "363",
       "contributors": [
         {
@@ -148,12 +116,103 @@
       ]
     },
     {
+      "title": "rushiranpise/Shizuku-Next",
+      "url": "https://github.com/rushiranpise/Shizuku-Next",
+      "description": "A feature-rich Shizuku fork with improved setup, reliability, UI, and additional start methods.",
+      "language": "Kotlin",
+      "languageColor": "#A97BFF",
+      "stars": "3,518",
+      "forks": "124",
+      "addStars": "730",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/12999176?s=40&v=4",
+          "name": "RikkaW",
+          "url": "https://github.com/RikkaW"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/37355997?s=40&v=4",
+          "name": "rushiranpise",
+          "url": "https://github.com/rushiranpise"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/80229487?s=40&v=4",
+          "name": "thedjchi",
+          "url": "https://github.com/thedjchi"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        }
+      ]
+    },
+    {
+      "title": "google-ai-edge/gallery",
+      "url": "https://github.com/google-ai-edge/gallery",
+      "description": "A gallery that showcases on-device ML/GenAI use cases and allows people to try and use models locally.",
+      "language": "Kotlin",
+      "languageColor": "#A97BFF",
+      "stars": "25,680",
+      "forks": "2,899",
+      "addStars": "131",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/8752427?s=40&v=4",
+          "name": "jinjingforever",
+          "url": "https://github.com/jinjingforever"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/10928342?s=40&v=4",
+          "name": "zichuan-wei",
+          "url": "https://github.com/zichuan-wei"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/6421220?s=40&v=4",
+          "name": "yishuangP",
+          "url": "https://github.com/yishuangP"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/47220338?s=40&v=4",
+          "name": "yijie-yang",
+          "url": "https://github.com/yijie-yang"
+        }
+      ]
+    },
+    {
+      "title": "EchoMusicApp/Echo-Music",
+      "url": "https://github.com/EchoMusicApp/Echo-Music",
+      "description": "A free, open-source YouTube Music client for Android.",
+      "language": "Kotlin",
+      "languageColor": "#A97BFF",
+      "stars": "3,155",
+      "forks": "330",
+      "addStars": "218",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/147871321?s=40&v=4",
+          "name": "iad1tya",
+          "url": "https://github.com/iad1tya"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/33490327?s=40&v=4",
+          "name": "gerry02",
+          "url": "https://github.com/gerry02"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/85729564?s=40&v=4",
+          "name": "mdakashhossain1",
+          "url": "https://github.com/mdakashhossain1"
+        }
+      ]
+    },
+    {
       "title": "justshivv/Opentune",
       "url": "https://github.com/justshivv/Opentune",
       "description": "A free, open-source Android music app with no ads, synced lyrics, background playback, and customisable themes.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "1,028",
+      "stars": "1,042",
       "forks": "97",
       "addStars": "400",
       "contributors": [
@@ -185,45 +244,13 @@
       ]
     },
     {
-      "title": "google-ai-edge/gallery",
-      "url": "https://github.com/google-ai-edge/gallery",
-      "description": "A gallery that showcases on-device ML/GenAI use cases and allows people to try and use models locally.",
-      "language": "Kotlin",
-      "languageColor": "#A97BFF",
-      "stars": "25,671",
-      "forks": "2,898",
-      "addStars": "131",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/8752427?s=40&v=4",
-          "name": "jinjingforever",
-          "url": "https://github.com/jinjingforever"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/10928342?s=40&v=4",
-          "name": "zichuan-wei",
-          "url": "https://github.com/zichuan-wei"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/6421220?s=40&v=4",
-          "name": "yishuangP",
-          "url": "https://github.com/yishuangP"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/47220338?s=40&v=4",
-          "name": "yijie-yang",
-          "url": "https://github.com/yijie-yang"
-        }
-      ]
-    },
-    {
       "title": "NihilDigit/piko",
       "url": "https://github.com/NihilDigit/piko",
       "description": "优雅、易用、高性能的 PikPak 客户端 | An elegant, easy-to-use, high-performance PikPak client",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "1,758",
-      "forks": "87",
+      "stars": "1,765",
+      "forks": "88",
       "addStars": "540",
       "contributors": [
         {
@@ -254,12 +281,140 @@
       ]
     },
     {
+      "title": "Mahmud0808/TeleDrive",
+      "url": "https://github.com/Mahmud0808/TeleDrive",
+      "description": "Turn a private Telegram channel into your personal cloud drive. Android, Windows, Linux and macOS, auto backup, optional E2E encryption, built-in file manager and player.",
+      "language": "Kotlin",
+      "languageColor": "#A97BFF",
+      "stars": "714",
+      "forks": "89",
+      "addStars": "85",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/29881338?s=40&v=4",
+          "name": "Mahmud0808",
+          "url": "https://github.com/Mahmud0808"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/238694554?s=40&v=4",
+          "name": "heroankit45-afk",
+          "url": "https://github.com/heroankit45-afk"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/297053741?s=40&v=4",
+          "name": "arena-agent",
+          "url": "https://github.com/arena-agent"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/4743772?s=40&v=4",
+          "name": "arryanggaputra",
+          "url": "https://github.com/arryanggaputra"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        }
+      ]
+    },
+    {
+      "title": "LUC4N3X/Levyra-deepsound",
+      "url": "https://github.com/LUC4N3X/Levyra-deepsound",
+      "description": "Made for listening, not logging in. Levyra is an open-source music player for Android and Windows, bringing music discovery, synced lyrics, radio and beautiful artwork together. No ads, no tracking, just music ♫",
+      "language": "Kotlin",
+      "languageColor": "#A97BFF",
+      "stars": "3,582",
+      "forks": "134",
+      "addStars": "731",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/241364318?s=40&v=4",
+          "name": "LUC4N3X",
+          "url": "https://github.com/LUC4N3X"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/455140?s=40&v=4",
+          "name": "mvanhorn",
+          "url": "https://github.com/mvanhorn"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/193658509?s=40&v=4",
+          "name": "Boy-Offi9",
+          "url": "https://github.com/Boy-Offi9"
+        }
+      ]
+    },
+    {
+      "title": "ktorio/ktor",
+      "url": "https://github.com/ktorio/ktor",
+      "description": "Framework for quickly creating connected applications in Kotlin with minimal effort",
+      "language": "Kotlin",
+      "languageColor": "#A97BFF",
+      "stars": "14,595",
+      "forks": "1,340",
+      "addStars": "21",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/762598?s=40&v=4",
+          "name": "cy6erGn0m",
+          "url": "https://github.com/cy6erGn0m"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/4290035?s=40&v=4",
+          "name": "e5l",
+          "url": "https://github.com/e5l"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/616841?s=40&v=4",
+          "name": "orangy",
+          "url": "https://github.com/orangy"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/3684355?s=40&v=4",
+          "name": "osipxd",
+          "url": "https://github.com/osipxd"
+        }
+      ]
+    },
+    {
+      "title": "freestylefly/WeChatBridge",
+      "url": "https://github.com/freestylefly/WeChatBridge",
+      "description": "微信聊天记录一键转发到 AI Agent 与 Obsidian 的原生 macOS 工具",
+      "language": "Kotlin",
+      "languageColor": "#A97BFF",
+      "stars": "2,791",
+      "forks": "622",
+      "addStars": "214",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/332400562?s=40&v=4",
+          "name": "xiangmingAI",
+          "url": "https://github.com/xiangmingAI"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/80250844?s=40&v=4",
+          "name": "Hiwoniu",
+          "url": "https://github.com/Hiwoniu"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/43960064?s=40&v=4",
+          "name": "freestylefly",
+          "url": "https://github.com/freestylefly"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        }
+      ]
+    },
+    {
       "title": "throneproj/ThroneForAndroid",
       "url": "https://github.com/throneproj/ThroneForAndroid",
       "description": "Android GUI proxy utility (Empowered by sing-box)",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "1,307",
+      "stars": "1,310",
       "forks": "100",
       "addStars": "152",
       "contributors": [
@@ -291,136 +446,13 @@
       ]
     },
     {
-      "title": "LUC4N3X/Levyra-deepsound",
-      "url": "https://github.com/LUC4N3X/Levyra-deepsound",
-      "description": "Made for listening, not logging in. Levyra is an open-source music player for Android and Windows, bringing music discovery, synced lyrics, radio and beautiful artwork together. No ads, no tracking, just music ♫",
-      "language": "Kotlin",
-      "languageColor": "#A97BFF",
-      "stars": "3,347",
-      "forks": "103",
-      "addStars": "731",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/241364318?s=40&v=4",
-          "name": "LUC4N3X",
-          "url": "https://github.com/LUC4N3X"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/455140?s=40&v=4",
-          "name": "mvanhorn",
-          "url": "https://github.com/mvanhorn"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/193658509?s=40&v=4",
-          "name": "Boy-Offi9",
-          "url": "https://github.com/Boy-Offi9"
-        }
-      ]
-    },
-    {
-      "title": "freestylefly/WeChatBridge",
-      "url": "https://github.com/freestylefly/WeChatBridge",
-      "description": "微信聊天记录一键转发到 AI Agent 与 Obsidian 的原生 macOS 工具",
-      "language": "Kotlin",
-      "languageColor": "#A97BFF",
-      "stars": "2,787",
-      "forks": "620",
-      "addStars": "214",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/332400562?s=40&v=4",
-          "name": "xiangmingAI",
-          "url": "https://github.com/xiangmingAI"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/80250844?s=40&v=4",
-          "name": "Hiwoniu",
-          "url": "https://github.com/Hiwoniu"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/43960064?s=40&v=4",
-          "name": "freestylefly",
-          "url": "https://github.com/freestylefly"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
-        }
-      ]
-    },
-    {
-      "title": "Mahmud0808/TeleDrive",
-      "url": "https://github.com/Mahmud0808/TeleDrive",
-      "description": "Turn a private Telegram channel into your personal cloud drive. Android, Windows, Linux and macOS, auto backup, optional E2E encryption, built-in file manager and player.",
-      "language": "Kotlin",
-      "languageColor": "#A97BFF",
-      "stars": "707",
-      "forks": "88",
-      "addStars": "85",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/29881338?s=40&v=4",
-          "name": "Mahmud0808",
-          "url": "https://github.com/Mahmud0808"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/238694554?s=40&v=4",
-          "name": "heroankit45-afk",
-          "url": "https://github.com/heroankit45-afk"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/297053741?s=40&v=4",
-          "name": "arena-agent",
-          "url": "https://github.com/arena-agent"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/4743772?s=40&v=4",
-          "name": "arryanggaputra",
-          "url": "https://github.com/arryanggaputra"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
-        }
-      ]
-    },
-    {
-      "title": "EchoMusicApp/Echo-Music",
-      "url": "https://github.com/EchoMusicApp/Echo-Music",
-      "description": "A free, open-source YouTube Music client for Android.",
-      "language": "Kotlin",
-      "languageColor": "#A97BFF",
-      "stars": "3,148",
-      "forks": "329",
-      "addStars": "218",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/147871321?s=40&v=4",
-          "name": "iad1tya",
-          "url": "https://github.com/iad1tya"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/33490327?s=40&v=4",
-          "name": "gerry02",
-          "url": "https://github.com/gerry02"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/85729564?s=40&v=4",
-          "name": "mdakashhossain1",
-          "url": "https://github.com/mdakashhossain1"
-        }
-      ]
-    },
-    {
       "title": "pppscn/SmsForwarder",
       "url": "https://github.com/pppscn/SmsForwarder",
       "description": "短信转发器——监控Android手机短信、来电、APP通知，并根据指定规则转发到其他手机：钉钉群自定义机器人、钉钉企业内机器人、企业微信群机器人、飞书机器人、企业微信应用消息、邮箱、bark、webhook、Telegram机器人、Server酱、PushPlus、手机短信等。包括主动控制服务端与客户端，让你轻松远程发短信、查短信、查通话、查话簿、查电量等。（V3.0 新增）PS.这个APK主要是学习与自用，如有BUG请提ISSUE，同时欢迎大家提PR指正",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "29,413",
-      "forks": "3,585",
+      "stars": "29,429",
+      "forks": "3,587",
       "addStars": "231",
       "contributors": [
         {
@@ -447,6 +479,43 @@
           "avatar": "https://avatars.githubusercontent.com/u/84842989?s=40&v=4",
           "name": "aoe-iu",
           "url": "https://github.com/aoe-iu"
+        }
+      ]
+    },
+    {
+      "title": "mobile-dev-inc/Maestro",
+      "url": "https://github.com/mobile-dev-inc/Maestro",
+      "description": "Painless E2E Automation for Mobile and Web",
+      "language": "Kotlin",
+      "languageColor": "#A97BFF",
+      "stars": "16,680",
+      "forks": "1,051",
+      "addStars": "94",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/2990722?s=40&v=4",
+          "name": "dmitry-zaitsev",
+          "url": "https://github.com/dmitry-zaitsev"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/12881364?s=40&v=4",
+          "name": "amanjeetsingh150",
+          "url": "https://github.com/amanjeetsingh150"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/2117083?s=40&v=4",
+          "name": "Fishbowler",
+          "url": "https://github.com/Fishbowler"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/35415752?s=40&v=4",
+          "name": "proksh",
+          "url": "https://github.com/proksh"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/847683?s=40&v=4",
+          "name": "Leland-Takamine",
+          "url": "https://github.com/Leland-Takamine"
         }
       ]
     }

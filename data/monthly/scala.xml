@@ -3,7 +3,7 @@
     <title>GitHub Scala Languages Monthly Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Monthly Trending of Scala Languages in GitHub</description>
-    <pubDate>Thu, 10 Dec 2026 07:13:56 GMT</pubDate>
+    <pubDate>Thu, 10 Dec 2026 13:10:10 GMT</pubDate>
     <item>
       <title>apache/spark</title>
       <link>https://github.com/apache/spark</link>
@@ -11,8 +11,8 @@
       <guid>https://github.com/apache/spark</guid>
       <language>Scala</language>
       <languageColor>#c22d40</languageColor>
-      <stars>44,761</stars>
-      <forks>29,556</forks>
+      <stars>44,760</stars>
+      <forks>29,559</forks>
       <addStars>403</addStars>
       <contributors>
         <contributor>
@@ -49,8 +49,8 @@
       <guid>https://github.com/lichess-org/lila</guid>
       <language>Scala</language>
       <languageColor>#c22d40</languageColor>
-      <stars>19,106</stars>
-      <forks>2,840</forks>
+      <stars>19,109</stars>
+      <forks>2,839</forks>
       <addStars>177</addStars>
       <contributors>
         <contributor>
@@ -119,6 +119,34 @@
       </contributors>
     </item>
     <item>
+      <title>twitter/the-algorithm</title>
+      <link>https://github.com/twitter/the-algorithm</link>
+      <description>Source code for the X Recommendation Algorithm</description>
+      <guid>https://github.com/twitter/the-algorithm</guid>
+      <language>Scala</language>
+      <languageColor>#c22d40</languageColor>
+      <stars>74,137</stars>
+      <forks>13,212</forks>
+      <addStars>171</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/25687?s=40&amp;v=4</avatar>
+          <name>dzhao</name>
+          <url>https://github.com/dzhao</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/20663776?s=40&amp;v=4</avatar>
+          <name>pouriya</name>
+          <url>https://github.com/pouriya</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/35087590?s=40&amp;v=4</avatar>
+          <name>anqueue</name>
+          <url>https://github.com/anqueue</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
       <title>spotify/scio</title>
       <link>https://github.com/spotify/scio</link>
       <description>A Scala API for Apache Beam and Google Cloud Dataflow.</description>
@@ -157,42 +185,14 @@
       </contributors>
     </item>
     <item>
-      <title>twitter/the-algorithm</title>
-      <link>https://github.com/twitter/the-algorithm</link>
-      <description>Source code for the X Recommendation Algorithm</description>
-      <guid>https://github.com/twitter/the-algorithm</guid>
-      <language>Scala</language>
-      <languageColor>#c22d40</languageColor>
-      <stars>74,136</stars>
-      <forks>13,211</forks>
-      <addStars>171</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/25687?s=40&amp;v=4</avatar>
-          <name>dzhao</name>
-          <url>https://github.com/dzhao</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/20663776?s=40&amp;v=4</avatar>
-          <name>pouriya</name>
-          <url>https://github.com/pouriya</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/35087590?s=40&amp;v=4</avatar>
-          <name>anqueue</name>
-          <url>https://github.com/anqueue</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
       <title>OpenXiangShan/XiangShan</title>
       <link>https://github.com/OpenXiangShan/XiangShan</link>
       <description>Open-source high-performance RISC-V processor</description>
       <guid>https://github.com/OpenXiangShan/XiangShan</guid>
       <language>Scala</language>
       <languageColor>#c22d40</languageColor>
-      <stars>7,460</stars>
-      <forks>998</forks>
+      <stars>7,462</stars>
+      <forks>999</forks>
       <addStars>88</addStars>
       <contributors>
         <contributor>
@@ -230,7 +230,7 @@
       <language>Scala</language>
       <languageColor>#c22d40</languageColor>
       <stars>290</stars>
-      <forks>165</forks>
+      <forks>166</forks>
       <addStars>10</addStars>
       <contributors>
         <contributor>
@@ -343,7 +343,7 @@
       <guid>https://github.com/ucb-bar/gemmini</guid>
       <language>Scala</language>
       <languageColor>#c22d40</languageColor>
-      <stars>1,620</stars>
+      <stars>1,621</stars>
       <forks>314</forks>
       <addStars>57</addStars>
       <contributors>
@@ -375,46 +375,13 @@
       </contributors>
     </item>
     <item>
-      <title>apache/datafusion-comet</title>
-      <link>https://github.com/apache/datafusion-comet</link>
-      <description>Apache DataFusion Comet Spark Accelerator</description>
-      <guid>https://github.com/apache/datafusion-comet</guid>
-      <language>Scala</language>
-      <languageColor>#c22d40</languageColor>
-      <stars>1,333</stars>
-      <forks>430</forks>
-      <addStars>17</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/934084?s=40&amp;v=4</avatar>
-          <name>andygrove</name>
-          <url>https://github.com/andygrove</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/10247224?s=40&amp;v=4</avatar>
-          <name>comphead</name>
-          <url>https://github.com/comphead</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/68855?s=40&amp;v=4</avatar>
-          <name>viirya</name>
-          <url>https://github.com/viirya</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/6855576?s=40&amp;v=4</avatar>
-          <name>mbutrovich</name>
-          <url>https://github.com/mbutrovich</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
       <title>scala-native/scala-native</title>
       <link>https://github.com/scala-native/scala-native</link>
       <description>Your favorite language gets closer to bare metal.</description>
       <guid>https://github.com/scala-native/scala-native</guid>
       <language>Scala</language>
       <languageColor>#c22d40</languageColor>
-      <stars>4,715</stars>
+      <stars>4,716</stars>
       <forks>412</forks>
       <addStars>12</addStars>
       <contributors>
@@ -452,7 +419,7 @@
       <guid>https://github.com/ucb-bar/chipyard</guid>
       <language>Scala</language>
       <languageColor>#c22d40</languageColor>
-      <stars>2,484</stars>
+      <stars>2,485</stars>
       <forks>956</forks>
       <addStars>31</addStars>
       <contributors>
@@ -484,40 +451,35 @@
       </contributors>
     </item>
     <item>
-      <title>joernio/joern</title>
-      <link>https://github.com/joernio/joern</link>
-      <description>Open-source code analysis platform for C/C++/Java/Binary/Javascript/Python/Kotlin based on code property graphs. Discord https://discord.gg/vv4MH284Hc</description>
-      <guid>https://github.com/joernio/joern</guid>
+      <title>apache/datafusion-comet</title>
+      <link>https://github.com/apache/datafusion-comet</link>
+      <description>Apache DataFusion Comet Spark Accelerator</description>
+      <guid>https://github.com/apache/datafusion-comet</guid>
       <language>Scala</language>
       <languageColor>#c22d40</languageColor>
-      <stars>3,703</stars>
-      <forks>480</forks>
-      <addStars>72</addStars>
+      <stars>1,333</stars>
+      <forks>430</forks>
+      <addStars>17</addStars>
       <contributors>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/1417198?s=40&amp;v=4</avatar>
-          <name>max-leuthaeuser</name>
-          <url>https://github.com/max-leuthaeuser</url>
+          <avatar>https://avatars.githubusercontent.com/u/934084?s=40&amp;v=4</avatar>
+          <name>andygrove</name>
+          <url>https://github.com/andygrove</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/1379115?s=40&amp;v=4</avatar>
-          <name>fabsx00</name>
-          <url>https://github.com/fabsx00</url>
+          <avatar>https://avatars.githubusercontent.com/u/10247224?s=40&amp;v=4</avatar>
+          <name>comphead</name>
+          <url>https://github.com/comphead</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/497951?s=40&amp;v=4</avatar>
-          <name>ursachec</name>
-          <url>https://github.com/ursachec</url>
+          <avatar>https://avatars.githubusercontent.com/u/68855?s=40&amp;v=4</avatar>
+          <name>viirya</name>
+          <url>https://github.com/viirya</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/3519109?s=40&amp;v=4</avatar>
-          <name>xavierpinho</name>
-          <url>https://github.com/xavierpinho</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/506752?s=40&amp;v=4</avatar>
-          <name>mpollmeier</name>
-          <url>https://github.com/mpollmeier</url>
+          <avatar>https://avatars.githubusercontent.com/u/6855576?s=40&amp;v=4</avatar>
+          <name>mbutrovich</name>
+          <url>https://github.com/mbutrovich</url>
         </contributor>
       </contributors>
     </item>
@@ -560,40 +522,40 @@
       </contributors>
     </item>
     <item>
-      <title>scala/scala3</title>
-      <link>https://github.com/scala/scala3</link>
-      <description>The Scala 3 compiler, also known as Dotty.</description>
-      <guid>https://github.com/scala/scala3</guid>
+      <title>joernio/joern</title>
+      <link>https://github.com/joernio/joern</link>
+      <description>Open-source code analysis platform for C/C++/Java/Binary/Javascript/Python/Kotlin based on code property graphs. Discord https://discord.gg/vv4MH284Hc</description>
+      <guid>https://github.com/joernio/joern</guid>
       <language>Scala</language>
       <languageColor>#c22d40</languageColor>
-      <stars>6,349</stars>
-      <forks>1,235</forks>
-      <addStars>21</addStars>
+      <stars>3,703</stars>
+      <forks>480</forks>
+      <addStars>72</addStars>
       <contributors>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/795990?s=40&amp;v=4</avatar>
-          <name>odersky</name>
-          <url>https://github.com/odersky</url>
+          <avatar>https://avatars.githubusercontent.com/u/1417198?s=40&amp;v=4</avatar>
+          <name>max-leuthaeuser</name>
+          <url>https://github.com/max-leuthaeuser</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/3648029?s=40&amp;v=4</avatar>
-          <name>nicolasstucki</name>
-          <url>https://github.com/nicolasstucki</url>
+          <avatar>https://avatars.githubusercontent.com/u/1379115?s=40&amp;v=4</avatar>
+          <name>fabsx00</name>
+          <url>https://github.com/fabsx00</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/63430?s=40&amp;v=4</avatar>
-          <name>smarter</name>
-          <url>https://github.com/smarter</url>
+          <avatar>https://avatars.githubusercontent.com/u/497951?s=40&amp;v=4</avatar>
+          <name>ursachec</name>
+          <url>https://github.com/ursachec</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/754633?s=40&amp;v=4</avatar>
-          <name>liufengyun</name>
-          <url>https://github.com/liufengyun</url>
+          <avatar>https://avatars.githubusercontent.com/u/3519109?s=40&amp;v=4</avatar>
+          <name>xavierpinho</name>
+          <url>https://github.com/xavierpinho</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/1084930?s=40&amp;v=4</avatar>
-          <name>DarkDimius</name>
-          <url>https://github.com/DarkDimius</url>
+          <avatar>https://avatars.githubusercontent.com/u/506752?s=40&amp;v=4</avatar>
+          <name>mpollmeier</name>
+          <url>https://github.com/mpollmeier</url>
         </contributor>
       </contributors>
     </item>

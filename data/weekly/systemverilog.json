@@ -2,7 +2,7 @@
   "title": "GitHub Systemverilog Languages Weekly Trending",
   "description": "Weekly Trending of Systemverilog Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Thu, 10 Dec 2026 07:13:56 GMT",
+  "pubDate": "Thu, 10 Dec 2026 13:10:10 GMT",
   "items": [
     {
       "title": "verilator/verilator",
@@ -10,8 +10,8 @@
       "description": "Verilator open-source SystemVerilog simulator and lint system",
       "language": "SystemVerilog",
       "languageColor": "#DAE1C2",
-      "stars": "4,154",
-      "forks": "1,048",
+      "stars": "4,155",
+      "forks": "1,049",
       "addStars": "26",
       "contributors": [
         {
@@ -47,8 +47,8 @@
       "description": "OpenTitan: Open source silicon root of trust",
       "language": "SystemVerilog",
       "languageColor": "#DAE1C2",
-      "stars": "3,832",
-      "forks": "1,192",
+      "stars": "3,833",
+      "forks": "1,193",
       "addStars": "26",
       "contributors": [
         {
@@ -75,43 +75,6 @@
           "avatar": "https://avatars.githubusercontent.com/u/20307557?s=40&v=4",
           "name": "vogelpi",
           "url": "https://github.com/vogelpi"
-        }
-      ]
-    },
-    {
-      "title": "chipsalliance/caliptra-rtl",
-      "url": "https://github.com/chipsalliance/caliptra-rtl",
-      "description": "HW Design Collateral for Caliptra RoT IP",
-      "language": "SystemVerilog",
-      "languageColor": "#DAE1C2",
-      "stars": "170",
-      "forks": "113",
-      "addStars": "6",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/11879229?s=40&v=4",
-          "name": "calebofearth",
-          "url": "https://github.com/calebofearth"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/108370498?s=40&v=4",
-          "name": "Nitsirks",
-          "url": "https://github.com/Nitsirks"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/102058313?s=40&v=4",
-          "name": "mojtaba-bisheh",
-          "url": "https://github.com/mojtaba-bisheh"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/125604693?s=40&v=4",
-          "name": "upadhyayulakiran",
-          "url": "https://github.com/upadhyayulakiran"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/107714838?s=40&v=4",
-          "name": "anjpar",
-          "url": "https://github.com/anjpar"
         }
       ]
     },
@@ -185,6 +148,43 @@
       ]
     },
     {
+      "title": "chipsalliance/caliptra-rtl",
+      "url": "https://github.com/chipsalliance/caliptra-rtl",
+      "description": "HW Design Collateral for Caliptra RoT IP",
+      "language": "SystemVerilog",
+      "languageColor": "#DAE1C2",
+      "stars": "170",
+      "forks": "113",
+      "addStars": "6",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/11879229?s=40&v=4",
+          "name": "calebofearth",
+          "url": "https://github.com/calebofearth"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/108370498?s=40&v=4",
+          "name": "Nitsirks",
+          "url": "https://github.com/Nitsirks"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/102058313?s=40&v=4",
+          "name": "mojtaba-bisheh",
+          "url": "https://github.com/mojtaba-bisheh"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/125604693?s=40&v=4",
+          "name": "upadhyayulakiran",
+          "url": "https://github.com/upadhyayulakiran"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/107714838?s=40&v=4",
+          "name": "anjpar",
+          "url": "https://github.com/anjpar"
+        }
+      ]
+    },
+    {
       "title": "chipsalliance/i3c-core",
       "url": "https://github.com/chipsalliance/i3c-core",
       "description": "",
@@ -218,43 +218,6 @@
           "avatar": "https://avatars.githubusercontent.com/u/120088471?s=40&v=4",
           "name": "mczyz-antmicro",
           "url": "https://github.com/mczyz-antmicro"
-        }
-      ]
-    },
-    {
-      "title": "openhwfoundation/cvfpu",
-      "url": "https://github.com/openhwfoundation/cvfpu",
-      "description": "Parametric floating-point unit with support for standard RISC-V formats and operations as well as transprecision formats.",
-      "language": "SystemVerilog",
-      "languageColor": "#DAE1C2",
-      "stars": "661",
-      "forks": "188",
-      "addStars": "3",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/9446837?s=40&v=4",
-          "name": "michael-platzer",
-          "url": "https://github.com/michael-platzer"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/58440026?s=40&v=4",
-          "name": "IhsaneTahir",
-          "url": "https://github.com/IhsaneTahir"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/55248931?s=40&v=4",
-          "name": "MikeOpenHWGroup",
-          "url": "https://github.com/MikeOpenHWGroup"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/55843305?s=40&v=4",
-          "name": "lucabertaccini",
-          "url": "https://github.com/lucabertaccini"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/18549773?s=40&v=4",
-          "name": "davideschiavone",
-          "url": "https://github.com/davideschiavone"
         }
       ]
     },
@@ -328,39 +291,39 @@
       ]
     },
     {
-      "title": "chipsalliance/adams-bridge",
-      "url": "https://github.com/chipsalliance/adams-bridge",
-      "description": "Post-Quantum Cryptography IP Core (ML-DSA and ML-KEM)",
+      "title": "openhwfoundation/cvfpu",
+      "url": "https://github.com/openhwfoundation/cvfpu",
+      "description": "Parametric floating-point unit with support for standard RISC-V formats and operations as well as transprecision formats.",
       "language": "SystemVerilog",
       "languageColor": "#DAE1C2",
-      "stars": "77",
-      "forks": "23",
-      "addStars": "2",
+      "stars": "661",
+      "forks": "188",
+      "addStars": "3",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/108370498?s=40&v=4",
-          "name": "Nitsirks",
-          "url": "https://github.com/Nitsirks"
+          "avatar": "https://avatars.githubusercontent.com/u/9446837?s=40&v=4",
+          "name": "michael-platzer",
+          "url": "https://github.com/michael-platzer"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/102058313?s=40&v=4",
-          "name": "mojtaba-bisheh",
-          "url": "https://github.com/mojtaba-bisheh"
+          "avatar": "https://avatars.githubusercontent.com/u/58440026?s=40&v=4",
+          "name": "IhsaneTahir",
+          "url": "https://github.com/IhsaneTahir"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/63821295?s=40&v=4",
-          "name": "ekarabu",
-          "url": "https://github.com/ekarabu"
+          "avatar": "https://avatars.githubusercontent.com/u/55248931?s=40&v=4",
+          "name": "MikeOpenHWGroup",
+          "url": "https://github.com/MikeOpenHWGroup"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/125604693?s=40&v=4",
-          "name": "upadhyayulakiran",
-          "url": "https://github.com/upadhyayulakiran"
+          "avatar": "https://avatars.githubusercontent.com/u/55843305?s=40&v=4",
+          "name": "lucabertaccini",
+          "url": "https://github.com/lucabertaccini"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/11879229?s=40&v=4",
-          "name": "calebofearth",
-          "url": "https://github.com/calebofearth"
+          "avatar": "https://avatars.githubusercontent.com/u/18549773?s=40&v=4",
+          "name": "davideschiavone",
+          "url": "https://github.com/davideschiavone"
         }
       ]
     }

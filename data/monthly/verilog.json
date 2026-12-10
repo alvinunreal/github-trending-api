@@ -2,45 +2,8 @@
   "title": "GitHub Verilog Languages Monthly Trending",
   "description": "Monthly Trending of Verilog Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Thu, 10 Dec 2026 07:13:56 GMT",
+  "pubDate": "Thu, 10 Dec 2026 13:10:10 GMT",
   "items": [
-    {
-      "title": "The-OpenROAD-Project/OpenROAD",
-      "url": "https://github.com/The-OpenROAD-Project/OpenROAD",
-      "description": "OpenROAD's unified application implementing an RTL-to-GDS Flow. Documentation at https://openroad.readthedocs.io/en/latest/",
-      "language": "Verilog",
-      "languageColor": "#b2b7f8",
-      "stars": "3,375",
-      "forks": "1,112",
-      "addStars": "99",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/761514?s=40&v=4",
-          "name": "maliberty",
-          "url": "https://github.com/maliberty"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/43450810?s=40&v=4",
-          "name": "eder-matheus",
-          "url": "https://github.com/eder-matheus"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/46405338?s=40&v=4",
-          "name": "gadfort",
-          "url": "https://github.com/gadfort"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/34749589?s=40&v=4",
-          "name": "jjcherry56",
-          "url": "https://github.com/jjcherry56"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/56893454?s=40&v=4",
-          "name": "osamahammad21",
-          "url": "https://github.com/osamahammad21"
-        }
-      ]
-    },
     {
       "title": "steveicarus/iverilog",
       "url": "https://github.com/steveicarus/iverilog",
@@ -70,6 +33,80 @@
           "avatar": "https://avatars.githubusercontent.com/u/4000916?s=40&v=4",
           "name": "martinwhitaker",
           "url": "https://github.com/martinwhitaker"
+        }
+      ]
+    },
+    {
+      "title": "openecos-projects/icsprout55-pdk",
+      "url": "https://github.com/openecos-projects/icsprout55-pdk",
+      "description": "55nm CMOS Open Source PDK for Digital, Analog, and Mixed-Signal Circuit Design. It supports an open-source RTL2GDS workflow for education, research, and silicon prototyping.",
+      "language": "Verilog",
+      "languageColor": "#b2b7f8",
+      "stars": "389",
+      "forks": "40",
+      "addStars": "60",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/4677346?s=40&v=4",
+          "name": "myyerrol",
+          "url": "https://github.com/myyerrol"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/40481052?s=40&v=4",
+          "name": "ZhishengZeng",
+          "url": "https://github.com/ZhishengZeng"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/35290141?s=40&v=4",
+          "name": "Yell-walkalone",
+          "url": "https://github.com/Yell-walkalone"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/19884013?s=40&v=4",
+          "name": "sashimi-yzh",
+          "url": "https://github.com/sashimi-yzh"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/109749469?s=40&v=4",
+          "name": "phsauter",
+          "url": "https://github.com/phsauter"
+        }
+      ]
+    },
+    {
+      "title": "The-OpenROAD-Project/OpenROAD",
+      "url": "https://github.com/The-OpenROAD-Project/OpenROAD",
+      "description": "OpenROAD's unified application implementing an RTL-to-GDS Flow. Documentation at https://openroad.readthedocs.io/en/latest/",
+      "language": "Verilog",
+      "languageColor": "#b2b7f8",
+      "stars": "3,374",
+      "forks": "1,112",
+      "addStars": "99",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/761514?s=40&v=4",
+          "name": "maliberty",
+          "url": "https://github.com/maliberty"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/43450810?s=40&v=4",
+          "name": "eder-matheus",
+          "url": "https://github.com/eder-matheus"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/46405338?s=40&v=4",
+          "name": "gadfort",
+          "url": "https://github.com/gadfort"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/34749589?s=40&v=4",
+          "name": "jjcherry56",
+          "url": "https://github.com/jjcherry56"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/56893454?s=40&v=4",
+          "name": "osamahammad21",
+          "url": "https://github.com/osamahammad21"
         }
       ]
     },
@@ -116,8 +153,8 @@
       "description": "OpenROAD's scripts implementing an RTL-to-GDS Flow. Documentation at https://openroad-flow-scripts.readthedocs.io/en/latest/",
       "language": "Verilog",
       "languageColor": "#b2b7f8",
-      "stars": "841",
-      "forks": "567",
+      "stars": "842",
+      "forks": "569",
       "addStars": "42",
       "contributors": [
         {

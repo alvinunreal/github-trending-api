@@ -2,7 +2,7 @@
   "title": "GitHub Swift Languages Monthly Trending",
   "description": "Monthly Trending of Swift Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Thu, 10 Dec 2026 07:13:56 GMT",
+  "pubDate": "Thu, 10 Dec 2026 13:10:10 GMT",
   "items": [
     {
       "title": "apple/container",
@@ -10,7 +10,7 @@
       "description": "A tool for creating and running Linux containers using lightweight virtual machines on a Mac. It is written in Swift, and optimized for Apple silicon.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "52,292",
+      "stars": "52,297",
       "forks": "1,860",
       "addStars": "1,290",
       "contributors": [
@@ -42,12 +42,44 @@
       ]
     },
     {
+      "title": "FrizzleM/SideInstaller",
+      "url": "https://github.com/FrizzleM/SideInstaller",
+      "description": "An an app that installs Sidestore on iOS 27, fully on-device",
+      "language": "Swift",
+      "languageColor": "#F05138",
+      "stars": "2,725",
+      "forks": "223",
+      "addStars": "1,365",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/182496942?s=40&v=4",
+          "name": "FrizzleM",
+          "url": "https://github.com/FrizzleM"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/235445911?s=40&v=4",
+          "name": "so-5699",
+          "url": "https://github.com/so-5699"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/275405112?s=40&v=4",
+          "name": "kes158",
+          "url": "https://github.com/kes158"
+        }
+      ]
+    },
+    {
       "title": "swiftlang/swift",
       "url": "https://github.com/swiftlang/swift",
       "description": "The Swift Programming Language",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "70,688",
+      "stars": "70,689",
       "forks": "11,046",
       "addStars": "226",
       "contributors": [
@@ -79,45 +111,13 @@
       ]
     },
     {
-      "title": "FrizzleM/SideInstaller",
-      "url": "https://github.com/FrizzleM/SideInstaller",
-      "description": "An an app that installs Sidestore on iOS 27, fully on-device",
-      "language": "Swift",
-      "languageColor": "#F05138",
-      "stars": "2,714",
-      "forks": "223",
-      "addStars": "1,365",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/182496942?s=40&v=4",
-          "name": "FrizzleM",
-          "url": "https://github.com/FrizzleM"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/235445911?s=40&v=4",
-          "name": "so-5699",
-          "url": "https://github.com/so-5699"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/275405112?s=40&v=4",
-          "name": "kes158",
-          "url": "https://github.com/kes158"
-        }
-      ]
-    },
-    {
       "title": "jaywcjlove/awesome-mac",
       "url": "https://github.com/jaywcjlove/awesome-mac",
       "description": " This project is dedicated to collecting high-quality macOS software and organizing them systematically by different categories for easy search and use.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "120,587",
-      "forks": "11,154",
+      "stars": "120,595",
+      "forks": "11,158",
       "addStars": "2,676",
       "contributors": [
         {
@@ -148,7 +148,7 @@
       "description": "A small, fast WebKit browser for macOS, by Office Commun.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "4,680",
+      "stars": "4,683",
       "forks": "569",
       "addStars": "1,863",
       "contributors": [
@@ -180,108 +180,12 @@
       ]
     },
     {
-      "title": "LiveContainer/LiveContainer",
-      "url": "https://github.com/LiveContainer/LiveContainer",
-      "description": "Run iOS apps without actually installing them!",
-      "language": "Swift",
-      "languageColor": "#F05138",
-      "stars": "15,297",
-      "forks": "1,432",
-      "addStars": "1,362",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/60165378?s=40&v=4",
-          "name": "hugeBlack",
-          "url": "https://github.com/hugeBlack"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/40482367?s=40&v=4",
-          "name": "khanhduytran0",
-          "url": "https://github.com/khanhduytran0"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/28908603?s=40&v=4",
-          "name": "Staubgeborener",
-          "url": "https://github.com/Staubgeborener"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/98632439?s=40&v=4",
-          "name": "AppInstalleriOSGH",
-          "url": "https://github.com/AppInstalleriOSGH"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/92153597?s=40&v=4",
-          "name": "fkunn1326",
-          "url": "https://github.com/fkunn1326"
-        }
-      ]
-    },
-    {
-      "title": "frs0n/GestaltEdit",
-      "url": "https://github.com/frs0n/GestaltEdit",
-      "description": "iOS 27 MobileGestalt editor",
-      "language": "Swift",
-      "languageColor": "#F05138",
-      "stars": "1,377",
-      "forks": "108",
-      "addStars": "527",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/222780129?s=40&v=4",
-          "name": "frs0n",
-          "url": "https://github.com/frs0n"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/18650291?s=40&v=4",
-          "name": "lslqtz",
-          "url": "https://github.com/lslqtz"
-        }
-      ]
-    },
-    {
-      "title": "fxgl/steamac",
-      "url": "https://github.com/fxgl/steamac",
-      "description": "Valve's official ARM64 SteamOS in a lightweight VM on Apple Silicon: libkrun + Venus + MoltenVK, controllers, CoreAudio sound",
-      "language": "Swift",
-      "languageColor": "#F05138",
-      "stars": "3,640",
-      "forks": "156",
-      "addStars": "1,153",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/69803283?s=40&v=4",
-          "name": "sergiosoftdev",
-          "url": "https://github.com/sergiosoftdev"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/83829392?s=40&v=4",
-          "name": "nkarnauh",
-          "url": "https://github.com/nkarnauh"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/68372320?s=40&v=4",
-          "name": "StonkGuy",
-          "url": "https://github.com/StonkGuy"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/30120648?s=40&v=4",
-          "name": "HariboApfel",
-          "url": "https://github.com/HariboApfel"
-        }
-      ]
-    },
-    {
       "title": "exelban/stats",
       "url": "https://github.com/exelban/stats",
       "description": "macOS system monitor in your menu bar",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "43,946",
+      "stars": "43,949",
       "forks": "1,691",
       "addStars": "772",
       "contributors": [
@@ -313,13 +217,109 @@
       ]
     },
     {
+      "title": "frs0n/GestaltEdit",
+      "url": "https://github.com/frs0n/GestaltEdit",
+      "description": "iOS 27 MobileGestalt editor",
+      "language": "Swift",
+      "languageColor": "#F05138",
+      "stars": "1,377",
+      "forks": "108",
+      "addStars": "527",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/222780129?s=40&v=4",
+          "name": "frs0n",
+          "url": "https://github.com/frs0n"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/18650291?s=40&v=4",
+          "name": "lslqtz",
+          "url": "https://github.com/lslqtz"
+        }
+      ]
+    },
+    {
+      "title": "fxgl/steamac",
+      "url": "https://github.com/fxgl/steamac",
+      "description": "Valve's official ARM64 SteamOS in a lightweight VM on Apple Silicon: libkrun + Venus + MoltenVK, controllers, CoreAudio sound",
+      "language": "Swift",
+      "languageColor": "#F05138",
+      "stars": "3,642",
+      "forks": "157",
+      "addStars": "1,153",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/69803283?s=40&v=4",
+          "name": "sergiosoftdev",
+          "url": "https://github.com/sergiosoftdev"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/83829392?s=40&v=4",
+          "name": "nkarnauh",
+          "url": "https://github.com/nkarnauh"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/68372320?s=40&v=4",
+          "name": "StonkGuy",
+          "url": "https://github.com/StonkGuy"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/30120648?s=40&v=4",
+          "name": "HariboApfel",
+          "url": "https://github.com/HariboApfel"
+        }
+      ]
+    },
+    {
+      "title": "LiveContainer/LiveContainer",
+      "url": "https://github.com/LiveContainer/LiveContainer",
+      "description": "Run iOS apps without actually installing them!",
+      "language": "Swift",
+      "languageColor": "#F05138",
+      "stars": "15,308",
+      "forks": "1,433",
+      "addStars": "1,362",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/60165378?s=40&v=4",
+          "name": "hugeBlack",
+          "url": "https://github.com/hugeBlack"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/40482367?s=40&v=4",
+          "name": "khanhduytran0",
+          "url": "https://github.com/khanhduytran0"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/28908603?s=40&v=4",
+          "name": "Staubgeborener",
+          "url": "https://github.com/Staubgeborener"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/98632439?s=40&v=4",
+          "name": "AppInstalleriOSGH",
+          "url": "https://github.com/AppInstalleriOSGH"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/92153597?s=40&v=4",
+          "name": "fkunn1326",
+          "url": "https://github.com/fkunn1326"
+        }
+      ]
+    },
+    {
       "title": "slopus/happy",
       "url": "https://github.com/slopus/happy",
       "description": "Orchestrate Claude, Codex and Grok in one app. Open-source (MIT), reuses the subscriptions you already pay for.",
       "language": "Swift",
       "languageColor": "#F05138",
       "stars": "25,024",
-      "forks": "2,174",
+      "forks": "2,176",
       "addStars": "559",
       "contributors": [
         {
@@ -350,45 +350,13 @@
       ]
     },
     {
-      "title": "momenbasel/PureMac",
-      "url": "https://github.com/momenbasel/PureMac",
-      "description": "Free, open-source macOS cleaner. CleanMyMac alternative with zero telemetry. Native SwiftUI, scheduled auto-cleaning, Xcode/Homebrew/system cache cleanup. MIT licensed.",
-      "language": "Swift",
-      "languageColor": "#F05138",
-      "stars": "8,416",
-      "forks": "486",
-      "addStars": "736",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/8724766?s=40&v=4",
-          "name": "momenbasel",
-          "url": "https://github.com/momenbasel"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/79738961?s=40&v=4",
-          "name": "zeck00",
-          "url": "https://github.com/zeck00"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1768446?s=40&v=4",
-          "name": "balcsida",
-          "url": "https://github.com/balcsida"
-        }
-      ]
-    },
-    {
       "title": "TelegramMessenger/Telegram-iOS",
       "url": "https://github.com/TelegramMessenger/Telegram-iOS",
       "description": "Telegram-iOS",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "9,618",
-      "forks": "3,518",
+      "stars": "9,619",
+      "forks": "3,520",
       "addStars": "232",
       "contributors": [
         {
@@ -419,34 +387,103 @@
       ]
     },
     {
-      "title": "github/CopilotForXcode",
-      "url": "https://github.com/github/CopilotForXcode",
-      "description": "AI coding assistant for Xcode",
+      "title": "momenbasel/PureMac",
+      "url": "https://github.com/momenbasel/PureMac",
+      "description": "Free, open-source macOS cleaner. CleanMyMac alternative with zero telemetry. Native SwiftUI, scheduled auto-cleaning, Xcode/Homebrew/system cache cleanup. MIT licensed.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "6,431",
-      "forks": "2,128",
-      "addStars": "69",
+      "stars": "8,424",
+      "forks": "487",
+      "addStars": "736",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/65916846?s=40&v=4",
-          "name": "actions-user",
-          "url": "https://github.com/actions-user"
+          "avatar": "https://avatars.githubusercontent.com/u/8724766?s=40&v=4",
+          "name": "momenbasel",
+          "url": "https://github.com/momenbasel"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/18088142?s=40&v=4",
-          "name": "CroffZ",
-          "url": "https://github.com/CroffZ"
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/1682753?s=40&v=4",
-          "name": "devm33",
-          "url": "https://github.com/devm33"
+          "avatar": "https://avatars.githubusercontent.com/u/79738961?s=40&v=4",
+          "name": "zeck00",
+          "url": "https://github.com/zeck00"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/1051453?s=40&v=4",
-          "name": "eliperkins",
-          "url": "https://github.com/eliperkins"
+          "avatar": "https://avatars.githubusercontent.com/u/1768446?s=40&v=4",
+          "name": "balcsida",
+          "url": "https://github.com/balcsida"
+        }
+      ]
+    },
+    {
+      "title": "maxgoedjen/secretive",
+      "url": "https://github.com/maxgoedjen/secretive",
+      "description": "Protect your SSH keys with your Mac's Secure Enclave",
+      "language": "Swift",
+      "languageColor": "#F05138",
+      "stars": "9,692",
+      "forks": "260",
+      "addStars": "427",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/342665?s=40&v=4",
+          "name": "maxgoedjen",
+          "url": "https://github.com/maxgoedjen"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/136101?s=40&v=4",
+          "name": "mxswd",
+          "url": "https://github.com/mxswd"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/6213818?s=40&v=4",
+          "name": "alongotv",
+          "url": "https://github.com/alongotv"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/11256051?s=40&v=4",
+          "name": "mtardy",
+          "url": "https://github.com/mtardy"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/24569379?s=40&v=4",
+          "name": "paulhdk",
+          "url": "https://github.com/paulhdk"
+        }
+      ]
+    },
+    {
+      "title": "suversal/WrapPin",
+      "url": "https://github.com/suversal/WrapPin",
+      "description": "iOS 27+ 本机虚拟定位与步行路线测试工具",
+      "language": "Swift",
+      "languageColor": "#F05138",
+      "stars": "1,481",
+      "forks": "182",
+      "addStars": "684",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/29352759?s=40&v=4",
+          "name": "suversal",
+          "url": "https://github.com/suversal"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/3839507?s=40&v=4",
+          "name": "svcvit",
+          "url": "https://github.com/svcvit"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/359544232?s=40&v=4",
+          "name": "bohuX",
+          "url": "https://github.com/bohuX"
         }
       ]
     },
@@ -456,8 +493,8 @@
       "description": "Free on-device iOS/iPadOS application manager/installer, using certificates part of the Apple Developer Program.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "5,335",
-      "forks": "516",
+      "stars": "5,342",
+      "forks": "517",
       "addStars": "300",
       "contributors": [
         {
@@ -488,34 +525,34 @@
       ]
     },
     {
-      "title": "suversal/WrapPin",
-      "url": "https://github.com/suversal/WrapPin",
-      "description": "iOS 27+ 本机虚拟定位与步行路线测试工具",
+      "title": "osaurus-ai/osaurus",
+      "url": "https://github.com/osaurus-ai/osaurus",
+      "description": "Own your AI. The open-source agent harness for macOS. Run local or cloud models with persistent memory, skills, tools, and autonomous execution. Built in Swift.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "1,477",
-      "forks": "182",
-      "addStars": "684",
+      "stars": "8,288",
+      "forks": "506",
+      "addStars": "174",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/29352759?s=40&v=4",
-          "name": "suversal",
-          "url": "https://github.com/suversal"
+          "avatar": "https://avatars.githubusercontent.com/u/189663?s=40&v=4",
+          "name": "tpae",
+          "url": "https://github.com/tpae"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
+          "avatar": "https://avatars.githubusercontent.com/u/138501656?s=40&v=4",
+          "name": "jjang-ai",
+          "url": "https://github.com/jjang-ai"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/3839507?s=40&v=4",
-          "name": "svcvit",
-          "url": "https://github.com/svcvit"
+          "avatar": "https://avatars.githubusercontent.com/u/61781996?s=40&v=4",
+          "name": "RaajeevChandran",
+          "url": "https://github.com/RaajeevChandran"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/359544232?s=40&v=4",
-          "name": "bohuX",
-          "url": "https://github.com/bohuX"
+          "avatar": "https://avatars.githubusercontent.com/u/264272563?s=40&v=4",
+          "name": "mimeding",
+          "url": "https://github.com/mimeding"
         }
       ]
     },
@@ -525,7 +562,7 @@
       "description": "Manga reading app for iOS, iPadOS, and macOS",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "4,879",
+      "stars": "4,880",
       "forks": "360",
       "addStars": "178",
       "contributors": [
@@ -553,75 +590,6 @@
           "avatar": "https://avatars.githubusercontent.com/u/61936050?s=40&v=4",
           "name": "dyphire",
           "url": "https://github.com/dyphire"
-        }
-      ]
-    },
-    {
-      "title": "osaurus-ai/osaurus",
-      "url": "https://github.com/osaurus-ai/osaurus",
-      "description": "Own your AI. The open-source agent harness for macOS. Run local or cloud models with persistent memory, skills, tools, and autonomous execution. Built in Swift.",
-      "language": "Swift",
-      "languageColor": "#F05138",
-      "stars": "8,285",
-      "forks": "506",
-      "addStars": "174",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/189663?s=40&v=4",
-          "name": "tpae",
-          "url": "https://github.com/tpae"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/138501656?s=40&v=4",
-          "name": "jjang-ai",
-          "url": "https://github.com/jjang-ai"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/61781996?s=40&v=4",
-          "name": "RaajeevChandran",
-          "url": "https://github.com/RaajeevChandran"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/264272563?s=40&v=4",
-          "name": "mimeding",
-          "url": "https://github.com/mimeding"
-        }
-      ]
-    },
-    {
-      "title": "ggml-org/Llama-macOS",
-      "url": "https://github.com/ggml-org/Llama-macOS",
-      "description": "A cosy home for your LLMs.",
-      "language": "Swift",
-      "languageColor": "#F05138",
-      "stars": "1,949",
-      "forks": "165",
-      "addStars": "206",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/184170?s=40&v=4",
-          "name": "erusev",
-          "url": "https://github.com/erusev"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/326577?s=40&v=4",
-          "name": "julien-c",
-          "url": "https://github.com/julien-c"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/884810?s=40&v=4",
-          "name": "astoilkov",
-          "url": "https://github.com/astoilkov"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/25068?s=40&v=4",
-          "name": "vincentkoc",
-          "url": "https://github.com/vincentkoc"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/37627284?s=40&v=4",
-          "name": "allozaur",
-          "url": "https://github.com/allozaur"
         }
       ]
     }
