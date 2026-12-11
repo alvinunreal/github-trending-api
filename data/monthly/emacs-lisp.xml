@@ -3,7 +3,7 @@
     <title>GitHub Emacs-lisp Languages Monthly Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Monthly Trending of Emacs-lisp Languages in GitHub</description>
-    <pubDate>Fri, 11 Dec 2026 07:13:17 GMT</pubDate>
+    <pubDate>Fri, 11 Dec 2026 13:09:09 GMT</pubDate>
     <item>
       <title>google/styleguide</title>
       <link>https://github.com/google/styleguide</link>
@@ -11,7 +11,7 @@
       <guid>https://github.com/google/styleguide</guid>
       <language>Emacs Lisp</language>
       <languageColor>#c065db</languageColor>
-      <stars>39,933</stars>
+      <stars>39,934</stars>
       <forks>12,911</forks>
       <addStars>161</addStars>
       <contributors>
@@ -76,40 +76,40 @@
       </contributors>
     </item>
     <item>
-      <title>dakra/ghostel</title>
-      <link>https://github.com/dakra/ghostel</link>
-      <description>Terminal emulator powered by libghostty</description>
-      <guid>https://github.com/dakra/ghostel</guid>
+      <title>emacs-mirror/emacs</title>
+      <link>https://github.com/emacs-mirror/emacs</link>
+      <description>Mirror of GNU Emacs</description>
+      <guid>https://github.com/emacs-mirror/emacs</guid>
       <language>Emacs Lisp</language>
       <languageColor>#c065db</languageColor>
-      <stars>1,199</stars>
-      <forks>82</forks>
-      <addStars>64</addStars>
+      <stars>5,265</stars>
+      <forks>1,429</forks>
+      <addStars>33</addStars>
       <contributors>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/574659?s=40&amp;v=4</avatar>
-          <name>dakra</name>
-          <url>https://github.com/dakra</url>
+          <avatar>https://avatars.githubusercontent.com/u/20908835?s=40&amp;v=4</avatar>
+          <name>Eli-Zaretskii</name>
+          <url>https://github.com/Eli-Zaretskii</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/5737870?s=40&amp;v=4</avatar>
-          <name>emil-e</name>
-          <url>https://github.com/emil-e</url>
+          <avatar>https://avatars.githubusercontent.com/u/4054496?s=40&amp;v=4</avatar>
+          <name>rgmorris</name>
+          <url>https://github.com/rgmorris</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
-          <name>claude</name>
-          <url>https://github.com/claude</url>
+          <avatar>https://avatars.githubusercontent.com/u/3629383?s=40&amp;v=4</avatar>
+          <name>monnier</name>
+          <url>https://github.com/monnier</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/2631472?s=40&amp;v=4</avatar>
-          <name>kiennq</name>
-          <url>https://github.com/kiennq</url>
+          <avatar>https://avatars.githubusercontent.com/u/572024?s=40&amp;v=4</avatar>
+          <name>eggert</name>
+          <url>https://github.com/eggert</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/44319627?s=40&amp;v=4</avatar>
-          <name>Cianidos</name>
-          <url>https://github.com/Cianidos</url>
+          <avatar>https://avatars.githubusercontent.com/u/553982?s=40&amp;v=4</avatar>
+          <name>larsmagne</name>
+          <url>https://github.com/larsmagne</url>
         </contributor>
       </contributors>
     </item>
@@ -152,44 +152,6 @@
       </contributors>
     </item>
     <item>
-      <title>emacs-mirror/emacs</title>
-      <link>https://github.com/emacs-mirror/emacs</link>
-      <description>Mirror of GNU Emacs</description>
-      <guid>https://github.com/emacs-mirror/emacs</guid>
-      <language>Emacs Lisp</language>
-      <languageColor>#c065db</languageColor>
-      <stars>5,265</stars>
-      <forks>1,429</forks>
-      <addStars>33</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/20908835?s=40&amp;v=4</avatar>
-          <name>Eli-Zaretskii</name>
-          <url>https://github.com/Eli-Zaretskii</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/4054496?s=40&amp;v=4</avatar>
-          <name>rgmorris</name>
-          <url>https://github.com/rgmorris</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/3629383?s=40&amp;v=4</avatar>
-          <name>monnier</name>
-          <url>https://github.com/monnier</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/572024?s=40&amp;v=4</avatar>
-          <name>eggert</name>
-          <url>https://github.com/eggert</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/553982?s=40&amp;v=4</avatar>
-          <name>larsmagne</name>
-          <url>https://github.com/larsmagne</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
       <title>melpa/melpa</title>
       <link>https://github.com/melpa/melpa</link>
       <description>Recipes and build machinery for the biggest Emacs package repo</description>
@@ -224,6 +186,44 @@
           <avatar>https://avatars.githubusercontent.com/u/3079551?s=40&amp;v=4</avatar>
           <name>yasuyk</name>
           <url>https://github.com/yasuyk</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>company-mode/company-mode</title>
+      <link>https://github.com/company-mode/company-mode</link>
+      <description>Modular in-buffer completion framework for Emacs</description>
+      <guid>https://github.com/company-mode/company-mode</guid>
+      <language>Emacs Lisp</language>
+      <languageColor>#c065db</languageColor>
+      <stars>2,290</stars>
+      <forks>240</forks>
+      <addStars>5</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/271877?s=40&amp;v=4</avatar>
+          <name>dgutov</name>
+          <url>https://github.com/dgutov</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/81999?s=40&amp;v=4</avatar>
+          <name>nschum</name>
+          <url>https://github.com/nschum</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/296460?s=40&amp;v=4</avatar>
+          <name>yugaego</name>
+          <url>https://github.com/yugaego</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/321194?s=40&amp;v=4</avatar>
+          <name>nikital</name>
+          <url>https://github.com/nikital</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/3629383?s=40&amp;v=4</avatar>
+          <name>monnier</name>
+          <url>https://github.com/monnier</url>
         </contributor>
       </contributors>
     </item>

@@ -3,7 +3,7 @@
     <title>GitHub Mlir Languages Weekly Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Weekly Trending of Mlir Languages in GitHub</description>
-    <pubDate>Fri, 11 Dec 2026 07:13:17 GMT</pubDate>
+    <pubDate>Fri, 11 Dec 2026 13:09:09 GMT</pubDate>
     <item>
       <title>triton-lang/triton</title>
       <link>https://github.com/triton-lang/triton</link>
@@ -11,7 +11,7 @@
       <guid>https://github.com/triton-lang/triton</guid>
       <language>MLIR</language>
       <languageColor>#5EC8DB</languageColor>
-      <stars>20,737</stars>
+      <stars>20,739</stars>
       <forks>3,501</forks>
       <addStars>56</addStars>
       <contributors>
@@ -81,34 +81,6 @@
       </contributors>
     </item>
     <item>
-      <title>google/heir</title>
-      <link>https://github.com/google/heir</link>
-      <description>The compiler for homomorphic encryption</description>
-      <guid>https://github.com/google/heir</guid>
-      <language>MLIR</language>
-      <languageColor>#5EC8DB</languageColor>
-      <stars>959</stars>
-      <forks>186</forks>
-      <addStars>3</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/2467754?s=40&amp;v=4</avatar>
-          <name>j2kun</name>
-          <url>https://github.com/j2kun</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/32201506?s=40&amp;v=4</avatar>
-          <name>copybara-github</name>
-          <url>https://github.com/copybara-github</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/5194569?s=40&amp;v=4</avatar>
-          <name>asraa</name>
-          <url>https://github.com/asraa</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
       <title>intel/intel-xpu-backend-for-triton</title>
       <link>https://github.com/intel/intel-xpu-backend-for-triton</link>
       <description>OpenAI Triton backend for Intel® GPUs</description>
@@ -147,35 +119,30 @@
       </contributors>
     </item>
     <item>
-      <title>EnzymeAD/Enzyme-JAX</title>
-      <link>https://github.com/EnzymeAD/Enzyme-JAX</link>
-      <description>Custom Bindings for Enzyme Automatic Differentiation Tool and Interfacing with JAX.</description>
-      <guid>https://github.com/EnzymeAD/Enzyme-JAX</guid>
+      <title>google/heir</title>
+      <link>https://github.com/google/heir</link>
+      <description>The compiler for homomorphic encryption</description>
+      <guid>https://github.com/google/heir</guid>
       <language>MLIR</language>
       <languageColor>#5EC8DB</languageColor>
-      <stars>143</stars>
-      <forks>63</forks>
-      <addStars>2</addStars>
+      <stars>959</stars>
+      <forks>185</forks>
+      <addStars>3</addStars>
       <contributors>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/1260124?s=40&amp;v=4</avatar>
-          <name>wsmoses</name>
-          <url>https://github.com/wsmoses</url>
+          <avatar>https://avatars.githubusercontent.com/u/2467754?s=40&amp;v=4</avatar>
+          <name>j2kun</name>
+          <url>https://github.com/j2kun</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
-          <name>claude</name>
-          <url>https://github.com/claude</url>
+          <avatar>https://avatars.githubusercontent.com/u/32201506?s=40&amp;v=4</avatar>
+          <name>copybara-github</name>
+          <url>https://github.com/copybara-github</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/30564094?s=40&amp;v=4</avatar>
-          <name>avik-pal</name>
-          <url>https://github.com/avik-pal</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/9824244?s=40&amp;v=4</avatar>
-          <name>Pangoraw</name>
-          <url>https://github.com/Pangoraw</url>
+          <avatar>https://avatars.githubusercontent.com/u/5194569?s=40&amp;v=4</avatar>
+          <name>asraa</name>
+          <url>https://github.com/asraa</url>
         </contributor>
       </contributors>
     </item>
@@ -214,6 +181,39 @@
           <avatar>https://avatars.githubusercontent.com/u/154359538?s=40&amp;v=4</avatar>
           <name>abhigunj</name>
           <url>https://github.com/abhigunj</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>EnzymeAD/Enzyme-JAX</title>
+      <link>https://github.com/EnzymeAD/Enzyme-JAX</link>
+      <description>Custom Bindings for Enzyme Automatic Differentiation Tool and Interfacing with JAX.</description>
+      <guid>https://github.com/EnzymeAD/Enzyme-JAX</guid>
+      <language>MLIR</language>
+      <languageColor>#5EC8DB</languageColor>
+      <stars>143</stars>
+      <forks>63</forks>
+      <addStars>2</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/1260124?s=40&amp;v=4</avatar>
+          <name>wsmoses</name>
+          <url>https://github.com/wsmoses</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
+          <name>claude</name>
+          <url>https://github.com/claude</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/30564094?s=40&amp;v=4</avatar>
+          <name>avik-pal</name>
+          <url>https://github.com/avik-pal</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/9824244?s=40&amp;v=4</avatar>
+          <name>Pangoraw</name>
+          <url>https://github.com/Pangoraw</url>
         </contributor>
       </contributors>
     </item>

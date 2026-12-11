@@ -2,7 +2,7 @@
   "title": "GitHub Qml Languages Weekly Trending",
   "description": "Weekly Trending of Qml Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Fri, 11 Dec 2026 07:13:17 GMT",
+  "pubDate": "Fri, 11 Dec 2026 13:09:09 GMT",
   "items": [
     {
       "title": "0-ss/MacShell",
@@ -10,7 +10,7 @@
       "description": "MacOS Tahoe-like shell for Hyprland",
       "language": "QML",
       "languageColor": "#44a51c",
-      "stars": "573",
+      "stars": "574",
       "forks": "57",
       "addStars": "114",
       "contributors": [
@@ -42,12 +42,49 @@
       ]
     },
     {
+      "title": "status-im/status-app",
+      "url": "https://github.com/status-im/status-app",
+      "description": "Status App client made in Nim & QML",
+      "language": "QML",
+      "languageColor": "#44a51c",
+      "stars": "377",
+      "forks": "101",
+      "addStars": "1",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/11926403?s=40&v=4",
+          "name": "jrainville",
+          "url": "https://github.com/jrainville"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/20650004?s=40&v=4",
+          "name": "micieslak",
+          "url": "https://github.com/micieslak"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/5377645?s=40&v=4",
+          "name": "caybro",
+          "url": "https://github.com/caybro"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1106587?s=40&v=4",
+          "name": "richard-ramos",
+          "url": "https://github.com/richard-ramos"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/445106?s=40&v=4",
+          "name": "0x-r4bbit",
+          "url": "https://github.com/0x-r4bbit"
+        }
+      ]
+    },
+    {
       "title": "Sn3akyy1/lucid",
       "url": "https://github.com/Sn3akyy1/lucid",
       "description": "A dynamic desktop shell for Hyprland",
       "language": "QML",
       "languageColor": "#44a51c",
-      "stars": "457",
+      "stars": "458",
       "forks": "28",
       "addStars": "40",
       "contributors": [
@@ -116,86 +153,12 @@
       ]
     },
     {
-      "title": "status-im/status-app",
-      "url": "https://github.com/status-im/status-app",
-      "description": "Status App client made in Nim & QML",
-      "language": "QML",
-      "languageColor": "#44a51c",
-      "stars": "377",
-      "forks": "101",
-      "addStars": "1",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/11926403?s=40&v=4",
-          "name": "jrainville",
-          "url": "https://github.com/jrainville"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/20650004?s=40&v=4",
-          "name": "micieslak",
-          "url": "https://github.com/micieslak"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/5377645?s=40&v=4",
-          "name": "caybro",
-          "url": "https://github.com/caybro"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1106587?s=40&v=4",
-          "name": "richard-ramos",
-          "url": "https://github.com/richard-ramos"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/445106?s=40&v=4",
-          "name": "0x-r4bbit",
-          "url": "https://github.com/0x-r4bbit"
-        }
-      ]
-    },
-    {
-      "title": "end-4/dots-hyprland",
-      "url": "https://github.com/end-4/dots-hyprland",
-      "description": "Usability-first dotfiles",
-      "language": "QML",
-      "languageColor": "#44a51c",
-      "stars": "16,865",
-      "forks": "1,449",
-      "addStars": "69",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/97237370?s=40&v=4",
-          "name": "end-4",
-          "url": "https://github.com/end-4"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/129247596?s=40&v=4",
-          "name": "clsty",
-          "url": "https://github.com/clsty"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/84292598?s=40&v=4",
-          "name": "jwihardi",
-          "url": "https://github.com/jwihardi"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/173799252?s=40&v=4",
-          "name": "vaguesyntax",
-          "url": "https://github.com/vaguesyntax"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/45454768?s=40&v=4",
-          "name": "H0mire",
-          "url": "https://github.com/H0mire"
-        }
-      ]
-    },
-    {
       "title": "Darkkal44/qylock",
       "url": "https://github.com/Darkkal44/qylock",
       "description": "A cozy collection of sddm-themes & quickshell lockscreen setups.",
       "language": "QML",
       "languageColor": "#44a51c",
-      "stars": "3,320",
+      "stars": "3,322",
       "forks": "133",
       "addStars": "81",
       "contributors": [
@@ -232,7 +195,7 @@
       "description": "A fluid, morphing shell for your Linux desktop",
       "language": "QML",
       "languageColor": "#44a51c",
-      "stars": "13,706",
+      "stars": "13,709",
       "forks": "1,052",
       "addStars": "96",
       "contributors": [
@@ -255,6 +218,43 @@
           "avatar": "https://avatars.githubusercontent.com/u/5213174?s=40&v=4",
           "name": "PixelKhaos",
           "url": "https://github.com/PixelKhaos"
+        }
+      ]
+    },
+    {
+      "title": "end-4/dots-hyprland",
+      "url": "https://github.com/end-4/dots-hyprland",
+      "description": "Usability-first dotfiles",
+      "language": "QML",
+      "languageColor": "#44a51c",
+      "stars": "16,868",
+      "forks": "1,449",
+      "addStars": "69",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/97237370?s=40&v=4",
+          "name": "end-4",
+          "url": "https://github.com/end-4"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/129247596?s=40&v=4",
+          "name": "clsty",
+          "url": "https://github.com/clsty"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/84292598?s=40&v=4",
+          "name": "jwihardi",
+          "url": "https://github.com/jwihardi"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/173799252?s=40&v=4",
+          "name": "vaguesyntax",
+          "url": "https://github.com/vaguesyntax"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/45454768?s=40&v=4",
+          "name": "H0mire",
+          "url": "https://github.com/H0mire"
         }
       ]
     },
@@ -296,44 +296,12 @@
       ]
     },
     {
-      "title": "barry-ran/QuickDesk",
-      "url": "https://github.com/barry-ran/QuickDesk",
-      "description": "QuickDesk is the first AI-native remote desktop — an open-source, free application with a built-in MCP (Model Context Protocol) Server that lets any AI agent see and control remote computers.",
-      "language": "QML",
-      "languageColor": "#44a51c",
-      "stars": "639",
-      "forks": "104",
-      "addStars": "14",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/18702692?s=40&v=4",
-          "name": "barry-ran",
-          "url": "https://github.com/barry-ran"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/541077?s=40&v=4",
-          "name": "qwe12369",
-          "url": "https://github.com/qwe12369"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/54714341?s=40&v=4",
-          "name": "h88782481",
-          "url": "https://github.com/h88782481"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/14138706?s=40&v=4",
-          "name": "Chrys4lisfag",
-          "url": "https://github.com/Chrys4lisfag"
-        }
-      ]
-    },
-    {
       "title": "ilyamiro/serpantinum",
       "url": "https://github.com/ilyamiro/serpantinum",
       "description": "A shell for wayland compositors",
       "language": "QML",
       "languageColor": "#44a51c",
-      "stars": "7,983",
+      "stars": "7,984",
       "forks": "399",
       "addStars": "78",
       "contributors": [
@@ -407,7 +375,7 @@
       "description": "A highly tasteful Linux-theme, reminiscent of art-nouveau and old drawings related to astronomy, science, and mythology.",
       "language": "QML",
       "languageColor": "#44a51c",
-      "stars": "1,159",
+      "stars": "1,160",
       "forks": "26",
       "addStars": "13",
       "contributors": [

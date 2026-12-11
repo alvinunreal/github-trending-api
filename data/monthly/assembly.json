@@ -2,7 +2,7 @@
   "title": "GitHub Assembly Languages Monthly Trending",
   "description": "Monthly Trending of Assembly Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Fri, 11 Dec 2026 07:13:17 GMT",
+  "pubDate": "Fri, 11 Dec 2026 13:09:09 GMT",
   "items": [
     {
       "title": "ThirteenAG/GTAIV.EFLC.FusionFix",
@@ -10,7 +10,7 @@
       "description": "This project aims to fix or address some issues in Grand Theft Auto IV: The Complete Edition",
       "language": "Assembly",
       "languageColor": "#6E4C13",
-      "stars": "3,792",
+      "stars": "3,795",
       "forks": "136",
       "addStars": "283",
       "contributors": [
@@ -38,6 +38,33 @@
           "avatar": "https://avatars.githubusercontent.com/u/41953894?s=40&v=4",
           "name": "sTc2201",
           "url": "https://github.com/sTc2201"
+        }
+      ]
+    },
+    {
+      "title": "ROCm/rocm-libraries",
+      "url": "https://github.com/ROCm/rocm-libraries",
+      "description": "super repo for rocm libraries",
+      "language": "Assembly",
+      "languageColor": "#6E4C13",
+      "stars": "495",
+      "forks": "503",
+      "addStars": "32",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/31079890?s=40&v=4",
+          "name": "ntrost57",
+          "url": "https://github.com/ntrost57"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/63608002?s=40&v=4",
+          "name": "cgmillette",
+          "url": "https://github.com/cgmillette"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/2676255?s=40&v=4",
+          "name": "KKyang",
+          "url": "https://github.com/KKyang"
         }
       ]
     },
@@ -79,33 +106,6 @@
       ]
     },
     {
-      "title": "ROCm/rocm-libraries",
-      "url": "https://github.com/ROCm/rocm-libraries",
-      "description": "super repo for rocm libraries",
-      "language": "Assembly",
-      "languageColor": "#6E4C13",
-      "stars": "495",
-      "forks": "503",
-      "addStars": "32",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/31079890?s=40&v=4",
-          "name": "ntrost57",
-          "url": "https://github.com/ntrost57"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/63608002?s=40&v=4",
-          "name": "cgmillette",
-          "url": "https://github.com/cgmillette"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/2676255?s=40&v=4",
-          "name": "KKyang",
-          "url": "https://github.com/KKyang"
-        }
-      ]
-    },
-    {
       "title": "apple/swift-crypto",
       "url": "https://github.com/apple/swift-crypto",
       "description": "Open-source implementation of a substantial portion of the API of Apple CryptoKit suitable for use on all Swift supported platforms.",
@@ -143,43 +143,6 @@
       ]
     },
     {
-      "title": "openhwfoundation/cva6",
-      "url": "https://github.com/openhwfoundation/cva6",
-      "description": "The CORE-V CVA6 is a highly configurable, 6-stage RISC-V core for both application and embedded applications. Application class configurations are capable of booting Linux.",
-      "language": "Assembly",
-      "languageColor": "#6E4C13",
-      "stars": "3,243",
-      "forks": "1,082",
-      "addStars": "58",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/55248931?s=40&v=4",
-          "name": "MikeOpenHWGroup",
-          "url": "https://github.com/MikeOpenHWGroup"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/56401023?s=40&v=4",
-          "name": "strichmo",
-          "url": "https://github.com/strichmo"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/56552370?s=40&v=4",
-          "name": "JeanRochCoulon",
-          "url": "https://github.com/JeanRochCoulon"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/58192903?s=40&v=4",
-          "name": "yanicasa",
-          "url": "https://github.com/yanicasa"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/75431602?s=40&v=4",
-          "name": "silabs-robin",
-          "url": "https://github.com/silabs-robin"
-        }
-      ]
-    },
-    {
       "title": "apache/arrow-go",
       "url": "https://github.com/apache/arrow-go",
       "description": "Official Go implementation of Apache Arrow",
@@ -212,12 +175,81 @@
       ]
     },
     {
+      "title": "riscv/riscv-arch-test",
+      "url": "https://github.com/riscv/riscv-arch-test",
+      "description": "The RISC-V Architectural Certification Tests (ACTs) are a set of assembly language tests designed to certify that a design faithfully implements the RISC-V specification.",
+      "language": "Assembly",
+      "languageColor": "#6E4C13",
+      "stars": "827",
+      "forks": "400",
+      "addStars": "17",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/25440394?s=40&v=4",
+          "name": "jordancarlin",
+          "url": "https://github.com/jordancarlin"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/74973295?s=40&v=4",
+          "name": "davidharrishmc",
+          "url": "https://github.com/davidharrishmc"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/55623682?s=40&v=4",
+          "name": "UmerShahidengr",
+          "url": "https://github.com/UmerShahidengr"
+        }
+      ]
+    },
+    {
+      "title": "openhwfoundation/cva6",
+      "url": "https://github.com/openhwfoundation/cva6",
+      "description": "The CORE-V CVA6 is a highly configurable, 6-stage RISC-V core for both application and embedded applications. Application class configurations are capable of booting Linux.",
+      "language": "Assembly",
+      "languageColor": "#6E4C13",
+      "stars": "3,244",
+      "forks": "1,081",
+      "addStars": "58",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/55248931?s=40&v=4",
+          "name": "MikeOpenHWGroup",
+          "url": "https://github.com/MikeOpenHWGroup"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/56401023?s=40&v=4",
+          "name": "strichmo",
+          "url": "https://github.com/strichmo"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/56552370?s=40&v=4",
+          "name": "JeanRochCoulon",
+          "url": "https://github.com/JeanRochCoulon"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/58192903?s=40&v=4",
+          "name": "yanicasa",
+          "url": "https://github.com/yanicasa"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/75431602?s=40&v=4",
+          "name": "silabs-robin",
+          "url": "https://github.com/silabs-robin"
+        }
+      ]
+    },
+    {
       "title": "BLAKE3-team/BLAKE3",
       "url": "https://github.com/BLAKE3-team/BLAKE3",
       "description": "the official Rust and C implementations of the BLAKE3 cryptographic hash function",
       "language": "Assembly",
       "languageColor": "#6E4C13",
-      "stars": "6,572",
+      "stars": "6,574",
       "forks": "504",
       "addStars": "67",
       "contributors": [
@@ -286,39 +318,39 @@
       ]
     },
     {
-      "title": "cemu-project/cemu_graphic_packs",
-      "url": "https://github.com/cemu-project/cemu_graphic_packs",
-      "description": "Community Graphic Packs for Cemu",
+      "title": "vxunderground/MalwareSourceCode",
+      "url": "https://github.com/vxunderground/MalwareSourceCode",
+      "description": "Collection of malware source code for a variety of platforms in an array of different programming languages.",
       "language": "Assembly",
       "languageColor": "#6E4C13",
-      "stars": "1,490",
-      "forks": "606",
-      "addStars": "14",
+      "stars": "19,002",
+      "forks": "2,108",
+      "addStars": "114",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/15317421?s=40&v=4",
-          "name": "RagdollClash",
-          "url": "https://github.com/RagdollClash"
+          "avatar": "https://avatars.githubusercontent.com/u/57078196?s=40&v=4",
+          "name": "vxunderground",
+          "url": "https://github.com/vxunderground"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/25286924?s=40&v=4",
-          "name": "getdls",
-          "url": "https://github.com/getdls"
+          "avatar": "https://avatars.githubusercontent.com/u/25308360?s=40&v=4",
+          "name": "TheDuchy",
+          "url": "https://github.com/TheDuchy"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/26669564?s=40&v=4",
-          "name": "Crementif",
-          "url": "https://github.com/Crementif"
+          "avatar": "https://avatars.githubusercontent.com/u/7806106?s=40&v=4",
+          "name": "f0wl",
+          "url": "https://github.com/f0wl"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/1132278?s=40&v=4",
-          "name": "JamieeLee",
-          "url": "https://github.com/JamieeLee"
+          "avatar": "https://avatars.githubusercontent.com/u/26669887?s=40&v=4",
+          "name": "luca364",
+          "url": "https://github.com/luca364"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/6061770?s=40&v=4",
-          "name": "alexkiri",
-          "url": "https://github.com/alexkiri"
+          "avatar": "https://avatars.githubusercontent.com/u/32627482?s=40&v=4",
+          "name": "EduApps-CDG",
+          "url": "https://github.com/EduApps-CDG"
         }
       ]
     },
@@ -360,6 +392,43 @@
       ]
     },
     {
+      "title": "cemu-project/cemu_graphic_packs",
+      "url": "https://github.com/cemu-project/cemu_graphic_packs",
+      "description": "Community Graphic Packs for Cemu",
+      "language": "Assembly",
+      "languageColor": "#6E4C13",
+      "stars": "1,490",
+      "forks": "606",
+      "addStars": "14",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/15317421?s=40&v=4",
+          "name": "RagdollClash",
+          "url": "https://github.com/RagdollClash"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/25286924?s=40&v=4",
+          "name": "getdls",
+          "url": "https://github.com/getdls"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/26669564?s=40&v=4",
+          "name": "Crementif",
+          "url": "https://github.com/Crementif"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1132278?s=40&v=4",
+          "name": "JamieeLee",
+          "url": "https://github.com/JamieeLee"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/6061770?s=40&v=4",
+          "name": "alexkiri",
+          "url": "https://github.com/alexkiri"
+        }
+      ]
+    },
+    {
       "title": "bitdump/BLHeli",
       "url": "https://github.com/bitdump/BLHeli",
       "description": "BLHeli for brushless ESC firmware",
@@ -397,49 +466,12 @@
       ]
     },
     {
-      "title": "hiteshchoudhary/open-source-contribution",
-      "url": "https://github.com/hiteshchoudhary/open-source-contribution",
-      "description": "A repo to contribute in open source via README only. A dream repo for open source beginner",
-      "language": "Assembly",
-      "languageColor": "#6E4C13",
-      "stars": "551",
-      "forks": "1,768",
-      "addStars": "5",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/11613311?s=40&v=4",
-          "name": "hiteshchoudhary",
-          "url": "https://github.com/hiteshchoudhary"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/96916559?s=40&v=4",
-          "name": "devHksingh",
-          "url": "https://github.com/devHksingh"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/110806514?s=40&v=4",
-          "name": "insshubh",
-          "url": "https://github.com/insshubh"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/67459148?s=40&v=4",
-          "name": "lav1shkumar",
-          "url": "https://github.com/lav1shkumar"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/84187671?s=40&v=4",
-          "name": "You218",
-          "url": "https://github.com/You218"
-        }
-      ]
-    },
-    {
       "title": "virtualagc/virtualagc",
       "url": "https://github.com/virtualagc/virtualagc",
       "description": "Virtual Apollo Guidance Computer (AGC) software",
       "language": "Assembly",
       "languageColor": "#6E4C13",
-      "stars": "3,403",
+      "stars": "3,404",
       "forks": "432",
       "addStars": "57",
       "contributors": [
@@ -471,39 +503,39 @@
       ]
     },
     {
-      "title": "vxunderground/MalwareSourceCode",
-      "url": "https://github.com/vxunderground/MalwareSourceCode",
-      "description": "Collection of malware source code for a variety of platforms in an array of different programming languages.",
+      "title": "hiteshchoudhary/open-source-contribution",
+      "url": "https://github.com/hiteshchoudhary/open-source-contribution",
+      "description": "A repo to contribute in open source via README only. A dream repo for open source beginner",
       "language": "Assembly",
       "languageColor": "#6E4C13",
-      "stars": "19,002",
-      "forks": "2,108",
-      "addStars": "114",
+      "stars": "551",
+      "forks": "1,767",
+      "addStars": "5",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/57078196?s=40&v=4",
-          "name": "vxunderground",
-          "url": "https://github.com/vxunderground"
+          "avatar": "https://avatars.githubusercontent.com/u/11613311?s=40&v=4",
+          "name": "hiteshchoudhary",
+          "url": "https://github.com/hiteshchoudhary"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/25308360?s=40&v=4",
-          "name": "TheDuchy",
-          "url": "https://github.com/TheDuchy"
+          "avatar": "https://avatars.githubusercontent.com/u/96916559?s=40&v=4",
+          "name": "devHksingh",
+          "url": "https://github.com/devHksingh"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/7806106?s=40&v=4",
-          "name": "f0wl",
-          "url": "https://github.com/f0wl"
+          "avatar": "https://avatars.githubusercontent.com/u/110806514?s=40&v=4",
+          "name": "insshubh",
+          "url": "https://github.com/insshubh"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/26669887?s=40&v=4",
-          "name": "luca364",
-          "url": "https://github.com/luca364"
+          "avatar": "https://avatars.githubusercontent.com/u/67459148?s=40&v=4",
+          "name": "lav1shkumar",
+          "url": "https://github.com/lav1shkumar"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/32627482?s=40&v=4",
-          "name": "EduApps-CDG",
-          "url": "https://github.com/EduApps-CDG"
+          "avatar": "https://avatars.githubusercontent.com/u/84187671?s=40&v=4",
+          "name": "You218",
+          "url": "https://github.com/You218"
         }
       ]
     }

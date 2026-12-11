@@ -3,7 +3,7 @@
     <title>GitHub Lean Languages Monthly Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Monthly Trending of Lean Languages in GitHub</description>
-    <pubDate>Fri, 11 Dec 2026 07:13:17 GMT</pubDate>
+    <pubDate>Fri, 11 Dec 2026 13:09:09 GMT</pubDate>
     <item>
       <title>anthropics/formal-math</title>
       <link>https://github.com/anthropics/formal-math</link>
@@ -11,7 +11,7 @@
       <guid>https://github.com/anthropics/formal-math</guid>
       <language>Lean</language>
       <languageColor>#3d6ac9</languageColor>
-      <stars>2,416</stars>
+      <stars>2,419</stars>
       <forks>296</forks>
       <addStars>1,963</addStars>
       <contributors>
@@ -49,7 +49,7 @@
       <guid>https://github.com/leanprover/lean4</guid>
       <language>Lean</language>
       <languageColor>#3d6ac9</languageColor>
-      <stars>10,865</stars>
+      <stars>10,875</stars>
       <forks>1,193</forks>
       <addStars>934</addStars>
       <contributors>
@@ -87,8 +87,8 @@
       <guid>https://github.com/leanprover-community/mathlib4</guid>
       <language>Lean</language>
       <languageColor>#3d6ac9</languageColor>
-      <stars>4,821</stars>
-      <forks>2,048</forks>
+      <stars>4,822</stars>
+      <forks>2,049</forks>
       <addStars>363</addStars>
       <contributors>
         <contributor>
@@ -125,8 +125,8 @@
       <guid>https://github.com/google-deepmind/formal-conjectures</guid>
       <language>Lean</language>
       <languageColor>#3d6ac9</languageColor>
-      <stars>1,515</stars>
-      <forks>863</forks>
+      <stars>1,520</stars>
+      <forks>864</forks>
       <addStars>162</addStars>
       <contributors>
         <contributor>
@@ -271,44 +271,6 @@
       </contributors>
     </item>
     <item>
-      <title>leanprover-community/batteries</title>
-      <link>https://github.com/leanprover-community/batteries</link>
-      <description>The "batteries included" extended library for the Lean programming language and theorem prover</description>
-      <guid>https://github.com/leanprover-community/batteries</guid>
-      <language>Lean</language>
-      <languageColor>#3d6ac9</languageColor>
-      <stars>447</stars>
-      <forks>181</forks>
-      <addStars>16</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/477956?s=40&amp;v=4</avatar>
-          <name>kim-em</name>
-          <url>https://github.com/kim-em</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/868588?s=40&amp;v=4</avatar>
-          <name>digama0</name>
-          <url>https://github.com/digama0</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/3247514?s=40&amp;v=4</avatar>
-          <name>fgdorais</name>
-          <url>https://github.com/fgdorais</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
-          <name>claude</name>
-          <url>https://github.com/claude</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/425260?s=40&amp;v=4</avatar>
-          <name>eric-wieser</name>
-          <url>https://github.com/eric-wieser</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
       <title>leanprover/lean4-cli</title>
       <link>https://github.com/leanprover/lean4-cli</link>
       <description>A Lean 4 library for configuring Command Line Interfaces and parsing command line arguments.</description>
@@ -385,30 +347,30 @@
       </contributors>
     </item>
     <item>
-      <title>leanprover-community/LeanSearchClient</title>
-      <link>https://github.com/leanprover-community/LeanSearchClient</link>
-      <description>Syntax for searching with natural language from Lean, using https://leansearch.net/ (may extend to other services)</description>
-      <guid>https://github.com/leanprover-community/LeanSearchClient</guid>
+      <title>leanprover-community/batteries</title>
+      <link>https://github.com/leanprover-community/batteries</link>
+      <description>The "batteries included" extended library for the Lean programming language and theorem prover</description>
+      <guid>https://github.com/leanprover-community/batteries</guid>
       <language>Lean</language>
       <languageColor>#3d6ac9</languageColor>
-      <stars>42</stars>
-      <forks>13</forks>
-      <addStars>4</addStars>
+      <stars>447</stars>
+      <forks>181</forks>
+      <addStars>16</addStars>
       <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/3583396?s=40&amp;v=4</avatar>
-          <name>siddhartha-gadgil</name>
-          <url>https://github.com/siddhartha-gadgil</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/11077553?s=40&amp;v=4</avatar>
-          <name>Garmelon</name>
-          <url>https://github.com/Garmelon</url>
-        </contributor>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/477956?s=40&amp;v=4</avatar>
           <name>kim-em</name>
           <url>https://github.com/kim-em</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/868588?s=40&amp;v=4</avatar>
+          <name>digama0</name>
+          <url>https://github.com/digama0</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/3247514?s=40&amp;v=4</avatar>
+          <name>fgdorais</name>
+          <url>https://github.com/fgdorais</url>
         </contributor>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
@@ -416,9 +378,9 @@
           <url>https://github.com/claude</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/109126?s=40&amp;v=4</avatar>
-          <name>Kha</name>
-          <url>https://github.com/Kha</url>
+          <avatar>https://avatars.githubusercontent.com/u/425260?s=40&amp;v=4</avatar>
+          <name>eric-wieser</name>
+          <url>https://github.com/eric-wieser</url>
         </contributor>
       </contributors>
     </item>
@@ -457,6 +419,44 @@
           <avatar>https://avatars.githubusercontent.com/u/5636705?s=40&amp;v=4</avatar>
           <name>jcommelin</name>
           <url>https://github.com/jcommelin</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>leanprover-community/LeanSearchClient</title>
+      <link>https://github.com/leanprover-community/LeanSearchClient</link>
+      <description>Syntax for searching with natural language from Lean, using https://leansearch.net/ (may extend to other services)</description>
+      <guid>https://github.com/leanprover-community/LeanSearchClient</guid>
+      <language>Lean</language>
+      <languageColor>#3d6ac9</languageColor>
+      <stars>42</stars>
+      <forks>13</forks>
+      <addStars>4</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/3583396?s=40&amp;v=4</avatar>
+          <name>siddhartha-gadgil</name>
+          <url>https://github.com/siddhartha-gadgil</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/11077553?s=40&amp;v=4</avatar>
+          <name>Garmelon</name>
+          <url>https://github.com/Garmelon</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/477956?s=40&amp;v=4</avatar>
+          <name>kim-em</name>
+          <url>https://github.com/kim-em</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
+          <name>claude</name>
+          <url>https://github.com/claude</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/109126?s=40&amp;v=4</avatar>
+          <name>Kha</name>
+          <url>https://github.com/Kha</url>
         </contributor>
       </contributors>
     </item>
@@ -533,44 +533,6 @@
           <avatar>https://avatars.githubusercontent.com/u/38562595?s=40&amp;v=4</avatar>
           <name>pitmonticone</name>
           <url>https://github.com/pitmonticone</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
-      <title>josevalim/lynx</title>
-      <link>https://github.com/josevalim/lynx</link>
-      <description>Formally verify Erlang/Elixir programs through embedded LEAN proofs</description>
-      <guid>https://github.com/josevalim/lynx</guid>
-      <language>Lean</language>
-      <languageColor>#3d6ac9</languageColor>
-      <stars>394</stars>
-      <forks>26</forks>
-      <addStars>189</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/9582?s=40&amp;v=4</avatar>
-          <name>josevalim</name>
-          <url>https://github.com/josevalim</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
-          <name>claude</name>
-          <url>https://github.com/claude</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/923630?s=40&amp;v=4</avatar>
-          <name>rparcus</name>
-          <url>https://github.com/rparcus</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/316890?s=40&amp;v=4</avatar>
-          <name>ericmj</name>
-          <url>https://github.com/ericmj</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/868917?s=40&amp;v=4</avatar>
-          <name>franzejr</name>
-          <url>https://github.com/franzejr</url>
         </contributor>
       </contributors>
     </item>

@@ -2,8 +2,30 @@
   "title": "GitHub Perl Languages Monthly Trending",
   "description": "Monthly Trending of Perl Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Fri, 11 Dec 2026 07:13:17 GMT",
+  "pubDate": "Fri, 11 Dec 2026 13:09:09 GMT",
   "items": [
+    {
+      "title": "exiftool/exiftool",
+      "url": "https://github.com/exiftool/exiftool",
+      "description": "ExifTool meta information reader/writer",
+      "language": "Perl",
+      "languageColor": "#0298c3",
+      "stars": "5,395",
+      "forks": "514",
+      "addStars": "147",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/596983?s=40&v=4",
+          "name": "boardhead",
+          "url": "https://github.com/boardhead"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/26515643?s=40&v=4",
+          "name": "r-downing",
+          "url": "https://github.com/r-downing"
+        }
+      ]
+    },
     {
       "title": "OpenKore/openkore",
       "url": "https://github.com/OpenKore/openkore",
@@ -42,24 +64,39 @@
       ]
     },
     {
-      "title": "exiftool/exiftool",
-      "url": "https://github.com/exiftool/exiftool",
-      "description": "ExifTool meta information reader/writer",
+      "title": "holzschu/a-shell",
+      "url": "https://github.com/holzschu/a-shell",
+      "description": "A terminal for iOS, with multiple windows",
       "language": "Perl",
       "languageColor": "#0298c3",
-      "stars": "5,392",
-      "forks": "513",
-      "addStars": "147",
+      "stars": "4,079",
+      "forks": "238",
+      "addStars": "67",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/596983?s=40&v=4",
-          "name": "boardhead",
-          "url": "https://github.com/boardhead"
+          "avatar": "https://avatars.githubusercontent.com/u/1814380?s=40&v=4",
+          "name": "N-Holzschuch",
+          "url": "https://github.com/N-Holzschuch"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/26515643?s=40&v=4",
-          "name": "r-downing",
-          "url": "https://github.com/r-downing"
+          "avatar": "https://avatars.githubusercontent.com/u/47463752?s=40&v=4",
+          "name": "demrom",
+          "url": "https://github.com/demrom"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/8070736?s=40&v=4",
+          "name": "holzschu",
+          "url": "https://github.com/holzschu"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/46334387?s=40&v=4",
+          "name": "personalizedrefrigerator",
+          "url": "https://github.com/personalizedrefrigerator"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/601636?s=40&v=4",
+          "name": "kkebo",
+          "url": "https://github.com/kkebo"
         }
       ]
     },
@@ -101,43 +138,6 @@
       ]
     },
     {
-      "title": "holzschu/a-shell",
-      "url": "https://github.com/holzschu/a-shell",
-      "description": "A terminal for iOS, with multiple windows",
-      "language": "Perl",
-      "languageColor": "#0298c3",
-      "stars": "4,078",
-      "forks": "238",
-      "addStars": "67",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1814380?s=40&v=4",
-          "name": "N-Holzschuch",
-          "url": "https://github.com/N-Holzschuch"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/47463752?s=40&v=4",
-          "name": "demrom",
-          "url": "https://github.com/demrom"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/8070736?s=40&v=4",
-          "name": "holzschu",
-          "url": "https://github.com/holzschu"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/46334387?s=40&v=4",
-          "name": "personalizedrefrigerator",
-          "url": "https://github.com/personalizedrefrigerator"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/601636?s=40&v=4",
-          "name": "kkebo",
-          "url": "https://github.com/kkebo"
-        }
-      ]
-    },
-    {
       "title": "brendangregg/FlameGraph",
       "url": "https://github.com/brendangregg/FlameGraph",
       "description": "Stack trace visualizer",
@@ -171,43 +171,6 @@
           "avatar": "https://avatars.githubusercontent.com/u/2149217?s=40&v=4",
           "name": "knittl",
           "url": "https://github.com/knittl"
-        }
-      ]
-    },
-    {
-      "title": "AlDanial/cloc",
-      "url": "https://github.com/AlDanial/cloc",
-      "description": "cloc counts blank lines, comment lines, and physical lines of source code in many programming languages.",
-      "language": "Perl",
-      "languageColor": "#0298c3",
-      "stars": "23,715",
-      "forks": "1,129",
-      "addStars": "79",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1459933?s=40&v=4",
-          "name": "AlDanial",
-          "url": "https://github.com/AlDanial"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/7748385?s=40&v=4",
-          "name": "stsnel",
-          "url": "https://github.com/stsnel"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1958551?s=40&v=4",
-          "name": "wonderbird",
-          "url": "https://github.com/wonderbird"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/3129230?s=40&v=4",
-          "name": "jolkdarr",
-          "url": "https://github.com/jolkdarr"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/31558169?s=40&v=4",
-          "name": "DecimalTurn",
-          "url": "https://github.com/DecimalTurn"
         }
       ]
     },
@@ -249,13 +212,50 @@
       ]
     },
     {
+      "title": "AlDanial/cloc",
+      "url": "https://github.com/AlDanial/cloc",
+      "description": "cloc counts blank lines, comment lines, and physical lines of source code in many programming languages.",
+      "language": "Perl",
+      "languageColor": "#0298c3",
+      "stars": "23,716",
+      "forks": "1,129",
+      "addStars": "79",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1459933?s=40&v=4",
+          "name": "AlDanial",
+          "url": "https://github.com/AlDanial"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/7748385?s=40&v=4",
+          "name": "stsnel",
+          "url": "https://github.com/stsnel"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1958551?s=40&v=4",
+          "name": "wonderbird",
+          "url": "https://github.com/wonderbird"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/3129230?s=40&v=4",
+          "name": "jolkdarr",
+          "url": "https://github.com/jolkdarr"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/31558169?s=40&v=4",
+          "name": "DecimalTurn",
+          "url": "https://github.com/DecimalTurn"
+        }
+      ]
+    },
+    {
       "title": "LMS-Community/slimserver",
       "url": "https://github.com/LMS-Community/slimserver",
       "description": "Server for Squeezebox and compatible players. This server is also called Lyrion Music Server.",
       "language": "Perl",
       "languageColor": "#0298c3",
       "stars": "1,843",
-      "forks": "393",
+      "forks": "392",
       "addStars": "23",
       "contributors": [
         {

@@ -3,45 +3,7 @@
     <title>GitHub Nix Languages Daily Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Daily Trending of Nix Languages in GitHub</description>
-    <pubDate>Fri, 11 Dec 2026 07:13:17 GMT</pubDate>
-    <item>
-      <title>nix-community/home-manager</title>
-      <link>https://github.com/nix-community/home-manager</link>
-      <description>Manage a user environment using Nix [maintainer=@khaneliman, @rycee]</description>
-      <guid>https://github.com/nix-community/home-manager</guid>
-      <language>Nix</language>
-      <languageColor>#7e7eff</languageColor>
-      <stars>10,617</stars>
-      <forks>2,539</forks>
-      <addStars>6</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/1778670?s=40&amp;v=4</avatar>
-          <name>khaneliman</name>
-          <url>https://github.com/khaneliman</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/798147?s=40&amp;v=4</avatar>
-          <name>rycee</name>
-          <url>https://github.com/rycee</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/886074?s=40&amp;v=4</avatar>
-          <name>teto</name>
-          <url>https://github.com/teto</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/4323933?s=40&amp;v=4</avatar>
-          <name>ncfavier</name>
-          <url>https://github.com/ncfavier</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/20448408?s=40&amp;v=4</avatar>
-          <name>berbiche</name>
-          <url>https://github.com/berbiche</url>
-        </contributor>
-      </contributors>
-    </item>
+    <pubDate>Fri, 11 Dec 2026 13:09:09 GMT</pubDate>
     <item>
       <title>NixOS/nixpkgs</title>
       <link>https://github.com/NixOS/nixpkgs</link>
@@ -49,7 +11,7 @@
       <guid>https://github.com/NixOS/nixpkgs</guid>
       <language>Nix</language>
       <languageColor>#7e7eff</languageColor>
-      <stars>27,133</stars>
+      <stars>27,136</stars>
       <forks>21,038</forks>
       <addStars>19</addStars>
       <contributors>
@@ -77,6 +39,44 @@
           <avatar>https://avatars.githubusercontent.com/u/131599?s=40&amp;v=4</avatar>
           <name>mweinelt</name>
           <url>https://github.com/mweinelt</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>nix-community/home-manager</title>
+      <link>https://github.com/nix-community/home-manager</link>
+      <description>Manage a user environment using Nix [maintainer=@khaneliman, @rycee]</description>
+      <guid>https://github.com/nix-community/home-manager</guid>
+      <language>Nix</language>
+      <languageColor>#7e7eff</languageColor>
+      <stars>10,618</stars>
+      <forks>2,539</forks>
+      <addStars>6</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/1778670?s=40&amp;v=4</avatar>
+          <name>khaneliman</name>
+          <url>https://github.com/khaneliman</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/798147?s=40&amp;v=4</avatar>
+          <name>rycee</name>
+          <url>https://github.com/rycee</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/886074?s=40&amp;v=4</avatar>
+          <name>teto</name>
+          <url>https://github.com/teto</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/4323933?s=40&amp;v=4</avatar>
+          <name>ncfavier</name>
+          <url>https://github.com/ncfavier</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/20448408?s=40&amp;v=4</avatar>
+          <name>berbiche</name>
+          <url>https://github.com/berbiche</url>
         </contributor>
       </contributors>
     </item>
@@ -142,30 +142,63 @@
       </contributors>
     </item>
     <item>
-      <title>nix-community/disko</title>
-      <link>https://github.com/nix-community/disko</link>
-      <description>Declarative disk partitioning and formatting using nix [maintainers=@lassulus @Enzime @iFreilicht @Mic92 @phaer]</description>
-      <guid>https://github.com/nix-community/disko</guid>
+      <title>kiriwalawren/nixflix</title>
+      <link>https://github.com/kiriwalawren/nixflix</link>
+      <description>NixOS Media Server Configuration</description>
+      <guid>https://github.com/kiriwalawren/nixflix</guid>
       <language>Nix</language>
       <languageColor>#7e7eff</languageColor>
-      <stars>3,481</stars>
-      <forks>349</forks>
-      <addStars>3</addStars>
+      <stars>642</stars>
+      <forks>52</forks>
+      <addStars>8</addStars>
       <contributors>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/621759?s=40&amp;v=4</avatar>
-          <name>lassulus</name>
-          <url>https://github.com/lassulus</url>
+          <avatar>https://avatars.githubusercontent.com/u/6665964?s=40&amp;v=4</avatar>
+          <name>kiriwalawren</name>
+          <url>https://github.com/kiriwalawren</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/96200?s=40&amp;v=4</avatar>
-          <name>Mic92</name>
-          <url>https://github.com/Mic92</url>
+          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
+          <name>claude</name>
+          <url>https://github.com/claude</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/9742635?s=40&amp;v=4</avatar>
-          <name>iFreilicht</name>
-          <url>https://github.com/iFreilicht</url>
+          <avatar>https://avatars.githubusercontent.com/u/259809885?s=40&amp;v=4</avatar>
+          <name>silentpager-rocks</name>
+          <url>https://github.com/silentpager-rocks</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>xddxdd/nix-cachyos-kernel</title>
+      <link>https://github.com/xddxdd/nix-cachyos-kernel</link>
+      <description>CachyOS kernel for NixOS</description>
+      <guid>https://github.com/xddxdd/nix-cachyos-kernel</guid>
+      <language>Nix</language>
+      <languageColor>#7e7eff</languageColor>
+      <stars>839</stars>
+      <forks>31</forks>
+      <addStars>5</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/5778879?s=40&amp;v=4</avatar>
+          <name>xddxdd</name>
+          <url>https://github.com/xddxdd</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/168458124?s=40&amp;v=4</avatar>
+          <name>Yuna404</name>
+          <url>https://github.com/Yuna404</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/78790545?s=40&amp;v=4</avatar>
+          <name>sempiternal-aurora</name>
+          <url>https://github.com/sempiternal-aurora</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/57358788?s=40&amp;v=4</avatar>
+          <name>LoricAndre</name>
+          <url>https://github.com/LoricAndre</url>
         </contributor>
       </contributors>
     </item>
