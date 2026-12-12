@@ -2,82 +2,8 @@
   "title": "GitHub Lean Languages Weekly Trending",
   "description": "Weekly Trending of Lean Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sat, 12 Dec 2026 07:12:05 GMT",
+  "pubDate": "Sat, 12 Dec 2026 13:08:23 GMT",
   "items": [
-    {
-      "title": "anthropics/formal-math",
-      "url": "https://github.com/anthropics/formal-math",
-      "description": "",
-      "language": "Lean",
-      "languageColor": "#3d6ac9",
-      "stars": "2,426",
-      "forks": "295",
-      "addStars": "522",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/254779305?s=40&v=4",
-          "name": "eeeasley",
-          "url": "https://github.com/eeeasley"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/235390021?s=40&v=4",
-          "name": "jleder3",
-          "url": "https://github.com/jleder3"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/294419551?s=40&v=4",
-          "name": "steinke-ant",
-          "url": "https://github.com/steinke-ant"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1425057?s=40&v=4",
-          "name": "rfurman",
-          "url": "https://github.com/rfurman"
-        }
-      ]
-    },
-    {
-      "title": "leanprover/lean4",
-      "url": "https://github.com/leanprover/lean4",
-      "description": "Lean 4 programming language and theorem prover",
-      "language": "Lean",
-      "languageColor": "#3d6ac9",
-      "stars": "10,888",
-      "forks": "1,196",
-      "addStars": "231",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/2778936?s=40&v=4",
-          "name": "leodemoura",
-          "url": "https://github.com/leodemoura"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/109126?s=40&v=4",
-          "name": "Kha",
-          "url": "https://github.com/Kha"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/477956?s=40&v=4",
-          "name": "kim-em",
-          "url": "https://github.com/kim-em"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/9020483?s=40&v=4",
-          "name": "tydeu",
-          "url": "https://github.com/tydeu"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/313929?s=40&v=4",
-          "name": "gebner",
-          "url": "https://github.com/gebner"
-        }
-      ]
-    },
     {
       "title": "facebookresearch/atlas-lean",
       "url": "https://github.com/facebookresearch/atlas-lean",
@@ -153,24 +79,56 @@
       ]
     },
     {
-      "title": "leanprover-community/physlib",
-      "url": "https://github.com/leanprover-community/physlib",
-      "description": "A project to digitalise results from physics into Lean.",
+      "title": "leanprover/lean4",
+      "url": "https://github.com/leanprover/lean4",
+      "description": "Lean 4 programming language and theorem prover",
       "language": "Lean",
       "languageColor": "#3d6ac9",
-      "stars": "958",
-      "forks": "282",
-      "addStars": "31",
+      "stars": "10,903",
+      "forks": "1,196",
+      "addStars": "231",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/72603918?s=40&v=4",
-          "name": "jstoobysmith",
-          "url": "https://github.com/jstoobysmith"
+          "avatar": "https://avatars.githubusercontent.com/u/2778936?s=40&v=4",
+          "name": "leodemoura",
+          "url": "https://github.com/leodemoura"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/568733?s=40&v=4",
-          "name": "Timeroot",
-          "url": "https://github.com/Timeroot"
+          "avatar": "https://avatars.githubusercontent.com/u/109126?s=40&v=4",
+          "name": "Kha",
+          "url": "https://github.com/Kha"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/477956?s=40&v=4",
+          "name": "kim-em",
+          "url": "https://github.com/kim-em"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/9020483?s=40&v=4",
+          "name": "tydeu",
+          "url": "https://github.com/tydeu"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/313929?s=40&v=4",
+          "name": "gebner",
+          "url": "https://github.com/gebner"
+        }
+      ]
+    },
+    {
+      "title": "leanEthereum/leanVM",
+      "url": "https://github.com/leanEthereum/leanVM",
+      "description": "Minimal zkVM for Ethereum.",
+      "language": "Lean",
+      "languageColor": "#3d6ac9",
+      "stars": "225",
+      "forks": "118",
+      "addStars": "19",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/101908066?s=40&v=4",
+          "name": "TomWambsgans",
+          "url": "https://github.com/TomWambsgans"
         },
         {
           "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
@@ -178,14 +136,56 @@
           "url": "https://github.com/claude"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/46996788?s=40&v=4",
-          "name": "zhikaip",
-          "url": "https://github.com/zhikaip"
+          "avatar": "https://avatars.githubusercontent.com/u/60488569?s=40&v=4",
+          "name": "tcoratger",
+          "url": "https://github.com/tcoratger"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/38562595?s=40&v=4",
-          "name": "pitmonticone",
-          "url": "https://github.com/pitmonticone"
+          "avatar": "https://avatars.githubusercontent.com/u/37423678?s=40&v=4",
+          "name": "kevaundray",
+          "url": "https://github.com/kevaundray"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/34778974?s=40&v=4",
+          "name": "scaraven",
+          "url": "https://github.com/scaraven"
+        }
+      ]
+    },
+    {
+      "title": "anthropics/formal-math",
+      "url": "https://github.com/anthropics/formal-math",
+      "description": "",
+      "language": "Lean",
+      "languageColor": "#3d6ac9",
+      "stars": "2,427",
+      "forks": "298",
+      "addStars": "522",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/254779305?s=40&v=4",
+          "name": "eeeasley",
+          "url": "https://github.com/eeeasley"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/235390021?s=40&v=4",
+          "name": "jleder3",
+          "url": "https://github.com/jleder3"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/294419551?s=40&v=4",
+          "name": "steinke-ant",
+          "url": "https://github.com/steinke-ant"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1425057?s=40&v=4",
+          "name": "rfurman",
+          "url": "https://github.com/rfurman"
         }
       ]
     },
@@ -195,7 +195,7 @@
       "description": "The math library of Lean 4",
       "language": "Lean",
       "languageColor": "#3d6ac9",
-      "stars": "4,829",
+      "stars": "4,830",
       "forks": "2,050",
       "addStars": "72",
       "contributors": [
@@ -227,13 +227,50 @@
       ]
     },
     {
+      "title": "leanprover-community/physlib",
+      "url": "https://github.com/leanprover-community/physlib",
+      "description": "A project to digitalise results from physics into Lean.",
+      "language": "Lean",
+      "languageColor": "#3d6ac9",
+      "stars": "959",
+      "forks": "282",
+      "addStars": "31",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/72603918?s=40&v=4",
+          "name": "jstoobysmith",
+          "url": "https://github.com/jstoobysmith"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/568733?s=40&v=4",
+          "name": "Timeroot",
+          "url": "https://github.com/Timeroot"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/46996788?s=40&v=4",
+          "name": "zhikaip",
+          "url": "https://github.com/zhikaip"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/38562595?s=40&v=4",
+          "name": "pitmonticone",
+          "url": "https://github.com/pitmonticone"
+        }
+      ]
+    },
+    {
       "title": "google-deepmind/formal-conjectures",
       "url": "https://github.com/google-deepmind/formal-conjectures",
       "description": "A collection of formalized statements of conjectures in Lean.",
       "language": "Lean",
       "languageColor": "#3d6ac9",
-      "stars": "1,521",
-      "forks": "869",
+      "stars": "1,522",
+      "forks": "871",
       "addStars": "69",
       "contributors": [
         {
@@ -260,43 +297,6 @@
           "avatar": "https://avatars.githubusercontent.com/u/2724932?s=40&v=4",
           "name": "veljjanoski",
           "url": "https://github.com/veljjanoski"
-        }
-      ]
-    },
-    {
-      "title": "leanEthereum/leanVM",
-      "url": "https://github.com/leanEthereum/leanVM",
-      "description": "Minimal zkVM for Ethereum.",
-      "language": "Lean",
-      "languageColor": "#3d6ac9",
-      "stars": "223",
-      "forks": "118",
-      "addStars": "19",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/101908066?s=40&v=4",
-          "name": "TomWambsgans",
-          "url": "https://github.com/TomWambsgans"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/60488569?s=40&v=4",
-          "name": "tcoratger",
-          "url": "https://github.com/tcoratger"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/37423678?s=40&v=4",
-          "name": "kevaundray",
-          "url": "https://github.com/kevaundray"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/34778974?s=40&v=4",
-          "name": "scaraven",
-          "url": "https://github.com/scaraven"
         }
       ]
     },
@@ -343,7 +343,7 @@
       "description": "Formally verify Erlang/Elixir programs through embedded LEAN proofs",
       "language": "Lean",
       "languageColor": "#3d6ac9",
-      "stars": "404",
+      "stars": "406",
       "forks": "28",
       "addStars": "84",
       "contributors": [
@@ -375,34 +375,39 @@
       ]
     },
     {
-      "title": "leanprover/verso",
-      "url": "https://github.com/leanprover/verso",
-      "description": "Lean documentation authoring tool",
+      "title": "Verified-zkEVM/PolyFun",
+      "url": "https://github.com/Verified-zkEVM/PolyFun",
+      "description": "Lean 4 library for polynomial functors, interaction trees, and frameworks for modeling interactive and effectful protocols",
       "language": "Lean",
       "languageColor": "#3d6ac9",
-      "stars": "429",
-      "forks": "136",
-      "addStars": "6",
+      "stars": "22",
+      "forks": "8",
+      "addStars": "1",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/115330?s=40&v=4",
-          "name": "david-christiansen",
-          "url": "https://github.com/david-christiansen"
+          "avatar": "https://avatars.githubusercontent.com/u/23745784?s=40&v=4",
+          "name": "dtumad",
+          "url": "https://github.com/dtumad"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/442315?s=40&v=4",
-          "name": "robsimmons",
-          "url": "https://github.com/robsimmons"
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/477956?s=40&v=4",
-          "name": "kim-em",
-          "url": "https://github.com/kim-em"
+          "avatar": "https://avatars.githubusercontent.com/u/22353552?s=40&v=4",
+          "name": "quangvdao",
+          "url": "https://github.com/quangvdao"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/2920383?s=40&v=4",
-          "name": "jakobvase",
-          "url": "https://github.com/jakobvase"
+          "avatar": "https://avatars.githubusercontent.com/u/267193182?s=40&v=4",
+          "name": "codex",
+          "url": "https://github.com/codex"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/210638?s=40&v=4",
+          "name": "spitters",
+          "url": "https://github.com/spitters"
         }
       ]
     },
@@ -413,7 +418,7 @@
       "language": "Lean",
       "languageColor": "#3d6ac9",
       "stars": "134",
-      "forks": "49",
+      "forks": "50",
       "addStars": "16",
       "contributors": [
         {
@@ -481,24 +486,19 @@
       ]
     },
     {
-      "title": "the-omega-institute/trureturing",
-      "url": "https://github.com/the-omega-institute/trureturing",
-      "description": "A library for discovering truth: questions, computation, reusable proofs, and an open frontier.",
+      "title": "Th0rgal/orb",
+      "url": "https://github.com/Th0rgal/orb",
+      "description": "All your AI providers, machines, and agent harnesses in one place. Free & native",
       "language": "Lean",
       "languageColor": "#3d6ac9",
-      "stars": "22",
-      "forks": "12",
-      "addStars": "2",
+      "stars": "736",
+      "forks": "74",
+      "addStars": "1",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/50111876?s=40&v=4",
-          "name": "AlyciaBHZ",
-          "url": "https://github.com/AlyciaBHZ"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1593871?s=40&v=4",
-          "name": "loning",
-          "url": "https://github.com/loning"
+          "avatar": "https://avatars.githubusercontent.com/u/41830259?s=40&v=4",
+          "name": "Th0rgal",
+          "url": "https://github.com/Th0rgal"
         },
         {
           "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
@@ -506,9 +506,19 @@
           "url": "https://github.com/claude"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/293525633?s=40&v=4",
-          "name": "ElonSG",
-          "url": "https://github.com/ElonSG"
+          "avatar": "https://avatars.githubusercontent.com/u/6303520?s=40&v=4",
+          "name": "adrienlacombe",
+          "url": "https://github.com/adrienlacombe"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/241987901?s=40&v=4",
+          "name": "garvrao80",
+          "url": "https://github.com/garvrao80"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/29175356?s=40&v=4",
+          "name": "KultureElectric",
+          "url": "https://github.com/KultureElectric"
         }
       ]
     }

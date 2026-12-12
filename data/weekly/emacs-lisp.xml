@@ -3,7 +3,40 @@
     <title>GitHub Emacs-lisp Languages Weekly Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Weekly Trending of Emacs-lisp Languages in GitHub</description>
-    <pubDate>Sat, 12 Dec 2026 07:12:05 GMT</pubDate>
+    <pubDate>Sat, 12 Dec 2026 13:08:23 GMT</pubDate>
+    <item>
+      <title>google/styleguide</title>
+      <link>https://github.com/google/styleguide</link>
+      <description>Style guides for Google-originated open-source projects</description>
+      <guid>https://github.com/google/styleguide</guid>
+      <language>Emacs Lisp</language>
+      <languageColor>#c065db</languageColor>
+      <stars>39,939</stars>
+      <forks>12,911</forks>
+      <addStars>49</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/176950?s=40&amp;v=4</avatar>
+          <name>vapier</name>
+          <url>https://github.com/vapier</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/1343864?s=40&amp;v=4</avatar>
+          <name>tonyruscoe</name>
+          <url>https://github.com/tonyruscoe</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/12462303?s=40&amp;v=4</avatar>
+          <name>tituswinters</name>
+          <url>https://github.com/tituswinters</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/68491?s=40&amp;v=4</avatar>
+          <name>gpshead</name>
+          <url>https://github.com/gpshead</url>
+        </contributor>
+      </contributors>
+    </item>
     <item>
       <title>melpa/melpa</title>
       <link>https://github.com/melpa/melpa</link>
@@ -39,39 +72,6 @@
           <avatar>https://avatars.githubusercontent.com/u/3079551?s=40&amp;v=4</avatar>
           <name>yasuyk</name>
           <url>https://github.com/yasuyk</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
-      <title>google/styleguide</title>
-      <link>https://github.com/google/styleguide</link>
-      <description>Style guides for Google-originated open-source projects</description>
-      <guid>https://github.com/google/styleguide</guid>
-      <language>Emacs Lisp</language>
-      <languageColor>#c065db</languageColor>
-      <stars>39,936</stars>
-      <forks>12,911</forks>
-      <addStars>49</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/176950?s=40&amp;v=4</avatar>
-          <name>vapier</name>
-          <url>https://github.com/vapier</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/1343864?s=40&amp;v=4</avatar>
-          <name>tonyruscoe</name>
-          <url>https://github.com/tonyruscoe</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/12462303?s=40&amp;v=4</avatar>
-          <name>tituswinters</name>
-          <url>https://github.com/tituswinters</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/68491?s=40&amp;v=4</avatar>
-          <name>gpshead</name>
-          <url>https://github.com/gpshead</url>
         </contributor>
       </contributors>
     </item>
@@ -152,14 +152,52 @@
       </contributors>
     </item>
     <item>
+      <title>magit/magit</title>
+      <link>https://github.com/magit/magit</link>
+      <description>It's Magit! A Git Porcelain inside Emacs.</description>
+      <guid>https://github.com/magit/magit</guid>
+      <language>Emacs Lisp</language>
+      <languageColor>#c065db</languageColor>
+      <stars>7,268</stars>
+      <forks>882</forks>
+      <addStars>4</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/25046?s=40&amp;v=4</avatar>
+          <name>tarsius</name>
+          <url>https://github.com/tarsius</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/1297788?s=40&amp;v=4</avatar>
+          <name>kyleam</name>
+          <url>https://github.com/kyleam</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/16090?s=40&amp;v=4</avatar>
+          <name>sigma</name>
+          <url>https://github.com/sigma</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/43794?s=40&amp;v=4</avatar>
+          <name>philjackson</name>
+          <url>https://github.com/philjackson</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/637127?s=40&amp;v=4</avatar>
+          <name>peweisberg-fadv</name>
+          <url>https://github.com/peweisberg-fadv</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
       <title>doomemacs/core</title>
       <link>https://github.com/doomemacs/core</link>
       <description>An Emacs framework for the stubborn martian hacker</description>
       <guid>https://github.com/doomemacs/core</guid>
       <language>Emacs Lisp</language>
       <languageColor>#c065db</languageColor>
-      <stars>22,859</stars>
-      <forks>3,135</forks>
+      <stars>22,860</stars>
+      <forks>3,136</forks>
       <addStars>14</addStars>
       <contributors>
         <contributor>
@@ -190,40 +228,40 @@
       </contributors>
     </item>
     <item>
-      <title>magit/magit</title>
-      <link>https://github.com/magit/magit</link>
-      <description>It's Magit! A Git Porcelain inside Emacs.</description>
-      <guid>https://github.com/magit/magit</guid>
+      <title>emacs-lsp/lsp-mode</title>
+      <link>https://github.com/emacs-lsp/lsp-mode</link>
+      <description>Emacs client/library for the Language Server Protocol</description>
+      <guid>https://github.com/emacs-lsp/lsp-mode</guid>
       <language>Emacs Lisp</language>
       <languageColor>#c065db</languageColor>
-      <stars>7,267</stars>
-      <forks>882</forks>
-      <addStars>4</addStars>
+      <stars>5,143</stars>
+      <forks>988</forks>
+      <addStars>7</addStars>
       <contributors>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/25046?s=40&amp;v=4</avatar>
-          <name>tarsius</name>
-          <url>https://github.com/tarsius</url>
+          <avatar>https://avatars.githubusercontent.com/u/13259670?s=40&amp;v=4</avatar>
+          <name>yyoncho</name>
+          <url>https://github.com/yyoncho</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/1297788?s=40&amp;v=4</avatar>
-          <name>kyleam</name>
-          <url>https://github.com/kyleam</url>
+          <avatar>https://avatars.githubusercontent.com/u/2142872?s=40&amp;v=4</avatar>
+          <name>vibhavp</name>
+          <url>https://github.com/vibhavp</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/16090?s=40&amp;v=4</avatar>
-          <name>sigma</name>
-          <url>https://github.com/sigma</url>
+          <avatar>https://avatars.githubusercontent.com/u/7820865?s=40&amp;v=4</avatar>
+          <name>ericdallo</name>
+          <url>https://github.com/ericdallo</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/43794?s=40&amp;v=4</avatar>
-          <name>philjackson</name>
-          <url>https://github.com/philjackson</url>
+          <avatar>https://avatars.githubusercontent.com/u/8685505?s=40&amp;v=4</avatar>
+          <name>jcs090218</name>
+          <url>https://github.com/jcs090218</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/637127?s=40&amp;v=4</avatar>
-          <name>peweisberg-fadv</name>
-          <url>https://github.com/peweisberg-fadv</url>
+          <avatar>https://avatars.githubusercontent.com/u/33116358?s=40&amp;v=4</avatar>
+          <name>traviscibot</name>
+          <url>https://github.com/traviscibot</url>
         </contributor>
       </contributors>
     </item>

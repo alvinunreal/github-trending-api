@@ -2,7 +2,7 @@
   "title": "GitHub Assembly Languages Weekly Trending",
   "description": "Weekly Trending of Assembly Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sat, 12 Dec 2026 07:12:05 GMT",
+  "pubDate": "Sat, 12 Dec 2026 13:08:23 GMT",
   "items": [
     {
       "title": "chrislgarry/Apollo-11",
@@ -10,8 +10,8 @@
       "description": "Original Apollo 11 Guidance Computer (AGC) source code for the command and lunar modules.",
       "language": "Assembly",
       "languageColor": "#6E4C13",
-      "stars": "77,402",
-      "forks": "8,341",
+      "stars": "77,411",
+      "forks": "8,342",
       "addStars": "297",
       "contributors": [
         {
@@ -85,7 +85,7 @@
       "language": "Assembly",
       "languageColor": "#6E4C13",
       "stars": "3,244",
-      "forks": "1,081",
+      "forks": "1,082",
       "addStars": "9",
       "contributors": [
         {
@@ -158,7 +158,7 @@
       "description": "An experiment.",
       "language": "Assembly",
       "languageColor": "#6E4C13",
-      "stars": "4,282",
+      "stars": "4,284",
       "forks": "827",
       "addStars": "75",
       "contributors": [
@@ -190,43 +190,6 @@
       ]
     },
     {
-      "title": "pq-code-package/mldsa-native",
-      "url": "https://github.com/pq-code-package/mldsa-native",
-      "description": "Secure, fast, and portable C90 implementation of ML-DSA / FIPS 204",
-      "language": "Assembly",
-      "languageColor": "#6E4C13",
-      "stars": "149",
-      "forks": "78",
-      "addStars": "11",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/3984960?s=40&v=4",
-          "name": "mkannwischer",
-          "url": "https://github.com/mkannwischer"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/71467552?s=40&v=4",
-          "name": "oqs-bot",
-          "url": "https://github.com/oqs-bot"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/26892988?s=40&v=4",
-          "name": "hanno-becker",
-          "url": "https://github.com/hanno-becker"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/75110965?s=40&v=4",
-          "name": "willieyz",
-          "url": "https://github.com/willieyz"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/22537733?s=40&v=4",
-          "name": "rod-chapman",
-          "url": "https://github.com/rod-chapman"
-        }
-      ]
-    },
-    {
       "title": "ROCm/rocm-libraries",
       "url": "https://github.com/ROCm/rocm-libraries",
       "description": "super repo for rocm libraries",
@@ -254,123 +217,12 @@
       ]
     },
     {
-      "title": "ebitengine/purego",
-      "url": "https://github.com/ebitengine/purego",
-      "description": "A library for calling C functions from Go without Cgo",
-      "language": "Assembly",
-      "languageColor": "#6E4C13",
-      "stars": "4,172",
-      "forks": "146",
-      "addStars": "18",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/10792661?s=40&v=4",
-          "name": "TotallyGamerJet",
-          "url": "https://github.com/TotallyGamerJet"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/16950?s=40&v=4",
-          "name": "hajimehoshi",
-          "url": "https://github.com/hajimehoshi"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/3747816?s=40&v=4",
-          "name": "qmuntal",
-          "url": "https://github.com/qmuntal"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/20224954?s=40&v=4",
-          "name": "gdams",
-          "url": "https://github.com/gdams"
-        }
-      ]
-    },
-    {
-      "title": "boostorg/context",
-      "url": "https://github.com/boostorg/context",
-      "description": "",
-      "language": "Assembly",
-      "languageColor": "#6E4C13",
-      "stars": "373",
-      "forks": "190",
-      "addStars": "0",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/914496?s=40&v=4",
-          "name": "olk",
-          "url": "https://github.com/olk"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/3112415?s=40&v=4",
-          "name": "eldiener",
-          "url": "https://github.com/eldiener"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/2998253?s=40&v=4",
-          "name": "grafikrobot",
-          "url": "https://github.com/grafikrobot"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/2743474?s=40&v=4",
-          "name": "Kojoley",
-          "url": "https://github.com/Kojoley"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/3116174?s=40&v=4",
-          "name": "pdimov",
-          "url": "https://github.com/pdimov"
-        }
-      ]
-    },
-    {
-      "title": "pq-code-package/mlkem-native",
-      "url": "https://github.com/pq-code-package/mlkem-native",
-      "description": "Secure, fast, and portable C90 implementation of ML-KEM / FIPS 203",
-      "language": "Assembly",
-      "languageColor": "#6E4C13",
-      "stars": "285",
-      "forks": "89",
-      "addStars": "10",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/26892988?s=40&v=4",
-          "name": "hanno-becker",
-          "url": "https://github.com/hanno-becker"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/3984960?s=40&v=4",
-          "name": "mkannwischer",
-          "url": "https://github.com/mkannwischer"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/71467552?s=40&v=4",
-          "name": "oqs-bot",
-          "url": "https://github.com/oqs-bot"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/15379156?s=40&v=4",
-          "name": "potsrevennil",
-          "url": "https://github.com/potsrevennil"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/22537733?s=40&v=4",
-          "name": "rod-chapman",
-          "url": "https://github.com/rod-chapman"
-        }
-      ]
-    },
-    {
       "title": "apple/swift-crypto",
       "url": "https://github.com/apple/swift-crypto",
       "description": "Open-source implementation of a substantial portion of the API of Apple CryptoKit suitable for use on all Swift supported platforms.",
       "language": "Assembly",
       "languageColor": "#6E4C13",
-      "stars": "1,748",
+      "stars": "1,749",
       "forks": "251",
       "addStars": "3",
       "contributors": [
@@ -439,39 +291,187 @@
       ]
     },
     {
-      "title": "joaorb64/smashremix-plus-extra",
-      "url": "https://github.com/joaorb64/smashremix-plus-extra",
-      "description": "Modding engine for Smash Remix",
+      "title": "pq-code-package/mldsa-native",
+      "url": "https://github.com/pq-code-package/mldsa-native",
+      "description": "Secure, fast, and portable C90 implementation of ML-DSA / FIPS 204",
       "language": "Assembly",
       "languageColor": "#6E4C13",
-      "stars": "152",
-      "forks": "19",
-      "addStars": "2",
+      "stars": "149",
+      "forks": "78",
+      "addStars": "11",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/7636440?s=40&v=4",
-          "name": "joaorb64",
-          "url": "https://github.com/joaorb64"
+          "avatar": "https://avatars.githubusercontent.com/u/3984960?s=40&v=4",
+          "name": "mkannwischer",
+          "url": "https://github.com/mkannwischer"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/68615940?s=40&v=4",
-          "name": "ONIThreeDeeArts",
-          "url": "https://github.com/ONIThreeDeeArts"
+          "avatar": "https://avatars.githubusercontent.com/u/71467552?s=40&v=4",
+          "name": "oqs-bot",
+          "url": "https://github.com/oqs-bot"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/60101773?s=40&v=4",
-          "name": "Kriix08",
-          "url": "https://github.com/Kriix08"
+          "avatar": "https://avatars.githubusercontent.com/u/26892988?s=40&v=4",
+          "name": "hanno-becker",
+          "url": "https://github.com/hanno-becker"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/177559325?s=40&v=4",
-          "name": "HerbAppreciation",
-          "url": "https://github.com/HerbAppreciation"
+          "avatar": "https://avatars.githubusercontent.com/u/75110965?s=40&v=4",
+          "name": "willieyz",
+          "url": "https://github.com/willieyz"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/53317006?s=40&v=4",
-          "name": "Maafia",
-          "url": "https://github.com/Maafia"
+          "avatar": "https://avatars.githubusercontent.com/u/22537733?s=40&v=4",
+          "name": "rod-chapman",
+          "url": "https://github.com/rod-chapman"
+        }
+      ]
+    },
+    {
+      "title": "pq-code-package/mlkem-native",
+      "url": "https://github.com/pq-code-package/mlkem-native",
+      "description": "Secure, fast, and portable C90 implementation of ML-KEM / FIPS 203",
+      "language": "Assembly",
+      "languageColor": "#6E4C13",
+      "stars": "285",
+      "forks": "89",
+      "addStars": "10",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/26892988?s=40&v=4",
+          "name": "hanno-becker",
+          "url": "https://github.com/hanno-becker"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/3984960?s=40&v=4",
+          "name": "mkannwischer",
+          "url": "https://github.com/mkannwischer"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/71467552?s=40&v=4",
+          "name": "oqs-bot",
+          "url": "https://github.com/oqs-bot"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/15379156?s=40&v=4",
+          "name": "potsrevennil",
+          "url": "https://github.com/potsrevennil"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/22537733?s=40&v=4",
+          "name": "rod-chapman",
+          "url": "https://github.com/rod-chapman"
+        }
+      ]
+    },
+    {
+      "title": "boostorg/context",
+      "url": "https://github.com/boostorg/context",
+      "description": "",
+      "language": "Assembly",
+      "languageColor": "#6E4C13",
+      "stars": "373",
+      "forks": "190",
+      "addStars": "0",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/914496?s=40&v=4",
+          "name": "olk",
+          "url": "https://github.com/olk"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/3112415?s=40&v=4",
+          "name": "eldiener",
+          "url": "https://github.com/eldiener"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/2998253?s=40&v=4",
+          "name": "grafikrobot",
+          "url": "https://github.com/grafikrobot"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/2743474?s=40&v=4",
+          "name": "Kojoley",
+          "url": "https://github.com/Kojoley"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/3116174?s=40&v=4",
+          "name": "pdimov",
+          "url": "https://github.com/pdimov"
+        }
+      ]
+    },
+    {
+      "title": "supranational/blst",
+      "url": "https://github.com/supranational/blst",
+      "description": "Multilingual BLS12-381 signature library",
+      "language": "Assembly",
+      "languageColor": "#6E4C13",
+      "stars": "582",
+      "forks": "243",
+      "addStars": "1",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/9038069?s=40&v=4",
+          "name": "dot-asm",
+          "url": "https://github.com/dot-asm"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/48062869?s=40&v=4",
+          "name": "simonatsn",
+          "url": "https://github.com/simonatsn"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/52000714?s=40&v=4",
+          "name": "sean-sn",
+          "url": "https://github.com/sean-sn"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/27878213?s=40&v=4",
+          "name": "kirk-baird",
+          "url": "https://github.com/kirk-baird"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/48074482?s=40&v=4",
+          "name": "hellosupranational",
+          "url": "https://github.com/hellosupranational"
+        }
+      ]
+    },
+    {
+      "title": "z88dk/z88dk",
+      "url": "https://github.com/z88dk/z88dk",
+      "description": "The development kit for over a hundred z80 family machines - c compiler, assembler, linker, libraries.",
+      "language": "Assembly",
+      "languageColor": "#6E4C13",
+      "stars": "1,165",
+      "forks": "218",
+      "addStars": "3",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/394721?s=40&v=4",
+          "name": "suborb",
+          "url": "https://github.com/suborb"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/10224992?s=40&v=4",
+          "name": "zx70",
+          "url": "https://github.com/zx70"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/13653828?s=40&v=4",
+          "name": "aralbrec",
+          "url": "https://github.com/aralbrec"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/3955592?s=40&v=4",
+          "name": "feilipu",
+          "url": "https://github.com/feilipu"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/70773?s=40&v=4",
+          "name": "pauloscustodio",
+          "url": "https://github.com/pauloscustodio"
         }
       ]
     },
@@ -513,39 +513,76 @@
       ]
     },
     {
-      "title": "pret/pokecrystal",
-      "url": "https://github.com/pret/pokecrystal",
-      "description": "Disassembly of Pokémon Crystal",
+      "title": "vxunderground/MalwareSourceCode",
+      "url": "https://github.com/vxunderground/MalwareSourceCode",
+      "description": "Collection of malware source code for a variety of platforms in an array of different programming languages.",
       "language": "Assembly",
       "languageColor": "#6E4C13",
-      "stars": "2,572",
-      "forks": "1,015",
-      "addStars": "5",
+      "stars": "19,006",
+      "forks": "2,107",
+      "addStars": "25",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/1654211?s=40&v=4",
-          "name": "yenatch",
-          "url": "https://github.com/yenatch"
+          "avatar": "https://avatars.githubusercontent.com/u/57078196?s=40&v=4",
+          "name": "vxunderground",
+          "url": "https://github.com/vxunderground"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/35663410?s=40&v=4",
-          "name": "Rangi42",
-          "url": "https://github.com/Rangi42"
+          "avatar": "https://avatars.githubusercontent.com/u/25308360?s=40&v=4",
+          "name": "TheDuchy",
+          "url": "https://github.com/TheDuchy"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/101238?s=40&v=4",
-          "name": "kanzure",
-          "url": "https://github.com/kanzure"
+          "avatar": "https://avatars.githubusercontent.com/u/7806106?s=40&v=4",
+          "name": "f0wl",
+          "url": "https://github.com/f0wl"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/1761576?s=40&v=4",
-          "name": "roukaour",
-          "url": "https://github.com/roukaour"
+          "avatar": "https://avatars.githubusercontent.com/u/26669887?s=40&v=4",
+          "name": "luca364",
+          "url": "https://github.com/luca364"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/1895773?s=40&v=4",
-          "name": "PikalaxALT",
-          "url": "https://github.com/PikalaxALT"
+          "avatar": "https://avatars.githubusercontent.com/u/32627482?s=40&v=4",
+          "name": "EduApps-CDG",
+          "url": "https://github.com/EduApps-CDG"
+        }
+      ]
+    },
+    {
+      "title": "ebitengine/purego",
+      "url": "https://github.com/ebitengine/purego",
+      "description": "A library for calling C functions from Go without Cgo",
+      "language": "Assembly",
+      "languageColor": "#6E4C13",
+      "stars": "4,174",
+      "forks": "146",
+      "addStars": "18",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/10792661?s=40&v=4",
+          "name": "TotallyGamerJet",
+          "url": "https://github.com/TotallyGamerJet"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/16950?s=40&v=4",
+          "name": "hajimehoshi",
+          "url": "https://github.com/hajimehoshi"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/3747816?s=40&v=4",
+          "name": "qmuntal",
+          "url": "https://github.com/qmuntal"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/20224954?s=40&v=4",
+          "name": "gdams",
+          "url": "https://github.com/gdams"
         }
       ]
     },
@@ -556,7 +593,7 @@
       "language": "Assembly",
       "languageColor": "#6E4C13",
       "stars": "430",
-      "forks": "199",
+      "forks": "200",
       "addStars": "3",
       "contributors": [
         {

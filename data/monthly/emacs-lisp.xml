@@ -3,7 +3,7 @@
     <title>GitHub Emacs-lisp Languages Monthly Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Monthly Trending of Emacs-lisp Languages in GitHub</description>
-    <pubDate>Sat, 12 Dec 2026 07:12:05 GMT</pubDate>
+    <pubDate>Sat, 12 Dec 2026 13:08:23 GMT</pubDate>
     <item>
       <title>google/styleguide</title>
       <link>https://github.com/google/styleguide</link>
@@ -11,7 +11,7 @@
       <guid>https://github.com/google/styleguide</guid>
       <language>Emacs Lisp</language>
       <languageColor>#c065db</languageColor>
-      <stars>39,936</stars>
+      <stars>39,939</stars>
       <forks>12,911</forks>
       <addStars>169</addStars>
       <contributors>
@@ -76,44 +76,6 @@
       </contributors>
     </item>
     <item>
-      <title>emacs-mirror/emacs</title>
-      <link>https://github.com/emacs-mirror/emacs</link>
-      <description>Mirror of GNU Emacs</description>
-      <guid>https://github.com/emacs-mirror/emacs</guid>
-      <language>Emacs Lisp</language>
-      <languageColor>#c065db</languageColor>
-      <stars>5,266</stars>
-      <forks>1,430</forks>
-      <addStars>33</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/20908835?s=40&amp;v=4</avatar>
-          <name>Eli-Zaretskii</name>
-          <url>https://github.com/Eli-Zaretskii</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/4054496?s=40&amp;v=4</avatar>
-          <name>rgmorris</name>
-          <url>https://github.com/rgmorris</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/3629383?s=40&amp;v=4</avatar>
-          <name>monnier</name>
-          <url>https://github.com/monnier</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/572024?s=40&amp;v=4</avatar>
-          <name>eggert</name>
-          <url>https://github.com/eggert</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/553982?s=40&amp;v=4</avatar>
-          <name>larsmagne</name>
-          <url>https://github.com/larsmagne</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
       <title>google-coral/coralnpu</title>
       <link>https://github.com/google-coral/coralnpu</link>
       <description>A machine learning accelerator core designed for energy-efficient AI at the edge.</description>
@@ -152,6 +114,44 @@
       </contributors>
     </item>
     <item>
+      <title>emacs-mirror/emacs</title>
+      <link>https://github.com/emacs-mirror/emacs</link>
+      <description>Mirror of GNU Emacs</description>
+      <guid>https://github.com/emacs-mirror/emacs</guid>
+      <language>Emacs Lisp</language>
+      <languageColor>#c065db</languageColor>
+      <stars>5,267</stars>
+      <forks>1,431</forks>
+      <addStars>33</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/20908835?s=40&amp;v=4</avatar>
+          <name>Eli-Zaretskii</name>
+          <url>https://github.com/Eli-Zaretskii</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/4054496?s=40&amp;v=4</avatar>
+          <name>rgmorris</name>
+          <url>https://github.com/rgmorris</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/3629383?s=40&amp;v=4</avatar>
+          <name>monnier</name>
+          <url>https://github.com/monnier</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/572024?s=40&amp;v=4</avatar>
+          <name>eggert</name>
+          <url>https://github.com/eggert</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/553982?s=40&amp;v=4</avatar>
+          <name>larsmagne</name>
+          <url>https://github.com/larsmagne</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
       <title>melpa/melpa</title>
       <link>https://github.com/melpa/melpa</link>
       <description>Recipes and build machinery for the biggest Emacs package repo</description>
@@ -186,44 +186,6 @@
           <avatar>https://avatars.githubusercontent.com/u/3079551?s=40&amp;v=4</avatar>
           <name>yasuyk</name>
           <url>https://github.com/yasuyk</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
-      <title>company-mode/company-mode</title>
-      <link>https://github.com/company-mode/company-mode</link>
-      <description>Modular in-buffer completion framework for Emacs</description>
-      <guid>https://github.com/company-mode/company-mode</guid>
-      <language>Emacs Lisp</language>
-      <languageColor>#c065db</languageColor>
-      <stars>2,290</stars>
-      <forks>240</forks>
-      <addStars>5</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/271877?s=40&amp;v=4</avatar>
-          <name>dgutov</name>
-          <url>https://github.com/dgutov</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/81999?s=40&amp;v=4</avatar>
-          <name>nschum</name>
-          <url>https://github.com/nschum</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/296460?s=40&amp;v=4</avatar>
-          <name>yugaego</name>
-          <url>https://github.com/yugaego</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/321194?s=40&amp;v=4</avatar>
-          <name>nikital</name>
-          <url>https://github.com/nikital</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/3629383?s=40&amp;v=4</avatar>
-          <name>monnier</name>
-          <url>https://github.com/monnier</url>
         </contributor>
       </contributors>
     </item>
