@@ -3,7 +3,7 @@
     <title>GitHub Cuda Languages Monthly Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Monthly Trending of Cuda Languages in GitHub</description>
-    <pubDate>Sun, 13 Dec 2026 07:12:17 GMT</pubDate>
+    <pubDate>Sun, 13 Dec 2026 13:08:06 GMT</pubDate>
     <item>
       <title>karpathy/llm.c</title>
       <link>https://github.com/karpathy/llm.c</link>
@@ -11,7 +11,7 @@
       <guid>https://github.com/karpathy/llm.c</guid>
       <language>Cuda</language>
       <languageColor>#3A4E3A</languageColor>
-      <stars>31,690</stars>
+      <stars>31,691</stars>
       <forks>3,854</forks>
       <addStars>261</addStars>
       <contributors>
@@ -39,44 +39,6 @@
           <avatar>https://avatars.githubusercontent.com/u/55313766?s=40&amp;v=4</avatar>
           <name>rosslwheeler</name>
           <url>https://github.com/rosslwheeler</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
-      <title>flashinfer-ai/flashinfer</title>
-      <link>https://github.com/flashinfer-ai/flashinfer</link>
-      <description>FlashInfer: Kernel Library for LLM Serving</description>
-      <guid>https://github.com/flashinfer-ai/flashinfer</guid>
-      <language>Cuda</language>
-      <languageColor>#3A4E3A</languageColor>
-      <stars>7,103</stars>
-      <forks>1,936</forks>
-      <addStars>198</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/52445717?s=40&amp;v=4</avatar>
-          <name>yyihuang</name>
-          <url>https://github.com/yyihuang</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/219764253?s=40&amp;v=4</avatar>
-          <name>averyhNV</name>
-          <url>https://github.com/averyhNV</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
-          <name>claude</name>
-          <url>https://github.com/claude</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/11773619?s=40&amp;v=4</avatar>
-          <name>yzh119</name>
-          <url>https://github.com/yzh119</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/43616432?s=40&amp;v=4</avatar>
-          <name>bkryu</name>
-          <url>https://github.com/bkryu</url>
         </contributor>
       </contributors>
     </item>
@@ -115,6 +77,44 @@
           <avatar>https://avatars.githubusercontent.com/u/100251269?s=40&amp;v=4</avatar>
           <name>nitturkaryash</name>
           <url>https://github.com/nitturkaryash</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>flashinfer-ai/flashinfer</title>
+      <link>https://github.com/flashinfer-ai/flashinfer</link>
+      <description>FlashInfer: Kernel Library for LLM Serving</description>
+      <guid>https://github.com/flashinfer-ai/flashinfer</guid>
+      <language>Cuda</language>
+      <languageColor>#3A4E3A</languageColor>
+      <stars>7,103</stars>
+      <forks>1,938</forks>
+      <addStars>198</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/52445717?s=40&amp;v=4</avatar>
+          <name>yyihuang</name>
+          <url>https://github.com/yyihuang</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/219764253?s=40&amp;v=4</avatar>
+          <name>averyhNV</name>
+          <url>https://github.com/averyhNV</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
+          <name>claude</name>
+          <url>https://github.com/claude</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/11773619?s=40&amp;v=4</avatar>
+          <name>yzh119</name>
+          <url>https://github.com/yzh119</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/43616432?s=40&amp;v=4</avatar>
+          <name>bkryu</name>
+          <url>https://github.com/bkryu</url>
         </contributor>
       </contributors>
     </item>
@@ -195,14 +195,52 @@
       </contributors>
     </item>
     <item>
+      <title>thu-ml/SageAttention</title>
+      <link>https://github.com/thu-ml/SageAttention</link>
+      <description>[ICLR2025, ICML2025, NeurIPS2025 Spotlight] Quantized Attention achieves speedup of 2-5x compared to FlashAttention, without losing end-to-end metrics across language, image, and video models.</description>
+      <guid>https://github.com/thu-ml/SageAttention</guid>
+      <language>Cuda</language>
+      <languageColor>#3A4E3A</languageColor>
+      <stars>4,043</stars>
+      <forks>580</forks>
+      <addStars>43</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/59364182?s=40&amp;v=4</avatar>
+          <name>jt-zhang</name>
+          <url>https://github.com/jt-zhang</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/110245937?s=40&amp;v=4</avatar>
+          <name>jason-huang03</name>
+          <url>https://github.com/jason-huang03</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/38180676?s=40&amp;v=4</avatar>
+          <name>whx1003</name>
+          <url>https://github.com/whx1003</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/37583905?s=40&amp;v=4</avatar>
+          <name>XiaomingXu1995</name>
+          <url>https://github.com/XiaomingXu1995</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/2712115?s=40&amp;v=4</avatar>
+          <name>guilhermeleobas</name>
+          <url>https://github.com/guilhermeleobas</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
       <title>deepseek-ai/DeepGEMM</title>
       <link>https://github.com/deepseek-ai/DeepGEMM</link>
       <description>DeepGEMM: clean and efficient BLAS kernel library on GPU</description>
       <guid>https://github.com/deepseek-ai/DeepGEMM</guid>
       <language>Cuda</language>
       <languageColor>#3A4E3A</languageColor>
-      <stars>9,275</stars>
-      <forks>1,592</forks>
+      <stars>9,276</stars>
+      <forks>1,591</forks>
       <addStars>104</addStars>
       <contributors>
         <contributor>
@@ -271,40 +309,40 @@
       </contributors>
     </item>
     <item>
-      <title>thu-ml/SageAttention</title>
-      <link>https://github.com/thu-ml/SageAttention</link>
-      <description>[ICLR2025, ICML2025, NeurIPS2025 Spotlight] Quantized Attention achieves speedup of 2-5x compared to FlashAttention, without losing end-to-end metrics across language, image, and video models.</description>
-      <guid>https://github.com/thu-ml/SageAttention</guid>
+      <title>NVIDIA/cuopt</title>
+      <link>https://github.com/NVIDIA/cuopt</link>
+      <description>GPU accelerated decision optimization</description>
+      <guid>https://github.com/NVIDIA/cuopt</guid>
       <language>Cuda</language>
       <languageColor>#3A4E3A</languageColor>
-      <stars>4,042</stars>
-      <forks>580</forks>
-      <addStars>43</addStars>
+      <stars>1,153</stars>
+      <forks>272</forks>
+      <addStars>46</addStars>
       <contributors>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/59364182?s=40&amp;v=4</avatar>
-          <name>jt-zhang</name>
-          <url>https://github.com/jt-zhang</url>
+          <avatar>https://avatars.githubusercontent.com/u/42624703?s=40&amp;v=4</avatar>
+          <name>ramakrishnap-nv</name>
+          <url>https://github.com/ramakrishnap-nv</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/110245937?s=40&amp;v=4</avatar>
-          <name>jason-huang03</name>
-          <url>https://github.com/jason-huang03</url>
+          <avatar>https://avatars.githubusercontent.com/u/38199262?s=40&amp;v=4</avatar>
+          <name>GPUtester</name>
+          <url>https://github.com/GPUtester</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/38180676?s=40&amp;v=4</avatar>
-          <name>whx1003</name>
-          <url>https://github.com/whx1003</url>
+          <avatar>https://avatars.githubusercontent.com/u/224634272?s=40&amp;v=4</avatar>
+          <name>nguidotti</name>
+          <url>https://github.com/nguidotti</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/37583905?s=40&amp;v=4</avatar>
-          <name>XiaomingXu1995</name>
-          <url>https://github.com/XiaomingXu1995</url>
+          <avatar>https://avatars.githubusercontent.com/u/1172537?s=40&amp;v=4</avatar>
+          <name>tmckayus</name>
+          <url>https://github.com/tmckayus</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/2712115?s=40&amp;v=4</avatar>
-          <name>guilhermeleobas</name>
-          <url>https://github.com/guilhermeleobas</url>
+          <avatar>https://avatars.githubusercontent.com/u/160623740?s=40&amp;v=4</avatar>
+          <name>aliceb-nv</name>
+          <url>https://github.com/aliceb-nv</url>
         </contributor>
       </contributors>
     </item>
@@ -343,44 +381,6 @@
           <avatar>https://avatars.githubusercontent.com/u/24669680?s=40&amp;v=4</avatar>
           <name>Bonjourz</name>
           <url>https://github.com/Bonjourz</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
-      <title>NVIDIA/cuopt</title>
-      <link>https://github.com/NVIDIA/cuopt</link>
-      <description>GPU accelerated decision optimization</description>
-      <guid>https://github.com/NVIDIA/cuopt</guid>
-      <language>Cuda</language>
-      <languageColor>#3A4E3A</languageColor>
-      <stars>1,153</stars>
-      <forks>271</forks>
-      <addStars>46</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/42624703?s=40&amp;v=4</avatar>
-          <name>ramakrishnap-nv</name>
-          <url>https://github.com/ramakrishnap-nv</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/38199262?s=40&amp;v=4</avatar>
-          <name>GPUtester</name>
-          <url>https://github.com/GPUtester</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/224634272?s=40&amp;v=4</avatar>
-          <name>nguidotti</name>
-          <url>https://github.com/nguidotti</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/1172537?s=40&amp;v=4</avatar>
-          <name>tmckayus</name>
-          <url>https://github.com/tmckayus</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/160623740?s=40&amp;v=4</avatar>
-          <name>aliceb-nv</name>
-          <url>https://github.com/aliceb-nv</url>
         </contributor>
       </contributors>
     </item>

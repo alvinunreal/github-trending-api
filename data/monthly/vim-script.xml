@@ -3,7 +3,7 @@
     <title>GitHub Vim-script Languages Monthly Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Monthly Trending of Vim-script Languages in GitHub</description>
-    <pubDate>Sun, 13 Dec 2026 07:12:17 GMT</pubDate>
+    <pubDate>Sun, 13 Dec 2026 13:08:06 GMT</pubDate>
     <item>
       <title>neovim/neovim</title>
       <link>https://github.com/neovim/neovim</link>
@@ -11,8 +11,8 @@
       <guid>https://github.com/neovim/neovim</guid>
       <language>Vim Script</language>
       <languageColor>#199f4b</languageColor>
-      <stars>104,319</stars>
-      <forks>7,355</forks>
+      <stars>104,329</stars>
+      <forks>7,357</forks>
       <addStars>2,269</addStars>
       <contributors>
         <contributor>
@@ -49,8 +49,8 @@
       <guid>https://github.com/vim/vim</guid>
       <language>Vim Script</language>
       <languageColor>#199f4b</languageColor>
-      <stars>41,364</stars>
-      <forks>6,251</forks>
+      <stars>41,365</stars>
+      <forks>6,250</forks>
       <addStars>815</addStars>
       <contributors>
         <contributor>
@@ -111,7 +111,7 @@
       <language>Vim Script</language>
       <languageColor>#199f4b</languageColor>
       <stars>2,060</stars>
-      <forks>141</forks>
+      <forks>142</forks>
       <addStars>2</addStars>
       <contributors>
         <contributor>
@@ -295,7 +295,7 @@
       <guid>https://github.com/tpope/vim-surround</guid>
       <language>Vim Script</language>
       <languageColor>#199f4b</languageColor>
-      <stars>14,107</stars>
+      <stars>14,106</stars>
       <forks>451</forks>
       <addStars>13</addStars>
       <contributors>
@@ -323,6 +323,44 @@
           <avatar>https://avatars.githubusercontent.com/u/9863?s=40&amp;v=4</avatar>
           <name>sunaku</name>
           <url>https://github.com/sunaku</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>preservim/nerdtree</title>
+      <link>https://github.com/preservim/nerdtree</link>
+      <description>A tree explorer plugin for vim.</description>
+      <guid>https://github.com/preservim/nerdtree</guid>
+      <language>Vim Script</language>
+      <languageColor>#199f4b</languageColor>
+      <stars>20,089</stars>
+      <forks>1,433</forks>
+      <addStars>18</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/1671?s=40&amp;v=4</avatar>
+          <name>scrooloose</name>
+          <url>https://github.com/scrooloose</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/5598066?s=40&amp;v=4</avatar>
+          <name>PhilRunninger</name>
+          <url>https://github.com/PhilRunninger</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/15251574?s=40&amp;v=4</avatar>
+          <name>lifecrisis</name>
+          <url>https://github.com/lifecrisis</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/3788964?s=40&amp;v=4</avatar>
+          <name>rzvxa</name>
+          <url>https://github.com/rzvxa</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/173595?s=40&amp;v=4</avatar>
+          <name>alerque</name>
+          <url>https://github.com/alerque</url>
         </contributor>
       </contributors>
     </item>
@@ -356,44 +394,6 @@
           <avatar>https://avatars.githubusercontent.com/u/378917?s=40&amp;v=4</avatar>
           <name>mcrapet</name>
           <url>https://github.com/mcrapet</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
-      <title>preservim/nerdtree</title>
-      <link>https://github.com/preservim/nerdtree</link>
-      <description>A tree explorer plugin for vim.</description>
-      <guid>https://github.com/preservim/nerdtree</guid>
-      <language>Vim Script</language>
-      <languageColor>#199f4b</languageColor>
-      <stars>20,090</stars>
-      <forks>1,433</forks>
-      <addStars>18</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/1671?s=40&amp;v=4</avatar>
-          <name>scrooloose</name>
-          <url>https://github.com/scrooloose</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/5598066?s=40&amp;v=4</avatar>
-          <name>PhilRunninger</name>
-          <url>https://github.com/PhilRunninger</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/15251574?s=40&amp;v=4</avatar>
-          <name>lifecrisis</name>
-          <url>https://github.com/lifecrisis</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/3788964?s=40&amp;v=4</avatar>
-          <name>rzvxa</name>
-          <url>https://github.com/rzvxa</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/173595?s=40&amp;v=4</avatar>
-          <name>alerque</name>
-          <url>https://github.com/alerque</url>
         </contributor>
       </contributors>
     </item>
@@ -470,44 +470,6 @@
           <avatar>https://avatars.githubusercontent.com/u/3017675?s=40&amp;v=4</avatar>
           <name>g0xA52A2A</name>
           <url>https://github.com/g0xA52A2A</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
-      <title>junegunn/vim-plug</title>
-      <link>https://github.com/junegunn/vim-plug</link>
-      <description>🌺 Minimalist Vim Plugin Manager</description>
-      <guid>https://github.com/junegunn/vim-plug</guid>
-      <language>Vim Script</language>
-      <languageColor>#199f4b</languageColor>
-      <stars>35,790</stars>
-      <forks>1,928</forks>
-      <addStars>49</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/700826?s=40&amp;v=4</avatar>
-          <name>junegunn</name>
-          <url>https://github.com/junegunn</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/470400?s=40&amp;v=4</avatar>
-          <name>starcraftman</name>
-          <url>https://github.com/starcraftman</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/8740057?s=40&amp;v=4</avatar>
-          <name>janlazo</name>
-          <url>https://github.com/janlazo</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/9766?s=40&amp;v=4</avatar>
-          <name>blueyed</name>
-          <url>https://github.com/blueyed</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/10111?s=40&amp;v=4</avatar>
-          <name>mattn</name>
-          <url>https://github.com/mattn</url>
         </contributor>
       </contributors>
     </item>

@@ -2,7 +2,7 @@
   "title": "GitHub Swift Languages Weekly Trending",
   "description": "Weekly Trending of Swift Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sun, 13 Dec 2026 07:12:17 GMT",
+  "pubDate": "Sun, 13 Dec 2026 13:08:06 GMT",
   "items": [
     {
       "title": "xtool-org/xtool",
@@ -10,8 +10,8 @@
       "description": "Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, macOS.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "17,909",
-      "forks": "1,252",
+      "stars": "17,947",
+      "forks": "1,250",
       "addStars": "1,409",
       "contributors": [
         {
@@ -38,6 +38,38 @@
           "avatar": "https://avatars.githubusercontent.com/u/455140?s=40&v=4",
           "name": "mvanhorn",
           "url": "https://github.com/mvanhorn"
+        }
+      ]
+    },
+    {
+      "title": "momenbasel/PureMac",
+      "url": "https://github.com/momenbasel/PureMac",
+      "description": "Free, open-source macOS cleaner. CleanMyMac alternative with zero telemetry. Native SwiftUI, scheduled auto-cleaning, Xcode/Homebrew/system cache cleanup. MIT licensed.",
+      "language": "Swift",
+      "languageColor": "#F05138",
+      "stars": "8,507",
+      "forks": "489",
+      "addStars": "404",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/8724766?s=40&v=4",
+          "name": "momenbasel",
+          "url": "https://github.com/momenbasel"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/79738961?s=40&v=4",
+          "name": "zeck00",
+          "url": "https://github.com/zeck00"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1768446?s=40&v=4",
+          "name": "balcsida",
+          "url": "https://github.com/balcsida"
         }
       ]
     },
@@ -79,19 +111,19 @@
       ]
     },
     {
-      "title": "momenbasel/PureMac",
-      "url": "https://github.com/momenbasel/PureMac",
-      "description": "Free, open-source macOS cleaner. CleanMyMac alternative with zero telemetry. Native SwiftUI, scheduled auto-cleaning, Xcode/Homebrew/system cache cleanup. MIT licensed.",
+      "title": "jaywcjlove/awesome-mac",
+      "url": "https://github.com/jaywcjlove/awesome-mac",
+      "description": " This project is dedicated to collecting high-quality macOS software and organizing them systematically by different categories for easy search and use.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "8,499",
-      "forks": "489",
-      "addStars": "404",
+      "stars": "120,877",
+      "forks": "11,256",
+      "addStars": "631",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/8724766?s=40&v=4",
-          "name": "momenbasel",
-          "url": "https://github.com/momenbasel"
+          "avatar": "https://avatars.githubusercontent.com/u/1680273?s=40&v=4",
+          "name": "jaywcjlove",
+          "url": "https://github.com/jaywcjlove"
         },
         {
           "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
@@ -99,31 +131,31 @@
           "url": "https://github.com/claude"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/79738961?s=40&v=4",
-          "name": "zeck00",
-          "url": "https://github.com/zeck00"
+          "avatar": "https://avatars.githubusercontent.com/u/20600565?s=40&v=4",
+          "name": "alichtman",
+          "url": "https://github.com/alichtman"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/1768446?s=40&v=4",
-          "name": "balcsida",
-          "url": "https://github.com/balcsida"
+          "avatar": "https://avatars.githubusercontent.com/u/503123?s=40&v=4",
+          "name": "xcv58",
+          "url": "https://github.com/xcv58"
         }
       ]
     },
     {
-      "title": "TelegramMessenger/Telegram-iOS",
-      "url": "https://github.com/TelegramMessenger/Telegram-iOS",
-      "description": "Telegram-iOS",
+      "title": "jfarcand/mirroir-mcp",
+      "url": "https://github.com/jfarcand/mirroir-mcp",
+      "description": "Let your agent use your real iPhone: errands across your apps, automations, even games. Works from any MCP client through macOS iPhone Mirroring, with nothing installed on the phone.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "9,629",
-      "forks": "3,534",
-      "addStars": "67",
+      "stars": "536",
+      "forks": "62",
+      "addStars": "62",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/491013?s=40&v=4",
-          "name": "laktyushin",
-          "url": "https://github.com/laktyushin"
+          "avatar": "https://avatars.githubusercontent.com/u/51285?s=40&v=4",
+          "name": "jfarcand",
+          "url": "https://github.com/jfarcand"
         },
         {
           "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
@@ -131,19 +163,9 @@
           "url": "https://github.com/claude"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/1260850?s=40&v=4",
-          "name": "overtake",
-          "url": "https://github.com/overtake"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/34466874?s=40&v=4",
-          "name": "smohantty",
-          "url": "https://github.com/smohantty"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/45112094?s=40&v=4",
-          "name": "dfiosrunner",
-          "url": "https://github.com/dfiosrunner"
+          "avatar": "https://avatars.githubusercontent.com/u/20953900?s=40&v=4",
+          "name": "fredybp",
+          "url": "https://github.com/fredybp"
         }
       ]
     },
@@ -153,7 +175,7 @@
       "description": "bluetooth mesh chat, IRC vibes",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "37,333",
+      "stars": "37,338",
       "forks": "5,912",
       "addStars": "75",
       "contributors": [
@@ -181,198 +203,6 @@
           "avatar": "https://avatars.githubusercontent.com/u/134995372?s=40&v=4",
           "name": "chessing234",
           "url": "https://github.com/chessing234"
-        }
-      ]
-    },
-    {
-      "title": "Lakr233/vphone-cli",
-      "url": "https://github.com/Lakr233/vphone-cli",
-      "description": "Run a virtual iPhone on an Apple Silicon Mac.",
-      "language": "Swift",
-      "languageColor": "#F05138",
-      "stars": "17,407",
-      "forks": "2,037",
-      "addStars": "154",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/25259084?s=40&v=4",
-          "name": "Lakr233",
-          "url": "https://github.com/Lakr233"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/13096985?s=40&v=4",
-          "name": "0xJacky",
-          "url": "https://github.com/0xJacky"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/19415570?s=40&v=4",
-          "name": "zqxwce",
-          "url": "https://github.com/zqxwce"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/22845248?s=40&v=4",
-          "name": "mpass99",
-          "url": "https://github.com/mpass99"
-        }
-      ]
-    },
-    {
-      "title": "ARahim3/DigUp",
-      "url": "https://github.com/ARahim3/DigUp",
-      "description": "Search your computer by what's in your files: photos, PDFs, documents, recordings, videos and code. On-device on Mac, Windows and Linux, built on Google DeepMind's EmbeddingGemma 2.",
-      "language": "Swift",
-      "languageColor": "#F05138",
-      "stars": "6,868",
-      "forks": "534",
-      "addStars": "231",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/41390319?s=40&v=4",
-          "name": "ARahim3",
-          "url": "https://github.com/ARahim3"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/8219659?s=40&v=4",
-          "name": "siraben",
-          "url": "https://github.com/siraben"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/6717153?s=40&v=4",
-          "name": "danieladr",
-          "url": "https://github.com/danieladr"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/6906332?s=40&v=4",
-          "name": "afalk42",
-          "url": "https://github.com/afalk42"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/538425?s=40&v=4",
-          "name": "zilingzhang",
-          "url": "https://github.com/zilingzhang"
-        }
-      ]
-    },
-    {
-      "title": "jfarcand/mirroir-mcp",
-      "url": "https://github.com/jfarcand/mirroir-mcp",
-      "description": "Let your agent use your real iPhone: errands across your apps, automations, even games. Works from any MCP client through macOS iPhone Mirroring, with nothing installed on the phone.",
-      "language": "Swift",
-      "languageColor": "#F05138",
-      "stars": "535",
-      "forks": "62",
-      "addStars": "62",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/51285?s=40&v=4",
-          "name": "jfarcand",
-          "url": "https://github.com/jfarcand"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/20953900?s=40&v=4",
-          "name": "fredybp",
-          "url": "https://github.com/fredybp"
-        }
-      ]
-    },
-    {
-      "title": "osaurus-ai/osaurus",
-      "url": "https://github.com/osaurus-ai/osaurus",
-      "description": "Own your AI. The open-source agent harness for macOS. Run local or cloud models with persistent memory, skills, tools, and autonomous execution. Built in Swift.",
-      "language": "Swift",
-      "languageColor": "#F05138",
-      "stars": "8,299",
-      "forks": "508",
-      "addStars": "39",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/189663?s=40&v=4",
-          "name": "tpae",
-          "url": "https://github.com/tpae"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/138501656?s=40&v=4",
-          "name": "jjang-ai",
-          "url": "https://github.com/jjang-ai"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/61781996?s=40&v=4",
-          "name": "RaajeevChandran",
-          "url": "https://github.com/RaajeevChandran"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/264272563?s=40&v=4",
-          "name": "mimeding",
-          "url": "https://github.com/mimeding"
-        }
-      ]
-    },
-    {
-      "title": "zfdang/remote-buddy",
-      "url": "https://github.com/zfdang/remote-buddy",
-      "description": "遥控搭子 Remote Buddy",
-      "language": "Swift",
-      "languageColor": "#F05138",
-      "stars": "356",
-      "forks": "33",
-      "addStars": "71",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1241196?s=40&v=4",
-          "name": "zfdang",
-          "url": "https://github.com/zfdang"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/44966772?s=40&v=4",
-          "name": "MrTaoSix",
-          "url": "https://github.com/MrTaoSix"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1342712?s=40&v=4",
-          "name": "freeyoung",
-          "url": "https://github.com/freeyoung"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/88415165?s=40&v=4",
-          "name": "SiAgentBuild",
-          "url": "https://github.com/SiAgentBuild"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/104571494?s=40&v=4",
-          "name": "pszpsz",
-          "url": "https://github.com/pszpsz"
-        }
-      ]
-    },
-    {
-      "title": "ChrisMack32/Locus",
-      "url": "https://github.com/ChrisMack32/Locus",
-      "description": "Free open-source iPhone location teleport (MIT)",
-      "language": "Swift",
-      "languageColor": "#F05138",
-      "stars": "764",
-      "forks": "131",
-      "addStars": "42",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/87084058?s=40&v=4",
-          "name": "ChrisMack32",
-          "url": "https://github.com/ChrisMack32"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/199161495?s=40&v=4",
-          "name": "cursoragent",
-          "url": "https://github.com/cursoragent"
         }
       ]
     },
@@ -409,13 +239,124 @@
       ]
     },
     {
+      "title": "ARahim3/DigUp",
+      "url": "https://github.com/ARahim3/DigUp",
+      "description": "Search your computer by what's in your files: photos, PDFs, documents, recordings, videos and code. On-device on Mac, Windows and Linux, built on Google DeepMind's EmbeddingGemma 2.",
+      "language": "Swift",
+      "languageColor": "#F05138",
+      "stars": "6,873",
+      "forks": "534",
+      "addStars": "231",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/41390319?s=40&v=4",
+          "name": "ARahim3",
+          "url": "https://github.com/ARahim3"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/8219659?s=40&v=4",
+          "name": "siraben",
+          "url": "https://github.com/siraben"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/6717153?s=40&v=4",
+          "name": "danieladr",
+          "url": "https://github.com/danieladr"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/6906332?s=40&v=4",
+          "name": "afalk42",
+          "url": "https://github.com/afalk42"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/538425?s=40&v=4",
+          "name": "zilingzhang",
+          "url": "https://github.com/zilingzhang"
+        }
+      ]
+    },
+    {
+      "title": "zfdang/remote-buddy",
+      "url": "https://github.com/zfdang/remote-buddy",
+      "description": "遥控搭子 Remote Buddy",
+      "language": "Swift",
+      "languageColor": "#F05138",
+      "stars": "358",
+      "forks": "34",
+      "addStars": "71",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1241196?s=40&v=4",
+          "name": "zfdang",
+          "url": "https://github.com/zfdang"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/44966772?s=40&v=4",
+          "name": "MrTaoSix",
+          "url": "https://github.com/MrTaoSix"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1342712?s=40&v=4",
+          "name": "freeyoung",
+          "url": "https://github.com/freeyoung"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/88415165?s=40&v=4",
+          "name": "SiAgentBuild",
+          "url": "https://github.com/SiAgentBuild"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/104571494?s=40&v=4",
+          "name": "pszpsz",
+          "url": "https://github.com/pszpsz"
+        }
+      ]
+    },
+    {
+      "title": "TelegramMessenger/Telegram-iOS",
+      "url": "https://github.com/TelegramMessenger/Telegram-iOS",
+      "description": "Telegram-iOS",
+      "language": "Swift",
+      "languageColor": "#F05138",
+      "stars": "9,632",
+      "forks": "3,539",
+      "addStars": "67",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/491013?s=40&v=4",
+          "name": "laktyushin",
+          "url": "https://github.com/laktyushin"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1260850?s=40&v=4",
+          "name": "overtake",
+          "url": "https://github.com/overtake"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/34466874?s=40&v=4",
+          "name": "smohantty",
+          "url": "https://github.com/smohantty"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/45112094?s=40&v=4",
+          "name": "dfiosrunner",
+          "url": "https://github.com/dfiosrunner"
+        }
+      ]
+    },
+    {
       "title": "openai/tart",
       "url": "https://github.com/openai/tart",
       "description": "macOS and Linux VMs on Apple Silicon to use in CI and other automations",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "8,267",
-      "forks": "466",
+      "stars": "8,271",
+      "forks": "467",
       "addStars": "97",
       "contributors": [
         {
@@ -451,7 +392,7 @@
       "description": "Move and resize windows on macOS with keyboard shortcuts and snap areas",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "30,502",
+      "stars": "30,503",
       "forks": "1,063",
       "addStars": "103",
       "contributors": [
@@ -479,43 +420,6 @@
           "avatar": "https://avatars.githubusercontent.com/u/23064879?s=40&v=4",
           "name": "patrick-stripe",
           "url": "https://github.com/patrick-stripe"
-        }
-      ]
-    },
-    {
-      "title": "DataDog/dd-sdk-ios",
-      "url": "https://github.com/DataDog/dd-sdk-ios",
-      "description": "Datadog SDK for iOS - Swift and Objective-C.",
-      "language": "Swift",
-      "languageColor": "#F05138",
-      "stars": "292",
-      "forks": "178",
-      "addStars": "2",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/2358722?s=40&v=4",
-          "name": "ncreated",
-          "url": "https://github.com/ncreated"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/6815992?s=40&v=4",
-          "name": "maxep",
-          "url": "https://github.com/maxep"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/6953112?s=40&v=4",
-          "name": "maciejburda",
-          "url": "https://github.com/maciejburda"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/373190?s=40&v=4",
-          "name": "gonzalezreal",
-          "url": "https://github.com/gonzalezreal"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/54357674?s=40&v=4",
-          "name": "barboraplasovska",
-          "url": "https://github.com/barboraplasovska"
         }
       ]
     }

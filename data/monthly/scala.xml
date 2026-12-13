@@ -3,7 +3,7 @@
     <title>GitHub Scala Languages Monthly Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Monthly Trending of Scala Languages in GitHub</description>
-    <pubDate>Sun, 13 Dec 2026 07:12:17 GMT</pubDate>
+    <pubDate>Sun, 13 Dec 2026 13:08:06 GMT</pubDate>
     <item>
       <title>apache/spark</title>
       <link>https://github.com/apache/spark</link>
@@ -12,7 +12,7 @@
       <language>Scala</language>
       <languageColor>#c22d40</languageColor>
       <stars>44,778</stars>
-      <forks>29,576</forks>
+      <forks>29,564</forks>
       <addStars>375</addStars>
       <contributors>
         <contributor>
@@ -50,7 +50,7 @@
       <language>Scala</language>
       <languageColor>#c22d40</languageColor>
       <stars>19,116</stars>
-      <forks>2,844</forks>
+      <forks>2,847</forks>
       <addStars>171</addStars>
       <contributors>
         <contributor>
@@ -77,6 +77,44 @@
           <avatar>https://avatars.githubusercontent.com/u/19309705?s=40&amp;v=4</avatar>
           <name>benediktwerner</name>
           <url>https://github.com/benediktwerner</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>NVIDIA/cudf-spark</title>
+      <link>https://github.com/NVIDIA/cudf-spark</link>
+      <description>NVIDIA cuDF for Apache Spark plugin - accelerate Apache Spark with GPUs</description>
+      <guid>https://github.com/NVIDIA/cudf-spark</guid>
+      <language>Scala</language>
+      <languageColor>#c22d40</languageColor>
+      <stars>1,023</stars>
+      <forks>351</forks>
+      <addStars>10</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/70000568?s=40&amp;v=4</avatar>
+          <name>nvauto</name>
+          <url>https://github.com/nvauto</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/1360766?s=40&amp;v=4</avatar>
+          <name>jlowe</name>
+          <url>https://github.com/jlowe</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/3441321?s=40&amp;v=4</avatar>
+          <name>revans2</name>
+          <url>https://github.com/revans2</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/934084?s=40&amp;v=4</avatar>
+          <name>andygrove</name>
+          <url>https://github.com/andygrove</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/4563792?s=40&amp;v=4</avatar>
+          <name>tgravescs</name>
+          <url>https://github.com/tgravescs</url>
         </contributor>
       </contributors>
     </item>
@@ -125,7 +163,7 @@
       <guid>https://github.com/OpenXiangShan/XiangShan</guid>
       <language>Scala</language>
       <languageColor>#c22d40</languageColor>
-      <stars>7,468</stars>
+      <stars>7,469</stars>
       <forks>999</forks>
       <addStars>80</addStars>
       <contributors>
@@ -163,7 +201,7 @@
       <guid>https://github.com/llm4s/llm4s</guid>
       <language>Scala</language>
       <languageColor>#c22d40</languageColor>
-      <stars>292</stars>
+      <stars>293</stars>
       <forks>173</forks>
       <addStars>13</addStars>
       <contributors>
@@ -191,34 +229,6 @@
           <avatar>https://avatars.githubusercontent.com/u/595111?s=40&amp;v=4</avatar>
           <name>vim89</name>
           <url>https://github.com/vim89</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
-      <title>twitter/the-algorithm</title>
-      <link>https://github.com/twitter/the-algorithm</link>
-      <description>Source code for the X Recommendation Algorithm</description>
-      <guid>https://github.com/twitter/the-algorithm</guid>
-      <language>Scala</language>
-      <languageColor>#c22d40</languageColor>
-      <stars>74,136</stars>
-      <forks>13,213</forks>
-      <addStars>164</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/25687?s=40&amp;v=4</avatar>
-          <name>dzhao</name>
-          <url>https://github.com/dzhao</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/20663776?s=40&amp;v=4</avatar>
-          <name>pouriya</name>
-          <url>https://github.com/pouriya</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/35087590?s=40&amp;v=4</avatar>
-          <name>anqueue</name>
-          <url>https://github.com/anqueue</url>
         </contributor>
       </contributors>
     </item>
@@ -261,6 +271,34 @@
       </contributors>
     </item>
     <item>
+      <title>twitter/the-algorithm</title>
+      <link>https://github.com/twitter/the-algorithm</link>
+      <description>Source code for the X Recommendation Algorithm</description>
+      <guid>https://github.com/twitter/the-algorithm</guid>
+      <language>Scala</language>
+      <languageColor>#c22d40</languageColor>
+      <stars>74,137</stars>
+      <forks>13,213</forks>
+      <addStars>164</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/25687?s=40&amp;v=4</avatar>
+          <name>dzhao</name>
+          <url>https://github.com/dzhao</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/20663776?s=40&amp;v=4</avatar>
+          <name>pouriya</name>
+          <url>https://github.com/pouriya</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/35087590?s=40&amp;v=4</avatar>
+          <name>anqueue</name>
+          <url>https://github.com/anqueue</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
       <title>scala-native/scala-native</title>
       <link>https://github.com/scala-native/scala-native</link>
       <description>Your favorite language gets closer to bare metal.</description>
@@ -268,7 +306,7 @@
       <language>Scala</language>
       <languageColor>#c22d40</languageColor>
       <stars>4,720</stars>
-      <forks>413</forks>
+      <forks>412</forks>
       <addStars>17</addStars>
       <contributors>
         <contributor>
@@ -305,7 +343,7 @@
       <guid>https://github.com/ucb-bar/gemmini</guid>
       <language>Scala</language>
       <languageColor>#c22d40</languageColor>
-      <stars>1,629</stars>
+      <stars>1,631</stars>
       <forks>315</forks>
       <addStars>65</addStars>
       <contributors>
@@ -333,82 +371,6 @@
           <avatar>https://avatars.githubusercontent.com/u/18318060?s=40&amp;v=4</avatar>
           <name>richardyrh</name>
           <url>https://github.com/richardyrh</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
-      <title>delta-io/delta</title>
-      <link>https://github.com/delta-io/delta</link>
-      <description>An open-source storage framework that enables building a Lakehouse architecture with compute engines including Spark, PrestoDB, Flink, Trino, and Hive and APIs</description>
-      <guid>https://github.com/delta-io/delta</guid>
-      <language>Scala</language>
-      <languageColor>#c22d40</languageColor>
-      <stars>9,104</stars>
-      <forks>2,236</forks>
-      <addStars>39</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/59617782?s=40&amp;v=4</avatar>
-          <name>scottsand-db</name>
-          <url>https://github.com/scottsand-db</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/89107911?s=40&amp;v=4</avatar>
-          <name>allisonport-db</name>
-          <url>https://github.com/allisonport-db</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/1719945?s=40&amp;v=4</avatar>
-          <name>vkorukanti</name>
-          <url>https://github.com/vkorukanti</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/2551496?s=40&amp;v=4</avatar>
-          <name>prakharjain09</name>
-          <url>https://github.com/prakharjain09</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/1000778?s=40&amp;v=4</avatar>
-          <name>zsxwing</name>
-          <url>https://github.com/zsxwing</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
-      <title>TheHive-Project/TheHive</title>
-      <link>https://github.com/TheHive-Project/TheHive</link>
-      <description>TheHive is a Cybersecurity Incident Response Management (CIRM) platform, now distributed commercially. Learn more on the official website:</description>
-      <guid>https://github.com/TheHive-Project/TheHive</guid>
-      <language>Scala</language>
-      <languageColor>#c22d40</languageColor>
-      <stars>3,952</stars>
-      <forks>717</forks>
-      <addStars>7</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/23172576?s=40&amp;v=4</avatar>
-          <name>To-om</name>
-          <url>https://github.com/To-om</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/21827?s=40&amp;v=4</avatar>
-          <name>nadouani</name>
-          <url>https://github.com/nadouani</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/2312874?s=40&amp;v=4</avatar>
-          <name>BillOTei</name>
-          <url>https://github.com/BillOTei</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/2852427?s=40&amp;v=4</avatar>
-          <name>saadkadhi</name>
-          <url>https://github.com/saadkadhi</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/16938405?s=40&amp;v=4</avatar>
-          <name>garanews</name>
-          <url>https://github.com/garanews</url>
         </contributor>
       </contributors>
     </item>
@@ -451,6 +413,44 @@
       </contributors>
     </item>
     <item>
+      <title>delta-io/delta</title>
+      <link>https://github.com/delta-io/delta</link>
+      <description>An open-source storage framework that enables building a Lakehouse architecture with compute engines including Spark, PrestoDB, Flink, Trino, and Hive and APIs</description>
+      <guid>https://github.com/delta-io/delta</guid>
+      <language>Scala</language>
+      <languageColor>#c22d40</languageColor>
+      <stars>9,104</stars>
+      <forks>2,236</forks>
+      <addStars>39</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/59617782?s=40&amp;v=4</avatar>
+          <name>scottsand-db</name>
+          <url>https://github.com/scottsand-db</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/89107911?s=40&amp;v=4</avatar>
+          <name>allisonport-db</name>
+          <url>https://github.com/allisonport-db</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/1719945?s=40&amp;v=4</avatar>
+          <name>vkorukanti</name>
+          <url>https://github.com/vkorukanti</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/2551496?s=40&amp;v=4</avatar>
+          <name>prakharjain09</name>
+          <url>https://github.com/prakharjain09</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/1000778?s=40&amp;v=4</avatar>
+          <name>zsxwing</name>
+          <url>https://github.com/zsxwing</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
       <title>apache/datafusion-comet</title>
       <link>https://github.com/apache/datafusion-comet</link>
       <description>Apache DataFusion Comet Spark Accelerator</description>
@@ -484,40 +484,40 @@
       </contributors>
     </item>
     <item>
-      <title>ucb-bar/chipyard</title>
-      <link>https://github.com/ucb-bar/chipyard</link>
-      <description>An Agile RISC-V SoC Design Framework with in-order cores, out-of-order cores, accelerators, and more</description>
-      <guid>https://github.com/ucb-bar/chipyard</guid>
+      <title>TheHive-Project/TheHive</title>
+      <link>https://github.com/TheHive-Project/TheHive</link>
+      <description>TheHive is a Cybersecurity Incident Response Management (CIRM) platform, now distributed commercially. Learn more on the official website:</description>
+      <guid>https://github.com/TheHive-Project/TheHive</guid>
       <language>Scala</language>
       <languageColor>#c22d40</languageColor>
-      <stars>2,490</stars>
-      <forks>957</forks>
-      <addStars>33</addStars>
+      <stars>3,952</stars>
+      <forks>717</forks>
+      <addStars>7</addStars>
       <contributors>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/14086183?s=40&amp;v=4</avatar>
-          <name>jerryz123</name>
-          <url>https://github.com/jerryz123</url>
+          <avatar>https://avatars.githubusercontent.com/u/23172576?s=40&amp;v=4</avatar>
+          <name>To-om</name>
+          <url>https://github.com/To-om</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/8823803?s=40&amp;v=4</avatar>
-          <name>abejgonzalez</name>
-          <url>https://github.com/abejgonzalez</url>
+          <avatar>https://avatars.githubusercontent.com/u/21827?s=40&amp;v=4</avatar>
+          <name>nadouani</name>
+          <url>https://github.com/nadouani</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/5404010?s=40&amp;v=4</avatar>
-          <name>hansungk</name>
-          <url>https://github.com/hansungk</url>
+          <avatar>https://avatars.githubusercontent.com/u/2312874?s=40&amp;v=4</avatar>
+          <name>BillOTei</name>
+          <url>https://github.com/BillOTei</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/6775168?s=40&amp;v=4</avatar>
-          <name>davidbiancolin</name>
-          <url>https://github.com/davidbiancolin</url>
+          <avatar>https://avatars.githubusercontent.com/u/2852427?s=40&amp;v=4</avatar>
+          <name>saadkadhi</name>
+          <url>https://github.com/saadkadhi</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/21228757?s=40&amp;v=4</avatar>
-          <name>alonamid</name>
-          <url>https://github.com/alonamid</url>
+          <avatar>https://avatars.githubusercontent.com/u/16938405?s=40&amp;v=4</avatar>
+          <name>garanews</name>
+          <url>https://github.com/garanews</url>
         </contributor>
       </contributors>
     </item>

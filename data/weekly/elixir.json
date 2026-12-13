@@ -2,40 +2,8 @@
   "title": "GitHub Elixir Languages Weekly Trending",
   "description": "Weekly Trending of Elixir Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sun, 13 Dec 2026 07:12:17 GMT",
+  "pubDate": "Sun, 13 Dec 2026 13:08:06 GMT",
   "items": [
-    {
-      "title": "plausible/analytics",
-      "url": "https://github.com/plausible/analytics",
-      "description": "Open source, privacy-first web analytics. Lightweight, cookie-free Google Analytics alternative. Self-hosted or cloud.",
-      "language": "Elixir",
-      "languageColor": "#8847B9",
-      "stars": "30,090",
-      "forks": "1,969",
-      "addStars": "89",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/3731516?s=40&v=4",
-          "name": "ukutaht",
-          "url": "https://github.com/ukutaht"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/173738?s=40&v=4",
-          "name": "aerosol",
-          "url": "https://github.com/aerosol"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/588351?s=40&v=4",
-          "name": "zoldar",
-          "url": "https://github.com/zoldar"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/56999674?s=40&v=4",
-          "name": "RobertJoonas",
-          "url": "https://github.com/RobertJoonas"
-        }
-      ]
-    },
     {
       "title": "elixir-lang/elixir",
       "url": "https://github.com/elixir-lang/elixir",
@@ -43,7 +11,7 @@
       "language": "Elixir",
       "languageColor": "#8847B9",
       "stars": "26,776",
-      "forks": "3,611",
+      "forks": "3,610",
       "addStars": "29",
       "contributors": [
         {
@@ -74,12 +42,81 @@
       ]
     },
     {
+      "title": "plausible/analytics",
+      "url": "https://github.com/plausible/analytics",
+      "description": "Open source, privacy-first web analytics. Lightweight, cookie-free Google Analytics alternative. Self-hosted or cloud.",
+      "language": "Elixir",
+      "languageColor": "#8847B9",
+      "stars": "30,093",
+      "forks": "1,969",
+      "addStars": "89",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/3731516?s=40&v=4",
+          "name": "ukutaht",
+          "url": "https://github.com/ukutaht"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/173738?s=40&v=4",
+          "name": "aerosol",
+          "url": "https://github.com/aerosol"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/588351?s=40&v=4",
+          "name": "zoldar",
+          "url": "https://github.com/zoldar"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/56999674?s=40&v=4",
+          "name": "RobertJoonas",
+          "url": "https://github.com/RobertJoonas"
+        }
+      ]
+    },
+    {
+      "title": "Bennettxai/FounderOS",
+      "url": "https://github.com/Bennettxai/FounderOS",
+      "description": "An open-source, single-operator business command center: run a one-person operated company as AI-assisted departments (comms, funnel, social, finances, agents, and a knowledge graph) from one live dashboard.",
+      "language": "Elixir",
+      "languageColor": "#8847B9",
+      "stars": "1,741",
+      "forks": "466",
+      "addStars": "109",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/203468938?s=40&v=4",
+          "name": "Bennettxai",
+          "url": "https://github.com/Bennettxai"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/266376606?s=40&v=4",
+          "name": "brodyautomates",
+          "url": "https://github.com/brodyautomates"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/90073564?s=40&v=4",
+          "name": "Alphanace",
+          "url": "https://github.com/Alphanace"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/144286463?s=40&v=4",
+          "name": "mind-g0",
+          "url": "https://github.com/mind-g0"
+        }
+      ]
+    },
+    {
       "title": "tuist/tuist",
       "url": "https://github.com/tuist/tuist",
       "description": "Tuist builds infrastructure for faster, more reliable build and test workflows across developers, CI, and coding agents. Shared cache, tests, and insights that sit alongside your existing CI.",
       "language": "Elixir",
       "languageColor": "#8847B9",
-      "stars": "5,881",
+      "stars": "5,882",
       "forks": "782",
       "addStars": "15",
       "contributors": [
@@ -106,13 +143,45 @@
       ]
     },
     {
+      "title": "teslamate-org/teslamate",
+      "url": "https://github.com/teslamate-org/teslamate",
+      "description": "A self-hosted data logger for your Tesla 🚘 [main maintainer=@JakobLichterfeld]",
+      "language": "Elixir",
+      "languageColor": "#8847B9",
+      "stars": "9,396",
+      "forks": "1,061",
+      "addStars": "34",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/8999358?s=40&v=4",
+          "name": "adriankumpf",
+          "url": "https://github.com/adriankumpf"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/16510328?s=40&v=4",
+          "name": "JakobLichterfeld",
+          "url": "https://github.com/JakobLichterfeld"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/2990373?s=40&v=4",
+          "name": "swiffer",
+          "url": "https://github.com/swiffer"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        }
+      ]
+    },
+    {
       "title": "blockscout/blockscout",
       "url": "https://github.com/blockscout/blockscout",
       "description": "Blockchain explorer for Ethereum based network and a tool for inspecting and analyzing EVM based blockchains.",
       "language": "Elixir",
       "languageColor": "#8847B9",
       "stars": "4,796",
-      "forks": "3,236",
+      "forks": "3,235",
       "addStars": "11",
       "contributors": [
         {
@@ -138,40 +207,13 @@
       ]
     },
     {
-      "title": "harmont-dev/hyper",
-      "url": "https://github.com/harmont-dev/hyper",
-      "description": "Distributed Firecracker VM Orchestrator written in Elixir",
-      "language": "Elixir",
-      "languageColor": "#8847B9",
-      "stars": "296",
-      "forks": "23",
-      "addStars": "22",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/15203893?s=40&v=4",
-          "name": "markovejnovic",
-          "url": "https://github.com/markovejnovic"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/629?s=40&v=4",
-          "name": "jrimmer",
-          "url": "https://github.com/jrimmer"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/182409281?s=40&v=4",
-          "name": "Nixon-H",
-          "url": "https://github.com/Nixon-H"
-        }
-      ]
-    },
-    {
       "title": "phoenixframework/phoenix",
       "url": "https://github.com/phoenixframework/phoenix",
       "description": "Peace of mind from prototype to production",
       "language": "Elixir",
       "languageColor": "#8847B9",
       "stars": "23,240",
-      "forks": "3,156",
+      "forks": "3,155",
       "addStars": "12",
       "contributors": [
         {
@@ -193,102 +235,6 @@
           "avatar": "https://avatars.githubusercontent.com/u/4116351?s=40&v=4",
           "name": "SteffenDE",
           "url": "https://github.com/SteffenDE"
-        }
-      ]
-    },
-    {
-      "title": "oban-bg/oban",
-      "url": "https://github.com/oban-bg/oban",
-      "description": "💎 Robust job processing in Elixir, backed by modern PostgreSQL, SQLite3, and MySQL",
-      "language": "Elixir",
-      "languageColor": "#8847B9",
-      "stars": "4,006",
-      "forks": "384",
-      "addStars": "1",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/270831?s=40&v=4",
-          "name": "sorentwo",
-          "url": "https://github.com/sorentwo"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/34700?s=40&v=4",
-          "name": "milmazz",
-          "url": "https://github.com/milmazz"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1370047?s=40&v=4",
-          "name": "smaximov",
-          "url": "https://github.com/smaximov"
-        }
-      ]
-    },
-    {
-      "title": "supabase/realtime",
-      "url": "https://github.com/supabase/realtime",
-      "description": "Broadcast, Presence, and Postgres Changes via WebSockets",
-      "language": "Elixir",
-      "languageColor": "#8847B9",
-      "stars": "7,707",
-      "forks": "498",
-      "addStars": "7",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1172600?s=40&v=4",
-          "name": "abc3",
-          "url": "https://github.com/abc3"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1697301?s=40&v=4",
-          "name": "filipecabaco",
-          "url": "https://github.com/filipecabaco"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/5532241?s=40&v=4",
-          "name": "w3b6x9",
-          "url": "https://github.com/w3b6x9"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1019814?s=40&v=4",
-          "name": "chasers",
-          "url": "https://github.com/chasers"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/30873?s=40&v=4",
-          "name": "edgurgel",
-          "url": "https://github.com/edgurgel"
-        }
-      ]
-    },
-    {
-      "title": "teslamate-org/teslamate",
-      "url": "https://github.com/teslamate-org/teslamate",
-      "description": "A self-hosted data logger for your Tesla 🚘 [main maintainer=@JakobLichterfeld]",
-      "language": "Elixir",
-      "languageColor": "#8847B9",
-      "stars": "9,394",
-      "forks": "1,061",
-      "addStars": "34",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/8999358?s=40&v=4",
-          "name": "adriankumpf",
-          "url": "https://github.com/adriankumpf"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/16510328?s=40&v=4",
-          "name": "JakobLichterfeld",
-          "url": "https://github.com/JakobLichterfeld"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/2990373?s=40&v=4",
-          "name": "swiffer",
-          "url": "https://github.com/swiffer"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
         }
       ]
     },
@@ -320,34 +266,39 @@
       ]
     },
     {
-      "title": "operately/operately",
-      "url": "https://github.com/operately/operately",
-      "description": "Open source company operating system that brings goals, projects, and KPIs together—without chasing every update.",
+      "title": "supabase/realtime",
+      "url": "https://github.com/supabase/realtime",
+      "description": "Broadcast, Presence, and Postgres Changes via WebSockets",
       "language": "Elixir",
       "languageColor": "#8847B9",
-      "stars": "636",
-      "forks": "87",
-      "addStars": "5",
+      "stars": "7,707",
+      "forks": "497",
+      "addStars": "7",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/80377510?s=40&v=4",
-          "name": "Rockyy174",
-          "url": "https://github.com/Rockyy174"
+          "avatar": "https://avatars.githubusercontent.com/u/1172600?s=40&v=4",
+          "name": "abc3",
+          "url": "https://github.com/abc3"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/1779493?s=40&v=4",
-          "name": "shiroyasha",
-          "url": "https://github.com/shiroyasha"
+          "avatar": "https://avatars.githubusercontent.com/u/1697301?s=40&v=4",
+          "name": "filipecabaco",
+          "url": "https://github.com/filipecabaco"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/284899432?s=40&v=4",
-          "name": "mancinux",
-          "url": "https://github.com/mancinux"
+          "avatar": "https://avatars.githubusercontent.com/u/5532241?s=40&v=4",
+          "name": "w3b6x9",
+          "url": "https://github.com/w3b6x9"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/307978323?s=40&v=4",
-          "name": "superplaneagent",
-          "url": "https://github.com/superplaneagent"
+          "avatar": "https://avatars.githubusercontent.com/u/1019814?s=40&v=4",
+          "name": "chasers",
+          "url": "https://github.com/chasers"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/30873?s=40&v=4",
+          "name": "edgurgel",
+          "url": "https://github.com/edgurgel"
         }
       ]
     },
@@ -357,8 +308,8 @@
       "description": "Automate code & data workflows with interactive Elixir notebooks",
       "language": "Elixir",
       "languageColor": "#8847B9",
-      "stars": "6,011",
-      "forks": "542",
+      "stars": "6,012",
+      "forks": "541",
       "addStars": "24",
       "contributors": [
         {
@@ -385,6 +336,70 @@
           "avatar": "https://avatars.githubusercontent.com/u/2719?s=40&v=4",
           "name": "hugobarauna",
           "url": "https://github.com/hugobarauna"
+        }
+      ]
+    },
+    {
+      "title": "oban-bg/oban",
+      "url": "https://github.com/oban-bg/oban",
+      "description": "💎 Robust job processing in Elixir, backed by modern PostgreSQL, SQLite3, and MySQL",
+      "language": "Elixir",
+      "languageColor": "#8847B9",
+      "stars": "4,006",
+      "forks": "384",
+      "addStars": "1",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/270831?s=40&v=4",
+          "name": "sorentwo",
+          "url": "https://github.com/sorentwo"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/34700?s=40&v=4",
+          "name": "milmazz",
+          "url": "https://github.com/milmazz"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1370047?s=40&v=4",
+          "name": "smaximov",
+          "url": "https://github.com/smaximov"
+        }
+      ]
+    },
+    {
+      "title": "elixir-plug/plug",
+      "url": "https://github.com/elixir-plug/plug",
+      "description": "Compose web applications with functions",
+      "language": "Elixir",
+      "languageColor": "#8847B9",
+      "stars": "3,017",
+      "forks": "617",
+      "addStars": "1",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/9582?s=40&v=4",
+          "name": "josevalim",
+          "url": "https://github.com/josevalim"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/3890250?s=40&v=4",
+          "name": "whatyouhide",
+          "url": "https://github.com/whatyouhide"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/316890?s=40&v=4",
+          "name": "ericmj",
+          "url": "https://github.com/ericmj"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/477511?s=40&v=4",
+          "name": "Gazler",
+          "url": "https://github.com/Gazler"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1457730?s=40&v=4",
+          "name": "gjaldon",
+          "url": "https://github.com/gjaldon"
         }
       ]
     },
@@ -427,7 +442,7 @@
       "language": "Elixir",
       "languageColor": "#8847B9",
       "stars": "6,842",
-      "forks": "1,079",
+      "forks": "1,078",
       "addStars": "4",
       "contributors": [
         {
@@ -454,6 +469,65 @@
           "avatar": "https://avatars.githubusercontent.com/u/7374640?s=40&v=4",
           "name": "snewcomer",
           "url": "https://github.com/snewcomer"
+        }
+      ]
+    },
+    {
+      "title": "harmont-dev/hyper",
+      "url": "https://github.com/harmont-dev/hyper",
+      "description": "Distributed Firecracker VM Orchestrator written in Elixir",
+      "language": "Elixir",
+      "languageColor": "#8847B9",
+      "stars": "296",
+      "forks": "23",
+      "addStars": "22",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/15203893?s=40&v=4",
+          "name": "markovejnovic",
+          "url": "https://github.com/markovejnovic"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/629?s=40&v=4",
+          "name": "jrimmer",
+          "url": "https://github.com/jrimmer"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/182409281?s=40&v=4",
+          "name": "Nixon-H",
+          "url": "https://github.com/Nixon-H"
+        }
+      ]
+    },
+    {
+      "title": "hexpm/hex",
+      "url": "https://github.com/hexpm/hex",
+      "description": "Package manager for the Erlang ecosystem.",
+      "language": "Elixir",
+      "languageColor": "#8847B9",
+      "stars": "1,087",
+      "forks": "218",
+      "addStars": "2",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/316890?s=40&v=4",
+          "name": "ericmj",
+          "url": "https://github.com/ericmj"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/76071?s=40&v=4",
+          "name": "wojtekmach",
+          "url": "https://github.com/wojtekmach"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/773380?s=40&v=4",
+          "name": "supersimple",
+          "url": "https://github.com/supersimple"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/248290?s=40&v=4",
+          "name": "lexmag",
+          "url": "https://github.com/lexmag"
         }
       ]
     }

@@ -2,7 +2,7 @@
   "title": "GitHub Typescript Languages Monthly Trending",
   "description": "Monthly Trending of Typescript Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sun, 13 Dec 2026 07:12:17 GMT",
+  "pubDate": "Sun, 13 Dec 2026 13:08:06 GMT",
   "items": [
     {
       "title": "google-labs-code/stitch-skills",
@@ -10,8 +10,8 @@
       "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "17,940",
-      "forks": "1,818",
+      "stars": "17,962",
+      "forks": "1,817",
       "addStars": "9,275",
       "contributors": [
         {
@@ -47,8 +47,8 @@
       "description": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "17,290",
-      "forks": "1,400",
+      "stars": "17,310",
+      "forks": "1,402",
       "addStars": "7,196",
       "contributors": [
         {
@@ -84,8 +84,8 @@
       "description": "The best way to control Claude Code, Codex and more from any computer or phone",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "98,444",
-      "forks": "16,699",
+      "stars": "98,734",
+      "forks": "16,718",
       "addStars": "40,661",
       "contributors": [
         {
@@ -116,35 +116,13 @@
       ]
     },
     {
-      "title": "arjun988/blender-skills",
-      "url": "https://github.com/arjun988/blender-skills",
-      "description": "94 specialist Blender skills for Cursor, Claude Code, Kiro & Codex -> MCP-powered production pipeline from blockout to engine export.",
-      "language": "TypeScript",
-      "languageColor": "#3178c6",
-      "stars": "7,260",
-      "forks": "630",
-      "addStars": "4,486",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/95240136?s=40&v=4",
-          "name": "arjun988",
-          "url": "https://github.com/arjun988"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/226583145?s=40&v=4",
-          "name": "ericli-meshy",
-          "url": "https://github.com/ericli-meshy"
-        }
-      ]
-    },
-    {
       "title": "cursor/plugins",
       "url": "https://github.com/cursor/plugins",
       "description": "Cursor plugin specification and official plugins",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "23,772",
-      "forks": "2,778",
+      "stars": "23,889",
+      "forks": "2,787",
       "addStars": "7,573",
       "contributors": [
         {
@@ -175,13 +153,35 @@
       ]
     },
     {
+      "title": "arjun988/blender-skills",
+      "url": "https://github.com/arjun988/blender-skills",
+      "description": "94 specialist Blender skills for Cursor, Claude Code, Kiro & Codex -> MCP-powered production pipeline from blockout to engine export.",
+      "language": "TypeScript",
+      "languageColor": "#3178c6",
+      "stars": "7,347",
+      "forks": "634",
+      "addStars": "4,486",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/95240136?s=40&v=4",
+          "name": "arjun988",
+          "url": "https://github.com/arjun988"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/226583145?s=40&v=4",
+          "name": "ericli-meshy",
+          "url": "https://github.com/ericli-meshy"
+        }
+      ]
+    },
+    {
       "title": "stablyai/orca",
       "url": "https://github.com/stablyai/orca",
       "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "178,290",
-      "forks": "11,502",
+      "stars": "178,863",
+      "forks": "11,540",
       "addStars": "55,125",
       "contributors": [
         {
@@ -214,11 +214,11 @@
     {
       "title": "nightly-labs/openbot",
       "url": "https://github.com/nightly-labs/openbot",
-      "description": "A local-first desktop workspace for persistent AI teammates. Run Codex, Claude, and Grok with dedicated workspaces, task queues, file sharing, browser control, and agent-to-agent collaboration.",
+      "description": "OpenBot — Run a team of AI agents on your computer. Bring Codex, Claude Code, Gemini and Grok together in one local-first desktop workspace.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "16,560",
-      "forks": "1,623",
+      "stars": "16,605",
+      "forks": "1,628",
       "addStars": "9,322",
       "contributors": [
         {
@@ -249,8 +249,8 @@
       "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "219,854",
-      "forks": "11,591",
+      "stars": "219,928",
+      "forks": "11,594",
       "addStars": "19,358",
       "contributors": [
         {
@@ -276,12 +276,49 @@
       ]
     },
     {
+      "title": "thesysdev/openui",
+      "url": "https://github.com/thesysdev/openui",
+      "description": "The Open Standard for Generative UI",
+      "language": "TypeScript",
+      "languageColor": "#3178c6",
+      "stars": "23,299",
+      "forks": "1,641",
+      "addStars": "8,000",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/55152006?s=40&v=4",
+          "name": "AbhinRustagi",
+          "url": "https://github.com/AbhinRustagi"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/173032156?s=40&v=4",
+          "name": "i-subham23",
+          "url": "https://github.com/i-subham23"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/173031316?s=40&v=4",
+          "name": "ankit-thesys",
+          "url": "https://github.com/ankit-thesys"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/27266434?s=40&v=4",
+          "name": "zahlekhan",
+          "url": "https://github.com/zahlekhan"
+        }
+      ]
+    },
+    {
       "title": "ag-ui-protocol/ag-ui",
       "url": "https://github.com/ag-ui-protocol/ag-ui",
       "description": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "22,870",
+      "stars": "22,875",
       "forks": "2,027",
       "addStars": "5,794",
       "contributors": [
@@ -313,86 +350,12 @@
       ]
     },
     {
-      "title": "thesysdev/openui",
-      "url": "https://github.com/thesysdev/openui",
-      "description": "The Open Standard for Generative UI",
-      "language": "TypeScript",
-      "languageColor": "#3178c6",
-      "stars": "23,217",
-      "forks": "1,634",
-      "addStars": "8,000",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/55152006?s=40&v=4",
-          "name": "AbhinRustagi",
-          "url": "https://github.com/AbhinRustagi"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/173032156?s=40&v=4",
-          "name": "i-subham23",
-          "url": "https://github.com/i-subham23"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/173031316?s=40&v=4",
-          "name": "ankit-thesys",
-          "url": "https://github.com/ankit-thesys"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/27266434?s=40&v=4",
-          "name": "zahlekhan",
-          "url": "https://github.com/zahlekhan"
-        }
-      ]
-    },
-    {
-      "title": "milind-soni/OpenMausBot",
-      "url": "https://github.com/milind-soni/OpenMausBot",
-      "description": "Open-source Grok Bot alternative with a virtual machine that bots can use",
-      "language": "TypeScript",
-      "languageColor": "#3178c6",
-      "stars": "32,112",
-      "forks": "4,616",
-      "addStars": "10,758",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/46266943?s=40&v=4",
-          "name": "milind-soni",
-          "url": "https://github.com/milind-soni"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/146627237?s=40&v=4",
-          "name": "AdityaUmale",
-          "url": "https://github.com/AdityaUmale"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/255997030?s=40&v=4",
-          "name": "aivsomkar",
-          "url": "https://github.com/aivsomkar"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/331326017?s=40&v=4",
-          "name": "robinsonnblack",
-          "url": "https://github.com/robinsonnblack"
-        }
-      ]
-    },
-    {
       "title": "microsoft/playwright",
       "url": "https://github.com/microsoft/playwright",
       "description": "Playwright is a framework for Web Testing and Automation. It allows testing Chromium, Firefox and WebKit with a single API.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "102,408",
+      "stars": "102,422",
       "forks": "7,168",
       "addStars": "2,610",
       "contributors": [
@@ -424,66 +387,34 @@
       ]
     },
     {
-      "title": "a2ui-project/a2ui",
-      "url": "https://github.com/a2ui-project/a2ui",
-      "description": "Open-source generative UI framework: agents stream layout data, and apps render it with native components in React, Angular, Lit, Flutter, SwiftUI and Jetpack Compose.",
+      "title": "vercel-labs/skills",
+      "url": "https://github.com/vercel-labs/skills",
+      "description": "The open agent skills tool - npx skills",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "19,710",
-      "forks": "1,572",
-      "addStars": "2,568",
+      "stars": "43,480",
+      "forks": "3,895",
+      "addStars": "4,367",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/8867023?s=40&v=4",
-          "name": "gspencergoog",
-          "url": "https://github.com/gspencergoog"
+          "avatar": "https://avatars.githubusercontent.com/u/32676955?s=40&v=4",
+          "name": "quuu",
+          "url": "https://github.com/quuu"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/57464258?s=40&v=4",
-          "name": "nan-yu",
-          "url": "https://github.com/nan-yu"
+          "avatar": "https://avatars.githubusercontent.com/u/11247099?s=40&v=4",
+          "name": "antfu",
+          "url": "https://github.com/antfu"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/6869388?s=40&v=4",
-          "name": "jacobsimionato",
-          "url": "https://github.com/jacobsimionato"
+          "avatar": "https://avatars.githubusercontent.com/u/291667613?s=40&v=4",
+          "name": "antfubot",
+          "url": "https://github.com/antfubot"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/64992551?s=40&v=4",
-          "name": "josemontespg",
-          "url": "https://github.com/josemontespg"
-        }
-      ]
-    },
-    {
-      "title": "meta/astryx",
-      "url": "https://github.com/meta/astryx",
-      "description": "An open source design system that's fully customizable and agent ready",
-      "language": "TypeScript",
-      "languageColor": "#3178c6",
-      "stars": "36,109",
-      "forks": "2,805",
-      "addStars": "10,033",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/2781099?s=40&v=4",
-          "name": "cixzhang",
-          "url": "https://github.com/cixzhang"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/17398284?s=40&v=4",
-          "name": "josephfarina",
-          "url": "https://github.com/josephfarina"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/254546175?s=40&v=4",
-          "name": "rubyycheung",
-          "url": "https://github.com/rubyycheung"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/197597?s=40&v=4",
-          "name": "vjeux",
-          "url": "https://github.com/vjeux"
+          "avatar": "https://avatars.githubusercontent.com/u/4800338?s=40&v=4",
+          "name": "huozhi",
+          "url": "https://github.com/huozhi"
         }
       ]
     },
@@ -493,8 +424,8 @@
       "description": "10.1 billion tokens per month. 87 free LLM providers. 1,313 free model endpoints. All behind one /v1 endpoint, plus any custom OpenAI-compatible endpoint. Smart routing, automatic failover, encrypted keys. Personal experimentation only.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "65,028",
-      "forks": "9,720",
+      "stars": "65,120",
+      "forks": "9,736",
       "addStars": "14,134",
       "contributors": [
         {
@@ -525,71 +456,71 @@
       ]
     },
     {
-      "title": "Infisical/infisical",
-      "url": "https://github.com/Infisical/infisical",
-      "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+      "title": "milind-soni/OpenMausBot",
+      "url": "https://github.com/milind-soni/OpenMausBot",
+      "description": "Open-source Grok Bot alternative with a virtual machine that bots can use",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "33,931",
-      "forks": "2,818",
-      "addStars": "3,520",
+      "stars": "32,147",
+      "forks": "4,619",
+      "addStars": "10,758",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/62331820?s=40&v=4",
-          "name": "varonix0",
-          "url": "https://github.com/varonix0"
+          "avatar": "https://avatars.githubusercontent.com/u/46266943?s=40&v=4",
+          "name": "milind-soni",
+          "url": "https://github.com/milind-soni"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/9300960?s=40&v=4",
-          "name": "maidul98",
-          "url": "https://github.com/maidul98"
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/31166322?s=40&v=4",
-          "name": "akhilmhdh",
-          "url": "https://github.com/akhilmhdh"
+          "avatar": "https://avatars.githubusercontent.com/u/146627237?s=40&v=4",
+          "name": "AdityaUmale",
+          "url": "https://github.com/AdityaUmale"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/78768277?s=40&v=4",
-          "name": "scott-ray-wilson",
-          "url": "https://github.com/scott-ray-wilson"
+          "avatar": "https://avatars.githubusercontent.com/u/255997030?s=40&v=4",
+          "name": "aivsomkar",
+          "url": "https://github.com/aivsomkar"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/63930039?s=40&v=4",
-          "name": "carlosmonastyrski",
-          "url": "https://github.com/carlosmonastyrski"
+          "avatar": "https://avatars.githubusercontent.com/u/331326017?s=40&v=4",
+          "name": "robinsonnblack",
+          "url": "https://github.com/robinsonnblack"
         }
       ]
     },
     {
-      "title": "vercel-labs/skills",
-      "url": "https://github.com/vercel-labs/skills",
-      "description": "The open agent skills tool - npx skills",
+      "title": "GoogleChrome/modern-web-guidance-src",
+      "url": "https://github.com/GoogleChrome/modern-web-guidance-src",
+      "description": "Keep your coding agent up to date with the latest web best practices",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "43,434",
-      "forks": "3,892",
-      "addStars": "4,367",
+      "stars": "12,903",
+      "forks": "773",
+      "addStars": "8,938",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/32676955?s=40&v=4",
-          "name": "quuu",
-          "url": "https://github.com/quuu"
+          "avatar": "https://avatars.githubusercontent.com/u/39191?s=40&v=4",
+          "name": "paulirish",
+          "url": "https://github.com/paulirish"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/11247099?s=40&v=4",
-          "name": "antfu",
-          "url": "https://github.com/antfu"
+          "avatar": "https://avatars.githubusercontent.com/u/1120896?s=40&v=4",
+          "name": "rviscomi",
+          "url": "https://github.com/rviscomi"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/291667613?s=40&v=4",
-          "name": "antfubot",
-          "url": "https://github.com/antfubot"
+          "avatar": "https://avatars.githubusercontent.com/u/126118814?s=40&v=4",
+          "name": "micahjo7",
+          "url": "https://github.com/micahjo7"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/4800338?s=40&v=4",
-          "name": "huozhi",
-          "url": "https://github.com/huozhi"
+          "avatar": "https://avatars.githubusercontent.com/u/175836?s=40&v=4",
+          "name": "LeaVerou",
+          "url": "https://github.com/LeaVerou"
         }
       ]
     },
@@ -599,8 +530,8 @@
       "description": "Open Multi-Agent Interactive Classroom — Get an immersive, multi-agent learning experience in just one click",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "47,081",
-      "forks": "7,191",
+      "stars": "47,110",
+      "forks": "7,198",
       "addStars": "3,784",
       "contributors": [
         {
@@ -631,12 +562,44 @@
       ]
     },
     {
+      "title": "a2ui-project/a2ui",
+      "url": "https://github.com/a2ui-project/a2ui",
+      "description": "Open-source generative UI framework: agents stream layout data, and apps render it with native components in React, Angular, Lit, Flutter, SwiftUI and Jetpack Compose.",
+      "language": "TypeScript",
+      "languageColor": "#3178c6",
+      "stars": "19,717",
+      "forks": "1,573",
+      "addStars": "2,568",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/8867023?s=40&v=4",
+          "name": "gspencergoog",
+          "url": "https://github.com/gspencergoog"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/57464258?s=40&v=4",
+          "name": "nan-yu",
+          "url": "https://github.com/nan-yu"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/6869388?s=40&v=4",
+          "name": "jacobsimionato",
+          "url": "https://github.com/jacobsimionato"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/64992551?s=40&v=4",
+          "name": "josemontespg",
+          "url": "https://github.com/josemontespg"
+        }
+      ]
+    },
+    {
       "title": "getpaseo/paseo",
       "url": "https://github.com/getpaseo/paseo",
       "description": "Orchestrate multiple coding agents from desktop and mobile",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "27,944",
+      "stars": "27,964",
       "forks": "3,462",
       "addStars": "4,213",
       "contributors": [
@@ -654,6 +617,80 @@
           "avatar": "https://avatars.githubusercontent.com/u/1929548?s=40&v=4",
           "name": "mcowger",
           "url": "https://github.com/mcowger"
+        }
+      ]
+    },
+    {
+      "title": "yc-software/qm",
+      "url": "https://github.com/yc-software/qm",
+      "description": "Multiplayer agent harness for teams",
+      "language": "TypeScript",
+      "languageColor": "#3178c6",
+      "stars": "16,611",
+      "forks": "2,058",
+      "addStars": "966",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/5395217?s=40&v=4",
+          "name": "ReganBell",
+          "url": "https://github.com/ReganBell"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/12610835?s=40&v=4",
+          "name": "16francej",
+          "url": "https://github.com/16francej"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/19957?s=40&v=4",
+          "name": "garrytan",
+          "url": "https://github.com/garrytan"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/103564765?s=40&v=4",
+          "name": "evebouf",
+          "url": "https://github.com/evebouf"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/39839866?s=40&v=4",
+          "name": "farzaank",
+          "url": "https://github.com/farzaank"
+        }
+      ]
+    },
+    {
+      "title": "n8n-io/n8n",
+      "url": "https://github.com/n8n-io/n8n",
+      "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
+      "language": "TypeScript",
+      "languageColor": "#3178c6",
+      "stars": "214,025",
+      "forks": "61,842",
+      "addStars": "4,988",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/6249596?s=40&v=4",
+          "name": "janober",
+          "url": "https://github.com/janober"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/44588767?s=40&v=4",
+          "name": "ivov",
+          "url": "https://github.com/ivov"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/196144?s=40&v=4",
+          "name": "netroy",
+          "url": "https://github.com/netroy"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/16496553?s=40&v=4",
+          "name": "RicardoE105",
+          "url": "https://github.com/RicardoE105"
         }
       ]
     }

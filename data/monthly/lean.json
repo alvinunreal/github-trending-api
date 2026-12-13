@@ -2,7 +2,7 @@
   "title": "GitHub Lean Languages Monthly Trending",
   "description": "Monthly Trending of Lean Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sun, 13 Dec 2026 07:12:17 GMT",
+  "pubDate": "Sun, 13 Dec 2026 13:08:06 GMT",
   "items": [
     {
       "title": "anthropics/formal-math",
@@ -10,7 +10,7 @@
       "description": "",
       "language": "Lean",
       "languageColor": "#3d6ac9",
-      "stars": "2,444",
+      "stars": "2,458",
       "forks": "297",
       "addStars": "1,983",
       "contributors": [
@@ -47,7 +47,7 @@
       "description": "Lean 4 programming language and theorem prover",
       "language": "Lean",
       "languageColor": "#3d6ac9",
-      "stars": "10,913",
+      "stars": "10,921",
       "forks": "1,197",
       "addStars": "960",
       "contributors": [
@@ -84,8 +84,8 @@
       "description": "The math library of Lean 4",
       "language": "Lean",
       "languageColor": "#3d6ac9",
-      "stars": "4,832",
-      "forks": "2,053",
+      "stars": "4,833",
+      "forks": "2,054",
       "addStars": "370",
       "contributors": [
         {
@@ -121,8 +121,8 @@
       "description": "A collection of formalized statements of conjectures in Lean.",
       "language": "Lean",
       "languageColor": "#3d6ac9",
-      "stars": "1,526",
-      "forks": "881",
+      "stars": "1,528",
+      "forks": "885",
       "addStars": "171",
       "contributors": [
         {
@@ -149,43 +149,6 @@
           "avatar": "https://avatars.githubusercontent.com/u/2724932?s=40&v=4",
           "name": "veljjanoski",
           "url": "https://github.com/veljjanoski"
-        }
-      ]
-    },
-    {
-      "title": "leanprover/cslib",
-      "url": "https://github.com/leanprover/cslib",
-      "description": "The Lean Computer Science Library (CSLib)",
-      "language": "Lean",
-      "languageColor": "#3d6ac9",
-      "stars": "900",
-      "forks": "250",
-      "addStars": "98",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/46805207?s=40&v=4",
-          "name": "chenson2018",
-          "url": "https://github.com/chenson2018"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/5626521?s=40&v=4",
-          "name": "ctchou",
-          "url": "https://github.com/ctchou"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/10200200?s=40&v=4",
-          "name": "SamuelSchlesinger",
-          "url": "https://github.com/SamuelSchlesinger"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/477956?s=40&v=4",
-          "name": "kim-em",
-          "url": "https://github.com/kim-em"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/51426330?s=40&v=4",
-          "name": "thomaskwaring",
-          "url": "https://github.com/thomaskwaring"
         }
       ]
     },
@@ -264,39 +227,39 @@
       ]
     },
     {
-      "title": "leanprover-community/quote4",
-      "url": "https://github.com/leanprover-community/quote4",
-      "description": "Intuitive, type-safe expression quotations for Lean 4.",
+      "title": "leanprover-community/batteries",
+      "url": "https://github.com/leanprover-community/batteries",
+      "description": "The \"batteries included\" extended library for the Lean programming language and theorem prover",
       "language": "Lean",
       "languageColor": "#3d6ac9",
-      "stars": "116",
-      "forks": "27",
-      "addStars": "5",
+      "stars": "449",
+      "forks": "182",
+      "addStars": "18",
       "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/313929?s=40&v=4",
-          "name": "gebner",
-          "url": "https://github.com/gebner"
-        },
         {
           "avatar": "https://avatars.githubusercontent.com/u/477956?s=40&v=4",
           "name": "kim-em",
           "url": "https://github.com/kim-em"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/11077553?s=40&v=4",
-          "name": "Garmelon",
-          "url": "https://github.com/Garmelon"
+          "avatar": "https://avatars.githubusercontent.com/u/868588?s=40&v=4",
+          "name": "digama0",
+          "url": "https://github.com/digama0"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/3247514?s=40&v=4",
+          "name": "fgdorais",
+          "url": "https://github.com/fgdorais"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
         },
         {
           "avatar": "https://avatars.githubusercontent.com/u/425260?s=40&v=4",
           "name": "eric-wieser",
           "url": "https://github.com/eric-wieser"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/2116570?s=40&v=4",
-          "name": "Vierkantor",
-          "url": "https://github.com/Vierkantor"
         }
       ]
     },
@@ -338,39 +301,39 @@
       ]
     },
     {
-      "title": "leanprover-community/batteries",
-      "url": "https://github.com/leanprover-community/batteries",
-      "description": "The \"batteries included\" extended library for the Lean programming language and theorem prover",
+      "title": "leanprover-community/quote4",
+      "url": "https://github.com/leanprover-community/quote4",
+      "description": "Intuitive, type-safe expression quotations for Lean 4.",
       "language": "Lean",
       "languageColor": "#3d6ac9",
-      "stars": "449",
-      "forks": "182",
-      "addStars": "18",
+      "stars": "116",
+      "forks": "27",
+      "addStars": "5",
       "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/313929?s=40&v=4",
+          "name": "gebner",
+          "url": "https://github.com/gebner"
+        },
         {
           "avatar": "https://avatars.githubusercontent.com/u/477956?s=40&v=4",
           "name": "kim-em",
           "url": "https://github.com/kim-em"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/868588?s=40&v=4",
-          "name": "digama0",
-          "url": "https://github.com/digama0"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/3247514?s=40&v=4",
-          "name": "fgdorais",
-          "url": "https://github.com/fgdorais"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
+          "avatar": "https://avatars.githubusercontent.com/u/11077553?s=40&v=4",
+          "name": "Garmelon",
+          "url": "https://github.com/Garmelon"
         },
         {
           "avatar": "https://avatars.githubusercontent.com/u/425260?s=40&v=4",
           "name": "eric-wieser",
           "url": "https://github.com/eric-wieser"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/2116570?s=40&v=4",
+          "name": "Vierkantor",
+          "url": "https://github.com/Vierkantor"
         }
       ]
     },
@@ -523,39 +486,113 @@
       ]
     },
     {
-      "title": "lean-dojo/TorchLean",
-      "url": "https://github.com/lean-dojo/TorchLean",
-      "description": "TorchLean is the first unified Lean 4 framework for neural-network specification, execution, and verification.",
+      "title": "josevalim/lynx",
+      "url": "https://github.com/josevalim/lynx",
+      "description": "Formally verify Erlang/Elixir programs through embedded LEAN proofs",
       "language": "Lean",
       "languageColor": "#3d6ac9",
-      "stars": "244",
-      "forks": "28",
+      "stars": "414",
+      "forks": "30",
+      "addStars": "209",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/9582?s=40&v=4",
+          "name": "josevalim",
+          "url": "https://github.com/josevalim"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/923630?s=40&v=4",
+          "name": "rparcus",
+          "url": "https://github.com/rparcus"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/316890?s=40&v=4",
+          "name": "ericmj",
+          "url": "https://github.com/ericmj"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/17477730?s=40&v=4",
+          "name": "jeroen11dijk",
+          "url": "https://github.com/jeroen11dijk"
+        }
+      ]
+    },
+    {
+      "title": "leanprover/cslib",
+      "url": "https://github.com/leanprover/cslib",
+      "description": "The Lean Computer Science Library (CSLib)",
+      "language": "Lean",
+      "languageColor": "#3d6ac9",
+      "stars": "900",
+      "forks": "250",
+      "addStars": "98",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/46805207?s=40&v=4",
+          "name": "chenson2018",
+          "url": "https://github.com/chenson2018"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/5626521?s=40&v=4",
+          "name": "ctchou",
+          "url": "https://github.com/ctchou"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/10200200?s=40&v=4",
+          "name": "SamuelSchlesinger",
+          "url": "https://github.com/SamuelSchlesinger"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/477956?s=40&v=4",
+          "name": "kim-em",
+          "url": "https://github.com/kim-em"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/51426330?s=40&v=4",
+          "name": "thomaskwaring",
+          "url": "https://github.com/thomaskwaring"
+        }
+      ]
+    },
+    {
+      "title": "ethereum/EthLib",
+      "url": "https://github.com/ethereum/EthLib",
+      "description": "Formally verified Ethereum primitives, written in Lean.",
+      "language": "Lean",
+      "languageColor": "#3d6ac9",
+      "stars": "134",
+      "forks": "50",
       "addStars": "36",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/32393571?s=40&v=4",
-          "name": "Robertboy18",
-          "url": "https://github.com/Robertboy18"
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/2359166?s=40&v=4",
-          "name": "NicolasRouquette",
-          "url": "https://github.com/NicolasRouquette"
+          "avatar": "https://avatars.githubusercontent.com/u/60488569?s=40&v=4",
+          "name": "tcoratger",
+          "url": "https://github.com/tcoratger"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/155286459?s=40&v=4",
-          "name": "build4me2",
-          "url": "https://github.com/build4me2"
+          "avatar": "https://avatars.githubusercontent.com/u/29233688?s=40&v=4",
+          "name": "Giulio2002",
+          "url": "https://github.com/Giulio2002"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/179639747?s=40&v=4",
-          "name": "wadkisson",
-          "url": "https://github.com/wadkisson"
+          "avatar": "https://avatars.githubusercontent.com/u/347331431?s=40&v=4",
+          "name": "fradamt-agent",
+          "url": "https://github.com/fradamt-agent"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/110626982?s=40&v=4",
-          "name": "Code4me2",
-          "url": "https://github.com/Code4me2"
+          "avatar": "https://avatars.githubusercontent.com/u/31305984?s=40&v=4",
+          "name": "casparschwa",
+          "url": "https://github.com/casparschwa"
         }
       ]
     },
@@ -565,7 +602,7 @@
       "description": "Minimal zkVM for Ethereum.",
       "language": "Lean",
       "languageColor": "#3d6ac9",
-      "stars": "225",
+      "stars": "227",
       "forks": "119",
       "addStars": "39",
       "contributors": [

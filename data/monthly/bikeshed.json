@@ -2,7 +2,7 @@
   "title": "GitHub Bikeshed Languages Monthly Trending",
   "description": "Monthly Trending of Bikeshed Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sun, 13 Dec 2026 07:12:17 GMT",
+  "pubDate": "Sun, 13 Dec 2026 13:08:06 GMT",
   "items": [
     {
       "title": "w3c/webauthn",
@@ -101,6 +101,38 @@
       ]
     },
     {
+      "title": "w3c/webappsec-permissions-policy",
+      "url": "https://github.com/w3c/webappsec-permissions-policy",
+      "description": "A mechanism to selectively enable and disable browser features and APIs",
+      "language": "Bikeshed",
+      "languageColor": "#5562ac",
+      "stars": "432",
+      "forks": "182",
+      "addStars": "0",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/45853?s=40&v=4",
+          "name": "clelland",
+          "url": "https://github.com/clelland"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/10652?s=40&v=4",
+          "name": "igrigorik",
+          "url": "https://github.com/igrigorik"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/666538?s=40&v=4",
+          "name": "arichiv",
+          "url": "https://github.com/arichiv"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/26493779?s=40&v=4",
+          "name": "Malvoz",
+          "url": "https://github.com/Malvoz"
+        }
+      ]
+    },
+    {
       "title": "WebAudio/web-audio-api",
       "url": "https://github.com/WebAudio/web-audio-api",
       "description": "The Web Audio API v1.1, developed by the W3C Audio WG",
@@ -134,38 +166,6 @@
           "avatar": "https://avatars.githubusercontent.com/u/33116358?s=40&v=4",
           "name": "traviscibot",
           "url": "https://github.com/traviscibot"
-        }
-      ]
-    },
-    {
-      "title": "w3c/webappsec-permissions-policy",
-      "url": "https://github.com/w3c/webappsec-permissions-policy",
-      "description": "A mechanism to selectively enable and disable browser features and APIs",
-      "language": "Bikeshed",
-      "languageColor": "#5562ac",
-      "stars": "432",
-      "forks": "182",
-      "addStars": "0",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/45853?s=40&v=4",
-          "name": "clelland",
-          "url": "https://github.com/clelland"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/10652?s=40&v=4",
-          "name": "igrigorik",
-          "url": "https://github.com/igrigorik"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/666538?s=40&v=4",
-          "name": "arichiv",
-          "url": "https://github.com/arichiv"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/26493779?s=40&v=4",
-          "name": "Malvoz",
-          "url": "https://github.com/Malvoz"
         }
       ]
     },
@@ -235,75 +235,6 @@
           "avatar": "https://avatars.githubusercontent.com/u/1298200?s=40&v=4",
           "name": "dirkschulze",
           "url": "https://github.com/dirkschulze"
-        }
-      ]
-    },
-    {
-      "title": "w3c/attribution",
-      "url": "https://github.com/w3c/attribution",
-      "description": "Attribution API",
-      "language": "Bikeshed",
-      "languageColor": "#5562ac",
-      "stars": "111",
-      "forks": "89",
-      "addStars": "0",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/67641?s=40&v=4",
-          "name": "martinthomson",
-          "url": "https://github.com/martinthomson"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/8644784?s=40&v=4",
-          "name": "apasel422",
-          "url": "https://github.com/apasel422"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/35273659?s=40&v=4",
-          "name": "bmcase",
-          "url": "https://github.com/bmcase"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1066818?s=40&v=4",
-          "name": "csharrison",
-          "url": "https://github.com/csharrison"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/114113246?s=40&v=4",
-          "name": "andyleiserson",
-          "url": "https://github.com/andyleiserson"
-        }
-      ]
-    },
-    {
-      "title": "privacycg/nav-tracking-mitigations",
-      "url": "https://github.com/privacycg/nav-tracking-mitigations",
-      "description": "Navigation-based Tracking Mitigations",
-      "language": "Bikeshed",
-      "languageColor": "#5562ac",
-      "stars": "57",
-      "forks": "51",
-      "addStars": "2",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/83420?s=40&v=4",
-          "name": "jyasskin",
-          "url": "https://github.com/jyasskin"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/21073645?s=40&v=4",
-          "name": "amaliev",
-          "url": "https://github.com/amaliev"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1256526?s=40&v=4",
-          "name": "wanderview",
-          "url": "https://github.com/wanderview"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/3370931?s=40&v=4",
-          "name": "svendlarsen",
-          "url": "https://github.com/svendlarsen"
         }
       ]
     },
