@@ -2,7 +2,7 @@
   "title": "GitHub Kotlin Languages Weekly Trending",
   "description": "Weekly Trending of Kotlin Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sun, 13 Dec 2026 13:08:06 GMT",
+  "pubDate": "Sun, 13 Dec 2026 19:09:45 GMT",
   "items": [
     {
       "title": "sudiptacmd/homedroid",
@@ -10,8 +10,8 @@
       "description": "Turn an old Android phone into a home server: SSH, web hosting, Jellyfin with hardware transcoding, Immich, qBittorrent, Home Assistant and a web dashboard. No root.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "3,227",
-      "forks": "273",
+      "stars": "3,289",
+      "forks": "278",
       "addStars": "1,995",
       "contributors": [
         {
@@ -47,8 +47,8 @@
       "description": "A modern, cool, sleek music player. made with <3",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "7,130",
-      "forks": "258",
+      "stars": "7,260",
+      "forks": "259",
       "addStars": "2,781",
       "contributors": [
         {
@@ -84,8 +84,8 @@
       "description": "Agentic Android launcher: build your own apps and widgets with AI agents, Omarchy themes, Arch Linux without root",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "1,385",
-      "forks": "242",
+      "stars": "1,395",
+      "forks": "244",
       "addStars": "417",
       "contributors": [
         {
@@ -116,13 +116,40 @@
       ]
     },
     {
+      "title": "LUC4N3X/Levyra-deepsound",
+      "url": "https://github.com/LUC4N3X/Levyra-deepsound",
+      "description": "Made for listening, not logging in. Levyra is an open-source music player for Android and Windows, bringing music discovery, synced lyrics, radio and beautiful artwork together. No ads, no tracking, just music ♫",
+      "language": "Kotlin",
+      "languageColor": "#A97BFF",
+      "stars": "4,099",
+      "forks": "158",
+      "addStars": "922",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/241364318?s=40&v=4",
+          "name": "LUC4N3X",
+          "url": "https://github.com/LUC4N3X"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/193658509?s=40&v=4",
+          "name": "Boy-Offi9",
+          "url": "https://github.com/Boy-Offi9"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/455140?s=40&v=4",
+          "name": "mvanhorn",
+          "url": "https://github.com/mvanhorn"
+        }
+      ]
+    },
+    {
       "title": "rushiranpise/Shizuku-Next",
       "url": "https://github.com/rushiranpise/Shizuku-Next",
       "description": "A feature-rich Shizuku fork with improved setup, reliability, UI, and additional start methods.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "3,660",
-      "forks": "130",
+      "stars": "3,678",
+      "forks": "132",
       "addStars": "755",
       "contributors": [
         {
@@ -153,8 +180,8 @@
       "description": "Using system APIs directly with adb/root privileges from normal apps through a Java process started with app_process.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "36,472",
-      "forks": "3,986",
+      "stars": "36,505",
+      "forks": "3,990",
       "addStars": "794",
       "contributors": [
         {
@@ -190,7 +217,7 @@
       "description": "伪造学习通的签到活动🙋学习通签到神器。支持滑动验证码签到、签退、人脸识别功能，支持自定义位置签到、动态二维码签到、自选照片进行拍照签到等全部签到形式以及给其他用户无限代签的功能 Falsifying the signing activity of Chaoxing, supporting slide captcha and signing out, and location-signing by custom position, selecting a picture from gallery for photo-signing and all types. Also supported signing for infinite accounts in only one device",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "1,794",
+      "stars": "1,796",
       "forks": "125",
       "addStars": "453",
       "contributors": [
@@ -212,8 +239,8 @@
       "description": "短信转发器——监控Android手机短信、来电、APP通知，并根据指定规则转发到其他手机：钉钉群自定义机器人、钉钉企业内机器人、企业微信群机器人、飞书机器人、企业微信应用消息、邮箱、bark、webhook、Telegram机器人、Server酱、PushPlus、手机短信等。包括主动控制服务端与客户端，让你轻松远程发短信、查短信、查通话、查话簿、查电量等。（V3.0 新增）PS.这个APK主要是学习与自用，如有BUG请提ISSUE，同时欢迎大家提PR指正",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "29,555",
-      "forks": "3,594",
+      "stars": "29,558",
+      "forks": "3,595",
       "addStars": "249",
       "contributors": [
         {
@@ -249,7 +276,7 @@
       "description": "Android app for streaming and downloading media.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "11,619",
+      "stars": "11,624",
       "forks": "1,288",
       "addStars": "112",
       "contributors": [
@@ -286,8 +313,8 @@
       "description": "Turn a private Telegram channel into your personal cloud drive. Android, Windows, Linux and macOS, auto backup, optional E2E encryption, built-in file manager and player.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "809",
-      "forks": "95",
+      "stars": "813",
+      "forks": "97",
       "addStars": "161",
       "contributors": [
         {
@@ -323,8 +350,8 @@
       "description": "A gallery that showcases on-device ML/GenAI use cases and allows people to try and use models locally.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "25,717",
-      "forks": "2,914",
+      "stars": "25,725",
+      "forks": "2,915",
       "addStars": "128",
       "contributors": [
         {
@@ -355,8 +382,8 @@
       "description": "BitChord - A modern YouTube music client with clean aesthetics inspired from Apple Music",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "8,519",
-      "forks": "1,056",
+      "stars": "8,542",
+      "forks": "1,064",
       "addStars": "511",
       "contributors": [
         {
