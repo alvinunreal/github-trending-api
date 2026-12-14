@@ -2,7 +2,7 @@
   "title": "GitHub C Languages Weekly Trending",
   "description": "Weekly Trending of C Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sun, 13 Dec 2026 19:09:45 GMT",
+  "pubDate": "Mon, 14 Dec 2026 01:15:31 GMT",
   "items": [
     {
       "title": "facebookincubator/muse-gadget-sdk",
@@ -10,9 +10,9 @@
       "description": "Open source SDK to build Muse gadgets",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "3,200",
-      "forks": "776",
-      "addStars": "168",
+      "stars": "3,201",
+      "forks": "777",
+      "addStars": "169",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/37190?s=40&v=4",
@@ -47,9 +47,9 @@
       "description": "Microsoft PowerToys is a collection of utilities that supercharge productivity and customization on Windows",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "142,191",
+      "stars": "142,202",
       "forks": "8,787",
-      "addStars": "441",
+      "addStars": "436",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/1462282?s=40&v=4",
@@ -84,8 +84,8 @@
       "description": "This repository is a mirror of https://git.openwrt.org/openwrt/openwrt.git It is for reference only and is not active for check-ins. We will continue to accept Pull Requests here. They will be merged via staging trees then into openwrt.git.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "29,637",
-      "forks": "13,678",
+      "stars": "29,642",
+      "forks": "13,681",
       "addStars": "145",
       "contributors": [
         {
@@ -123,7 +123,7 @@
       "languageColor": "#555555",
       "stars": "22,348",
       "forks": "9,116",
-      "addStars": "104",
+      "addStars": "98",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/6187689?s=40&v=4",
@@ -158,9 +158,9 @@
       "description": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "2,199",
-      "forks": "196",
-      "addStars": "382",
+      "stars": "2,268",
+      "forks": "201",
+      "addStars": "444",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/42619277?s=40&v=4",
@@ -190,14 +190,51 @@
       ]
     },
     {
+      "title": "bol-van/zapret2",
+      "url": "https://github.com/bol-van/zapret2",
+      "description": "anti-dpi software",
+      "language": "C",
+      "languageColor": "#555555",
+      "stars": "6,796",
+      "forks": "329",
+      "addStars": "172",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/9076680?s=40&v=4",
+          "name": "bol-van",
+          "url": "https://github.com/bol-van"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/50713272?s=40&v=4",
+          "name": "Pavel4e5",
+          "url": "https://github.com/Pavel4e5"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/164490047?s=40&v=4",
+          "name": "sasha-spb-ru",
+          "url": "https://github.com/sasha-spb-ru"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/162756409?s=40&v=4",
+          "name": "goodrussian666",
+          "url": "https://github.com/goodrussian666"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/20772987?s=40&v=4",
+          "name": "maxsupermanhd",
+          "url": "https://github.com/maxsupermanhd"
+        }
+      ]
+    },
+    {
       "title": "optiscaler/OptiScaler",
       "url": "https://github.com/optiscaler/OptiScaler",
       "description": "OptiScaler bridges upscaling/frame gen across GPUs. Supports DLSS2+/XeSS/FSR2+ inputs, replaces native upscalers, enables FSR-FG/XeFG on non-FG titles. Supports Nukem mod for DLSSG-to-FSR3 FG.",
-      "language": "C",
-      "languageColor": "#555555",
-      "stars": "13,605",
-      "forks": "645",
-      "addStars": "284",
+      "language": "C++",
+      "languageColor": "#f34b7d",
+      "stars": "13,611",
+      "forks": "644",
+      "addStars": "291",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/35529761?s=40&v=4",
@@ -234,7 +271,7 @@
       "languageColor": "#555555",
       "stars": "2,797",
       "forks": "427",
-      "addStars": "383",
+      "addStars": "424",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/5107241?s=40&v=4",
@@ -265,8 +302,8 @@
       "language": "C",
       "languageColor": "#555555",
       "stars": "16,798",
-      "forks": "2,876",
-      "addStars": "235",
+      "forks": "2,877",
+      "addStars": "232",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/28629101?s=40&v=4",
@@ -301,7 +338,7 @@
       "description": "Better CarPlay for MHI2Q! Wireless, Cluster Map, HUD Projection, Spatial Audio and more",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "667",
+      "stars": "670",
       "forks": "103",
       "addStars": "104",
       "contributors": [
@@ -309,6 +346,11 @@
           "avatar": "https://avatars.githubusercontent.com/u/43535027?s=40&v=4",
           "name": "luka-dev",
           "url": "https://github.com/luka-dev"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/48729601?s=40&v=4",
+          "name": "tfourj",
+          "url": "https://github.com/tfourj"
         },
         {
           "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
@@ -324,11 +366,6 @@
           "avatar": "https://avatars.githubusercontent.com/u/1483338?s=40&v=4",
           "name": "mrvelic",
           "url": "https://github.com/mrvelic"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/33373907?s=40&v=4",
-          "name": "tom-theret",
-          "url": "https://github.com/tom-theret"
         }
       ]
     },
@@ -338,9 +375,9 @@
       "description": "",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "2,578",
-      "forks": "413",
-      "addStars": "195",
+      "stars": "2,584",
+      "forks": "414",
+      "addStars": "203",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/5775729?s=40&v=4",
