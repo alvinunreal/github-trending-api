@@ -2,7 +2,7 @@
   "title": "GitHub All Languages Monthly Trending",
   "description": "Monthly Trending of All Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Mon, 14 Dec 2026 13:10:38 GMT",
+  "pubDate": "Mon, 14 Dec 2026 19:10:20 GMT",
   "items": [
     {
       "title": "BaaRai/ARTEX",
@@ -10,8 +10,8 @@
       "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "41,030",
-      "forks": "14,969",
+      "stars": "41,360",
+      "forks": "15,011",
       "addStars": "37,476",
       "contributors": [
         {
@@ -47,8 +47,8 @@
       "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "38,289",
-      "forks": "3,574",
+      "stars": "38,370",
+      "forks": "3,580",
       "addStars": "32,751",
       "contributors": [
         {
@@ -79,8 +79,8 @@
       "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "47,082",
-      "forks": "9,802",
+      "stars": "47,117",
+      "forks": "9,820",
       "addStars": "6,723",
       "contributors": [
         {
@@ -111,8 +111,8 @@
       "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "18,053",
-      "forks": "1,827",
+      "stars": "18,085",
+      "forks": "1,831",
       "addStars": "9,345",
       "contributors": [
         {
@@ -148,8 +148,8 @@
       "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "84,321",
-      "forks": "7,628",
+      "stars": "84,414",
+      "forks": "7,643",
       "addStars": "16,915",
       "contributors": [
         {
@@ -180,8 +180,8 @@
       "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "73,419",
-      "forks": "6,767",
+      "stars": "73,502",
+      "forks": "6,774",
       "addStars": "14,691",
       "contributors": [
         {
@@ -217,8 +217,8 @@
       "description": "The best way to control Claude Code, Codex and more from any computer or phone",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "100,062",
-      "forks": "16,866",
+      "stars": "100,415",
+      "forks": "16,926",
       "addStars": "40,460",
       "contributors": [
         {
@@ -254,8 +254,8 @@
       "description": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "16,624",
-      "forks": "1,275",
+      "stars": "16,698",
+      "forks": "1,281",
       "addStars": "11,037",
       "contributors": [
         {
@@ -281,8 +281,8 @@
       "description": "Cursor plugin specification and official plugins",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "24,452",
-      "forks": "2,850",
+      "stars": "24,680",
+      "forks": "2,876",
       "addStars": "7,838",
       "contributors": [
         {
@@ -318,8 +318,8 @@
       "description": "Public repository for Agent Skills",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "207,933",
-      "forks": "24,353",
+      "stars": "208,029",
+      "forks": "24,369",
       "addStars": "14,288",
       "contributors": [
         {
@@ -355,8 +355,8 @@
       "description": "An agentic skills framework & software development methodology that works.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "337,620",
-      "forks": "30,149",
+      "stars": "337,779",
+      "forks": "30,167",
       "addStars": "24,211",
       "contributors": [
         {
@@ -392,8 +392,8 @@
       "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "76,911",
-      "forks": "10,034",
+      "stars": "76,941",
+      "forks": "10,036",
       "addStars": "11,869",
       "contributors": [
         {
@@ -424,50 +424,13 @@
       ]
     },
     {
-      "title": "obsidianmd/obsidian-skills",
-      "url": "https://github.com/obsidianmd/obsidian-skills",
-      "description": "Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.",
-      "language": "Shell",
-      "languageColor": "#89e051",
-      "stars": "58,751",
-      "forks": "4,088",
-      "addStars": "6,484",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/10565871?s=40&v=4",
-          "name": "kepano",
-          "url": "https://github.com/kepano"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/25070796?s=40&v=4",
-          "name": "kpeez",
-          "url": "https://github.com/kpeez"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/54458?s=40&v=4",
-          "name": "catlee",
-          "url": "https://github.com/catlee"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/12980454?s=40&v=4",
-          "name": "bencharoenwong",
-          "url": "https://github.com/bencharoenwong"
-        }
-      ]
-    },
-    {
       "title": "arjun988/blender-skills",
       "url": "https://github.com/arjun988/blender-skills",
       "description": "94 specialist Blender skills for Cursor, Claude Code, Kiro & Codex -> MCP-powered production pipeline from blockout to engine export.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "7,663",
-      "forks": "659",
+      "stars": "7,755",
+      "forks": "666",
       "addStars": "4,691",
       "contributors": [
         {
@@ -488,8 +451,8 @@
       "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "181,935",
-      "forks": "11,727",
+      "stars": "182,594",
+      "forks": "11,773",
       "addStars": "56,134",
       "contributors": [
         {
@@ -525,7 +488,7 @@
       "description": "Truly independent web browser",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "71,674",
+      "stars": "71,704",
       "forks": "3,467",
       "addStars": "4,770",
       "contributors": [
