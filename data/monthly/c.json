@@ -2,7 +2,7 @@
   "title": "GitHub C Languages Monthly Trending",
   "description": "Monthly Trending of C Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Mon, 14 Dec 2026 07:23:07 GMT",
+  "pubDate": "Mon, 14 Dec 2026 13:10:38 GMT",
   "items": [
     {
       "title": "nginx/nginx",
@@ -10,8 +10,8 @@
       "description": "The official NGINX Open Source repository.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "34,497",
-      "forks": "8,565",
+      "stars": "34,502",
+      "forks": "8,567",
       "addStars": "2,502",
       "contributors": [
         {
@@ -42,50 +42,13 @@
       ]
     },
     {
-      "title": "meta/zstd",
-      "url": "https://github.com/meta/zstd",
-      "description": "Zstandard - Fast real-time compression algorithm",
-      "language": "C",
-      "languageColor": "#555555",
-      "stars": "28,571",
-      "forks": "2,762",
-      "addStars": "378",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/750081?s=40&v=4",
-          "name": "Cyan4973",
-          "url": "https://github.com/Cyan4973"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/6619134?s=40&v=4",
-          "name": "terrelln",
-          "url": "https://github.com/terrelln"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/15112322?s=40&v=4",
-          "name": "inikep",
-          "url": "https://github.com/inikep"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1154694?s=40&v=4",
-          "name": "felixhandte",
-          "url": "https://github.com/felixhandte"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/7366343?s=40&v=4",
-          "name": "stellamplau",
-          "url": "https://github.com/stellamplau"
-        }
-      ]
-    },
-    {
       "title": "bol-van/zapret2",
       "url": "https://github.com/bol-van/zapret2",
       "description": "anti-dpi software",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "6,797",
-      "forks": "330",
+      "stars": "6,798",
+      "forks": "329",
       "addStars": "820",
       "contributors": [
         {
@@ -121,8 +84,8 @@
       "description": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "2,303",
-      "forks": "204",
+      "stars": "2,323",
+      "forks": "207",
       "addStars": "1,088",
       "contributors": [
         {
@@ -153,39 +116,76 @@
       ]
     },
     {
-      "title": "openwrt/openwrt",
-      "url": "https://github.com/openwrt/openwrt",
-      "description": "This repository is a mirror of https://git.openwrt.org/openwrt/openwrt.git It is for reference only and is not active for check-ins. We will continue to accept Pull Requests here. They will be merged via staging trees then into openwrt.git.",
+      "title": "Genymobile/scrcpy",
+      "url": "https://github.com/Genymobile/scrcpy",
+      "description": "Display and control your Android device",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "29,648",
-      "forks": "13,679",
-      "addStars": "481",
+      "stars": "157,496",
+      "forks": "14,441",
+      "addStars": "2,860",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/19352056?s=40&v=4",
-          "name": "juhosg",
-          "url": "https://github.com/juhosg"
+          "avatar": "https://avatars.githubusercontent.com/u/543275?s=40&v=4",
+          "name": "rom1v",
+          "url": "https://github.com/rom1v"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/2529314?s=40&v=4",
-          "name": "nbd168",
-          "url": "https://github.com/nbd168"
+          "avatar": "https://avatars.githubusercontent.com/u/1330321?s=40&v=4",
+          "name": "yume-chan",
+          "url": "https://github.com/yume-chan"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/1110044?s=40&v=4",
-          "name": "ffainelli",
-          "url": "https://github.com/ffainelli"
+          "avatar": "https://avatars.githubusercontent.com/u/5494432?s=40&v=4",
+          "name": "npes87184",
+          "url": "https://github.com/npes87184"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/78494?s=40&v=4",
-          "name": "hauke",
-          "url": "https://github.com/hauke"
+          "avatar": "https://avatars.githubusercontent.com/u/639467?s=40&v=4",
+          "name": "brunoais",
+          "url": "https://github.com/brunoais"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/2528802?s=40&v=4",
-          "name": "jow-",
-          "url": "https://github.com/jow-"
+          "avatar": "https://avatars.githubusercontent.com/u/209740551?s=40&v=4",
+          "name": "DavidEide",
+          "url": "https://github.com/DavidEide"
+        }
+      ]
+    },
+    {
+      "title": "meta/zstd",
+      "url": "https://github.com/meta/zstd",
+      "description": "Zstandard - Fast real-time compression algorithm",
+      "language": "C",
+      "languageColor": "#555555",
+      "stars": "28,573",
+      "forks": "2,763",
+      "addStars": "378",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/750081?s=40&v=4",
+          "name": "Cyan4973",
+          "url": "https://github.com/Cyan4973"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/6619134?s=40&v=4",
+          "name": "terrelln",
+          "url": "https://github.com/terrelln"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/15112322?s=40&v=4",
+          "name": "inikep",
+          "url": "https://github.com/inikep"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1154694?s=40&v=4",
+          "name": "felixhandte",
+          "url": "https://github.com/felixhandte"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/7366343?s=40&v=4",
+          "name": "stellamplau",
+          "url": "https://github.com/stellamplau"
         }
       ]
     },
@@ -195,8 +195,8 @@
       "description": "General purpose TLS and crypto library",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "31,713",
-      "forks": "11,715",
+      "stars": "31,712",
+      "forks": "11,714",
       "addStars": "326",
       "contributors": [
         {
@@ -223,80 +223,6 @@
           "avatar": "https://avatars.githubusercontent.com/u/6590984?s=40&v=4",
           "name": "snhenson",
           "url": "https://github.com/snhenson"
-        }
-      ]
-    },
-    {
-      "title": "microsoft/PowerToys",
-      "url": "https://github.com/microsoft/PowerToys",
-      "description": "Microsoft PowerToys is a collection of utilities that supercharge productivity and customization on Windows",
-      "language": "C",
-      "languageColor": "#555555",
-      "stars": "142,230",
-      "forks": "8,788",
-      "addStars": "1,574",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1462282?s=40&v=4",
-          "name": "crutkas",
-          "url": "https://github.com/crutkas"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1169912?s=40&v=4",
-          "name": "bao-qian",
-          "url": "https://github.com/bao-qian"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/9866362?s=40&v=4",
-          "name": "niels9001",
-          "url": "https://github.com/niels9001"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1725475?s=40&v=4",
-          "name": "qianlifeng",
-          "url": "https://github.com/qianlifeng"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/26118718?s=40&v=4",
-          "name": "jaimecbernardo",
-          "url": "https://github.com/jaimecbernardo"
-        }
-      ]
-    },
-    {
-      "title": "obsproject/obs-studio",
-      "url": "https://github.com/obsproject/obs-studio",
-      "description": "OBS Studio - Free and open source software for live streaming and screen recording",
-      "language": "C",
-      "languageColor": "#555555",
-      "stars": "80,914",
-      "forks": "11,577",
-      "addStars": "2,323",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/2084112?s=40&v=4",
-          "name": "jp9000",
-          "url": "https://github.com/jp9000"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/10396506?s=40&v=4",
-          "name": "jpark37",
-          "url": "https://github.com/jpark37"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/9436503?s=40&v=4",
-          "name": "PatTheMav",
-          "url": "https://github.com/PatTheMav"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/3123295?s=40&v=4",
-          "name": "derrod",
-          "url": "https://github.com/derrod"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/624931?s=40&v=4",
-          "name": "RytoEX",
-          "url": "https://github.com/RytoEX"
         }
       ]
     },
@@ -338,49 +264,12 @@
       ]
     },
     {
-      "title": "Genymobile/scrcpy",
-      "url": "https://github.com/Genymobile/scrcpy",
-      "description": "Display and control your Android device",
-      "language": "C",
-      "languageColor": "#555555",
-      "stars": "157,396",
-      "forks": "14,414",
-      "addStars": "2,860",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/543275?s=40&v=4",
-          "name": "rom1v",
-          "url": "https://github.com/rom1v"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1330321?s=40&v=4",
-          "name": "yume-chan",
-          "url": "https://github.com/yume-chan"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/5494432?s=40&v=4",
-          "name": "npes87184",
-          "url": "https://github.com/npes87184"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/639467?s=40&v=4",
-          "name": "brunoais",
-          "url": "https://github.com/brunoais"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/209740551?s=40&v=4",
-          "name": "DavidEide",
-          "url": "https://github.com/DavidEide"
-        }
-      ]
-    },
-    {
       "title": "valkey-io/valkey",
       "url": "https://github.com/valkey-io/valkey",
       "description": "A flexible distributed key-value database that is optimized for caching and other realtime workloads.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "28,122",
+      "stars": "28,125",
       "forks": "1,554",
       "addStars": "492",
       "contributors": [
@@ -408,6 +297,80 @@
           "avatar": "https://avatars.githubusercontent.com/u/34459052?s=40&v=4",
           "name": "madolson",
           "url": "https://github.com/madolson"
+        }
+      ]
+    },
+    {
+      "title": "ventoy/Ventoy",
+      "url": "https://github.com/ventoy/Ventoy",
+      "description": "A new bootable USB solution.",
+      "language": "C",
+      "languageColor": "#555555",
+      "stars": "81,887",
+      "forks": "5,133",
+      "addStars": "1,865",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/59477474?s=40&v=4",
+          "name": "ventoy",
+          "url": "https://github.com/ventoy"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/67432394?s=40&v=4",
+          "name": "wiz64",
+          "url": "https://github.com/wiz64"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/53147200?s=40&v=4",
+          "name": "VenusGirl",
+          "url": "https://github.com/VenusGirl"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/54566818?s=40&v=4",
+          "name": "crasadure",
+          "url": "https://github.com/crasadure"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/31486344?s=40&v=4",
+          "name": "AnomSanjaya",
+          "url": "https://github.com/AnomSanjaya"
+        }
+      ]
+    },
+    {
+      "title": "openwrt/openwrt",
+      "url": "https://github.com/openwrt/openwrt",
+      "description": "This repository is a mirror of https://git.openwrt.org/openwrt/openwrt.git It is for reference only and is not active for check-ins. We will continue to accept Pull Requests here. They will be merged via staging trees then into openwrt.git.",
+      "language": "C",
+      "languageColor": "#555555",
+      "stars": "29,655",
+      "forks": "13,683",
+      "addStars": "481",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/19352056?s=40&v=4",
+          "name": "juhosg",
+          "url": "https://github.com/juhosg"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/2529314?s=40&v=4",
+          "name": "nbd168",
+          "url": "https://github.com/nbd168"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1110044?s=40&v=4",
+          "name": "ffainelli",
+          "url": "https://github.com/ffainelli"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/78494?s=40&v=4",
+          "name": "hauke",
+          "url": "https://github.com/hauke"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/2528802?s=40&v=4",
+          "name": "jow-",
+          "url": "https://github.com/jow-"
         }
       ]
     },
@@ -449,39 +412,39 @@
       ]
     },
     {
-      "title": "redis/redis",
-      "url": "https://github.com/redis/redis",
-      "description": "For developers, who are building real-time data-driven applications, Redis is the preferred, fastest, and most feature-rich cache, data structure server, and document and vector query engine.",
+      "title": "flipperdevices/flipperzero-firmware",
+      "url": "https://github.com/flipperdevices/flipperzero-firmware",
+      "description": "Flipper Zero firmware source code",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "77,951",
-      "forks": "24,995",
-      "addStars": "1,596",
+      "stars": "17,177",
+      "forks": "3,596",
+      "addStars": "316",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/65632?s=40&v=4",
-          "name": "antirez",
-          "url": "https://github.com/antirez"
+          "avatar": "https://avatars.githubusercontent.com/u/1633132?s=40&v=4",
+          "name": "skotopes",
+          "url": "https://github.com/skotopes"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/7045099?s=40&v=4",
-          "name": "oranagra",
-          "url": "https://github.com/oranagra"
+          "avatar": "https://avatars.githubusercontent.com/u/277532?s=40&v=4",
+          "name": "hedger",
+          "url": "https://github.com/hedger"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/9845?s=40&v=4",
-          "name": "pietern",
-          "url": "https://github.com/pietern"
+          "avatar": "https://avatars.githubusercontent.com/u/4784169?s=40&v=4",
+          "name": "DrZlo13",
+          "url": "https://github.com/DrZlo13"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/965798?s=40&v=4",
-          "name": "sundb",
-          "url": "https://github.com/sundb"
+          "avatar": "https://avatars.githubusercontent.com/u/44112859?s=40&v=4",
+          "name": "gornekich",
+          "url": "https://github.com/gornekich"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/22811481?s=40&v=4",
-          "name": "enjoy-binbin",
-          "url": "https://github.com/enjoy-binbin"
+          "avatar": "https://avatars.githubusercontent.com/u/12886640?s=40&v=4",
+          "name": "glitchcore",
+          "url": "https://github.com/glitchcore"
         }
       ]
     },
@@ -491,8 +454,8 @@
       "description": "Nmap - the Network Mapper. Github mirror of official SVN repository.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "14,274",
-      "forks": "3,039",
+      "stars": "14,276",
+      "forks": "3,040",
       "addStars": "307",
       "contributors": [
         {
@@ -523,39 +486,150 @@
       ]
     },
     {
-      "title": "flipperdevices/flipperzero-firmware",
-      "url": "https://github.com/flipperdevices/flipperzero-firmware",
-      "description": "Flipper Zero firmware source code",
+      "title": "libsdl-org/SDL",
+      "url": "https://github.com/libsdl-org/SDL",
+      "description": "Simple DirectMedia Layer",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "17,178",
-      "forks": "3,596",
-      "addStars": "316",
+      "stars": "17,203",
+      "forks": "3,223",
+      "addStars": "251",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/1633132?s=40&v=4",
-          "name": "skotopes",
-          "url": "https://github.com/skotopes"
+          "avatar": "https://avatars.githubusercontent.com/u/2100061?s=40&v=4",
+          "name": "slouken",
+          "url": "https://github.com/slouken"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/277532?s=40&v=4",
-          "name": "hedger",
-          "url": "https://github.com/hedger"
+          "avatar": "https://avatars.githubusercontent.com/u/673562?s=40&v=4",
+          "name": "icculus",
+          "url": "https://github.com/icculus"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/4784169?s=40&v=4",
-          "name": "DrZlo13",
-          "url": "https://github.com/DrZlo13"
+          "avatar": "https://avatars.githubusercontent.com/u/4138939?s=40&v=4",
+          "name": "madebr",
+          "url": "https://github.com/madebr"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/44112859?s=40&v=4",
-          "name": "gornekich",
-          "url": "https://github.com/gornekich"
+          "avatar": "https://avatars.githubusercontent.com/u/4222725?s=40&v=4",
+          "name": "sezero",
+          "url": "https://github.com/sezero"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/12886640?s=40&v=4",
-          "name": "glitchcore",
-          "url": "https://github.com/glitchcore"
+          "avatar": "https://avatars.githubusercontent.com/u/79332339?s=40&v=4",
+          "name": "SDLWikiBot",
+          "url": "https://github.com/SDLWikiBot"
+        }
+      ]
+    },
+    {
+      "title": "microsoft/PowerToys",
+      "url": "https://github.com/microsoft/PowerToys",
+      "description": "Microsoft PowerToys is a collection of utilities that supercharge productivity and customization on Windows",
+      "language": "C",
+      "languageColor": "#555555",
+      "stars": "142,246",
+      "forks": "8,790",
+      "addStars": "1,574",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1462282?s=40&v=4",
+          "name": "crutkas",
+          "url": "https://github.com/crutkas"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1169912?s=40&v=4",
+          "name": "bao-qian",
+          "url": "https://github.com/bao-qian"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/9866362?s=40&v=4",
+          "name": "niels9001",
+          "url": "https://github.com/niels9001"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1725475?s=40&v=4",
+          "name": "qianlifeng",
+          "url": "https://github.com/qianlifeng"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/26118718?s=40&v=4",
+          "name": "jaimecbernardo",
+          "url": "https://github.com/jaimecbernardo"
+        }
+      ]
+    },
+    {
+      "title": "redis/redis",
+      "url": "https://github.com/redis/redis",
+      "description": "For developers, who are building real-time data-driven applications, Redis is the preferred, fastest, and most feature-rich cache, data structure server, and document and vector query engine.",
+      "language": "C",
+      "languageColor": "#555555",
+      "stars": "77,953",
+      "forks": "24,996",
+      "addStars": "1,596",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/65632?s=40&v=4",
+          "name": "antirez",
+          "url": "https://github.com/antirez"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/7045099?s=40&v=4",
+          "name": "oranagra",
+          "url": "https://github.com/oranagra"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/9845?s=40&v=4",
+          "name": "pietern",
+          "url": "https://github.com/pietern"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/965798?s=40&v=4",
+          "name": "sundb",
+          "url": "https://github.com/sundb"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/22811481?s=40&v=4",
+          "name": "enjoy-binbin",
+          "url": "https://github.com/enjoy-binbin"
+        }
+      ]
+    },
+    {
+      "title": "pgvector/pgvector",
+      "url": "https://github.com/pgvector/pgvector",
+      "description": "Open-source vector similarity search for Postgres",
+      "language": "C",
+      "languageColor": "#555555",
+      "stars": "24,021",
+      "forks": "1,434",
+      "addStars": "376",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/220358?s=40&v=4",
+          "name": "ankane",
+          "url": "https://github.com/ankane"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/191602?s=40&v=4",
+          "name": "hlinnaka",
+          "url": "https://github.com/hlinnaka"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1694?s=40&v=4",
+          "name": "jkatz",
+          "url": "https://github.com/jkatz"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/29000790?s=40&v=4",
+          "name": "Waterpine",
+          "url": "https://github.com/Waterpine"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/42318777?s=40&v=4",
+          "name": "lychen0618",
+          "url": "https://github.com/lychen0618"
         }
       ]
     },
@@ -593,43 +667,6 @@
           "avatar": "https://avatars.githubusercontent.com/u/1572066?s=40&v=4",
           "name": "recrof",
           "url": "https://github.com/recrof"
-        }
-      ]
-    },
-    {
-      "title": "curl/curl",
-      "url": "https://github.com/curl/curl",
-      "description": "A command line tool and library for transferring data with URL syntax, supporting DICT, FILE, FTP, FTPS, GOPHER, GOPHERS, HTTP, HTTPS, IMAP, IMAPS, LDAP, LDAPS, MQTT, MQTTS, POP3, POP3S, RTSP, SCP, SFTP, SMTP, SMTPS, TELNET, TFTP, WS and WSS. libcurl offers a myriad of powerful features",
-      "language": "C",
-      "languageColor": "#555555",
-      "stars": "43,815",
-      "forks": "7,576",
-      "addStars": "609",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/177011?s=40&v=4",
-          "name": "bagder",
-          "url": "https://github.com/bagder"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1446897?s=40&v=4",
-          "name": "vszakats",
-          "url": "https://github.com/vszakats"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/242954?s=40&v=4",
-          "name": "yangtse",
-          "url": "https://github.com/yangtse"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1523871?s=40&v=4",
-          "name": "captain-caveman2k",
-          "url": "https://github.com/captain-caveman2k"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/228259?s=40&v=4",
-          "name": "dfandrich",
-          "url": "https://github.com/dfandrich"
         }
       ]
     }

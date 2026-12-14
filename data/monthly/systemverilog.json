@@ -2,7 +2,7 @@
   "title": "GitHub Systemverilog Languages Monthly Trending",
   "description": "Monthly Trending of Systemverilog Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Mon, 14 Dec 2026 07:23:07 GMT",
+  "pubDate": "Mon, 14 Dec 2026 13:10:38 GMT",
   "items": [
     {
       "title": "adam-maj/tiny-gpu",
@@ -10,7 +10,7 @@
       "description": "A minimal GPU design in Verilog to learn how GPUs work from the ground up",
       "language": "SystemVerilog",
       "languageColor": "#DAE1C2",
-      "stars": "13,967",
+      "stars": "13,969",
       "forks": "1,375",
       "addStars": "745",
       "contributors": [
@@ -42,8 +42,8 @@
       "description": "Verilator open-source SystemVerilog simulator and lint system",
       "language": "SystemVerilog",
       "languageColor": "#DAE1C2",
-      "stars": "4,168",
-      "forks": "1,040",
+      "stars": "4,169",
+      "forks": "1,039",
       "addStars": "87",
       "contributors": [
         {
@@ -116,7 +116,7 @@
       "description": "Ibex is a small 32-bit RISC-V CPU core with high-level of verification (previously known as zero-riscy)",
       "language": "SystemVerilog",
       "languageColor": "#DAE1C2",
-      "stars": "2,222",
+      "stars": "2,226",
       "forks": "856",
       "addStars": "57",
       "contributors": [
@@ -144,38 +144,6 @@
           "avatar": "https://avatars.githubusercontent.com/u/2758621?s=40&v=4",
           "name": "atraber",
           "url": "https://github.com/atraber"
-        }
-      ]
-    },
-    {
-      "title": "chipsalliance/caliptra-ss",
-      "url": "https://github.com/chipsalliance/caliptra-ss",
-      "description": "HW Design Collateral for Caliptra Subsystem, which comprises Caliptra RoT IP and additional manufacturer controls.",
-      "language": "SystemVerilog",
-      "languageColor": "#DAE1C2",
-      "stars": "59",
-      "forks": "70",
-      "addStars": "3",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/11879229?s=40&v=4",
-          "name": "calebofearth",
-          "url": "https://github.com/calebofearth"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/7507042?s=40&v=4",
-          "name": "clayton8",
-          "url": "https://github.com/clayton8"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/63821295?s=40&v=4",
-          "name": "ekarabu",
-          "url": "https://github.com/ekarabu"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/142342517?s=40&v=4",
-          "name": "nileshbpat",
-          "url": "https://github.com/nileshbpat"
         }
       ]
     },
@@ -213,6 +181,38 @@
           "avatar": "https://avatars.githubusercontent.com/u/51968757?s=40&v=4",
           "name": "BBracker",
           "url": "https://github.com/BBracker"
+        }
+      ]
+    },
+    {
+      "title": "chipsalliance/caliptra-ss",
+      "url": "https://github.com/chipsalliance/caliptra-ss",
+      "description": "HW Design Collateral for Caliptra Subsystem, which comprises Caliptra RoT IP and additional manufacturer controls.",
+      "language": "SystemVerilog",
+      "languageColor": "#DAE1C2",
+      "stars": "59",
+      "forks": "70",
+      "addStars": "3",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/11879229?s=40&v=4",
+          "name": "calebofearth",
+          "url": "https://github.com/calebofearth"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/7507042?s=40&v=4",
+          "name": "clayton8",
+          "url": "https://github.com/clayton8"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/63821295?s=40&v=4",
+          "name": "ekarabu",
+          "url": "https://github.com/ekarabu"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/142342517?s=40&v=4",
+          "name": "nileshbpat",
+          "url": "https://github.com/nileshbpat"
         }
       ]
     }

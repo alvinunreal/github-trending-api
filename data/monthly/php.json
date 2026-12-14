@@ -2,16 +2,53 @@
   "title": "GitHub Php Languages Monthly Trending",
   "description": "Monthly Trending of Php Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Mon, 14 Dec 2026 07:23:07 GMT",
+  "pubDate": "Mon, 14 Dec 2026 13:10:38 GMT",
   "items": [
+    {
+      "title": "laravel/framework",
+      "url": "https://github.com/laravel/framework",
+      "description": "Laravel is a web application framework with expressive, elegant syntax.",
+      "language": "PHP",
+      "languageColor": "#4F5D95",
+      "stars": "35,414",
+      "forks": "12,206",
+      "addStars": "474",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/463230?s=40&v=4",
+          "name": "taylorotwell",
+          "url": "https://github.com/taylorotwell"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/2829600?s=40&v=4",
+          "name": "GrahamCampbell",
+          "url": "https://github.com/GrahamCampbell"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/594614?s=40&v=4",
+          "name": "driesvints",
+          "url": "https://github.com/driesvints"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/12684601?s=40&v=4",
+          "name": "TBlindaruk",
+          "url": "https://github.com/TBlindaruk"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/4332182?s=40&v=4",
+          "name": "themsaid",
+          "url": "https://github.com/themsaid"
+        }
+      ]
+    },
     {
       "title": "nextcloud/server",
       "url": "https://github.com/nextcloud/server",
       "description": "☁️ Nextcloud server, a safe home for all your data",
       "language": "PHP",
       "languageColor": "#4F5D95",
-      "stars": "37,841",
-      "forks": "5,479",
+      "stars": "37,845",
+      "forks": "5,480",
       "addStars": "429",
       "contributors": [
         {
@@ -47,8 +84,8 @@
       "description": "An open-source, self-hostable PaaS alternative to Vercel, Heroku & Netlify that lets you easily deploy static sites, databases, full-stack applications and 360+ one-click services on your own servers.",
       "language": "PHP",
       "languageColor": "#4F5D95",
-      "stars": "68,279",
-      "forks": "6,286",
+      "stars": "68,296",
+      "forks": "6,291",
       "addStars": "2,372",
       "contributors": [
         {
@@ -80,7 +117,7 @@
       "language": "PHP",
       "languageColor": "#4F5D95",
       "stars": "1,796",
-      "forks": "182",
+      "forks": "181",
       "addStars": "1,252",
       "contributors": [
         {
@@ -106,50 +143,13 @@
       ]
     },
     {
-      "title": "laravel/framework",
-      "url": "https://github.com/laravel/framework",
-      "description": "Laravel is a web application framework with expressive, elegant syntax.",
-      "language": "PHP",
-      "languageColor": "#4F5D95",
-      "stars": "35,413",
-      "forks": "12,206",
-      "addStars": "474",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/463230?s=40&v=4",
-          "name": "taylorotwell",
-          "url": "https://github.com/taylorotwell"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/2829600?s=40&v=4",
-          "name": "GrahamCampbell",
-          "url": "https://github.com/GrahamCampbell"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/594614?s=40&v=4",
-          "name": "driesvints",
-          "url": "https://github.com/driesvints"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/12684601?s=40&v=4",
-          "name": "TBlindaruk",
-          "url": "https://github.com/TBlindaruk"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/4332182?s=40&v=4",
-          "name": "themsaid",
-          "url": "https://github.com/themsaid"
-        }
-      ]
-    },
-    {
       "title": "grokability/snipe-it",
       "url": "https://github.com/grokability/snipe-it",
       "description": "A free open source IT asset/license management system",
       "language": "PHP",
       "languageColor": "#4F5D95",
-      "stars": "15,371",
-      "forks": "4,116",
+      "stars": "15,373",
+      "forks": "4,118",
       "addStars": "226",
       "contributors": [
         {
@@ -259,8 +259,8 @@
       "description": "The Symfony PHP framework",
       "language": "PHP",
       "languageColor": "#4F5D95",
-      "stars": "31,469",
-      "forks": "9,998",
+      "stars": "31,468",
+      "forks": "10,000",
       "addStars": "204",
       "contributors": [
         {
@@ -296,7 +296,7 @@
       "description": "Personal CRM and backend for your agents. Remember everything about your friends, family and business relationships.",
       "language": "PHP",
       "languageColor": "#4F5D95",
-      "stars": "26,030",
+      "stars": "26,033",
       "forks": "2,655",
       "addStars": "303",
       "contributors": [
@@ -328,50 +328,13 @@
       ]
     },
     {
-      "title": "glpi-project/glpi",
-      "url": "https://github.com/glpi-project/glpi",
-      "description": "GLPI is a Free Asset and IT Management Software package, Data center management, ITIL Service Desk, licenses tracking and software auditing.",
-      "language": "PHP",
-      "languageColor": "#4F5D95",
-      "stars": "6,746",
-      "forks": "1,940",
-      "addStars": "169",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/4816762?s=40&v=4",
-          "name": "moyooo",
-          "url": "https://github.com/moyooo"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/33253653?s=40&v=4",
-          "name": "cedric-anne",
-          "url": "https://github.com/cedric-anne"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/224733?s=40&v=4",
-          "name": "trasher",
-          "url": "https://github.com/trasher"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/17678637?s=40&v=4",
-          "name": "cconard96",
-          "url": "https://github.com/cconard96"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/418844?s=40&v=4",
-          "name": "orthagh",
-          "url": "https://github.com/orthagh"
-        }
-      ]
-    },
-    {
       "title": "vimeo/psalm",
       "url": "https://github.com/vimeo/psalm",
       "description": "A PHP static analysis tool for finding errors and security vulnerabilities in PHP applications",
       "language": "PHP",
       "languageColor": "#4F5D95",
       "stars": "5,949",
-      "forks": "774",
+      "forks": "773",
       "addStars": "35",
       "contributors": [
         {
@@ -402,39 +365,76 @@
       ]
     },
     {
-      "title": "filamentphp/filament",
-      "url": "https://github.com/filamentphp/filament",
-      "description": "An open-source framework for building polished, maintainable business software with Laravel.",
+      "title": "glpi-project/glpi",
+      "url": "https://github.com/glpi-project/glpi",
+      "description": "GLPI is a Free Asset and IT Management Software package, Data center management, ITIL Service Desk, licenses tracking and software auditing.",
       "language": "PHP",
       "languageColor": "#4F5D95",
-      "stars": "32,718",
-      "forks": "4,268",
-      "addStars": "273",
+      "stars": "6,748",
+      "forks": "1,939",
+      "addStars": "169",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/41773797?s=40&v=4",
-          "name": "danharrin",
-          "url": "https://github.com/danharrin"
+          "avatar": "https://avatars.githubusercontent.com/u/4816762?s=40&v=4",
+          "name": "moyooo",
+          "url": "https://github.com/moyooo"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/44533235?s=40&v=4",
-          "name": "zepfietje",
-          "url": "https://github.com/zepfietje"
+          "avatar": "https://avatars.githubusercontent.com/u/33253653?s=40&v=4",
+          "name": "cedric-anne",
+          "url": "https://github.com/cedric-anne"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/881938?s=40&v=4",
-          "name": "ryanscherler",
-          "url": "https://github.com/ryanscherler"
+          "avatar": "https://avatars.githubusercontent.com/u/224733?s=40&v=4",
+          "name": "trasher",
+          "url": "https://github.com/trasher"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/41837763?s=40&v=4",
-          "name": "ryangjchandler",
-          "url": "https://github.com/ryangjchandler"
+          "avatar": "https://avatars.githubusercontent.com/u/17678637?s=40&v=4",
+          "name": "cconard96",
+          "url": "https://github.com/cconard96"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/59207045?s=40&v=4",
-          "name": "ralphjsmit",
-          "url": "https://github.com/ralphjsmit"
+          "avatar": "https://avatars.githubusercontent.com/u/418844?s=40&v=4",
+          "name": "orthagh",
+          "url": "https://github.com/orthagh"
+        }
+      ]
+    },
+    {
+      "title": "mautic/mautic",
+      "url": "https://github.com/mautic/mautic",
+      "description": "Mautic: Open Source Marketing Automation Software.",
+      "language": "PHP",
+      "languageColor": "#4F5D95",
+      "stars": "11,217",
+      "forks": "3,604",
+      "addStars": "251",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1235442?s=40&v=4",
+          "name": "escopecz",
+          "url": "https://github.com/escopecz"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/63312?s=40&v=4",
+          "name": "alanhartless",
+          "url": "https://github.com/alanhartless"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/116097999?s=40&v=4",
+          "name": "andersonjeccel",
+          "url": "https://github.com/andersonjeccel"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/924196?s=40&v=4",
+          "name": "TomasVotruba",
+          "url": "https://github.com/TomasVotruba"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/462477?s=40&v=4",
+          "name": "kuzmany",
+          "url": "https://github.com/kuzmany"
         }
       ]
     },
@@ -471,49 +471,12 @@
       ]
     },
     {
-      "title": "mautic/mautic",
-      "url": "https://github.com/mautic/mautic",
-      "description": "Mautic: Open Source Marketing Automation Software.",
-      "language": "PHP",
-      "languageColor": "#4F5D95",
-      "stars": "11,217",
-      "forks": "3,602",
-      "addStars": "251",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1235442?s=40&v=4",
-          "name": "escopecz",
-          "url": "https://github.com/escopecz"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/63312?s=40&v=4",
-          "name": "alanhartless",
-          "url": "https://github.com/alanhartless"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/116097999?s=40&v=4",
-          "name": "andersonjeccel",
-          "url": "https://github.com/andersonjeccel"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/924196?s=40&v=4",
-          "name": "TomasVotruba",
-          "url": "https://github.com/TomasVotruba"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/462477?s=40&v=4",
-          "name": "kuzmany",
-          "url": "https://github.com/kuzmany"
-        }
-      ]
-    },
-    {
       "title": "jez500/pricebuddy",
       "url": "https://github.com/jez500/pricebuddy",
       "description": "A self hostable app that tracks prices and sends you notifications when prices match your preferences",
       "language": "PHP",
       "languageColor": "#4F5D95",
-      "stars": "1,826",
+      "stars": "1,825",
       "forks": "139",
       "addStars": "322",
       "contributors": [
@@ -545,34 +508,39 @@
       ]
     },
     {
-      "title": "danielmiessler/SecLists",
-      "url": "https://github.com/danielmiessler/SecLists",
-      "description": "SecLists is the security tester's companion. It's a collection of multiple types of lists used during security assessments, collected in one place. List types include usernames, passwords, URLs, sensitive data patterns, fuzzing payloads, web shells, and many more.",
+      "title": "filamentphp/filament",
+      "url": "https://github.com/filamentphp/filament",
+      "description": "An open-source framework for building polished, maintainable business software with Laravel.",
       "language": "PHP",
       "languageColor": "#4F5D95",
-      "stars": "75,311",
-      "forks": "25,206",
-      "addStars": "644",
+      "stars": "32,719",
+      "forks": "4,269",
+      "addStars": "273",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/535942?s=40&v=4",
-          "name": "g0tmi1k",
-          "url": "https://github.com/g0tmi1k"
+          "avatar": "https://avatars.githubusercontent.com/u/41773797?s=40&v=4",
+          "name": "danharrin",
+          "url": "https://github.com/danharrin"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/46269721?s=40&v=4",
-          "name": "ItsIgnacioPortal",
-          "url": "https://github.com/ItsIgnacioPortal"
+          "avatar": "https://avatars.githubusercontent.com/u/44533235?s=40&v=4",
+          "name": "zepfietje",
+          "url": "https://github.com/zepfietje"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/12743076?s=40&v=4",
-          "name": "throwaway-people",
-          "url": "https://github.com/throwaway-people"
+          "avatar": "https://avatars.githubusercontent.com/u/881938?s=40&v=4",
+          "name": "ryanscherler",
+          "url": "https://github.com/ryanscherler"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/50654?s=40&v=4",
-          "name": "danielmiessler",
-          "url": "https://github.com/danielmiessler"
+          "avatar": "https://avatars.githubusercontent.com/u/41837763?s=40&v=4",
+          "name": "ryangjchandler",
+          "url": "https://github.com/ryangjchandler"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/59207045?s=40&v=4",
+          "name": "ralphjsmit",
+          "url": "https://github.com/ralphjsmit"
         }
       ]
     },
@@ -619,7 +587,7 @@
       "description": "OPNsense GUI, API and systems backend",
       "language": "PHP",
       "languageColor": "#4F5D95",
-      "stars": "4,906",
+      "stars": "4,907",
       "forks": "1,054",
       "addStars": "111",
       "contributors": [
@@ -651,12 +619,76 @@
       ]
     },
     {
+      "title": "danielmiessler/SecLists",
+      "url": "https://github.com/danielmiessler/SecLists",
+      "description": "SecLists is the security tester's companion. It's a collection of multiple types of lists used during security assessments, collected in one place. List types include usernames, passwords, URLs, sensitive data patterns, fuzzing payloads, web shells, and many more.",
+      "language": "PHP",
+      "languageColor": "#4F5D95",
+      "stars": "75,315",
+      "forks": "25,206",
+      "addStars": "644",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/535942?s=40&v=4",
+          "name": "g0tmi1k",
+          "url": "https://github.com/g0tmi1k"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/46269721?s=40&v=4",
+          "name": "ItsIgnacioPortal",
+          "url": "https://github.com/ItsIgnacioPortal"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/12743076?s=40&v=4",
+          "name": "throwaway-people",
+          "url": "https://github.com/throwaway-people"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/50654?s=40&v=4",
+          "name": "danielmiessler",
+          "url": "https://github.com/danielmiessler"
+        }
+      ]
+    },
+    {
+      "title": "ChurchCRM/CRM",
+      "url": "https://github.com/ChurchCRM/CRM",
+      "description": "Free, open-source church management software for people, families, groups, events, attendance, giving, volunteers, and more. No subscription. Your data is yours.",
+      "language": "PHP",
+      "languageColor": "#4F5D95",
+      "stars": "1,021",
+      "forks": "669",
+      "addStars": "29",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/554959?s=40&v=4",
+          "name": "DawoudIO",
+          "url": "https://github.com/DawoudIO"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/11679900?s=40&v=4",
+          "name": "crossan007",
+          "url": "https://github.com/crossan007"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/5031018?s=40&v=4",
+          "name": "DAcodedBEAT",
+          "url": "https://github.com/DAcodedBEAT"
+        }
+      ]
+    },
+    {
       "title": "Dolibarr/dolibarr",
       "url": "https://github.com/Dolibarr/dolibarr",
       "description": "Dolibarr ERP CRM is a modern software package to manage your company or foundation's activity (contacts, suppliers, invoices, orders, stocks, agenda, accounting, ...). it's an open source Web application (written in PHP) designed for businesses of any sizes, foundations and freelancers.",
       "language": "PHP",
       "languageColor": "#4F5D95",
-      "stars": "7,969",
+      "stars": "7,970",
       "forks": "3,660",
       "addStars": "117",
       "contributors": [
@@ -684,43 +716,6 @@
           "avatar": "https://avatars.githubusercontent.com/u/2341395?s=40&v=4",
           "name": "aspangaro",
           "url": "https://github.com/aspangaro"
-        }
-      ]
-    },
-    {
-      "title": "InvoiceShelf/InvoiceShelf",
-      "url": "https://github.com/InvoiceShelf/InvoiceShelf",
-      "description": "Open Source Invoicing Solution for Individuals & Businesses",
-      "language": "PHP",
-      "languageColor": "#4F5D95",
-      "stars": "2,133",
-      "forks": "457",
-      "addStars": "156",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/5760249?s=40&v=4",
-          "name": "gdarko",
-          "url": "https://github.com/gdarko"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/8002555?s=40&v=4",
-          "name": "mohitpanjwani",
-          "url": "https://github.com/mohitpanjwani"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/26214655?s=40&v=4",
-          "name": "raishvaria",
-          "url": "https://github.com/raishvaria"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/46000538?s=40&v=4",
-          "name": "Jay04Makwana",
-          "url": "https://github.com/Jay04Makwana"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
         }
       ]
     }

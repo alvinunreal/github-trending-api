@@ -2,7 +2,7 @@
   "title": "GitHub Go Languages Monthly Trending",
   "description": "Monthly Trending of Go Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Mon, 14 Dec 2026 07:23:07 GMT",
+  "pubDate": "Mon, 14 Dec 2026 13:10:38 GMT",
   "items": [
     {
       "title": "BaaRai/ARTEX",
@@ -10,8 +10,8 @@
       "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "40,704",
-      "forks": "14,848",
+      "stars": "41,039",
+      "forks": "14,970",
       "addStars": "37,476",
       "contributors": [
         {
@@ -47,8 +47,8 @@
       "description": "Global edition of ARTEX — an LLM multi-agent autonomous penetration-testing framework. English default, switchable to Korean/Chinese/Spanish/Japanese. For authorized, defensive and detection use only. (upstream: Autumn-27/ARTEX, AGPL-3.0)",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "6,433",
-      "forks": "4,625",
+      "stars": "6,460",
+      "forks": "4,637",
       "addStars": "3,228",
       "contributors": [
         {
@@ -84,8 +84,8 @@
       "description": "GitHub’s official command line tool",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "47,615",
-      "forks": "9,508",
+      "stars": "47,617",
+      "forks": "9,507",
       "addStars": "870",
       "contributors": [
         {
@@ -121,8 +121,8 @@
       "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "59,377",
-      "forks": "4,702",
+      "stars": "59,411",
+      "forks": "4,703",
       "addStars": "9,329",
       "contributors": [
         {
@@ -153,77 +153,13 @@
       ]
     },
     {
-      "title": "grafana/grafana",
-      "url": "https://github.com/grafana/grafana",
-      "description": "The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multiple sources like Prometheus, Loki, Elasticsearch, InfluxDB, Postgres and many more.",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": "78,536",
-      "forks": "15,094",
-      "addStars": "1,026",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/10999?s=40&v=4",
-          "name": "torkelo",
-          "url": "https://github.com/torkelo"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/618863?s=40&v=4",
-          "name": "bergquist",
-          "url": "https://github.com/bergquist"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/705951?s=40&v=4",
-          "name": "ryantxu",
-          "url": "https://github.com/ryantxu"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/20999846?s=40&v=4",
-          "name": "ashharrison90",
-          "url": "https://github.com/ashharrison90"
-        }
-      ]
-    },
-    {
-      "title": "JuliusBrussee/caveman",
-      "url": "https://github.com/JuliusBrussee/caveman",
-      "description": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable.",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": "126,630",
-      "forks": "7,408",
-      "addStars": "7,450",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/104168679?s=40&v=4",
-          "name": "JuliusBrussee",
-          "url": "https://github.com/JuliusBrussee"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/11289396?s=40&v=4",
-          "name": "nikpushkarski",
-          "url": "https://github.com/nikpushkarski"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/26088029?s=40&v=4",
-          "name": "AmirF194",
-          "url": "https://github.com/AmirF194"
-        }
-      ]
-    },
-    {
       "title": "multica-ai/multica",
       "url": "https://github.com/multica-ai/multica",
       "description": "The team workspace for coding agents. Connect Antigravity, Claude Code, Codex, and more to one shared board. Self-hostable.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "60,373",
-      "forks": "7,923",
+      "stars": "60,425",
+      "forks": "7,930",
       "addStars": "4,488",
       "contributors": [
         {
@@ -254,39 +190,66 @@
       ]
     },
     {
-      "title": "tailscale/tailscale",
-      "url": "https://github.com/tailscale/tailscale",
-      "description": "The easiest, most secure way to use WireGuard and 2FA.",
+      "title": "grafana/grafana",
+      "url": "https://github.com/grafana/grafana",
+      "description": "The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multiple sources like Prometheus, Loki, Elasticsearch, InfluxDB, Postgres and many more.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "40,818",
-      "forks": "3,668",
-      "addStars": "1,939",
+      "stars": "78,542",
+      "forks": "15,103",
+      "addStars": "1,026",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/2621?s=40&v=4",
-          "name": "bradfitz",
-          "url": "https://github.com/bradfitz"
+          "avatar": "https://avatars.githubusercontent.com/u/10999?s=40&v=4",
+          "name": "torkelo",
+          "url": "https://github.com/torkelo"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/1918?s=40&v=4",
-          "name": "danderson",
-          "url": "https://github.com/danderson"
+          "avatar": "https://avatars.githubusercontent.com/u/618863?s=40&v=4",
+          "name": "bergquist",
+          "url": "https://github.com/bergquist"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/67496?s=40&v=4",
-          "name": "josharian",
-          "url": "https://github.com/josharian"
+          "avatar": "https://avatars.githubusercontent.com/u/705951?s=40&v=4",
+          "name": "ryantxu",
+          "url": "https://github.com/ryantxu"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/348?s=40&v=4",
-          "name": "raggi",
-          "url": "https://github.com/raggi"
+          "avatar": "https://avatars.githubusercontent.com/u/20999846?s=40&v=4",
+          "name": "ashharrison90",
+          "url": "https://github.com/ashharrison90"
+        }
+      ]
+    },
+    {
+      "title": "JuliusBrussee/caveman",
+      "url": "https://github.com/JuliusBrussee/caveman",
+      "description": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": "126,677",
+      "forks": "7,411",
+      "addStars": "7,450",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/104168679?s=40&v=4",
+          "name": "JuliusBrussee",
+          "url": "https://github.com/JuliusBrussee"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/1079173?s=40&v=4",
-          "name": "andrew-d",
-          "url": "https://github.com/andrew-d"
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/11289396?s=40&v=4",
+          "name": "nikpushkarski",
+          "url": "https://github.com/nikpushkarski"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/26088029?s=40&v=4",
+          "name": "AmirF194",
+          "url": "https://github.com/AmirF194"
         }
       ]
     },
@@ -296,8 +259,8 @@
       "description": "Self-hosted workflows for coding-agent delivery. Orchestrate CodeBuddy, Codex and Claude Code with scripts and human approval gates. Includes Local workflows for coding assistants.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "6,704",
-      "forks": "952",
+      "stars": "6,721",
+      "forks": "955",
       "addStars": "6,715",
       "contributors": [
         {
@@ -328,7 +291,7 @@
       "description": "An (experimental) CLI for the Gemini API",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "5,152",
+      "stars": "5,163",
       "forks": "364",
       "addStars": "4,677",
       "contributors": [
@@ -360,12 +323,49 @@
       ]
     },
     {
+      "title": "tailscale/tailscale",
+      "url": "https://github.com/tailscale/tailscale",
+      "description": "The easiest, most secure way to use WireGuard and 2FA.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": "40,847",
+      "forks": "3,668",
+      "addStars": "1,939",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/2621?s=40&v=4",
+          "name": "bradfitz",
+          "url": "https://github.com/bradfitz"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1918?s=40&v=4",
+          "name": "danderson",
+          "url": "https://github.com/danderson"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/67496?s=40&v=4",
+          "name": "josharian",
+          "url": "https://github.com/josharian"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/348?s=40&v=4",
+          "name": "raggi",
+          "url": "https://github.com/raggi"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1079173?s=40&v=4",
+          "name": "andrew-d",
+          "url": "https://github.com/andrew-d"
+        }
+      ]
+    },
+    {
       "title": "getarcaneapp/arcane",
       "url": "https://github.com/getarcaneapp/arcane",
       "description": "Modern Docker Management, Designed for Everyone",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "11,027",
+      "stars": "11,035",
       "forks": "532",
       "addStars": "2,734",
       "contributors": [
@@ -392,13 +392,45 @@
       ]
     },
     {
+      "title": "docker/compose",
+      "url": "https://github.com/docker/compose",
+      "description": "Define and run multi-container applications with Docker",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": "39,210",
+      "forks": "6,006",
+      "addStars": "1,711",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/132757?s=40&v=4",
+          "name": "ndeloof",
+          "url": "https://github.com/ndeloof"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/705411?s=40&v=4",
+          "name": "glours",
+          "url": "https://github.com/glours"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/437958?s=40&v=4",
+          "name": "gtardif",
+          "url": "https://github.com/gtardif"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/99933?s=40&v=4",
+          "name": "rumpl",
+          "url": "https://github.com/rumpl"
+        }
+      ]
+    },
+    {
       "title": "agent-substrate/substrate",
       "url": "https://github.com/agent-substrate/substrate",
       "description": "Agent Substrate: the core system",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "9,027",
-      "forks": "1,029",
+      "stars": "9,036",
+      "forks": "1,031",
       "addStars": "2,460",
       "contributors": [
         {
@@ -429,77 +461,13 @@
       ]
     },
     {
-      "title": "docker/compose",
-      "url": "https://github.com/docker/compose",
-      "description": "Define and run multi-container applications with Docker",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": "39,207",
-      "forks": "6,010",
-      "addStars": "1,711",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/132757?s=40&v=4",
-          "name": "ndeloof",
-          "url": "https://github.com/ndeloof"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/705411?s=40&v=4",
-          "name": "glours",
-          "url": "https://github.com/glours"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/437958?s=40&v=4",
-          "name": "gtardif",
-          "url": "https://github.com/gtardif"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/99933?s=40&v=4",
-          "name": "rumpl",
-          "url": "https://github.com/rumpl"
-        }
-      ]
-    },
-    {
-      "title": "runkids/skillshare",
-      "url": "https://github.com/runkids/skillshare",
-      "description": "📚 Sync skills, agents, MCP, plugins to all AI CLI tools with one command and simplify team sharing.",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": "3,708",
-      "forks": "306",
-      "addStars": "625",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/15520254?s=40&v=4",
-          "name": "runkids",
-          "url": "https://github.com/runkids"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/182032677?s=40&v=4",
-          "name": "salmonumbrella",
-          "url": "https://github.com/salmonumbrella"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/105629895?s=40&v=4",
-          "name": "star-nebula",
-          "url": "https://github.com/star-nebula"
-        }
-      ]
-    },
-    {
       "title": "RuoJi6/ARTEX",
       "url": "https://github.com/RuoJi6/ARTEX",
       "description": "Autumn-27/ARTEX 原始仓库开发者，现继续维护开源版本。Original repo developer of Autumn-27/ARTEX, now continuing the open-source version.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "3,873",
-      "forks": "2,258",
+      "stars": "3,900",
+      "forks": "2,270",
       "addStars": "2,035",
       "contributors": [
         {
@@ -535,7 +503,7 @@
       "description": "Secure, Fast, and Extensible Sandbox runtime for AI agents.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "18,410",
+      "stars": "18,422",
       "forks": "1,829",
       "addStars": "1,179",
       "contributors": [
@@ -572,8 +540,8 @@
       "description": "like netcat, but over Tailscale's data plane, without Tailscale's control plane",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "12,469",
-      "forks": "600",
+      "stars": "12,475",
+      "forks": "601",
       "addStars": "3,214",
       "contributors": [
         {
@@ -609,8 +577,8 @@
       "description": "Full-stack observability · Metrics · Logs · Traces · Flows · Topology · Infrastructure · APM · NPM · DBM · RUM · Synthetics · Cloud · AI SRE · OpenTelemetry · SNMP · NetFlow/IPFIX/sFlow · IPMI · Redfish · 2000+ integrations",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "81,898",
-      "forks": "6,770",
+      "stars": "81,906",
+      "forks": "6,771",
       "addStars": "613",
       "contributors": [
         {
@@ -641,50 +609,13 @@
       ]
     },
     {
-      "title": "goharbor/harbor",
-      "url": "https://github.com/goharbor/harbor",
-      "description": "Harbor is a CNCF graduated open-source container registry to manage container images and other OCI artifacts securely with policies, role-based access control, vulnerability scans and signing.",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": "30,179",
-      "forks": "5,494",
-      "addStars": "514",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/5835782?s=40&v=4",
-          "name": "ywk253100",
-          "url": "https://github.com/ywk253100"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/2390463?s=40&v=4",
-          "name": "reasonerjt",
-          "url": "https://github.com/reasonerjt"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/2841473?s=40&v=4",
-          "name": "wy65701436",
-          "url": "https://github.com/wy65701436"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/5753287?s=40&v=4",
-          "name": "steven-zou",
-          "url": "https://github.com/steven-zou"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/5027302?s=40&v=4",
-          "name": "wknet123",
-          "url": "https://github.com/wknet123"
-        }
-      ]
-    },
-    {
       "title": "avelino/awesome-go",
       "url": "https://github.com/avelino/awesome-go",
       "description": "A curated list of awesome Go frameworks, libraries and software",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "199,480",
-      "forks": "13,883",
+      "stars": "199,529",
+      "forks": "13,880",
       "addStars": "6,215",
       "contributors": [
         {
@@ -748,6 +679,80 @@
           "avatar": "https://avatars.githubusercontent.com/u/5341706?s=40&v=4",
           "name": "jakebailey",
           "url": "https://github.com/jakebailey"
+        }
+      ]
+    },
+    {
+      "title": "goharbor/harbor",
+      "url": "https://github.com/goharbor/harbor",
+      "description": "Harbor is a CNCF graduated open-source container registry to manage container images and other OCI artifacts securely with policies, role-based access control, vulnerability scans and signing.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": "30,183",
+      "forks": "5,495",
+      "addStars": "514",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/5835782?s=40&v=4",
+          "name": "ywk253100",
+          "url": "https://github.com/ywk253100"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/2390463?s=40&v=4",
+          "name": "reasonerjt",
+          "url": "https://github.com/reasonerjt"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/2841473?s=40&v=4",
+          "name": "wy65701436",
+          "url": "https://github.com/wy65701436"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/5753287?s=40&v=4",
+          "name": "steven-zou",
+          "url": "https://github.com/steven-zou"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/5027302?s=40&v=4",
+          "name": "wknet123",
+          "url": "https://github.com/wknet123"
+        }
+      ]
+    },
+    {
+      "title": "ollama/ollama",
+      "url": "https://github.com/ollama/ollama",
+      "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": "190,187",
+      "forks": "19,599",
+      "addStars": "4,221",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/2372640?s=40&v=4",
+          "name": "mxyng",
+          "url": "https://github.com/mxyng"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/4033016?s=40&v=4",
+          "name": "dhiltgen",
+          "url": "https://github.com/dhiltgen"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/251292?s=40&v=4",
+          "name": "jmorganca",
+          "url": "https://github.com/jmorganca"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/5853428?s=40&v=4",
+          "name": "BruceMacD",
+          "url": "https://github.com/BruceMacD"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/6468499?s=40&v=4",
+          "name": "jessegross",
+          "url": "https://github.com/jessegross"
         }
       ]
     }

@@ -3,7 +3,7 @@
     <title>GitHub Starlark Languages Monthly Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Monthly Trending of Starlark Languages in GitHub</description>
-    <pubDate>Mon, 14 Dec 2026 07:23:07 GMT</pubDate>
+    <pubDate>Mon, 14 Dec 2026 13:10:38 GMT</pubDate>
     <item>
       <title>googleapis/googleapis</title>
       <link>https://github.com/googleapis/googleapis</link>
@@ -44,7 +44,7 @@
       <guid>https://github.com/GoogleContainerTools/distroless</guid>
       <language>Starlark</language>
       <languageColor>#76d275</languageColor>
-      <stars>23,353</stars>
+      <stars>23,355</stars>
       <forks>1,451</forks>
       <addStars>116</addStars>
       <contributors>
@@ -147,44 +147,6 @@
       </contributors>
     </item>
     <item>
-      <title>bazelbuild/bazel-central-registry</title>
-      <link>https://github.com/bazelbuild/bazel-central-registry</link>
-      <description>The central registry of Bazel modules for the Bzlmod external dependency system.</description>
-      <guid>https://github.com/bazelbuild/bazel-central-registry</guid>
-      <language>Starlark</language>
-      <languageColor>#76d275</languageColor>
-      <stars>404</stars>
-      <forks>1,007</forks>
-      <addStars>3</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/3775001?s=40&amp;v=4</avatar>
-          <name>Vertexwahn</name>
-          <url>https://github.com/Vertexwahn</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/208529797?s=40&amp;v=4</avatar>
-          <name>aspect-marvin</name>
-          <url>https://github.com/aspect-marvin</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/210917734?s=40&amp;v=4</avatar>
-          <name>bazel-contrib-bot</name>
-          <url>https://github.com/bazel-contrib-bot</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/4312191?s=40&amp;v=4</avatar>
-          <name>fmeum</name>
-          <url>https://github.com/fmeum</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/26427366?s=40&amp;v=4</avatar>
-          <name>UebelAndre</name>
-          <url>https://github.com/UebelAndre</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
       <title>cncf/xds</title>
       <link>https://github.com/cncf/xds</link>
       <description>xDS API Working Group</description>
@@ -219,6 +181,44 @@
           <avatar>https://avatars.githubusercontent.com/u/454682?s=40&amp;v=4</avatar>
           <name>phlax</name>
           <url>https://github.com/phlax</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>bazelbuild/bazel-central-registry</title>
+      <link>https://github.com/bazelbuild/bazel-central-registry</link>
+      <description>The central registry of Bazel modules for the Bzlmod external dependency system.</description>
+      <guid>https://github.com/bazelbuild/bazel-central-registry</guid>
+      <language>Starlark</language>
+      <languageColor>#76d275</languageColor>
+      <stars>404</stars>
+      <forks>1,008</forks>
+      <addStars>3</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/3775001?s=40&amp;v=4</avatar>
+          <name>Vertexwahn</name>
+          <url>https://github.com/Vertexwahn</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/208529797?s=40&amp;v=4</avatar>
+          <name>aspect-marvin</name>
+          <url>https://github.com/aspect-marvin</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/210917734?s=40&amp;v=4</avatar>
+          <name>bazel-contrib-bot</name>
+          <url>https://github.com/bazel-contrib-bot</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/4312191?s=40&amp;v=4</avatar>
+          <name>fmeum</name>
+          <url>https://github.com/fmeum</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/26427366?s=40&amp;v=4</avatar>
+          <name>UebelAndre</name>
+          <url>https://github.com/UebelAndre</url>
         </contributor>
       </contributors>
     </item>

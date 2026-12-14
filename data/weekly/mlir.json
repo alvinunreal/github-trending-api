@@ -2,7 +2,7 @@
   "title": "GitHub Mlir Languages Weekly Trending",
   "description": "Weekly Trending of Mlir Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Mon, 14 Dec 2026 07:23:07 GMT",
+  "pubDate": "Mon, 14 Dec 2026 13:10:38 GMT",
   "items": [
     {
       "title": "facebookexperimental/triton",
@@ -42,43 +42,6 @@
       ]
     },
     {
-      "title": "triton-lang/triton",
-      "url": "https://github.com/triton-lang/triton",
-      "description": "Development repository for the Triton language and compiler",
-      "language": "MLIR",
-      "languageColor": "#5EC8DB",
-      "stars": "20,748",
-      "forks": "3,507",
-      "addStars": "50",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/614788?s=40&v=4",
-          "name": "ptillet",
-          "url": "https://github.com/ptillet"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/2306281?s=40&v=4",
-          "name": "Jokeren",
-          "url": "https://github.com/Jokeren"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/24322263?s=40&v=4",
-          "name": "ThomasRaoux",
-          "url": "https://github.com/ThomasRaoux"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/3291265?s=40&v=4",
-          "name": "lezcano",
-          "url": "https://github.com/lezcano"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/13238737?s=40&v=4",
-          "name": "peterbell10",
-          "url": "https://github.com/peterbell10"
-        }
-      ]
-    },
-    {
       "title": "intel/intel-xpu-backend-for-triton",
       "url": "https://github.com/intel/intel-xpu-backend-for-triton",
       "description": "OpenAI Triton backend for Intel® GPUs",
@@ -112,6 +75,43 @@
           "avatar": "https://avatars.githubusercontent.com/u/24322263?s=40&v=4",
           "name": "ThomasRaoux",
           "url": "https://github.com/ThomasRaoux"
+        }
+      ]
+    },
+    {
+      "title": "triton-lang/triton",
+      "url": "https://github.com/triton-lang/triton",
+      "description": "Development repository for the Triton language and compiler",
+      "language": "MLIR",
+      "languageColor": "#5EC8DB",
+      "stars": "20,749",
+      "forks": "3,510",
+      "addStars": "50",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/614788?s=40&v=4",
+          "name": "ptillet",
+          "url": "https://github.com/ptillet"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/2306281?s=40&v=4",
+          "name": "Jokeren",
+          "url": "https://github.com/Jokeren"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/24322263?s=40&v=4",
+          "name": "ThomasRaoux",
+          "url": "https://github.com/ThomasRaoux"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/3291265?s=40&v=4",
+          "name": "lezcano",
+          "url": "https://github.com/lezcano"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/13238737?s=40&v=4",
+          "name": "peterbell10",
+          "url": "https://github.com/peterbell10"
         }
       ]
     },

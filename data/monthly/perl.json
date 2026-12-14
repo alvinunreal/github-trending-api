@@ -2,7 +2,7 @@
   "title": "GitHub Perl Languages Monthly Trending",
   "description": "Monthly Trending of Perl Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Mon, 14 Dec 2026 07:23:07 GMT",
+  "pubDate": "Mon, 14 Dec 2026 13:10:38 GMT",
   "items": [
     {
       "title": "exiftool/exiftool",
@@ -10,7 +10,7 @@
       "description": "ExifTool meta information reader/writer",
       "language": "Perl",
       "languageColor": "#0298c3",
-      "stars": "5,406",
+      "stars": "5,407",
       "forks": "518",
       "addStars": "152",
       "contributors": [
@@ -69,7 +69,7 @@
       "description": "A free/open source client and automation tool for Ragnarok Online",
       "language": "Perl",
       "languageColor": "#0298c3",
-      "stars": "1,567",
+      "stars": "1,568",
       "forks": "1,236",
       "addStars": "26",
       "contributors": [
@@ -101,49 +101,12 @@
       ]
     },
     {
-      "title": "docker-library/repo-info",
-      "url": "https://github.com/docker-library/repo-info",
-      "description": "Extended information (especially license and layer details) about the published Official Images",
-      "language": "Perl",
-      "languageColor": "#0298c3",
-      "stars": "613",
-      "forks": "357",
-      "addStars": "2",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/11618900?s=40&v=4",
-          "name": "docker-library-bot",
-          "url": "https://github.com/docker-library-bot"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/161631?s=40&v=4",
-          "name": "tianon",
-          "url": "https://github.com/tianon"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/896423?s=40&v=4",
-          "name": "yosifkit",
-          "url": "https://github.com/yosifkit"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/462287?s=40&v=4",
-          "name": "grooverdan",
-          "url": "https://github.com/grooverdan"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/157178321?s=40&v=4",
-          "name": "tianon-sso",
-          "url": "https://github.com/tianon-sso"
-        }
-      ]
-    },
-    {
       "title": "AlDanial/cloc",
       "url": "https://github.com/AlDanial/cloc",
       "description": "cloc counts blank lines, comment lines, and physical lines of source code in many programming languages.",
       "language": "Perl",
       "languageColor": "#0298c3",
-      "stars": "23,722",
+      "stars": "23,721",
       "forks": "1,128",
       "addStars": "77",
       "contributors": [
@@ -171,6 +134,43 @@
           "avatar": "https://avatars.githubusercontent.com/u/31558169?s=40&v=4",
           "name": "DecimalTurn",
           "url": "https://github.com/DecimalTurn"
+        }
+      ]
+    },
+    {
+      "title": "docker-library/repo-info",
+      "url": "https://github.com/docker-library/repo-info",
+      "description": "Extended information (especially license and layer details) about the published Official Images",
+      "language": "Perl",
+      "languageColor": "#0298c3",
+      "stars": "611",
+      "forks": "357",
+      "addStars": "2",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/11618900?s=40&v=4",
+          "name": "docker-library-bot",
+          "url": "https://github.com/docker-library-bot"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/161631?s=40&v=4",
+          "name": "tianon",
+          "url": "https://github.com/tianon"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/896423?s=40&v=4",
+          "name": "yosifkit",
+          "url": "https://github.com/yosifkit"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/462287?s=40&v=4",
+          "name": "grooverdan",
+          "url": "https://github.com/grooverdan"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/157178321?s=40&v=4",
+          "name": "tianon-sso",
+          "url": "https://github.com/tianon-sso"
         }
       ]
     },
@@ -249,6 +249,43 @@
       ]
     },
     {
+      "title": "inverse-inc/packetfence",
+      "url": "https://github.com/inverse-inc/packetfence",
+      "description": "PacketFence is a fully supported, trusted, Free and Open Source network access control (NAC) solution. Boasting an impressive feature set including a captive-portal for registration and remediation, centralized wired and wireless management, powerful BYOD management options, 802.1X support, layer-2 isolation of problematic devices; PacketFence c…",
+      "language": "Perl",
+      "languageColor": "#0298c3",
+      "stars": "1,726",
+      "forks": "340",
+      "addStars": "14",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/2727473?s=40&v=4",
+          "name": "jrouzierinverse",
+          "url": "https://github.com/jrouzierinverse"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/3857942?s=40&v=4",
+          "name": "julsemaan",
+          "url": "https://github.com/julsemaan"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1553962?s=40&v=4",
+          "name": "fdurand",
+          "url": "https://github.com/fdurand"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/3904468?s=40&v=4",
+          "name": "satkunas",
+          "url": "https://github.com/satkunas"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/10830260?s=40&v=4",
+          "name": "nqb",
+          "url": "https://github.com/nqb"
+        }
+      ]
+    },
+    {
       "title": "Difegue/LANraragi",
       "url": "https://github.com/Difegue/LANraragi",
       "description": "Web application for archival and reading of manga/doujinshi. Lightweight and Docker-ready for NAS/servers.",
@@ -282,43 +319,6 @@
           "avatar": "https://avatars.githubusercontent.com/u/10560038?s=40&v=4",
           "name": "xiazeyu",
           "url": "https://github.com/xiazeyu"
-        }
-      ]
-    },
-    {
-      "title": "inverse-inc/packetfence",
-      "url": "https://github.com/inverse-inc/packetfence",
-      "description": "PacketFence is a fully supported, trusted, Free and Open Source network access control (NAC) solution. Boasting an impressive feature set including a captive-portal for registration and remediation, centralized wired and wireless management, powerful BYOD management options, 802.1X support, layer-2 isolation of problematic devices; PacketFence c…",
-      "language": "Perl",
-      "languageColor": "#0298c3",
-      "stars": "1,725",
-      "forks": "340",
-      "addStars": "14",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/2727473?s=40&v=4",
-          "name": "jrouzierinverse",
-          "url": "https://github.com/jrouzierinverse"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/3857942?s=40&v=4",
-          "name": "julsemaan",
-          "url": "https://github.com/julsemaan"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1553962?s=40&v=4",
-          "name": "fdurand",
-          "url": "https://github.com/fdurand"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/3904468?s=40&v=4",
-          "name": "satkunas",
-          "url": "https://github.com/satkunas"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/10830260?s=40&v=4",
-          "name": "nqb",
-          "url": "https://github.com/nqb"
         }
       ]
     }

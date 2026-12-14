@@ -2,7 +2,7 @@
   "title": "GitHub Cuda Languages Monthly Trending",
   "description": "Monthly Trending of Cuda Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Mon, 14 Dec 2026 07:23:07 GMT",
+  "pubDate": "Mon, 14 Dec 2026 13:10:38 GMT",
   "items": [
     {
       "title": "karpathy/llm.c",
@@ -10,7 +10,7 @@
       "description": "LLM training in simple, raw C/CUDA",
       "language": "Cuda",
       "languageColor": "#3A4E3A",
-      "stars": "31,701",
+      "stars": "31,705",
       "forks": "3,853",
       "addStars": "264",
       "contributors": [
@@ -48,7 +48,7 @@
       "language": "Cuda",
       "languageColor": "#3A4E3A",
       "stars": "7,859",
-      "forks": "978",
+      "forks": "979",
       "addStars": "170",
       "contributors": [
         {
@@ -84,8 +84,8 @@
       "description": "FlashInfer: Kernel Library for LLM Serving",
       "language": "Cuda",
       "languageColor": "#3A4E3A",
-      "stars": "7,107",
-      "forks": "1,939",
+      "stars": "7,110",
+      "forks": "1,941",
       "addStars": "194",
       "contributors": [
         {
@@ -121,8 +121,8 @@
       "description": "DeepEP: an efficient expert-parallel communication library",
       "language": "Cuda",
       "languageColor": "#3A4E3A",
-      "stars": "10,518",
-      "forks": "1,579",
+      "stars": "10,519",
+      "forks": "1,580",
       "addStars": "88",
       "contributors": [
         {
@@ -195,7 +195,7 @@
       "description": "[ICLR2025, ICML2025, NeurIPS2025 Spotlight] Quantized Attention achieves speedup of 2-5x compared to FlashAttention, without losing end-to-end metrics across language, image, and video models.",
       "language": "Cuda",
       "languageColor": "#3A4E3A",
-      "stars": "4,042",
+      "stars": "4,044",
       "forks": "579",
       "addStars": "44",
       "contributors": [
@@ -233,7 +233,7 @@
       "language": "Cuda",
       "languageColor": "#3A4E3A",
       "stars": "9,278",
-      "forks": "1,593",
+      "forks": "1,595",
       "addStars": "102",
       "contributors": [
         {
@@ -260,6 +260,43 @@
           "avatar": "https://avatars.githubusercontent.com/u/16716991?s=40&v=4",
           "name": "ko3n1g",
           "url": "https://github.com/ko3n1g"
+        }
+      ]
+    },
+    {
+      "title": "NVIDIA/nccl-tests",
+      "url": "https://github.com/NVIDIA/nccl-tests",
+      "description": "NCCL Tests",
+      "language": "Cuda",
+      "languageColor": "#3A4E3A",
+      "stars": "1,720",
+      "forks": "415",
+      "addStars": "19",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/2538330?s=40&v=4",
+          "name": "AddyLaddy",
+          "url": "https://github.com/AddyLaddy"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/24571836?s=40&v=4",
+          "name": "shanedsnyder",
+          "url": "https://github.com/shanedsnyder"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/12857445?s=40&v=4",
+          "name": "sjeaugey",
+          "url": "https://github.com/sjeaugey"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/29100714?s=40&v=4",
+          "name": "kgioioso",
+          "url": "https://github.com/kgioioso"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/24669680?s=40&v=4",
+          "name": "Bonjourz",
+          "url": "https://github.com/Bonjourz"
         }
       ]
     },
@@ -338,49 +375,12 @@
       ]
     },
     {
-      "title": "NVIDIA/nccl-tests",
-      "url": "https://github.com/NVIDIA/nccl-tests",
-      "description": "NCCL Tests",
-      "language": "Cuda",
-      "languageColor": "#3A4E3A",
-      "stars": "1,719",
-      "forks": "415",
-      "addStars": "19",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/2538330?s=40&v=4",
-          "name": "AddyLaddy",
-          "url": "https://github.com/AddyLaddy"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/24571836?s=40&v=4",
-          "name": "shanedsnyder",
-          "url": "https://github.com/shanedsnyder"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/12857445?s=40&v=4",
-          "name": "sjeaugey",
-          "url": "https://github.com/sjeaugey"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/29100714?s=40&v=4",
-          "name": "kgioioso",
-          "url": "https://github.com/kgioioso"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/24669680?s=40&v=4",
-          "name": "Bonjourz",
-          "url": "https://github.com/Bonjourz"
-        }
-      ]
-    },
-    {
       "title": "NVlabs/instant-ngp",
       "url": "https://github.com/NVlabs/instant-ngp",
       "description": "Instant neural graphics primitives: lightning fast NeRF and more",
       "language": "Cuda",
       "languageColor": "#3A4E3A",
-      "stars": "17,624",
+      "stars": "17,625",
       "forks": "2,067",
       "addStars": "40",
       "contributors": [

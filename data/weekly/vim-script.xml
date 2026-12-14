@@ -3,7 +3,7 @@
     <title>GitHub Vim-script Languages Weekly Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Weekly Trending of Vim-script Languages in GitHub</description>
-    <pubDate>Mon, 14 Dec 2026 07:23:07 GMT</pubDate>
+    <pubDate>Mon, 14 Dec 2026 13:10:38 GMT</pubDate>
     <item>
       <title>neovim/neovim</title>
       <link>https://github.com/neovim/neovim</link>
@@ -11,8 +11,8 @@
       <guid>https://github.com/neovim/neovim</guid>
       <language>Vim Script</language>
       <languageColor>#199f4b</languageColor>
-      <stars>104,352</stars>
-      <forks>7,358</forks>
+      <stars>104,358</stars>
+      <forks>7,361</forks>
       <addStars>288</addStars>
       <contributors>
         <contributor>
@@ -49,7 +49,7 @@
       <guid>https://github.com/vim/vim</guid>
       <language>Vim Script</language>
       <languageColor>#199f4b</languageColor>
-      <stars>41,368</stars>
+      <stars>41,367</stars>
       <forks>6,252</forks>
       <addStars>60</addStars>
       <contributors>
@@ -77,44 +77,6 @@
           <avatar>https://avatars.githubusercontent.com/u/518808?s=40&amp;v=4</avatar>
           <name>h-east</name>
           <url>https://github.com/h-east</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
-      <title>kristijanhusak/vim-dadbod-ui</title>
-      <link>https://github.com/kristijanhusak/vim-dadbod-ui</link>
-      <description>Simple UI for https://github.com/tpope/vim-dadbod</description>
-      <guid>https://github.com/kristijanhusak/vim-dadbod-ui</guid>
-      <language>Vim Script</language>
-      <languageColor>#199f4b</languageColor>
-      <stars>2,059</stars>
-      <forks>142</forks>
-      <addStars>2</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/1782860?s=40&amp;v=4</avatar>
-          <name>kristijanhusak</name>
-          <url>https://github.com/kristijanhusak</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/59935328?s=40&amp;v=4</avatar>
-          <name>jtw023</name>
-          <url>https://github.com/jtw023</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/36409591?s=40&amp;v=4</avatar>
-          <name>Iron-E</name>
-          <url>https://github.com/Iron-E</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/26745575?s=40&amp;v=4</avatar>
-          <name>harryvederci</name>
-          <url>https://github.com/harryvederci</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/41671631?s=40&amp;v=4</avatar>
-          <name>glepnir</name>
-          <url>https://github.com/glepnir</url>
         </contributor>
       </contributors>
     </item>
@@ -190,25 +152,40 @@
       </contributors>
     </item>
     <item>
-      <title>github/copilot.vim</title>
-      <link>https://github.com/github/copilot.vim</link>
-      <description>Neovim plugin for GitHub Copilot</description>
-      <guid>https://github.com/github/copilot.vim</guid>
+      <title>kristijanhusak/vim-dadbod-ui</title>
+      <link>https://github.com/kristijanhusak/vim-dadbod-ui</link>
+      <description>Simple UI for https://github.com/tpope/vim-dadbod</description>
+      <guid>https://github.com/kristijanhusak/vim-dadbod-ui</guid>
       <language>Vim Script</language>
       <languageColor>#199f4b</languageColor>
-      <stars>11,731</stars>
-      <forks>855</forks>
-      <addStars>7</addStars>
+      <stars>2,059</stars>
+      <forks>142</forks>
+      <addStars>2</addStars>
       <contributors>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/378?s=40&amp;v=4</avatar>
-          <name>tpope</name>
-          <url>https://github.com/tpope</url>
+          <avatar>https://avatars.githubusercontent.com/u/1782860?s=40&amp;v=4</avatar>
+          <name>kristijanhusak</name>
+          <url>https://github.com/kristijanhusak</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/782512?s=40&amp;v=4</avatar>
-          <name>djensenius</name>
-          <url>https://github.com/djensenius</url>
+          <avatar>https://avatars.githubusercontent.com/u/59935328?s=40&amp;v=4</avatar>
+          <name>jtw023</name>
+          <url>https://github.com/jtw023</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/36409591?s=40&amp;v=4</avatar>
+          <name>Iron-E</name>
+          <url>https://github.com/Iron-E</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/26745575?s=40&amp;v=4</avatar>
+          <name>harryvederci</name>
+          <url>https://github.com/harryvederci</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/41671631?s=40&amp;v=4</avatar>
+          <name>glepnir</name>
+          <url>https://github.com/glepnir</url>
         </contributor>
       </contributors>
     </item>
@@ -247,6 +224,44 @@
           <avatar>https://avatars.githubusercontent.com/u/896346?s=40&amp;v=4</avatar>
           <name>GrandadEvans</name>
           <url>https://github.com/GrandadEvans</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>tpope/vim-sleuth</title>
+      <link>https://github.com/tpope/vim-sleuth</link>
+      <description>sleuth.vim: Heuristically set buffer options</description>
+      <guid>https://github.com/tpope/vim-sleuth</guid>
+      <language>Vim Script</language>
+      <languageColor>#199f4b</languageColor>
+      <stars>2,150</stars>
+      <forks>98</forks>
+      <addStars>0</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/378?s=40&amp;v=4</avatar>
+          <name>tpope</name>
+          <url>https://github.com/tpope</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/90633?s=40&amp;v=4</avatar>
+          <name>vheon</name>
+          <url>https://github.com/vheon</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/9766?s=40&amp;v=4</avatar>
+          <name>blueyed</name>
+          <url>https://github.com/blueyed</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/49829?s=40&amp;v=4</avatar>
+          <name>axiom</name>
+          <url>https://github.com/axiom</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/56827?s=40&amp;v=4</avatar>
+          <name>gauteh</name>
+          <url>https://github.com/gauteh</url>
         </contributor>
       </contributors>
     </item>
@@ -295,7 +310,7 @@
       <guid>https://github.com/vim-airline/vim-airline-themes</guid>
       <language>Vim Script</language>
       <languageColor>#199f4b</languageColor>
-      <stars>2,069</stars>
+      <stars>2,067</stars>
       <forks>348</forks>
       <addStars>0</addStars>
       <contributors>
@@ -327,15 +342,15 @@
       </contributors>
     </item>
     <item>
-      <title>tpope/vim-sleuth</title>
-      <link>https://github.com/tpope/vim-sleuth</link>
-      <description>sleuth.vim: Heuristically set buffer options</description>
-      <guid>https://github.com/tpope/vim-sleuth</guid>
+      <title>tpope/vim-repeat</title>
+      <link>https://github.com/tpope/vim-repeat</link>
+      <description>repeat.vim: enable repeating supported plugin maps with "."</description>
+      <guid>https://github.com/tpope/vim-repeat</guid>
       <language>Vim Script</language>
       <languageColor>#199f4b</languageColor>
-      <stars>2,150</stars>
-      <forks>98</forks>
-      <addStars>0</addStars>
+      <stars>2,717</stars>
+      <forks>85</forks>
+      <addStars>1</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/378?s=40&amp;v=4</avatar>
@@ -343,37 +358,37 @@
           <url>https://github.com/tpope</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/90633?s=40&amp;v=4</avatar>
-          <name>vheon</name>
-          <url>https://github.com/vheon</url>
+          <avatar>https://avatars.githubusercontent.com/u/181261?s=40&amp;v=4</avatar>
+          <name>inkarkat</name>
+          <url>https://github.com/inkarkat</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/9766?s=40&amp;v=4</avatar>
-          <name>blueyed</name>
-          <url>https://github.com/blueyed</url>
+          <avatar>https://avatars.githubusercontent.com/u/124255?s=40&amp;v=4</avatar>
+          <name>AndrewRadev</name>
+          <url>https://github.com/AndrewRadev</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/49829?s=40&amp;v=4</avatar>
-          <name>axiom</name>
-          <url>https://github.com/axiom</url>
+          <avatar>https://avatars.githubusercontent.com/u/202547?s=40&amp;v=4</avatar>
+          <name>orlp</name>
+          <url>https://github.com/orlp</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/56827?s=40&amp;v=4</avatar>
-          <name>gauteh</name>
-          <url>https://github.com/gauteh</url>
+          <avatar>https://avatars.githubusercontent.com/u/474504?s=40&amp;v=4</avatar>
+          <name>wellle</name>
+          <url>https://github.com/wellle</url>
         </contributor>
       </contributors>
     </item>
     <item>
-      <title>tpope/vim-fugitive</title>
-      <link>https://github.com/tpope/vim-fugitive</link>
-      <description>fugitive.vim: A Git wrapper so awesome, it should be illegal</description>
-      <guid>https://github.com/tpope/vim-fugitive</guid>
+      <title>github/copilot.vim</title>
+      <link>https://github.com/github/copilot.vim</link>
+      <description>Neovim plugin for GitHub Copilot</description>
+      <guid>https://github.com/github/copilot.vim</guid>
       <language>Vim Script</language>
       <languageColor>#199f4b</languageColor>
-      <stars>21,829</stars>
-      <forks>1,089</forks>
-      <addStars>3</addStars>
+      <stars>11,731</stars>
+      <forks>855</forks>
+      <addStars>7</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/378?s=40&amp;v=4</avatar>
@@ -381,24 +396,9 @@
           <url>https://github.com/tpope</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/9766?s=40&amp;v=4</avatar>
-          <name>blueyed</name>
-          <url>https://github.com/blueyed</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/1752162?s=40&amp;v=4</avatar>
-          <name>odnoletkov</name>
-          <url>https://github.com/odnoletkov</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/810650?s=40&amp;v=4</avatar>
-          <name>teoljungberg</name>
-          <url>https://github.com/teoljungberg</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/2235277?s=40&amp;v=4</avatar>
-          <name>qstrahl</name>
-          <url>https://github.com/qstrahl</url>
+          <avatar>https://avatars.githubusercontent.com/u/782512?s=40&amp;v=4</avatar>
+          <name>djensenius</name>
+          <url>https://github.com/djensenius</url>
         </contributor>
       </contributors>
     </item>
