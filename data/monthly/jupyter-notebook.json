@@ -2,7 +2,7 @@
   "title": "GitHub Jupyter-notebook Languages Monthly Trending",
   "description": "Monthly Trending of Jupyter-notebook Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Tue, 15 Dec 2026 07:14:20 GMT",
+  "pubDate": "Tue, 15 Dec 2026 13:09:23 GMT",
   "items": [
     {
       "title": "anthropics/claude-cookbooks",
@@ -10,8 +10,8 @@
       "description": "A collection of notebooks/recipes showcasing some fun and effective ways of using Claude.",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "56,331",
-      "forks": "6,920",
+      "stars": "56,340",
+      "forks": "6,924",
       "addStars": "1,762",
       "contributors": [
         {
@@ -84,7 +84,7 @@
       "description": "Anthropic's Interactive Prompt Engineering Tutorial",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "40,697",
+      "stars": "40,706",
       "forks": "4,575",
       "addStars": "1,431",
       "contributors": [
@@ -101,13 +101,50 @@
       ]
     },
     {
+      "title": "openai/openai-cookbook",
+      "url": "https://github.com/openai/openai-cookbook",
+      "description": "Examples and guides for using the OpenAI API",
+      "language": "Jupyter Notebook",
+      "languageColor": "#DA5B0B",
+      "stars": "78,315",
+      "forks": "13,266",
+      "addStars": "1,065",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/95656834?s=40&v=4",
+          "name": "ted-at-openai",
+          "url": "https://github.com/ted-at-openai"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/8716950?s=40&v=4",
+          "name": "simonpfish",
+          "url": "https://github.com/simonpfish"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/119888926?s=40&v=4",
+          "name": "colin-openai",
+          "url": "https://github.com/colin-openai"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/35577566?s=40&v=4",
+          "name": "logankilpatrick",
+          "url": "https://github.com/logankilpatrick"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/269039836?s=40&v=4",
+          "name": "kkahadze-oai",
+          "url": "https://github.com/kkahadze-oai"
+        }
+      ]
+    },
+    {
       "title": "google-research/google-research",
       "url": "https://github.com/google-research/google-research",
       "description": "Google Research",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "39,769",
-      "forks": "8,556",
+      "stars": "39,782",
+      "forks": "8,557",
       "addStars": "606",
       "contributors": [
         {
@@ -138,7 +175,7 @@
       "description": "Developer Asset Hub for NVIDIA Nemotron — A one-stop resource for training recipes, usage cookbooks, datasets, and full end-to-end reference examples to build with Nemotron models",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "2,656",
+      "stars": "2,659",
       "forks": "559",
       "addStars": "309",
       "contributors": [
@@ -161,43 +198,6 @@
           "avatar": "https://avatars.githubusercontent.com/u/1216955?s=40&v=4",
           "name": "oliverholworthy",
           "url": "https://github.com/oliverholworthy"
-        }
-      ]
-    },
-    {
-      "title": "openai/openai-cookbook",
-      "url": "https://github.com/openai/openai-cookbook",
-      "description": "Examples and guides for using the OpenAI API",
-      "language": "Jupyter Notebook",
-      "languageColor": "#DA5B0B",
-      "stars": "78,255",
-      "forks": "13,259",
-      "addStars": "1,065",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/95656834?s=40&v=4",
-          "name": "ted-at-openai",
-          "url": "https://github.com/ted-at-openai"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/8716950?s=40&v=4",
-          "name": "simonpfish",
-          "url": "https://github.com/simonpfish"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/119888926?s=40&v=4",
-          "name": "colin-openai",
-          "url": "https://github.com/colin-openai"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/35577566?s=40&v=4",
-          "name": "logankilpatrick",
-          "url": "https://github.com/logankilpatrick"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/269039836?s=40&v=4",
-          "name": "kkahadze-oai",
-          "url": "https://github.com/kkahadze-oai"
         }
       ]
     },
@@ -244,7 +244,7 @@
       "description": "Neural Networks: Zero to Hero",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "26,509",
+      "stars": "26,518",
       "forks": "3,839",
       "addStars": "897",
       "contributors": [
@@ -261,13 +261,50 @@
       ]
     },
     {
+      "title": "facebookresearch/segment-anything",
+      "url": "https://github.com/facebookresearch/segment-anything",
+      "description": "The repository provides code for running inference with the SegmentAnything Model (SAM), links for downloading the trained model checkpoints, and example notebooks that show how to use the model.",
+      "language": "Jupyter Notebook",
+      "languageColor": "#DA5B0B",
+      "stars": "55,249",
+      "forks": "6,419",
+      "addStars": "206",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/36495476?s=40&v=4",
+          "name": "ericmintun",
+          "url": "https://github.com/ericmintun"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/16569221?s=40&v=4",
+          "name": "HannaMao",
+          "url": "https://github.com/HannaMao"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/5912647?s=40&v=4",
+          "name": "nikhilaravi",
+          "url": "https://github.com/nikhilaravi"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/6997335?s=40&v=4",
+          "name": "ronghanghu",
+          "url": "https://github.com/ronghanghu"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/62285254?s=40&v=4",
+          "name": "Elm-Forest",
+          "url": "https://github.com/Elm-Forest"
+        }
+      ]
+    },
+    {
       "title": "facebookresearch/sam2",
       "url": "https://github.com/facebookresearch/sam2",
       "description": "The repository provides code for running inference with the Meta Segment Anything Model 2 (SAM 2), links for downloading the trained model checkpoints, and example notebooks that show how to use the model.",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "20,355",
-      "forks": "2,626",
+      "stars": "20,358",
+      "forks": "2,625",
       "addStars": "225",
       "contributors": [
         {
@@ -298,45 +335,13 @@
       ]
     },
     {
-      "title": "GoogleCloudPlatform/generative-ai",
-      "url": "https://github.com/GoogleCloudPlatform/generative-ai",
-      "description": "Sample code and notebooks for Generative AI on Google Cloud, with Gemini platform",
-      "language": "Jupyter Notebook",
-      "languageColor": "#DA5B0B",
-      "stars": "18,114",
-      "forks": "4,554",
-      "addStars": "253",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/13262395?s=40&v=4",
-          "name": "holtskinner",
-          "url": "https://github.com/holtskinner"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/106993205?s=40&v=4",
-          "name": "gericdong",
-          "url": "https://github.com/gericdong"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/25180681?s=40&v=4",
-          "name": "renovate-bot",
-          "url": "https://github.com/renovate-bot"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/88703814?s=40&v=4",
-          "name": "inardini",
-          "url": "https://github.com/inardini"
-        }
-      ]
-    },
-    {
       "title": "ed-donner/llm_engineering",
       "url": "https://github.com/ed-donner/llm_engineering",
       "description": "Repo to accompany my mastering LLM engineering course",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "8,252",
-      "forks": "7,918",
+      "stars": "8,257",
+      "forks": "7,921",
       "addStars": "303",
       "contributors": [
         {
@@ -367,7 +372,7 @@
       "description": "Optimize prompts, code, and more with AI-powered Reflective Optimization",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "7,834",
+      "stars": "7,844",
       "forks": "663",
       "addStars": "413",
       "contributors": [
@@ -404,7 +409,7 @@
       "description": "LLM Zoomcamp - a free online course about real-life applications of LLMs. In 10 weeks you will learn how to build an AI system that answers questions about your knowledge base. Register here 👇🏼",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "7,906",
+      "stars": "7,911",
       "forks": "1,464",
       "addStars": "251",
       "contributors": [
@@ -436,24 +441,34 @@
       ]
     },
     {
-      "title": "GokuMohandas/Made-With-ML",
-      "url": "https://github.com/GokuMohandas/Made-With-ML",
-      "description": "Learn how to develop, deploy and iterate on production-grade ML applications.",
+      "title": "GoogleCloudPlatform/generative-ai",
+      "url": "https://github.com/GoogleCloudPlatform/generative-ai",
+      "description": "Sample code and notebooks for Generative AI on Google Cloud, with Gemini platform",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "50,436",
-      "forks": "7,851",
-      "addStars": "473",
+      "stars": "18,119",
+      "forks": "4,553",
+      "addStars": "253",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/8000987?s=40&v=4",
-          "name": "GokuMohandas",
-          "url": "https://github.com/GokuMohandas"
+          "avatar": "https://avatars.githubusercontent.com/u/13262395?s=40&v=4",
+          "name": "holtskinner",
+          "url": "https://github.com/holtskinner"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
+          "avatar": "https://avatars.githubusercontent.com/u/106993205?s=40&v=4",
+          "name": "gericdong",
+          "url": "https://github.com/gericdong"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/25180681?s=40&v=4",
+          "name": "renovate-bot",
+          "url": "https://github.com/renovate-bot"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/88703814?s=40&v=4",
+          "name": "inardini",
+          "url": "https://github.com/inardini"
         }
       ]
     },
@@ -463,8 +478,8 @@
       "description": "Examples and guides for using the Gemini API",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "18,231",
-      "forks": "2,868",
+      "stars": "18,233",
+      "forks": "2,869",
       "addStars": "312",
       "contributors": [
         {
@@ -495,6 +510,28 @@
       ]
     },
     {
+      "title": "GokuMohandas/Made-With-ML",
+      "url": "https://github.com/GokuMohandas/Made-With-ML",
+      "description": "Learn how to develop, deploy and iterate on production-grade ML applications.",
+      "language": "Jupyter Notebook",
+      "languageColor": "#DA5B0B",
+      "stars": "50,436",
+      "forks": "7,852",
+      "addStars": "473",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/8000987?s=40&v=4",
+          "name": "GokuMohandas",
+          "url": "https://github.com/GokuMohandas"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        }
+      ]
+    },
+    {
       "title": "The-Art-of-Hacking/h4cker",
       "url": "https://github.com/The-Art-of-Hacking/h4cker",
       "description": "This repository is maintained by Omar Santos (@santosomar) and includes thousands of resources related to ethical hacking, bug bounties, digital forensics and incident response (DFIR), AI security, vulnerability research, exploit development, reverse engineering, and more. 🔥 Also check: https://hackertraining.org",
@@ -518,43 +555,6 @@
           "avatar": "https://avatars.githubusercontent.com/u/3711627?s=40&v=4",
           "name": "ogarrett",
           "url": "https://github.com/ogarrett"
-        }
-      ]
-    },
-    {
-      "title": "rasbt/LLMs-from-scratch",
-      "url": "https://github.com/rasbt/LLMs-from-scratch",
-      "description": "Implement a ChatGPT-like LLM in PyTorch from scratch, step by step",
-      "language": "Jupyter Notebook",
-      "languageColor": "#DA5B0B",
-      "stars": "110,000",
-      "forks": "17,008",
-      "addStars": "1,774",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/5618407?s=40&v=4",
-          "name": "rasbt",
-          "url": "https://github.com/rasbt"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/53251018?s=40&v=4",
-          "name": "d-kleine",
-          "url": "https://github.com/d-kleine"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/47400729?s=40&v=4",
-          "name": "casinca",
-          "url": "https://github.com/casinca"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/155522535?s=40&v=4",
-          "name": "Intelligence-Manifesto",
-          "url": "https://github.com/Intelligence-Manifesto"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/4649183?s=40&v=4",
-          "name": "rayed-therap",
-          "url": "https://github.com/rayed-therap"
         }
       ]
     }

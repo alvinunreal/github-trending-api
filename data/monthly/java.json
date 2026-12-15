@@ -2,7 +2,7 @@
   "title": "GitHub Java Languages Monthly Trending",
   "description": "Monthly Trending of Java Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Tue, 15 Dec 2026 07:14:20 GMT",
+  "pubDate": "Tue, 15 Dec 2026 13:09:23 GMT",
   "items": [
     {
       "title": "keycloak/keycloak",
@@ -10,8 +10,8 @@
       "description": "Open Source Identity and Access Management For Modern Applications and Services",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "38,376",
-      "forks": "9,345",
+      "stars": "38,382",
+      "forks": "9,349",
       "addStars": "570",
       "contributors": [
         {
@@ -42,8 +42,8 @@
       "description": "Morphe Patches",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "5,625",
-      "forks": "500",
+      "stars": "5,631",
+      "forks": "502",
       "addStars": "827",
       "contributors": [
         {
@@ -79,8 +79,8 @@
       "description": "Apache Kafka - A distributed event streaming platform",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "34,487",
-      "forks": "16,913",
+      "stars": "34,489",
+      "forks": "16,917",
       "addStars": "441",
       "contributors": [
         {
@@ -116,8 +116,8 @@
       "description": "Free and Open Source, Distributed, RESTful Search Engine",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "79,511",
-      "forks": "26,141",
+      "stars": "79,516",
+      "forks": "26,142",
       "addStars": "1,738",
       "contributors": [
         {
@@ -153,8 +153,8 @@
       "description": "Termux - a terminal emulator application for Android OS extendible by variety of packages.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "67,068",
-      "forks": "8,716",
+      "stars": "67,095",
+      "forks": "8,720",
       "addStars": "2,365",
       "contributors": [
         {
@@ -180,12 +180,49 @@
       ]
     },
     {
+      "title": "termux/termux-api",
+      "url": "https://github.com/termux/termux-api",
+      "description": "Termux add-on app which exposes device functionality as API to command line programs.",
+      "language": "Java",
+      "languageColor": "#b07219",
+      "stars": "4,859",
+      "forks": "1,072",
+      "addStars": "216",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/277251?s=40&v=4",
+          "name": "fornwall",
+          "url": "https://github.com/fornwall"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/31106828?s=40&v=4",
+          "name": "agnostic-apollo",
+          "url": "https://github.com/agnostic-apollo"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/18900601?s=40&v=4",
+          "name": "Grimler91",
+          "url": "https://github.com/Grimler91"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/6166095?s=40&v=4",
+          "name": "dkramer95",
+          "url": "https://github.com/dkramer95"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/16612842?s=40&v=4",
+          "name": "xalexalex",
+          "url": "https://github.com/xalexalex"
+        }
+      ]
+    },
+    {
       "title": "LiteLDev/LeviLauncher-Android",
       "url": "https://github.com/LiteLDev/LeviLauncher-Android",
       "description": "The launcher for Minecraft: Bedrock Edition on Android",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "801",
+      "stars": "805",
       "forks": "248",
       "addStars": "107",
       "contributors": [
@@ -217,50 +254,13 @@
       ]
     },
     {
-      "title": "TGX-Android/Telegram-X",
-      "url": "https://github.com/TGX-Android/Telegram-X",
-      "description": "The main repository of Telegram X — official alternative Telegram client for Android.",
-      "language": "Java",
-      "languageColor": "#b07219",
-      "stars": "6,344",
-      "forks": "1,264",
-      "addStars": "167",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/6242627?s=40&v=4",
-          "name": "vkryl",
-          "url": "https://github.com/vkryl"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/135133545?s=40&v=4",
-          "name": "tgx-server",
-          "url": "https://github.com/tgx-server"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/9827543?s=40&v=4",
-          "name": "iTaysonLab",
-          "url": "https://github.com/iTaysonLab"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/56611696?s=40&v=4",
-          "name": "Arseny271",
-          "url": "https://github.com/Arseny271"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/4970595?s=40&v=4",
-          "name": "nikita-toropov",
-          "url": "https://github.com/nikita-toropov"
-        }
-      ]
-    },
-    {
       "title": "TelegramMessenger/Telegram-Android",
       "url": "https://github.com/TelegramMessenger/Telegram-Android",
       "description": "Telegram for Android source",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "30,686",
-      "forks": "11,061",
+      "stars": "30,688",
+      "forks": "11,066",
       "addStars": "457",
       "contributors": [
         {
@@ -291,76 +291,39 @@
       ]
     },
     {
-      "title": "termux/termux-api",
-      "url": "https://github.com/termux/termux-api",
-      "description": "Termux add-on app which exposes device functionality as API to command line programs.",
+      "title": "TGX-Android/Telegram-X",
+      "url": "https://github.com/TGX-Android/Telegram-X",
+      "description": "The main repository of Telegram X — official alternative Telegram client for Android.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "4,855",
-      "forks": "1,071",
-      "addStars": "216",
+      "stars": "6,343",
+      "forks": "1,265",
+      "addStars": "167",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/277251?s=40&v=4",
-          "name": "fornwall",
-          "url": "https://github.com/fornwall"
+          "avatar": "https://avatars.githubusercontent.com/u/6242627?s=40&v=4",
+          "name": "vkryl",
+          "url": "https://github.com/vkryl"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/31106828?s=40&v=4",
-          "name": "agnostic-apollo",
-          "url": "https://github.com/agnostic-apollo"
+          "avatar": "https://avatars.githubusercontent.com/u/135133545?s=40&v=4",
+          "name": "tgx-server",
+          "url": "https://github.com/tgx-server"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/18900601?s=40&v=4",
-          "name": "Grimler91",
-          "url": "https://github.com/Grimler91"
+          "avatar": "https://avatars.githubusercontent.com/u/9827543?s=40&v=4",
+          "name": "iTaysonLab",
+          "url": "https://github.com/iTaysonLab"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/6166095?s=40&v=4",
-          "name": "dkramer95",
-          "url": "https://github.com/dkramer95"
+          "avatar": "https://avatars.githubusercontent.com/u/56611696?s=40&v=4",
+          "name": "Arseny271",
+          "url": "https://github.com/Arseny271"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/16612842?s=40&v=4",
-          "name": "xalexalex",
-          "url": "https://github.com/xalexalex"
-        }
-      ]
-    },
-    {
-      "title": "apache/cassandra",
-      "url": "https://github.com/apache/cassandra",
-      "description": "Open source transactional distributed database. Linear scalability and proven fault-tolerance on commodity hardware or cloud infrastructure without compromising performance.",
-      "language": "Java",
-      "languageColor": "#b07219",
-      "stars": "10,178",
-      "forks": "4,030",
-      "addStars": "78",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/42158?s=40&v=4",
-          "name": "jbellis",
-          "url": "https://github.com/jbellis"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/44895?s=40&v=4",
-          "name": "driftx",
-          "url": "https://github.com/driftx"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/479957?s=40&v=4",
-          "name": "pcmanus",
-          "url": "https://github.com/pcmanus"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/10309?s=40&v=4",
-          "name": "iamaleksey",
-          "url": "https://github.com/iamaleksey"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/162997?s=40&v=4",
-          "name": "krummas",
-          "url": "https://github.com/krummas"
+          "avatar": "https://avatars.githubusercontent.com/u/4970595?s=40&v=4",
+          "name": "nikita-toropov",
+          "url": "https://github.com/nikita-toropov"
         }
       ]
     },
@@ -370,8 +333,8 @@
       "description": "LSPosed Framework",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "25,988",
-      "forks": "3,602",
+      "stars": "25,999",
+      "forks": "3,603",
       "addStars": "594",
       "contributors": [
         {
@@ -402,29 +365,39 @@
       ]
     },
     {
-      "title": "ghorbelhamdi/buddy-android",
-      "url": "https://github.com/ghorbelhamdi/buddy-android",
-      "description": "Android AI assistant in a floating bubble: Claude Code, Codex, OpenCode, Gemini (Antigravity CLI) or Grok use your phone for you — read the screen, tap, type. Runs on your own plan, open source, no root, no adb, no PC.",
+      "title": "apache/cassandra",
+      "url": "https://github.com/apache/cassandra",
+      "description": "Open source transactional distributed database. Linear scalability and proven fault-tolerance on commodity hardware or cloud infrastructure without compromising performance.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "517",
-      "forks": "98",
-      "addStars": "284",
+      "stars": "10,180",
+      "forks": "4,025",
+      "addStars": "78",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/33120058?s=40&v=4",
-          "name": "ghorbelhamdi",
-          "url": "https://github.com/ghorbelhamdi"
+          "avatar": "https://avatars.githubusercontent.com/u/42158?s=40&v=4",
+          "name": "jbellis",
+          "url": "https://github.com/jbellis"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
+          "avatar": "https://avatars.githubusercontent.com/u/44895?s=40&v=4",
+          "name": "driftx",
+          "url": "https://github.com/driftx"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/120471399?s=40&v=4",
-          "name": "rob-pal",
-          "url": "https://github.com/rob-pal"
+          "avatar": "https://avatars.githubusercontent.com/u/479957?s=40&v=4",
+          "name": "pcmanus",
+          "url": "https://github.com/pcmanus"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/10309?s=40&v=4",
+          "name": "iamaleksey",
+          "url": "https://github.com/iamaleksey"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/162997?s=40&v=4",
+          "name": "krummas",
+          "url": "https://github.com/krummas"
         }
       ]
     },
@@ -434,8 +407,8 @@
       "description": "Spring Framework",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "60,359",
-      "forks": "39,812",
+      "stars": "60,361",
+      "forks": "39,817",
       "addStars": "135",
       "contributors": [
         {
@@ -466,86 +439,12 @@
       ]
     },
     {
-      "title": "YunaiV/ruoyi-vue-pro",
-      "url": "https://github.com/YunaiV/ruoyi-vue-pro",
-      "description": "🔥 官方推荐 🔥 RuoYi-Vue 全新 Pro 版本，优化重构所有功能。基于 Spring Boot + MyBatis Plus + Vue & Element 实现的后台管理系统 + 微信小程序，支持 RBAC 动态权限、数据权限、SaaS 多租户、Flowable 工作流、三方登录、支付、短信、商城、CRM、ERP、MES、IM、AI 大模型、IoT 物联网等功能。你的 ⭐️ Star ⭐️，是作者生发的动力！",
-      "language": "Java",
-      "languageColor": "#b07219",
-      "stars": "41,002",
-      "forks": "8,769",
-      "addStars": "662",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/2015545?s=40&v=4",
-          "name": "YunaiV",
-          "url": "https://github.com/YunaiV"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/10973855?s=40&v=4",
-          "name": "cherishsince",
-          "url": "https://github.com/cherishsince"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/19240310?s=40&v=4",
-          "name": "yangzongzhuan",
-          "url": "https://github.com/yangzongzhuan"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/35036171?s=40&v=4",
-          "name": "cooling-jason",
-          "url": "https://github.com/cooling-jason"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/5166848?s=40&v=4",
-          "name": "owen118z",
-          "url": "https://github.com/owen118z"
-        }
-      ]
-    },
-    {
-      "title": "moonlight-stream/moonlight-android",
-      "url": "https://github.com/moonlight-stream/moonlight-android",
-      "description": "GameStream client for Android",
-      "language": "Java",
-      "languageColor": "#b07219",
-      "stars": "7,805",
-      "forks": "1,982",
-      "addStars": "351",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/2695644?s=40&v=4",
-          "name": "cgutman",
-          "url": "https://github.com/cgutman"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/2303878?s=40&v=4",
-          "name": "yetanothername",
-          "url": "https://github.com/yetanothername"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/42119227?s=40&v=4",
-          "name": "Kaitul",
-          "url": "https://github.com/Kaitul"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/5084309?s=40&v=4",
-          "name": "jorys-paulin",
-          "url": "https://github.com/jorys-paulin"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/2956634?s=40&v=4",
-          "name": "dwaxemberg",
-          "url": "https://github.com/dwaxemberg"
-        }
-      ]
-    },
-    {
       "title": "RikkaApps/Shizuku-API",
       "url": "https://github.com/RikkaApps/Shizuku-API",
       "description": "The API and the developer guide for Shizuku and Sui.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "2,941",
+      "stars": "2,942",
       "forks": "1,409",
       "addStars": "169",
       "contributors": [
@@ -577,39 +476,103 @@
       ]
     },
     {
-      "title": "TeamNewPipe/NewPipe",
-      "url": "https://github.com/TeamNewPipe/NewPipe",
-      "description": "A libre lightweight streaming front-end for Android.",
+      "title": "ghorbelhamdi/buddy-android",
+      "url": "https://github.com/ghorbelhamdi/buddy-android",
+      "description": "Android AI assistant in a floating bubble: Claude Code, Codex, OpenCode, Gemini (Antigravity CLI) or Grok use your phone for you — read the screen, tap, type. Runs on your own plan, open source, no root, no adb, no PC.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "41,424",
-      "forks": "4,110",
-      "addStars": "820",
+      "stars": "523",
+      "forks": "98",
+      "addStars": "284",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/17365767?s=40&v=4",
-          "name": "TobiGr",
-          "url": "https://github.com/TobiGr"
+          "avatar": "https://avatars.githubusercontent.com/u/33120058?s=40&v=4",
+          "name": "ghorbelhamdi",
+          "url": "https://github.com/ghorbelhamdi"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/36421898?s=40&v=4",
-          "name": "Stypox",
-          "url": "https://github.com/Stypox"
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/1891273?s=40&v=4",
-          "name": "theScrabi",
-          "url": "https://github.com/theScrabi"
+          "avatar": "https://avatars.githubusercontent.com/u/120471399?s=40&v=4",
+          "name": "rob-pal",
+          "url": "https://github.com/rob-pal"
+        }
+      ]
+    },
+    {
+      "title": "moonlight-stream/moonlight-android",
+      "url": "https://github.com/moonlight-stream/moonlight-android",
+      "description": "GameStream client for Android",
+      "language": "Java",
+      "languageColor": "#b07219",
+      "stars": "7,808",
+      "forks": "1,983",
+      "addStars": "351",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/2695644?s=40&v=4",
+          "name": "cgutman",
+          "url": "https://github.com/cgutman"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/1607653?s=40&v=4",
-          "name": "weblate",
-          "url": "https://github.com/weblate"
+          "avatar": "https://avatars.githubusercontent.com/u/2303878?s=40&v=4",
+          "name": "yetanothername",
+          "url": "https://github.com/yetanothername"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/40789489?s=40&v=4",
-          "name": "litetex",
-          "url": "https://github.com/litetex"
+          "avatar": "https://avatars.githubusercontent.com/u/42119227?s=40&v=4",
+          "name": "Kaitul",
+          "url": "https://github.com/Kaitul"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/5084309?s=40&v=4",
+          "name": "jorys-paulin",
+          "url": "https://github.com/jorys-paulin"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/2956634?s=40&v=4",
+          "name": "dwaxemberg",
+          "url": "https://github.com/dwaxemberg"
+        }
+      ]
+    },
+    {
+      "title": "YunaiV/ruoyi-vue-pro",
+      "url": "https://github.com/YunaiV/ruoyi-vue-pro",
+      "description": "🔥 官方推荐 🔥 RuoYi-Vue 全新 Pro 版本，优化重构所有功能。基于 Spring Boot + MyBatis Plus + Vue & Element 实现的后台管理系统 + 微信小程序，支持 RBAC 动态权限、数据权限、SaaS 多租户、Flowable 工作流、三方登录、支付、短信、商城、CRM、ERP、MES、IM、AI 大模型、IoT 物联网等功能。你的 ⭐️ Star ⭐️，是作者生发的动力！",
+      "language": "Java",
+      "languageColor": "#b07219",
+      "stars": "41,004",
+      "forks": "8,770",
+      "addStars": "662",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/2015545?s=40&v=4",
+          "name": "YunaiV",
+          "url": "https://github.com/YunaiV"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/10973855?s=40&v=4",
+          "name": "cherishsince",
+          "url": "https://github.com/cherishsince"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/19240310?s=40&v=4",
+          "name": "yangzongzhuan",
+          "url": "https://github.com/yangzongzhuan"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/35036171?s=40&v=4",
+          "name": "cooling-jason",
+          "url": "https://github.com/cooling-jason"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/5166848?s=40&v=4",
+          "name": "owen118z",
+          "url": "https://github.com/owen118z"
         }
       ]
     },
@@ -619,8 +582,8 @@
       "description": "🧩 Android patches for Viber, BeReal, MovieBox, Proton Mail, Proton VPN, TeraBox and more. AMOLED themes, ad removal and premium unlocks for 200+ apps with Morphe.",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "589",
-      "forks": "35",
+      "stars": "598",
+      "forks": "36",
       "addStars": "223",
       "contributors": [
         {
@@ -647,7 +610,7 @@
       "language": "Java",
       "languageColor": "#b07219",
       "stars": "1,215",
-      "forks": "86",
+      "forks": "87",
       "addStars": "448",
       "contributors": [
         {
@@ -678,34 +641,39 @@
       ]
     },
     {
-      "title": "bazelbuild/bazel",
-      "url": "https://github.com/bazelbuild/bazel",
-      "description": "a fast, scalable, multi-language and extensible build system",
+      "title": "traccar/traccar",
+      "url": "https://github.com/traccar/traccar",
+      "description": "Open source GPS tracking platform - self-hosted or managed, 200+ device protocols",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "26,209",
-      "forks": "4,729",
-      "addStars": "148",
+      "stars": "8,336",
+      "forks": "3,553",
+      "addStars": "217",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/3524818?s=40&v=4",
-          "name": "lberki",
-          "url": "https://github.com/lberki"
+          "avatar": "https://avatars.githubusercontent.com/u/1161863?s=40&v=4",
+          "name": "tananaev",
+          "url": "https://github.com/tananaev"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/326527?s=40&v=4",
-          "name": "katre",
-          "url": "https://github.com/katre"
+          "avatar": "https://avatars.githubusercontent.com/u/5688080?s=40&v=4",
+          "name": "Abyss777",
+          "url": "https://github.com/Abyss777"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/4312191?s=40&v=4",
-          "name": "fmeum",
-          "url": "https://github.com/fmeum"
+          "avatar": "https://avatars.githubusercontent.com/u/7144996?s=40&v=4",
+          "name": "jon-stumpf",
+          "url": "https://github.com/jon-stumpf"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/478458?s=40&v=4",
-          "name": "cushon",
-          "url": "https://github.com/cushon"
+          "avatar": "https://avatars.githubusercontent.com/u/52469633?s=40&v=4",
+          "name": "edvalley",
+          "url": "https://github.com/edvalley"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/17160298?s=40&v=4",
+          "name": "sunhoww",
+          "url": "https://github.com/sunhoww"
         }
       ]
     }

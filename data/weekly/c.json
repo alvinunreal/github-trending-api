@@ -2,53 +2,16 @@
   "title": "GitHub C Languages Weekly Trending",
   "description": "Weekly Trending of C Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Tue, 15 Dec 2026 07:14:20 GMT",
+  "pubDate": "Tue, 15 Dec 2026 13:09:23 GMT",
   "items": [
-    {
-      "title": "luka-dev/mib2q-carplay-rgi",
-      "url": "https://github.com/luka-dev/mib2q-carplay-rgi",
-      "description": "Better CarPlay for MHI2Q! Wireless, Cluster Map, HUD Projection, Spatial Audio and more",
-      "language": "C",
-      "languageColor": "#555555",
-      "stars": "688",
-      "forks": "104",
-      "addStars": "106",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/43535027?s=40&v=4",
-          "name": "luka-dev",
-          "url": "https://github.com/luka-dev"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/48729601?s=40&v=4",
-          "name": "tfourj",
-          "url": "https://github.com/tfourj"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/47403010?s=40&v=4",
-          "name": "ntrambitas12",
-          "url": "https://github.com/ntrambitas12"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1483338?s=40&v=4",
-          "name": "mrvelic",
-          "url": "https://github.com/mrvelic"
-        }
-      ]
-    },
     {
       "title": "Gamer92000/echo-dot-assist",
       "url": "https://github.com/Gamer92000/echo-dot-assist",
       "description": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "2,394",
-      "forks": "210",
+      "stars": "2,406",
+      "forks": "212",
       "addStars": "575",
       "contributors": [
         {
@@ -79,39 +42,39 @@
       ]
     },
     {
-      "title": "facebookincubator/muse-gadget-sdk",
-      "url": "https://github.com/facebookincubator/muse-gadget-sdk",
-      "description": "Open source SDK to build Muse gadgets",
+      "title": "Genymobile/scrcpy",
+      "url": "https://github.com/Genymobile/scrcpy",
+      "description": "Display and control your Android device",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "3,220",
-      "forks": "785",
-      "addStars": "168",
+      "stars": "158,139",
+      "forks": "14,533",
+      "addStars": "1,030",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/37190?s=40&v=4",
-          "name": "anantn",
-          "url": "https://github.com/anantn"
+          "avatar": "https://avatars.githubusercontent.com/u/543275?s=40&v=4",
+          "name": "rom1v",
+          "url": "https://github.com/rom1v"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
+          "avatar": "https://avatars.githubusercontent.com/u/1330321?s=40&v=4",
+          "name": "yume-chan",
+          "url": "https://github.com/yume-chan"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/333577952?s=40&v=4",
-          "name": "jerpay-meta",
-          "url": "https://github.com/jerpay-meta"
+          "avatar": "https://avatars.githubusercontent.com/u/5494432?s=40&v=4",
+          "name": "npes87184",
+          "url": "https://github.com/npes87184"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/556530?s=40&v=4",
-          "name": "shaeberling",
-          "url": "https://github.com/shaeberling"
+          "avatar": "https://avatars.githubusercontent.com/u/639467?s=40&v=4",
+          "name": "brunoais",
+          "url": "https://github.com/brunoais"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/270476476?s=40&v=4",
-          "name": "zakcohen-work",
-          "url": "https://github.com/zakcohen-work"
+          "avatar": "https://avatars.githubusercontent.com/u/209740551?s=40&v=4",
+          "name": "DavidEide",
+          "url": "https://github.com/DavidEide"
         }
       ]
     },
@@ -121,7 +84,7 @@
       "description": "MicroPython - a lean and efficient Python implementation for microcontrollers and constrained systems",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "22,358",
+      "stars": "22,359",
       "forks": "9,118",
       "addStars": "97",
       "contributors": [
@@ -153,13 +116,87 @@
       ]
     },
     {
+      "title": "facebookincubator/muse-gadget-sdk",
+      "url": "https://github.com/facebookincubator/muse-gadget-sdk",
+      "description": "Open source SDK to build Muse gadgets",
+      "language": "C",
+      "languageColor": "#555555",
+      "stars": "3,222",
+      "forks": "785",
+      "addStars": "168",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/37190?s=40&v=4",
+          "name": "anantn",
+          "url": "https://github.com/anantn"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/333577952?s=40&v=4",
+          "name": "jerpay-meta",
+          "url": "https://github.com/jerpay-meta"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/556530?s=40&v=4",
+          "name": "shaeberling",
+          "url": "https://github.com/shaeberling"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/270476476?s=40&v=4",
+          "name": "zakcohen-work",
+          "url": "https://github.com/zakcohen-work"
+        }
+      ]
+    },
+    {
+      "title": "luka-dev/mib2q-carplay-rgi",
+      "url": "https://github.com/luka-dev/mib2q-carplay-rgi",
+      "description": "Better CarPlay for MHI2Q! Wireless, Cluster Map, HUD Projection, Spatial Audio and more",
+      "language": "C",
+      "languageColor": "#555555",
+      "stars": "691",
+      "forks": "105",
+      "addStars": "106",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/43535027?s=40&v=4",
+          "name": "luka-dev",
+          "url": "https://github.com/luka-dev"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/48729601?s=40&v=4",
+          "name": "tfourj",
+          "url": "https://github.com/tfourj"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/47403010?s=40&v=4",
+          "name": "ntrambitas12",
+          "url": "https://github.com/ntrambitas12"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1483338?s=40&v=4",
+          "name": "mrvelic",
+          "url": "https://github.com/mrvelic"
+        }
+      ]
+    },
+    {
       "title": "openwrt/openwrt",
       "url": "https://github.com/openwrt/openwrt",
       "description": "This repository is a mirror of https://git.openwrt.org/openwrt/openwrt.git It is for reference only and is not active for check-ins. We will continue to accept Pull Requests here. They will be merged via staging trees then into openwrt.git.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "29,664",
-      "forks": "13,691",
+      "stars": "29,670",
+      "forks": "13,693",
       "addStars": "151",
       "contributors": [
         {
@@ -195,8 +232,8 @@
       "description": "A massively spiffy yet delicately unobtrusive compression library.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "7,393",
-      "forks": "2,949",
+      "stars": "7,396",
+      "forks": "2,948",
       "addStars": "51",
       "contributors": [
         {
@@ -227,71 +264,39 @@
       ]
     },
     {
-      "title": "jqlang/jq",
-      "url": "https://github.com/jqlang/jq",
-      "description": "Command-line JSON processor",
+      "title": "daijro/camoucat",
+      "url": "https://github.com/daijro/camoucat",
+      "description": "🐱 Anti-detect browser based on Mozilla's Firefox",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "36,588",
-      "forks": "2,228",
-      "addStars": "87",
+      "stars": "14,673",
+      "forks": "1,324",
+      "addStars": "391",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/79765?s=40&v=4",
-          "name": "stedolan",
-          "url": "https://github.com/stedolan"
+          "avatar": "https://avatars.githubusercontent.com/u/72637910?s=40&v=4",
+          "name": "daijro",
+          "url": "https://github.com/daijro"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/604851?s=40&v=4",
-          "name": "nicowilliams",
-          "url": "https://github.com/nicowilliams"
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/375258?s=40&v=4",
-          "name": "itchyny",
-          "url": "https://github.com/itchyny"
+          "avatar": "https://avatars.githubusercontent.com/u/46006813?s=40&v=4",
+          "name": "JWriter20",
+          "url": "https://github.com/JWriter20"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/1940490?s=40&v=4",
-          "name": "dtolnay",
-          "url": "https://github.com/dtolnay"
-        }
-      ]
-    },
-    {
-      "title": "valkey-io/valkey",
-      "url": "https://github.com/valkey-io/valkey",
-      "description": "A flexible distributed key-value database that is optimized for caching and other realtime workloads.",
-      "language": "C",
-      "languageColor": "#555555",
-      "stars": "28,063",
-      "forks": "1,563",
-      "addStars": "101",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/65632?s=40&v=4",
-          "name": "antirez",
-          "url": "https://github.com/antirez"
+          "avatar": "https://avatars.githubusercontent.com/u/48842933?s=40&v=4",
+          "name": "heydryft",
+          "url": "https://github.com/heydryft"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/22811481?s=40&v=4",
-          "name": "enjoy-binbin",
-          "url": "https://github.com/enjoy-binbin"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/7045099?s=40&v=4",
-          "name": "oranagra",
-          "url": "https://github.com/oranagra"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/9845?s=40&v=4",
-          "name": "pietern",
-          "url": "https://github.com/pietern"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/34459052?s=40&v=4",
-          "name": "madolson",
-          "url": "https://github.com/madolson"
+          "avatar": "https://avatars.githubusercontent.com/u/103264516?s=40&v=4",
+          "name": "coffeegrind123",
+          "url": "https://github.com/coffeegrind123"
         }
       ]
     },
@@ -301,7 +306,7 @@
       "description": "Multicast RTP/RTSP to Unicast HTTP stream converter, with built-in web player, status dashboard, fast channel change support, and more!",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "2,808",
+      "stars": "2,810",
       "forks": "427",
       "addStars": "428",
       "contributors": [
@@ -333,8 +338,8 @@
       "description": "",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "2,659",
-      "forks": "422",
+      "stars": "2,671",
+      "forks": "423",
       "addStars": "253",
       "contributors": [
         {
@@ -360,50 +365,13 @@
       ]
     },
     {
-      "title": "duixcom/Duix-Avatar",
-      "url": "https://github.com/duixcom/Duix-Avatar",
-      "description": "🚀 Truly open-source AI avatar(digital human) toolkit for offline video generation and digital human cloning.",
-      "language": "C",
-      "languageColor": "#555555",
-      "stars": "16,809",
-      "forks": "2,886",
-      "addStars": "139",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/28629101?s=40&v=4",
-          "name": "whl88",
-          "url": "https://github.com/whl88"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/208416229?s=40&v=4",
-          "name": "suifeng9203",
-          "url": "https://github.com/suifeng9203"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/2870096?s=40&v=4",
-          "name": "haol666",
-          "url": "https://github.com/haol666"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/15390663?s=40&v=4",
-          "name": "flyingflyfly",
-          "url": "https://github.com/flyingflyfly"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/17336101?s=40&v=4",
-          "name": "Samge0",
-          "url": "https://github.com/Samge0"
-        }
-      ]
-    },
-    {
       "title": "xiaojieonly/Ehviewer_CN_SXJ",
       "url": "https://github.com/xiaojieonly/Ehviewer_CN_SXJ",
       "description": "ehviewer，用爱发电，快乐前行",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "30,478",
-      "forks": "816",
+      "stars": "30,488",
+      "forks": "817",
       "addStars": "416",
       "contributors": [
         {
@@ -439,8 +407,8 @@
       "description": "Linux (Ubuntu 24.04/26.04 or OpenWrt) next to Android on the ZTE F50 / MU300 and U30 Air 5G hotspots (Unisoc T760 / UMS9620): installer, vendor 5.4 and mainline 6.18 / 7.3 kernels, 5G modem, Wi-Fi, battery, LEDs, NFC, findings",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "1,129",
-      "forks": "181",
+      "stars": "1,134",
+      "forks": "182",
       "addStars": "111",
       "contributors": [
         {
@@ -471,12 +439,49 @@
       ]
     },
     {
+      "title": "bmdhacks/malisx2",
+      "url": "https://github.com/bmdhacks/malisx2",
+      "description": "Vulkan driver for Arm Mali v7, v9 and v11 on the stock kbase kernel driver, built for the ARMSX2 PS2 emulator",
+      "language": "C",
+      "languageColor": "#555555",
+      "stars": "309",
+      "forks": "29",
+      "addStars": "55",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1010987?s=40&v=4",
+          "name": "bmdhacks",
+          "url": "https://github.com/bmdhacks"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/747936?s=40&v=4",
+          "name": "pjperez",
+          "url": "https://github.com/pjperez"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/116582950?s=40&v=4",
+          "name": "TheGammaSqueeze",
+          "url": "https://github.com/TheGammaSqueeze"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/6930286?s=40&v=4",
+          "name": "yourlin",
+          "url": "https://github.com/yourlin"
+        }
+      ]
+    },
+    {
       "title": "NVIDIA-RTX/Streamline",
       "url": "https://github.com/NVIDIA-RTX/Streamline",
       "description": "Streamline Integration Framework",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "1,608",
+      "stars": "1,609",
       "forks": "197",
       "addStars": "89",
       "contributors": [
@@ -504,43 +509,6 @@
           "avatar": "https://avatars.githubusercontent.com/u/1221057?s=40&v=4",
           "name": "gw280",
           "url": "https://github.com/gw280"
-        }
-      ]
-    },
-    {
-      "title": "Genymobile/scrcpy",
-      "url": "https://github.com/Genymobile/scrcpy",
-      "description": "Display and control your Android device",
-      "language": "C",
-      "languageColor": "#555555",
-      "stars": "158,012",
-      "forks": "14,522",
-      "addStars": "1,030",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/543275?s=40&v=4",
-          "name": "rom1v",
-          "url": "https://github.com/rom1v"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1330321?s=40&v=4",
-          "name": "yume-chan",
-          "url": "https://github.com/yume-chan"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/5494432?s=40&v=4",
-          "name": "npes87184",
-          "url": "https://github.com/npes87184"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/639467?s=40&v=4",
-          "name": "brunoais",
-          "url": "https://github.com/brunoais"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/209740551?s=40&v=4",
-          "name": "DavidEide",
-          "url": "https://github.com/DavidEide"
         }
       ]
     }

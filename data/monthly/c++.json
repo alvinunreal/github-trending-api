@@ -2,7 +2,7 @@
   "title": "GitHub C++ Languages Monthly Trending",
   "description": "Monthly Trending of C++ Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Tue, 15 Dec 2026 07:14:20 GMT",
+  "pubDate": "Tue, 15 Dec 2026 13:09:23 GMT",
   "items": [
     {
       "title": "ggml-org/llama.cpp",
@@ -10,8 +10,8 @@
       "description": "LLM inference in C/C++",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "139,222",
-      "forks": "27,216",
+      "stars": "139,255",
+      "forks": "27,230",
       "addStars": "5,644",
       "contributors": [
         {
@@ -47,7 +47,7 @@
       "description": "Port of OpenAI's Whisper model in C/C++",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "56,118",
+      "stars": "56,125",
       "forks": "6,416",
       "addStars": "1,150",
       "contributors": [
@@ -84,8 +84,8 @@
       "description": "Bitcoin Core integration/staging tree",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "92,437",
-      "forks": "39,703",
+      "stars": "92,439",
+      "forks": "39,698",
       "addStars": "1,945",
       "contributors": [
         {
@@ -121,7 +121,7 @@
       "description": "Mesh optimization library that makes meshes smaller and faster to render",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "9,509",
+      "stars": "9,515",
       "forks": "794",
       "addStars": "665",
       "contributors": [
@@ -153,13 +153,45 @@
       ]
     },
     {
+      "title": "jrouwe/JoltPhysics",
+      "url": "https://github.com/jrouwe/JoltPhysics",
+      "description": "A multi core friendly rigid body physics and collision detection library. Written in C++. Suitable for games and VR applications. Used by Horizon Forbidden West and Death Stranding 2.",
+      "language": "C++",
+      "languageColor": "#f34b7d",
+      "stars": "13,154",
+      "forks": "1,138",
+      "addStars": "884",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1621693?s=40&v=4",
+          "name": "jrouwe",
+          "url": "https://github.com/jrouwe"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/4884246?s=40&v=4",
+          "name": "mihe",
+          "url": "https://github.com/mihe"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/2287609?s=40&v=4",
+          "name": "stephengold",
+          "url": "https://github.com/stephengold"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/3002461?s=40&v=4",
+          "name": "SirLynix",
+          "url": "https://github.com/SirLynix"
+        }
+      ]
+    },
+    {
       "title": "incoai/splash",
       "url": "https://github.com/incoai/splash",
       "description": "A local inference engine for Apple silicon, built around the model.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "4,236",
-      "forks": "420",
+      "stars": "4,257",
+      "forks": "421",
       "addStars": "1,938",
       "contributors": [
         {
@@ -190,45 +222,13 @@
       ]
     },
     {
-      "title": "jrouwe/JoltPhysics",
-      "url": "https://github.com/jrouwe/JoltPhysics",
-      "description": "A multi core friendly rigid body physics and collision detection library. Written in C++. Suitable for games and VR applications. Used by Horizon Forbidden West and Death Stranding 2.",
-      "language": "C++",
-      "languageColor": "#f34b7d",
-      "stars": "13,143",
-      "forks": "1,138",
-      "addStars": "884",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1621693?s=40&v=4",
-          "name": "jrouwe",
-          "url": "https://github.com/jrouwe"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/4884246?s=40&v=4",
-          "name": "mihe",
-          "url": "https://github.com/mihe"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/2287609?s=40&v=4",
-          "name": "stephengold",
-          "url": "https://github.com/stephengold"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/3002461?s=40&v=4",
-          "name": "SirLynix",
-          "url": "https://github.com/SirLynix"
-        }
-      ]
-    },
-    {
       "title": "jesdga95/basalt",
       "url": "https://github.com/jesdga95/basalt",
       "description": "Local inference engine optimized for NVIDIA Blackwell",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "7,195",
-      "forks": "1,186",
+      "stars": "7,268",
+      "forks": "1,201",
       "addStars": "6,052",
       "contributors": [
         {
@@ -264,8 +264,8 @@
       "description": "Bring PS5 GTA6 to 120FPS with DLSS 5. An advanced Windows video player and capture enhancement tool featuring real-time preview for videos, images, and capture card sources. Combine AI-powered Super Resolution, DLSS5 image enhancement, and Frame Generation to deliver a next-generation visual experience.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "7,195",
-      "forks": "550",
+      "stars": "7,201",
+      "forks": "551",
       "addStars": "5,350",
       "contributors": [
         {
@@ -296,12 +296,49 @@
       ]
     },
     {
+      "title": "hypery11/flipper-tesla-fsd",
+      "url": "https://github.com/hypery11/flipper-tesla-fsd",
+      "description": "Tesla Mod — Flipper Zero & ESP32. Nag killer, FSD region unlock, track mode, BMS dashboard, blind spot alert, high beam strobe, CAN capture, steering mode + more. Works via OBD-II or X179 connector.",
+      "language": "C++",
+      "languageColor": "#f34b7d",
+      "stars": "1,965",
+      "forks": "566",
+      "addStars": "719",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/4160414?s=40&v=4",
+          "name": "hypery11",
+          "url": "https://github.com/hypery11"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/50380920?s=40&v=4",
+          "name": "vrs11",
+          "url": "https://github.com/vrs11"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/3627129?s=40&v=4",
+          "name": "dmagyar",
+          "url": "https://github.com/dmagyar"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/4991612?s=40&v=4",
+          "name": "deftdawg",
+          "url": "https://github.com/deftdawg"
+        }
+      ]
+    },
+    {
       "title": "OrcaSlicer/OrcaSlicer",
       "url": "https://github.com/OrcaSlicer/OrcaSlicer",
       "description": "G-code generator for 3D printers (Bambu, Prusa, Voron, VzBot, RatRig, Creality, etc.)",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "16,906",
+      "stars": "16,909",
       "forks": "3,702",
       "addStars": "462",
       "contributors": [
@@ -333,50 +370,13 @@
       ]
     },
     {
-      "title": "hypery11/flipper-tesla-fsd",
-      "url": "https://github.com/hypery11/flipper-tesla-fsd",
-      "description": "Tesla Mod — Flipper Zero & ESP32. Nag killer, FSD region unlock, track mode, BMS dashboard, blind spot alert, high beam strobe, CAN capture, steering mode + more. Works via OBD-II or X179 connector.",
-      "language": "C++",
-      "languageColor": "#f34b7d",
-      "stars": "1,963",
-      "forks": "565",
-      "addStars": "719",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/4160414?s=40&v=4",
-          "name": "hypery11",
-          "url": "https://github.com/hypery11"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/50380920?s=40&v=4",
-          "name": "vrs11",
-          "url": "https://github.com/vrs11"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/3627129?s=40&v=4",
-          "name": "dmagyar",
-          "url": "https://github.com/dmagyar"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/4991612?s=40&v=4",
-          "name": "deftdawg",
-          "url": "https://github.com/deftdawg"
-        }
-      ]
-    },
-    {
       "title": "throneproj/Throne",
       "url": "https://github.com/throneproj/Throne",
       "description": "Cross-platform GUI proxy utility (Empowered by sing-box)",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "8,964",
-      "forks": "632",
+      "stars": "8,971",
+      "forks": "634",
       "addStars": "1,139",
       "contributors": [
         {
@@ -407,29 +407,34 @@
       ]
     },
     {
-      "title": "SunshineStream/Sunshine",
-      "url": "https://github.com/SunshineStream/Sunshine",
-      "description": "Self-hosted game stream host for Moonlight.",
+      "title": "Helldez/BigMoeOnEdge",
+      "url": "https://github.com/Helldez/BigMoeOnEdge",
+      "description": "Run MoE models bigger than your RAM. Frontier-size MoE on a phone, laptop, edge. Lossless, on stock llama.cpp. An adaptive streaming optimizer. Any hardware, any OS, any model, any quantization, behind a local OpenAI-compatible server.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "44,905",
-      "forks": "2,574",
-      "addStars": "1,630",
+      "stars": "1,646",
+      "forks": "167",
+      "addStars": "797",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/42013603?s=40&v=4",
-          "name": "ReenigneArcher",
-          "url": "https://github.com/ReenigneArcher"
+          "avatar": "https://avatars.githubusercontent.com/u/74499579?s=40&v=4",
+          "name": "Helldez",
+          "url": "https://github.com/Helldez"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/2695644?s=40&v=4",
-          "name": "cgutman",
-          "url": "https://github.com/cgutman"
+          "avatar": "https://avatars.githubusercontent.com/u/74439300?s=40&v=4",
+          "name": "gjjkbssg",
+          "url": "https://github.com/gjjkbssg"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/108553330?s=40&v=4",
-          "name": "LizardByte-bot",
-          "url": "https://github.com/LizardByte-bot"
+          "avatar": "https://avatars.githubusercontent.com/u/118309133?s=40&v=4",
+          "name": "pt7777",
+          "url": "https://github.com/pt7777"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/67735128?s=40&v=4",
+          "name": "Kishlay-notabot",
+          "url": "https://github.com/Kishlay-notabot"
         }
       ]
     },
@@ -439,8 +444,8 @@
       "description": "Speech-to-text, text-to-speech, speaker diarization, speech enhancement, source separation, and VAD using next-gen Kaldi with onnxruntime without Internet connection. Support embedded systems, Android, iOS, HarmonyOS, Raspberry Pi, RISC-V, RK NPU, Axera NPU, Ascend NPU, x86_64 servers, websocket server/client, support 12 programming languages",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "16,628",
-      "forks": "2,014",
+      "stars": "16,638",
+      "forks": "2,016",
       "addStars": "713",
       "contributors": [
         {
@@ -471,12 +476,76 @@
       ]
     },
     {
+      "title": "microsoft/BitNet",
+      "url": "https://github.com/microsoft/BitNet",
+      "description": "Official inference framework for 1-bit LLMs",
+      "language": "C++",
+      "languageColor": "#f34b7d",
+      "stars": "42,864",
+      "forks": "4,067",
+      "addStars": "1,365",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/54800242?s=40&v=4",
+          "name": "potassiummmm",
+          "url": "https://github.com/potassiummmm"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/84831885?s=40&v=4",
+          "name": "tsong-ms",
+          "url": "https://github.com/tsong-ms"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/49240599?s=40&v=4",
+          "name": "younesbelkada",
+          "url": "https://github.com/younesbelkada"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/57054352?s=40&v=4",
+          "name": "isHuangXin",
+          "url": "https://github.com/isHuangXin"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/178687198?s=40&v=4",
+          "name": "XsquirrelC",
+          "url": "https://github.com/XsquirrelC"
+        }
+      ]
+    },
+    {
+      "title": "SunshineStream/Sunshine",
+      "url": "https://github.com/SunshineStream/Sunshine",
+      "description": "Self-hosted game stream host for Moonlight.",
+      "language": "C++",
+      "languageColor": "#f34b7d",
+      "stars": "44,915",
+      "forks": "2,575",
+      "addStars": "1,630",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/42013603?s=40&v=4",
+          "name": "ReenigneArcher",
+          "url": "https://github.com/ReenigneArcher"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/2695644?s=40&v=4",
+          "name": "cgutman",
+          "url": "https://github.com/cgutman"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/108553330?s=40&v=4",
+          "name": "LizardByte-bot",
+          "url": "https://github.com/LizardByte-bot"
+        }
+      ]
+    },
+    {
       "title": "mg-chao/snow-shot",
       "url": "https://github.com/mg-chao/snow-shot",
       "description": "Snow Shot is free, open-source screenshot software and a screen recording tool for Windows and macOS, with annotation, scrolling screenshots, offline OCR and image pinning. 免费开源截图软件，支持截图标注、滚动长截图、离线 OCR、贴图与录屏。",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "8,777",
+      "stars": "8,800",
       "forks": "595",
       "addStars": "1,752",
       "contributors": [
@@ -508,50 +577,13 @@
       ]
     },
     {
-      "title": "microsoft/BitNet",
-      "url": "https://github.com/microsoft/BitNet",
-      "description": "Official inference framework for 1-bit LLMs",
-      "language": "C++",
-      "languageColor": "#f34b7d",
-      "stars": "42,864",
-      "forks": "4,066",
-      "addStars": "1,365",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/54800242?s=40&v=4",
-          "name": "potassiummmm",
-          "url": "https://github.com/potassiummmm"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/84831885?s=40&v=4",
-          "name": "tsong-ms",
-          "url": "https://github.com/tsong-ms"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/49240599?s=40&v=4",
-          "name": "younesbelkada",
-          "url": "https://github.com/younesbelkada"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/57054352?s=40&v=4",
-          "name": "isHuangXin",
-          "url": "https://github.com/isHuangXin"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/178687198?s=40&v=4",
-          "name": "XsquirrelC",
-          "url": "https://github.com/XsquirrelC"
-        }
-      ]
-    },
-    {
       "title": "google/googletest",
       "url": "https://github.com/google/googletest",
       "description": "GoogleTest - Google Testing and Mocking Framework",
       "language": "C++",
       "languageColor": "#f34b7d",
       "stars": "39,880",
-      "forks": "11,038",
+      "forks": "11,040",
       "addStars": "195",
       "contributors": [
         {
@@ -577,12 +609,44 @@
       ]
     },
     {
+      "title": "openvinotoolkit/openvino",
+      "url": "https://github.com/openvinotoolkit/openvino",
+      "description": "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference",
+      "language": "C++",
+      "languageColor": "#f34b7d",
+      "stars": "13,866",
+      "forks": "3,977",
+      "addStars": "2,767",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/2566854?s=40&v=4",
+          "name": "ilya-lavrenov",
+          "url": "https://github.com/ilya-lavrenov"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/35459624?s=40&v=4",
+          "name": "rkazants",
+          "url": "https://github.com/rkazants"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/4737252?s=40&v=4",
+          "name": "ilyachur",
+          "url": "https://github.com/ilyachur"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/16835333?s=40&v=4",
+          "name": "mvafin",
+          "url": "https://github.com/mvafin"
+        }
+      ]
+    },
+    {
       "title": "ClickHouse/ClickHouse",
       "url": "https://github.com/ClickHouse/ClickHouse",
       "description": "ClickHouse® is a real-time analytics database management system",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "51,520",
+      "stars": "51,531",
       "forks": "9,450",
       "addStars": "769",
       "contributors": [
@@ -614,45 +678,13 @@
       ]
     },
     {
-      "title": "openvinotoolkit/openvino",
-      "url": "https://github.com/openvinotoolkit/openvino",
-      "description": "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference",
-      "language": "C++",
-      "languageColor": "#f34b7d",
-      "stars": "13,865",
-      "forks": "3,974",
-      "addStars": "2,767",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/2566854?s=40&v=4",
-          "name": "ilya-lavrenov",
-          "url": "https://github.com/ilya-lavrenov"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/35459624?s=40&v=4",
-          "name": "rkazants",
-          "url": "https://github.com/rkazants"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/4737252?s=40&v=4",
-          "name": "ilyachur",
-          "url": "https://github.com/ilyachur"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/16835333?s=40&v=4",
-          "name": "mvafin",
-          "url": "https://github.com/mvafin"
-        }
-      ]
-    },
-    {
       "title": "godotengine/godot",
       "url": "https://github.com/godotengine/godot",
       "description": "Godot Engine – Multi-platform 2D and 3D game engine",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "122,148",
-      "forks": "27,948",
+      "stars": "122,177",
+      "forks": "27,950",
       "addStars": "2,306",
       "contributors": [
         {
@@ -688,7 +720,7 @@
       "description": "Predatory ESP32 Firmware",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "7,667",
+      "stars": "7,670",
       "forks": "2,653",
       "addStars": "439",
       "contributors": [
