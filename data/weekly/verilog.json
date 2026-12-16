@@ -2,7 +2,7 @@
   "title": "GitHub Verilog Languages Weekly Trending",
   "description": "Weekly Trending of Verilog Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Wed, 16 Dec 2026 13:07:19 GMT",
+  "pubDate": "Wed, 16 Dec 2026 19:07:31 GMT",
   "items": [
     {
       "title": "The-OpenROAD-Project/OpenROAD-flow-scripts",
@@ -111,13 +111,45 @@
       ]
     },
     {
+      "title": "FeSens/openTPU",
+      "url": "https://github.com/FeSens/openTPU",
+      "description": "An open-source AI accelerator, developed by AI: RTL, ISA, simulator, compiler and profiler in one repo. Runs Qwen3, LFM2.5 and Qwen3.5 on a Kintex-7 PCIe card.",
+      "language": "Verilog",
+      "languageColor": "#b2b7f8",
+      "stars": "1,090",
+      "forks": "120",
+      "addStars": "23",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/12564805?s=40&v=4",
+          "name": "FeSens",
+          "url": "https://github.com/FeSens"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/179746068?s=40&v=4",
+          "name": "fenggev56",
+          "url": "https://github.com/fenggev56"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/455140?s=40&v=4",
+          "name": "mvanhorn",
+          "url": "https://github.com/mvanhorn"
+        }
+      ]
+    },
+    {
       "title": "The-OpenROAD-Project/OpenSTA",
       "url": "https://github.com/The-OpenROAD-Project/OpenSTA",
       "description": "OpenSTA engine",
       "language": "Verilog",
       "languageColor": "#b2b7f8",
       "stars": "660",
-      "forks": "300",
+      "forks": "301",
       "addStars": "1",
       "contributors": [
         {
