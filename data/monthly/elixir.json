@@ -2,7 +2,7 @@
   "title": "GitHub Elixir Languages Monthly Trending",
   "description": "Monthly Trending of Elixir Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Wed, 16 Dec 2026 07:10:45 GMT",
+  "pubDate": "Wed, 16 Dec 2026 13:07:19 GMT",
   "items": [
     {
       "title": "Bennettxai/FounderOS",
@@ -10,8 +10,8 @@
       "description": "An open-source, single-operator business command center: run a one-person operated company as AI-assisted departments (comms, funnel, social, finances, agents, and a knowledge graph) from one live dashboard.",
       "language": "Elixir",
       "languageColor": "#8847B9",
-      "stars": "1,785",
-      "forks": "471",
+      "stars": "1,786",
+      "forks": "472",
       "addStars": "344",
       "contributors": [
         {
@@ -38,6 +38,38 @@
           "avatar": "https://avatars.githubusercontent.com/u/144286463?s=40&v=4",
           "name": "mind-g0",
           "url": "https://github.com/mind-g0"
+        }
+      ]
+    },
+    {
+      "title": "plausible/analytics",
+      "url": "https://github.com/plausible/analytics",
+      "description": "Open source, privacy-first web analytics. Lightweight, cookie-free Google Analytics alternative. Self-hosted or cloud.",
+      "language": "Elixir",
+      "languageColor": "#8847B9",
+      "stars": "30,115",
+      "forks": "1,972",
+      "addStars": "329",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/3731516?s=40&v=4",
+          "name": "ukutaht",
+          "url": "https://github.com/ukutaht"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/173738?s=40&v=4",
+          "name": "aerosol",
+          "url": "https://github.com/aerosol"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/588351?s=40&v=4",
+          "name": "zoldar",
+          "url": "https://github.com/zoldar"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/56999674?s=40&v=4",
+          "name": "RobertJoonas",
+          "url": "https://github.com/RobertJoonas"
         }
       ]
     },
@@ -79,7 +111,7 @@
       "description": "Simple from zero to scale",
       "language": "Elixir",
       "languageColor": "#8847B9",
-      "stars": "26,781",
+      "stars": "26,783",
       "forks": "3,598",
       "addStars": "228",
       "contributors": [
@@ -143,44 +175,12 @@
       ]
     },
     {
-      "title": "plausible/analytics",
-      "url": "https://github.com/plausible/analytics",
-      "description": "Open source, privacy-first web analytics. Lightweight, cookie-free Google Analytics alternative. Self-hosted or cloud.",
-      "language": "Elixir",
-      "languageColor": "#8847B9",
-      "stars": "30,114",
-      "forks": "1,973",
-      "addStars": "329",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/3731516?s=40&v=4",
-          "name": "ukutaht",
-          "url": "https://github.com/ukutaht"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/173738?s=40&v=4",
-          "name": "aerosol",
-          "url": "https://github.com/aerosol"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/588351?s=40&v=4",
-          "name": "zoldar",
-          "url": "https://github.com/zoldar"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/56999674?s=40&v=4",
-          "name": "RobertJoonas",
-          "url": "https://github.com/RobertJoonas"
-        }
-      ]
-    },
-    {
       "title": "supabase/realtime",
       "url": "https://github.com/supabase/realtime",
       "description": "Broadcast, Presence, and Postgres Changes via WebSockets",
       "language": "Elixir",
       "languageColor": "#8847B9",
-      "stars": "7,712",
+      "stars": "7,711",
       "forks": "500",
       "addStars": "34",
       "contributors": [
@@ -286,43 +286,6 @@
       ]
     },
     {
-      "title": "elixir-lsp/elixir_sense",
-      "url": "https://github.com/elixir-lsp/elixir_sense",
-      "description": "Provides context-aware information for code completion, documentation, go/jump to definition, signature info and more",
-      "language": "Elixir",
-      "languageColor": "#8847B9",
-      "stars": "345",
-      "forks": "47",
-      "addStars": "3",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1078186?s=40&v=4",
-          "name": "lukaszsamson",
-          "url": "https://github.com/lukaszsamson"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/457237?s=40&v=4",
-          "name": "msaraiva",
-          "url": "https://github.com/msaraiva"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/128147?s=40&v=4",
-          "name": "rodrigues",
-          "url": "https://github.com/rodrigues"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/9973?s=40&v=4",
-          "name": "axelson",
-          "url": "https://github.com/axelson"
-        }
-      ]
-    },
-    {
       "title": "phoenixframework/phoenix_live_view",
       "url": "https://github.com/phoenixframework/phoenix_live_view",
       "description": "Rich, real-time user experiences with server-rendered HTML",
@@ -356,6 +319,43 @@
           "avatar": "https://avatars.githubusercontent.com/u/7374640?s=40&v=4",
           "name": "snewcomer",
           "url": "https://github.com/snewcomer"
+        }
+      ]
+    },
+    {
+      "title": "elixir-lsp/elixir_sense",
+      "url": "https://github.com/elixir-lsp/elixir_sense",
+      "description": "Provides context-aware information for code completion, documentation, go/jump to definition, signature info and more",
+      "language": "Elixir",
+      "languageColor": "#8847B9",
+      "stars": "345",
+      "forks": "47",
+      "addStars": "3",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1078186?s=40&v=4",
+          "name": "lukaszsamson",
+          "url": "https://github.com/lukaszsamson"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/457237?s=40&v=4",
+          "name": "msaraiva",
+          "url": "https://github.com/msaraiva"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/128147?s=40&v=4",
+          "name": "rodrigues",
+          "url": "https://github.com/rodrigues"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/9973?s=40&v=4",
+          "name": "axelson",
+          "url": "https://github.com/axelson"
         }
       ]
     },
@@ -397,7 +397,7 @@
       "description": "Blazing-fast remote access",
       "language": "Elixir",
       "languageColor": "#8847B9",
-      "stars": "9,223",
+      "stars": "9,222",
       "forks": "470",
       "addStars": "52",
       "contributors": [
@@ -420,6 +420,75 @@
           "avatar": "https://avatars.githubusercontent.com/u/1877644?s=40&v=4",
           "name": "AndrewDryga",
           "url": "https://github.com/AndrewDryga"
+        }
+      ]
+    },
+    {
+      "title": "ash-project/ash",
+      "url": "https://github.com/ash-project/ash",
+      "description": "A declarative, extensible framework for building Elixir applications.",
+      "language": "Elixir",
+      "languageColor": "#8847B9",
+      "stars": "2,579",
+      "forks": "482",
+      "addStars": "14",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/5722339?s=40&v=4",
+          "name": "zachdaniel",
+          "url": "https://github.com/zachdaniel"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/11669837?s=40&v=4",
+          "name": "barnabasJ",
+          "url": "https://github.com/barnabasJ"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/59449?s=40&v=4",
+          "name": "jimsynz",
+          "url": "https://github.com/jimsynz"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/543859?s=40&v=4",
+          "name": "sevenseacat",
+          "url": "https://github.com/sevenseacat"
+        }
+      ]
+    },
+    {
+      "title": "livebook-dev/livebook",
+      "url": "https://github.com/livebook-dev/livebook",
+      "description": "Automate code & data workflows with interactive Elixir notebooks",
+      "language": "Elixir",
+      "languageColor": "#8847B9",
+      "stars": "6,017",
+      "forks": "541",
+      "addStars": "92",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/17034772?s=40&v=4",
+          "name": "jonatanklosko",
+          "url": "https://github.com/jonatanklosko"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/9582?s=40&v=4",
+          "name": "josevalim",
+          "url": "https://github.com/josevalim"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/6402997?s=40&v=4",
+          "name": "aleDsz",
+          "url": "https://github.com/aleDsz"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/76071?s=40&v=4",
+          "name": "wojtekmach",
+          "url": "https://github.com/wojtekmach"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/2719?s=40&v=4",
+          "name": "hugobarauna",
+          "url": "https://github.com/hugobarauna"
         }
       ]
     }

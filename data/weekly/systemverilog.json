@@ -2,7 +2,7 @@
   "title": "GitHub Systemverilog Languages Weekly Trending",
   "description": "Weekly Trending of Systemverilog Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Wed, 16 Dec 2026 07:10:45 GMT",
+  "pubDate": "Wed, 16 Dec 2026 13:07:19 GMT",
   "items": [
     {
       "title": "lowRISC/opentitan",
@@ -10,7 +10,7 @@
       "description": "OpenTitan: Open source silicon root of trust",
       "language": "SystemVerilog",
       "languageColor": "#DAE1C2",
-      "stars": "3,854",
+      "stars": "3,855",
       "forks": "1,195",
       "addStars": "34",
       "contributors": [
@@ -70,6 +70,43 @@
           "avatar": "https://avatars.githubusercontent.com/u/142342517?s=40&v=4",
           "name": "nileshbpat",
           "url": "https://github.com/nileshbpat"
+        }
+      ]
+    },
+    {
+      "title": "chipsalliance/i3c-core",
+      "url": "https://github.com/chipsalliance/i3c-core",
+      "description": "",
+      "language": "SystemVerilog",
+      "languageColor": "#DAE1C2",
+      "stars": "63",
+      "forks": "41",
+      "addStars": "1",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/3785621?s=40&v=4",
+          "name": "kgugala",
+          "url": "https://github.com/kgugala"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/39563896?s=40&v=4",
+          "name": "robertszczepanski",
+          "url": "https://github.com/robertszczepanski"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/47315577?s=40&v=4",
+          "name": "mkurc-ant",
+          "url": "https://github.com/mkurc-ant"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/58303687?s=40&v=4",
+          "name": "wkkuna",
+          "url": "https://github.com/wkkuna"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/120088471?s=40&v=4",
+          "name": "mczyz-antmicro",
+          "url": "https://github.com/mczyz-antmicro"
         }
       ]
     },
@@ -148,12 +185,49 @@
       ]
     },
     {
+      "title": "chipsalliance/caliptra-rtl",
+      "url": "https://github.com/chipsalliance/caliptra-rtl",
+      "description": "HW Design Collateral for Caliptra RoT IP",
+      "language": "SystemVerilog",
+      "languageColor": "#DAE1C2",
+      "stars": "172",
+      "forks": "113",
+      "addStars": "2",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/11879229?s=40&v=4",
+          "name": "calebofearth",
+          "url": "https://github.com/calebofearth"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/108370498?s=40&v=4",
+          "name": "Nitsirks",
+          "url": "https://github.com/Nitsirks"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/102058313?s=40&v=4",
+          "name": "mojtaba-bisheh",
+          "url": "https://github.com/mojtaba-bisheh"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/125604693?s=40&v=4",
+          "name": "upadhyayulakiran",
+          "url": "https://github.com/upadhyayulakiran"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/107714838?s=40&v=4",
+          "name": "anjpar",
+          "url": "https://github.com/anjpar"
+        }
+      ]
+    },
+    {
       "title": "verilator/verilator",
       "url": "https://github.com/verilator/verilator",
       "description": "Verilator open-source SystemVerilog simulator and lint system",
       "language": "SystemVerilog",
       "languageColor": "#DAE1C2",
-      "stars": "4,180",
+      "stars": "4,182",
       "forks": "1,032",
       "addStars": "32",
       "contributors": [
@@ -185,39 +259,39 @@
       ]
     },
     {
-      "title": "chipsalliance/i3c-core",
-      "url": "https://github.com/chipsalliance/i3c-core",
-      "description": "",
+      "title": "pulp-platform/common_cells",
+      "url": "https://github.com/pulp-platform/common_cells",
+      "description": "Common SystemVerilog components",
       "language": "SystemVerilog",
       "languageColor": "#DAE1C2",
-      "stars": "63",
-      "forks": "41",
+      "stars": "823",
+      "forks": "213",
       "addStars": "1",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/3785621?s=40&v=4",
-          "name": "kgugala",
-          "url": "https://github.com/kgugala"
+          "avatar": "https://avatars.githubusercontent.com/u/3583291?s=40&v=4",
+          "name": "andreaskurth",
+          "url": "https://github.com/andreaskurth"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/39563896?s=40&v=4",
-          "name": "robertszczepanski",
-          "url": "https://github.com/robertszczepanski"
+          "avatar": "https://avatars.githubusercontent.com/u/17752123?s=40&v=4",
+          "name": "colluca",
+          "url": "https://github.com/colluca"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/47315577?s=40&v=4",
-          "name": "mkurc-ant",
-          "url": "https://github.com/mkurc-ant"
+          "avatar": "https://avatars.githubusercontent.com/u/109749469?s=40&v=4",
+          "name": "phsauter",
+          "url": "https://github.com/phsauter"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/58303687?s=40&v=4",
-          "name": "wkkuna",
-          "url": "https://github.com/wkkuna"
+          "avatar": "https://avatars.githubusercontent.com/u/6498078?s=40&v=4",
+          "name": "niwis",
+          "url": "https://github.com/niwis"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/120088471?s=40&v=4",
-          "name": "mczyz-antmicro",
-          "url": "https://github.com/mczyz-antmicro"
+          "avatar": "https://avatars.githubusercontent.com/u/33124232?s=40&v=4",
+          "name": "stmach",
+          "url": "https://github.com/stmach"
         }
       ]
     },
@@ -255,43 +329,6 @@
           "avatar": "https://avatars.githubusercontent.com/u/57579812?s=40&v=4",
           "name": "imchenwu",
           "url": "https://github.com/imchenwu"
-        }
-      ]
-    },
-    {
-      "title": "chipsalliance/caliptra-rtl",
-      "url": "https://github.com/chipsalliance/caliptra-rtl",
-      "description": "HW Design Collateral for Caliptra RoT IP",
-      "language": "SystemVerilog",
-      "languageColor": "#DAE1C2",
-      "stars": "172",
-      "forks": "113",
-      "addStars": "2",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/11879229?s=40&v=4",
-          "name": "calebofearth",
-          "url": "https://github.com/calebofearth"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/108370498?s=40&v=4",
-          "name": "Nitsirks",
-          "url": "https://github.com/Nitsirks"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/102058313?s=40&v=4",
-          "name": "mojtaba-bisheh",
-          "url": "https://github.com/mojtaba-bisheh"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/125604693?s=40&v=4",
-          "name": "upadhyayulakiran",
-          "url": "https://github.com/upadhyayulakiran"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/107714838?s=40&v=4",
-          "name": "anjpar",
-          "url": "https://github.com/anjpar"
         }
       ]
     }

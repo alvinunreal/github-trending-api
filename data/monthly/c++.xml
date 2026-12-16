@@ -3,83 +3,7 @@
     <title>GitHub C++ Languages Monthly Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Monthly Trending of C++ Languages in GitHub</description>
-    <pubDate>Wed, 16 Dec 2026 07:10:45 GMT</pubDate>
-    <item>
-      <title>ggml-org/llama.cpp</title>
-      <link>https://github.com/ggml-org/llama.cpp</link>
-      <description>LLM inference in C/C++</description>
-      <guid>https://github.com/ggml-org/llama.cpp</guid>
-      <language>C++</language>
-      <languageColor>#f34b7d</languageColor>
-      <stars>139,351</stars>
-      <forks>27,264</forks>
-      <addStars>5,604</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/1991296?s=40&amp;v=4</avatar>
-          <name>ggerganov</name>
-          <url>https://github.com/ggerganov</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/7702203?s=40&amp;v=4</avatar>
-          <name>ngxson</name>
-          <url>https://github.com/ngxson</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/1629204?s=40&amp;v=4</avatar>
-          <name>CISC</name>
-          <url>https://github.com/CISC</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/18492268?s=40&amp;v=4</avatar>
-          <name>JohannesGaessler</name>
-          <url>https://github.com/JohannesGaessler</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/2141330?s=40&amp;v=4</avatar>
-          <name>slaren</name>
-          <url>https://github.com/slaren</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
-      <title>ggml-org/whisper.cpp</title>
-      <link>https://github.com/ggml-org/whisper.cpp</link>
-      <description>Port of OpenAI's Whisper model in C/C++</description>
-      <guid>https://github.com/ggml-org/whisper.cpp</guid>
-      <language>C++</language>
-      <languageColor>#f34b7d</languageColor>
-      <stars>56,149</stars>
-      <forks>6,418</forks>
-      <addStars>1,150</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/1991296?s=40&amp;v=4</avatar>
-          <name>ggerganov</name>
-          <url>https://github.com/ggerganov</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/8260565?s=40&amp;v=4</avatar>
-          <name>jeffbolznv</name>
-          <url>https://github.com/jeffbolznv</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/18492268?s=40&amp;v=4</avatar>
-          <name>JohannesGaessler</name>
-          <url>https://github.com/JohannesGaessler</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/432351?s=40&amp;v=4</avatar>
-          <name>danbev</name>
-          <url>https://github.com/danbev</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/2141330?s=40&amp;v=4</avatar>
-          <name>slaren</name>
-          <url>https://github.com/slaren</url>
-        </contributor>
-      </contributors>
-    </item>
+    <pubDate>Wed, 16 Dec 2026 13:07:19 GMT</pubDate>
     <item>
       <title>bitcoin/bitcoin</title>
       <link>https://github.com/bitcoin/bitcoin</link>
@@ -87,8 +11,8 @@
       <guid>https://github.com/bitcoin/bitcoin</guid>
       <language>C++</language>
       <languageColor>#f34b7d</languageColor>
-      <stars>92,453</stars>
-      <forks>39,704</forks>
+      <stars>92,461</stars>
+      <forks>39,703</forks>
       <addStars>1,961</addStars>
       <contributors>
         <contributor>
@@ -119,14 +43,52 @@
       </contributors>
     </item>
     <item>
+      <title>ggml-org/whisper.cpp</title>
+      <link>https://github.com/ggml-org/whisper.cpp</link>
+      <description>Port of OpenAI's Whisper model in C/C++</description>
+      <guid>https://github.com/ggml-org/whisper.cpp</guid>
+      <language>C++</language>
+      <languageColor>#f34b7d</languageColor>
+      <stars>56,160</stars>
+      <forks>6,419</forks>
+      <addStars>1,150</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/1991296?s=40&amp;v=4</avatar>
+          <name>ggerganov</name>
+          <url>https://github.com/ggerganov</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/8260565?s=40&amp;v=4</avatar>
+          <name>jeffbolznv</name>
+          <url>https://github.com/jeffbolznv</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/18492268?s=40&amp;v=4</avatar>
+          <name>JohannesGaessler</name>
+          <url>https://github.com/JohannesGaessler</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/432351?s=40&amp;v=4</avatar>
+          <name>danbev</name>
+          <url>https://github.com/danbev</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/2141330?s=40&amp;v=4</avatar>
+          <name>slaren</name>
+          <url>https://github.com/slaren</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
       <title>zeux/meshoptimizer</title>
       <link>https://github.com/zeux/meshoptimizer</link>
       <description>Mesh optimization library that makes meshes smaller and faster to render</description>
       <guid>https://github.com/zeux/meshoptimizer</guid>
       <language>C++</language>
       <languageColor>#f34b7d</languageColor>
-      <stars>9,525</stars>
-      <forks>796</forks>
+      <stars>9,529</stars>
+      <forks>799</forks>
       <addStars>673</addStars>
       <contributors>
         <contributor>
@@ -163,8 +125,8 @@
       <guid>https://github.com/jrouwe/JoltPhysics</guid>
       <language>C++</language>
       <languageColor>#f34b7d</languageColor>
-      <stars>13,181</stars>
-      <forks>1,146</forks>
+      <stars>13,195</stars>
+      <forks>1,148</forks>
       <addStars>906</addStars>
       <contributors>
         <contributor>
@@ -196,8 +158,8 @@
       <guid>https://github.com/incoai/splash</guid>
       <language>C++</language>
       <languageColor>#f34b7d</languageColor>
-      <stars>4,287</stars>
-      <forks>427</forks>
+      <stars>4,303</stars>
+      <forks>434</forks>
       <addStars>1,985</addStars>
       <contributors>
         <contributor>
@@ -234,8 +196,8 @@
       <guid>https://github.com/jesdga95/basalt</guid>
       <language>C++</language>
       <languageColor>#f34b7d</languageColor>
-      <stars>7,486</stars>
-      <forks>1,238</forks>
+      <stars>7,577</stars>
+      <forks>1,246</forks>
       <addStars>6,333</addStars>
       <contributors>
         <contributor>
@@ -272,7 +234,7 @@
       <guid>https://github.com/Likely7/Veyra-NRVideo</guid>
       <language>C++</language>
       <languageColor>#f34b7d</languageColor>
-      <stars>7,210</stars>
+      <stars>7,213</stars>
       <forks>550</forks>
       <addStars>4,590</addStars>
       <contributors>
@@ -311,7 +273,7 @@
       <language>C++</language>
       <languageColor>#f34b7d</languageColor>
       <stars>1,974</stars>
-      <forks>568</forks>
+      <forks>567</forks>
       <addStars>715</addStars>
       <contributors>
         <contributor>
@@ -342,13 +304,79 @@
       </contributors>
     </item>
     <item>
+      <title>SunshineStream/Sunshine</title>
+      <link>https://github.com/SunshineStream/Sunshine</link>
+      <description>Self-hosted game stream host for Moonlight.</description>
+      <guid>https://github.com/SunshineStream/Sunshine</guid>
+      <language>C++</language>
+      <languageColor>#f34b7d</languageColor>
+      <stars>44,966</stars>
+      <forks>2,579</forks>
+      <addStars>1,639</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/42013603?s=40&amp;v=4</avatar>
+          <name>ReenigneArcher</name>
+          <url>https://github.com/ReenigneArcher</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/2695644?s=40&amp;v=4</avatar>
+          <name>cgutman</name>
+          <url>https://github.com/cgutman</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/108553330?s=40&amp;v=4</avatar>
+          <name>LizardByte-bot</name>
+          <url>https://github.com/LizardByte-bot</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>ggml-org/llama.cpp</title>
+      <link>https://github.com/ggml-org/llama.cpp</link>
+      <description>LLM inference in C/C++</description>
+      <guid>https://github.com/ggml-org/llama.cpp</guid>
+      <language>C++</language>
+      <languageColor>#f34b7d</languageColor>
+      <stars>139,385</stars>
+      <forks>27,278</forks>
+      <addStars>5,604</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/1991296?s=40&amp;v=4</avatar>
+          <name>ggerganov</name>
+          <url>https://github.com/ggerganov</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/7702203?s=40&amp;v=4</avatar>
+          <name>ngxson</name>
+          <url>https://github.com/ngxson</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/1629204?s=40&amp;v=4</avatar>
+          <name>CISC</name>
+          <url>https://github.com/CISC</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/18492268?s=40&amp;v=4</avatar>
+          <name>JohannesGaessler</name>
+          <url>https://github.com/JohannesGaessler</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/2141330?s=40&amp;v=4</avatar>
+          <name>slaren</name>
+          <url>https://github.com/slaren</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
       <title>OrcaSlicer/OrcaSlicer</title>
       <link>https://github.com/OrcaSlicer/OrcaSlicer</link>
       <description>G-code generator for 3D printers (Bambu, Prusa, Voron, VzBot, RatRig, Creality, etc.)</description>
       <guid>https://github.com/OrcaSlicer/OrcaSlicer</guid>
       <language>C++</language>
       <languageColor>#f34b7d</languageColor>
-      <stars>16,921</stars>
+      <stars>16,924</stars>
       <forks>3,711</forks>
       <addStars>453</addStars>
       <contributors>
@@ -386,7 +414,7 @@
       <guid>https://github.com/throneproj/Throne</guid>
       <language>C++</language>
       <languageColor>#f34b7d</languageColor>
-      <stars>8,987</stars>
+      <stars>8,993</stars>
       <forks>637</forks>
       <addStars>1,140</addStars>
       <contributors>
@@ -424,7 +452,7 @@
       <guid>https://github.com/Helldez/BigMoeOnEdge</guid>
       <language>C++</language>
       <languageColor>#f34b7d</languageColor>
-      <stars>1,656</stars>
+      <stars>1,657</stars>
       <forks>167</forks>
       <addStars>795</addStars>
       <contributors>
@@ -457,8 +485,8 @@
       <guid>https://github.com/k2-fsa/sherpa-onnx</guid>
       <language>C++</language>
       <languageColor>#f34b7d</languageColor>
-      <stars>16,654</stars>
-      <forks>2,018</forks>
+      <stars>16,659</stars>
+      <forks>2,019</forks>
       <addStars>712</addStars>
       <contributors>
         <contributor>
@@ -489,68 +517,40 @@
       </contributors>
     </item>
     <item>
-      <title>microsoft/BitNet</title>
-      <link>https://github.com/microsoft/BitNet</link>
-      <description>Official inference framework for 1-bit LLMs</description>
-      <guid>https://github.com/microsoft/BitNet</guid>
+      <title>Niko1221/Strata</title>
+      <link>https://github.com/Niko1221/Strata</link>
+      <description>Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.</description>
+      <guid>https://github.com/Niko1221/Strata</guid>
       <language>C++</language>
       <languageColor>#f34b7d</languageColor>
-      <stars>42,875</stars>
-      <forks>4,065</forks>
-      <addStars>1,366</addStars>
+      <stars>64,635</stars>
+      <forks>7,220</forks>
+      <addStars>20,290</addStars>
       <contributors>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/54800242?s=40&amp;v=4</avatar>
-          <name>potassiummmm</name>
-          <url>https://github.com/potassiummmm</url>
+          <avatar>https://avatars.githubusercontent.com/u/86886444?s=40&amp;v=4</avatar>
+          <name>Niko1221</name>
+          <url>https://github.com/Niko1221</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/84831885?s=40&amp;v=4</avatar>
-          <name>tsong-ms</name>
-          <url>https://github.com/tsong-ms</url>
+          <avatar>https://avatars.githubusercontent.com/u/77289967?s=40&amp;v=4</avatar>
+          <name>zacharyblasczyk</name>
+          <url>https://github.com/zacharyblasczyk</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/49240599?s=40&amp;v=4</avatar>
-          <name>younesbelkada</name>
-          <url>https://github.com/younesbelkada</url>
+          <avatar>https://avatars.githubusercontent.com/u/960088?s=40&amp;v=4</avatar>
+          <name>LaurentZuijdwijk</name>
+          <url>https://github.com/LaurentZuijdwijk</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/57054352?s=40&amp;v=4</avatar>
-          <name>isHuangXin</name>
-          <url>https://github.com/isHuangXin</url>
+          <avatar>https://avatars.githubusercontent.com/u/65780686?s=40&amp;v=4</avatar>
+          <name>havok2-htwo</name>
+          <url>https://github.com/havok2-htwo</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/178687198?s=40&amp;v=4</avatar>
-          <name>XsquirrelC</name>
-          <url>https://github.com/XsquirrelC</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
-      <title>SunshineStream/Sunshine</title>
-      <link>https://github.com/SunshineStream/Sunshine</link>
-      <description>Self-hosted game stream host for Moonlight.</description>
-      <guid>https://github.com/SunshineStream/Sunshine</guid>
-      <language>C++</language>
-      <languageColor>#f34b7d</languageColor>
-      <stars>44,955</stars>
-      <forks>2,579</forks>
-      <addStars>1,639</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/42013603?s=40&amp;v=4</avatar>
-          <name>ReenigneArcher</name>
-          <url>https://github.com/ReenigneArcher</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/2695644?s=40&amp;v=4</avatar>
-          <name>cgutman</name>
-          <url>https://github.com/cgutman</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/108553330?s=40&amp;v=4</avatar>
-          <name>LizardByte-bot</name>
-          <url>https://github.com/LizardByte-bot</url>
+          <avatar>https://avatars.githubusercontent.com/u/69450118?s=40&amp;v=4</avatar>
+          <name>Vop3p</name>
+          <url>https://github.com/Vop3p</url>
         </contributor>
       </contributors>
     </item>
@@ -561,7 +561,7 @@
       <guid>https://github.com/mg-chao/snow-shot</guid>
       <language>C++</language>
       <languageColor>#f34b7d</languageColor>
-      <stars>8,837</stars>
+      <stars>8,848</stars>
       <forks>597</forks>
       <addStars>1,769</addStars>
       <contributors>
@@ -593,106 +593,40 @@
       </contributors>
     </item>
     <item>
-      <title>google/googletest</title>
-      <link>https://github.com/google/googletest</link>
-      <description>GoogleTest - Google Testing and Mocking Framework</description>
-      <guid>https://github.com/google/googletest</guid>
+      <title>microsoft/BitNet</title>
+      <link>https://github.com/microsoft/BitNet</link>
+      <description>Official inference framework for 1-bit LLMs</description>
+      <guid>https://github.com/microsoft/BitNet</guid>
       <language>C++</language>
       <languageColor>#f34b7d</languageColor>
-      <stars>39,883</stars>
-      <forks>11,041</forks>
-      <addStars>191</addStars>
+      <stars>42,880</stars>
+      <forks>4,065</forks>
+      <addStars>1,366</addStars>
       <contributors>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/12735026?s=40&amp;v=4</avatar>
-          <name>gennadiycivil</name>
-          <url>https://github.com/gennadiycivil</url>
+          <avatar>https://avatars.githubusercontent.com/u/54800242?s=40&amp;v=4</avatar>
+          <name>potassiummmm</name>
+          <url>https://github.com/potassiummmm</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/761129?s=40&amp;v=4</avatar>
-          <name>derekmauro</name>
-          <url>https://github.com/derekmauro</url>
+          <avatar>https://avatars.githubusercontent.com/u/84831885?s=40&amp;v=4</avatar>
+          <name>tsong-ms</name>
+          <url>https://github.com/tsong-ms</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/18310463?s=40&amp;v=4</avatar>
-          <name>kuzkry</name>
-          <url>https://github.com/kuzkry</url>
+          <avatar>https://avatars.githubusercontent.com/u/49240599?s=40&amp;v=4</avatar>
+          <name>younesbelkada</name>
+          <url>https://github.com/younesbelkada</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/32201506?s=40&amp;v=4</avatar>
-          <name>copybara-github</name>
-          <url>https://github.com/copybara-github</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
-      <title>openvinotoolkit/openvino</title>
-      <link>https://github.com/openvinotoolkit/openvino</link>
-      <description>OpenVINO™ is an open source toolkit for optimizing and deploying AI inference</description>
-      <guid>https://github.com/openvinotoolkit/openvino</guid>
-      <language>C++</language>
-      <languageColor>#f34b7d</languageColor>
-      <stars>13,872</stars>
-      <forks>3,982</forks>
-      <addStars>2,765</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/2566854?s=40&amp;v=4</avatar>
-          <name>ilya-lavrenov</name>
-          <url>https://github.com/ilya-lavrenov</url>
+          <avatar>https://avatars.githubusercontent.com/u/57054352?s=40&amp;v=4</avatar>
+          <name>isHuangXin</name>
+          <url>https://github.com/isHuangXin</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/35459624?s=40&amp;v=4</avatar>
-          <name>rkazants</name>
-          <url>https://github.com/rkazants</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/4737252?s=40&amp;v=4</avatar>
-          <name>ilyachur</name>
-          <url>https://github.com/ilyachur</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/16835333?s=40&amp;v=4</avatar>
-          <name>mvafin</name>
-          <url>https://github.com/mvafin</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
-      <title>ClickHouse/ClickHouse</title>
-      <link>https://github.com/ClickHouse/ClickHouse</link>
-      <description>ClickHouse® is a real-time analytics database management system</description>
-      <guid>https://github.com/ClickHouse/ClickHouse</guid>
-      <language>C++</language>
-      <languageColor>#f34b7d</languageColor>
-      <stars>51,548</stars>
-      <forks>9,452</forks>
-      <addStars>792</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/18581488?s=40&amp;v=4</avatar>
-          <name>alexey-milovidov</name>
-          <url>https://github.com/alexey-milovidov</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
-          <name>claude</name>
-          <url>https://github.com/claude</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/270696204?s=40&amp;v=4</avatar>
-          <name>groeneai</name>
-          <url>https://github.com/groeneai</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/3684697?s=40&amp;v=4</avatar>
-          <name>alesapin</name>
-          <url>https://github.com/alesapin</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/664253?s=40&amp;v=4</avatar>
-          <name>Algunenano</name>
-          <url>https://github.com/Algunenano</url>
+          <avatar>https://avatars.githubusercontent.com/u/178687198?s=40&amp;v=4</avatar>
+          <name>XsquirrelC</name>
+          <url>https://github.com/XsquirrelC</url>
         </contributor>
       </contributors>
     </item>
@@ -703,8 +637,8 @@
       <guid>https://github.com/godotengine/godot</guid>
       <language>C++</language>
       <languageColor>#f34b7d</languageColor>
-      <stars>122,241</stars>
-      <forks>27,973</forks>
+      <stars>122,259</stars>
+      <forks>27,975</forks>
       <addStars>2,289</addStars>
       <contributors>
         <contributor>
@@ -735,40 +669,139 @@
       </contributors>
     </item>
     <item>
-      <title>BruceDevices/firmware</title>
-      <link>https://github.com/BruceDevices/firmware</link>
-      <description>Predatory ESP32 Firmware</description>
-      <guid>https://github.com/BruceDevices/firmware</guid>
+      <title>openvinotoolkit/openvino</title>
+      <link>https://github.com/openvinotoolkit/openvino</link>
+      <description>OpenVINO™ is an open source toolkit for optimizing and deploying AI inference</description>
+      <guid>https://github.com/openvinotoolkit/openvino</guid>
       <language>C++</language>
       <languageColor>#f34b7d</languageColor>
-      <stars>7,680</stars>
-      <forks>2,658</forks>
-      <addStars>433</addStars>
+      <stars>13,874</stars>
+      <forks>3,986</forks>
+      <addStars>2,765</addStars>
       <contributors>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/104320209?s=40&amp;v=4</avatar>
-          <name>bmorcelli</name>
-          <url>https://github.com/bmorcelli</url>
+          <avatar>https://avatars.githubusercontent.com/u/2566854?s=40&amp;v=4</avatar>
+          <name>ilya-lavrenov</name>
+          <url>https://github.com/ilya-lavrenov</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/67231282?s=40&amp;v=4</avatar>
-          <name>pr3y</name>
-          <url>https://github.com/pr3y</url>
+          <avatar>https://avatars.githubusercontent.com/u/35459624?s=40&amp;v=4</avatar>
+          <name>rkazants</name>
+          <url>https://github.com/rkazants</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/2038003?s=40&amp;v=4</avatar>
-          <name>rennancockles</name>
-          <url>https://github.com/rennancockles</url>
+          <avatar>https://avatars.githubusercontent.com/u/4737252?s=40&amp;v=4</avatar>
+          <name>ilyachur</name>
+          <url>https://github.com/ilyachur</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/1549167?s=40&amp;v=4</avatar>
-          <name>Tawank</name>
-          <url>https://github.com/Tawank</url>
+          <avatar>https://avatars.githubusercontent.com/u/16835333?s=40&amp;v=4</avatar>
+          <name>mvafin</name>
+          <url>https://github.com/mvafin</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>nlohmann/json</title>
+      <link>https://github.com/nlohmann/json</link>
+      <description>JSON for Modern C++</description>
+      <guid>https://github.com/nlohmann/json</guid>
+      <language>C++</language>
+      <languageColor>#f34b7d</languageColor>
+      <stars>51,126</stars>
+      <forks>7,626</forks>
+      <addStars>471</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/159488?s=40&amp;v=4</avatar>
+          <name>nlohmann</name>
+          <url>https://github.com/nlohmann</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/6785619?s=40&amp;v=4</avatar>
-          <name>valentin8709</name>
-          <url>https://github.com/valentin8709</url>
+          <avatar>https://avatars.githubusercontent.com/u/15652306?s=40&amp;v=4</avatar>
+          <name>theodelrieu</name>
+          <url>https://github.com/theodelrieu</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/320854?s=40&amp;v=4</avatar>
+          <name>falbrechtskirchinger</name>
+          <url>https://github.com/falbrechtskirchinger</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/736001?s=40&amp;v=4</avatar>
+          <name>Teemperor</name>
+          <url>https://github.com/Teemperor</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>ClickHouse/ClickHouse</title>
+      <link>https://github.com/ClickHouse/ClickHouse</link>
+      <description>ClickHouse® is a real-time analytics database management system</description>
+      <guid>https://github.com/ClickHouse/ClickHouse</guid>
+      <language>C++</language>
+      <languageColor>#f34b7d</languageColor>
+      <stars>51,556</stars>
+      <forks>9,453</forks>
+      <addStars>792</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/18581488?s=40&amp;v=4</avatar>
+          <name>alexey-milovidov</name>
+          <url>https://github.com/alexey-milovidov</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
+          <name>claude</name>
+          <url>https://github.com/claude</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/270696204?s=40&amp;v=4</avatar>
+          <name>groeneai</name>
+          <url>https://github.com/groeneai</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/3684697?s=40&amp;v=4</avatar>
+          <name>alesapin</name>
+          <url>https://github.com/alesapin</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/664253?s=40&amp;v=4</avatar>
+          <name>Algunenano</name>
+          <url>https://github.com/Algunenano</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>google/googletest</title>
+      <link>https://github.com/google/googletest</link>
+      <description>GoogleTest - Google Testing and Mocking Framework</description>
+      <guid>https://github.com/google/googletest</guid>
+      <language>C++</language>
+      <languageColor>#f34b7d</languageColor>
+      <stars>39,885</stars>
+      <forks>11,041</forks>
+      <addStars>191</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/12735026?s=40&amp;v=4</avatar>
+          <name>gennadiycivil</name>
+          <url>https://github.com/gennadiycivil</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/761129?s=40&amp;v=4</avatar>
+          <name>derekmauro</name>
+          <url>https://github.com/derekmauro</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/18310463?s=40&amp;v=4</avatar>
+          <name>kuzkry</name>
+          <url>https://github.com/kuzkry</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/32201506?s=40&amp;v=4</avatar>
+          <name>copybara-github</name>
+          <url>https://github.com/copybara-github</url>
         </contributor>
       </contributors>
     </item>

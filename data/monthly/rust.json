@@ -2,7 +2,7 @@
   "title": "GitHub Rust Languages Monthly Trending",
   "description": "Monthly Trending of Rust Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Wed, 16 Dec 2026 07:10:45 GMT",
+  "pubDate": "Wed, 16 Dec 2026 13:07:19 GMT",
   "items": [
     {
       "title": "LadybirdBrowser/ladybird",
@@ -10,8 +10,8 @@
       "description": "Truly independent web browser",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "71,906",
-      "forks": "3,470",
+      "stars": "71,942",
+      "forks": "3,472",
       "addStars": "4,997",
       "contributors": [
         {
@@ -47,8 +47,8 @@
       "description": "An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "135,672",
-      "forks": "22,337",
+      "stars": "135,744",
+      "forks": "22,361",
       "addStars": "6,349",
       "contributors": [
         {
@@ -84,7 +84,7 @@
       "description": "Local voice dictation for mac, windows and linux",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "10,803",
+      "stars": "10,833",
       "forks": "833",
       "addStars": "3,985",
       "contributors": [
@@ -116,8 +116,8 @@
       "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "20,746",
-      "forks": "1,719",
+      "stars": "20,931",
+      "forks": "1,729",
       "addStars": "12,537",
       "contributors": [
         {
@@ -148,8 +148,8 @@
       "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "21,972",
-      "forks": "743",
+      "stars": "22,486",
+      "forks": "761",
       "addStars": "19,406",
       "contributors": [
         {
@@ -185,7 +185,7 @@
       "description": "Free, open-source IDM alternative for Windows, macOS and Linux — up to 32 connections, browser integration, video & MP3 downloads, torrents, crash-safe resume.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "4,899",
+      "stars": "4,984",
       "forks": "291",
       "addStars": "3,861",
       "contributors": [
@@ -222,7 +222,7 @@
       "description": "Professional Antigravity Account Manager & Switcher. One-click seamless account switching for Antigravity Tools. Built with Tauri v2 + React (Rust).专业的 Antigravity 账号管理与切换工具。为 Antigravity 提供一键无缝账号切换功能。",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "35,637",
+      "stars": "35,660",
       "forks": "3,703",
       "addStars": "2,672",
       "contributors": [
@@ -254,13 +254,50 @@
       ]
     },
     {
+      "title": "ViceVerse-cz/Serein",
+      "url": "https://github.com/ViceVerse-cz/Serein",
+      "description": "Tiny, Performant & 100% Native client for Discord made in Rust",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": "2,378",
+      "forks": "277",
+      "addStars": "1,068",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/67194087?s=40&v=4",
+          "name": "dfrnoch",
+          "url": "https://github.com/dfrnoch"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/64079894?s=40&v=4",
+          "name": "Atsukoro1",
+          "url": "https://github.com/Atsukoro1"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/26310745?s=40&v=4",
+          "name": "Undefined3301",
+          "url": "https://github.com/Undefined3301"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/86740031?s=40&v=4",
+          "name": "A0928560096",
+          "url": "https://github.com/A0928560096"
+        }
+      ]
+    },
+    {
       "title": "longbridge/nsh",
       "url": "https://github.com/longbridge/nsh",
       "description": "Native Shell is a native UI framework for iOS, Android, macOS, Windows, Linux and the web, built in Rust.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "4,709",
-      "forks": "402",
+      "stars": "4,754",
+      "forks": "405",
       "addStars": "1,832",
       "contributors": [
         {
@@ -291,61 +328,39 @@
       ]
     },
     {
-      "title": "aimod-cc/Agent2API",
-      "url": "https://github.com/aimod-cc/Agent2API",
-      "description": "Local AI routing gateway with Agent client takeover — reuse existing client logins, call 50+ AI clients through one base URL, with unified OpenAI / Anthropic / Images APIs, multi-account routing, check-in, balance and request reports · 本地 AI 路由网关 + Agent 客户端接管：复用各家客户端登录态，一个 base_url 调用 50+ 家模型额度，统一 OpenAI / Anthropic / 生图接口，多账号选路、签到、余额与请求报表一体管理",
+      "title": "CapSoftware/Cap",
+      "url": "https://github.com/CapSoftware/Cap",
+      "description": "Open source Loom alternative. Beautiful, shareable screen recordings.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "3,793",
-      "forks": "1,035",
-      "addStars": "1,464",
+      "stars": "26,651",
+      "forks": "2,620",
+      "addStars": "1,609",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/57995614?s=40&v=4",
-          "name": "aimod-cc",
-          "url": "https://github.com/aimod-cc"
+          "avatar": "https://avatars.githubusercontent.com/u/33632126?s=40&v=4",
+          "name": "richiemcilroy",
+          "url": "https://github.com/richiemcilroy"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/144605632?s=40&v=4",
-          "name": "shadyrispy",
-          "url": "https://github.com/shadyrispy"
+          "avatar": "https://avatars.githubusercontent.com/u/14191578?s=40&v=4",
+          "name": "Brendonovich",
+          "url": "https://github.com/Brendonovich"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/162561395?s=40&v=4",
-          "name": "noobxiaomeng",
-          "url": "https://github.com/noobxiaomeng"
+          "avatar": "https://avatars.githubusercontent.com/u/3825050?s=40&v=4",
+          "name": "xxxxxxxxxxxxx",
+          "url": "https://github.com/xxxxxxxxxxxxx"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/149155411?s=40&v=4",
-          "name": "coulsontl",
-          "url": "https://github.com/coulsontl"
+          "avatar": "https://avatars.githubusercontent.com/u/33054370?s=40&v=4",
+          "name": "ameer2468",
+          "url": "https://github.com/ameer2468"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/57210034?s=40&v=4",
-          "name": "xb0or",
-          "url": "https://github.com/xb0or"
-        }
-      ]
-    },
-    {
-      "title": "malisper/pgrust",
-      "url": "https://github.com/malisper/pgrust",
-      "description": "Postgres rewritten in Rust, now faster than Postgres and Clickhouse",
-      "language": "Rust",
-      "languageColor": "#dea584",
-      "stars": "6,703",
-      "forks": "276",
-      "addStars": "893",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/6210567?s=40&v=4",
-          "name": "malisper",
-          "url": "https://github.com/malisper"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
+          "avatar": "https://avatars.githubusercontent.com/u/47112191?s=40&v=4",
+          "name": "ItsEeleeya",
+          "url": "https://github.com/ItsEeleeya"
         }
       ]
     },
@@ -355,8 +370,8 @@
       "description": "programmatic video rendering framework that is actually fast",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "7,171",
-      "forks": "265",
+      "stars": "7,196",
+      "forks": "268",
       "addStars": "4,298",
       "contributors": [
         {
@@ -387,39 +402,24 @@
       ]
     },
     {
-      "title": "serde-rs/serde",
-      "url": "https://github.com/serde-rs/serde",
-      "description": "Serialization framework for Rust",
+      "title": "malisper/pgrust",
+      "url": "https://github.com/malisper/pgrust",
+      "description": "Postgres rewritten in Rust, now faster than Postgres and Clickhouse",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "11,150",
-      "forks": "1,163",
-      "addStars": "301",
+      "stars": "6,715",
+      "forks": "277",
+      "addStars": "893",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/1940490?s=40&v=4",
-          "name": "dtolnay",
-          "url": "https://github.com/dtolnay"
+          "avatar": "https://avatars.githubusercontent.com/u/6210567?s=40&v=4",
+          "name": "malisper",
+          "url": "https://github.com/malisper"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/84711?s=40&v=4",
-          "name": "erickt",
-          "url": "https://github.com/erickt"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/450131?s=40&v=4",
-          "name": "Mingun",
-          "url": "https://github.com/Mingun"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/332036?s=40&v=4",
-          "name": "oli-obk",
-          "url": "https://github.com/oli-obk"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/7396?s=40&v=4",
-          "name": "mitsuhiko",
-          "url": "https://github.com/mitsuhiko"
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
         }
       ]
     }
