@@ -2,16 +2,48 @@
   "title": "GitHub Kotlin Languages Weekly Trending",
   "description": "Weekly Trending of Kotlin Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Thu, 17 Dec 2026 07:09:56 GMT",
+  "pubDate": "Thu, 17 Dec 2026 13:07:08 GMT",
   "items": [
+    {
+      "title": "sudiptacmd/homedroid",
+      "url": "https://github.com/sudiptacmd/homedroid",
+      "description": "Turn an old Android phone into a home server: SSH, web hosting, Jellyfin with hardware transcoding, Immich, qBittorrent, Home Assistant and a web dashboard. No root.",
+      "language": "Kotlin",
+      "languageColor": "#A97BFF",
+      "stars": "3,890",
+      "forks": "351",
+      "addStars": "1,705",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/56980003?s=40&v=4",
+          "name": "sudiptacmd",
+          "url": "https://github.com/sudiptacmd"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/9125406?s=40&v=4",
+          "name": "juniormichieletto",
+          "url": "https://github.com/juniormichieletto"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/199067504?s=40&v=4",
+          "name": "AlwinsonTGM",
+          "url": "https://github.com/AlwinsonTGM"
+        }
+      ]
+    },
     {
       "title": "realidkroo/Mochy-Music",
       "url": "https://github.com/realidkroo/Mochy-Music",
       "description": "A modern, cool, sleek music player. made with <3",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "8,359",
-      "forks": "292",
+      "stars": "8,412",
+      "forks": "294",
       "addStars": "2,768",
       "contributors": [
         {
@@ -42,71 +74,34 @@
       ]
     },
     {
-      "title": "sudiptacmd/homedroid",
-      "url": "https://github.com/sudiptacmd/homedroid",
-      "description": "Turn an old Android phone into a home server: SSH, web hosting, Jellyfin with hardware transcoding, Immich, qBittorrent, Home Assistant and a web dashboard. No root.",
+      "title": "d4rken-org/sdmaid-se",
+      "url": "https://github.com/d4rken-org/sdmaid-se",
+      "description": "SD Maid 2/SE is Android's most thorough cleaning tool.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "3,870",
-      "forks": "349",
-      "addStars": "1,705",
+      "stars": "8,684",
+      "forks": "869",
+      "addStars": "244",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/56980003?s=40&v=4",
-          "name": "sudiptacmd",
-          "url": "https://github.com/sudiptacmd"
+          "avatar": "https://avatars.githubusercontent.com/u/1439229?s=40&v=4",
+          "name": "d4rken",
+          "url": "https://github.com/d4rken"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
+          "avatar": "https://avatars.githubusercontent.com/u/10363352?s=40&v=4",
+          "name": "Goooler",
+          "url": "https://github.com/Goooler"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/9125406?s=40&v=4",
-          "name": "juniormichieletto",
-          "url": "https://github.com/juniormichieletto"
+          "avatar": "https://avatars.githubusercontent.com/u/24192522?s=40&v=4",
+          "name": "MithicSpirit",
+          "url": "https://github.com/MithicSpirit"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/199067504?s=40&v=4",
-          "name": "AlwinsonTGM",
-          "url": "https://github.com/AlwinsonTGM"
-        }
-      ]
-    },
-    {
-      "title": "SimonSchubert/omalauncher",
-      "url": "https://github.com/SimonSchubert/omalauncher",
-      "description": "Agentic Android launcher: build your own apps and widgets with AI agents, Omarchy themes, Arch Linux without root",
-      "language": "Kotlin",
-      "languageColor": "#A97BFF",
-      "stars": "1,492",
-      "forks": "256",
-      "addStars": "246",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1833337?s=40&v=4",
-          "name": "SimonSchubert",
-          "url": "https://github.com/SimonSchubert"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1113912?s=40&v=4",
-          "name": "petrzpav",
-          "url": "https://github.com/petrzpav"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/87143469?s=40&v=4",
-          "name": "Person1873",
-          "url": "https://github.com/Person1873"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/42377209?s=40&v=4",
-          "name": "PeterXMR",
-          "url": "https://github.com/PeterXMR"
+          "avatar": "https://avatars.githubusercontent.com/u/7214961?s=40&v=4",
+          "name": "chaoscalm",
+          "url": "https://github.com/chaoscalm"
         }
       ]
     },
@@ -116,8 +111,8 @@
       "description": "Using system APIs directly with adb/root privileges from normal apps through a Java process started with app_process.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "36,947",
-      "forks": "4,038",
+      "stars": "36,974",
+      "forks": "4,040",
       "addStars": "1,029",
       "contributors": [
         {
@@ -148,44 +143,12 @@
       ]
     },
     {
-      "title": "d4rken-org/sdmaid-se",
-      "url": "https://github.com/d4rken-org/sdmaid-se",
-      "description": "SD Maid 2/SE is Android's most thorough cleaning tool.",
-      "language": "Kotlin",
-      "languageColor": "#A97BFF",
-      "stars": "8,680",
-      "forks": "869",
-      "addStars": "244",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1439229?s=40&v=4",
-          "name": "d4rken",
-          "url": "https://github.com/d4rken"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/10363352?s=40&v=4",
-          "name": "Goooler",
-          "url": "https://github.com/Goooler"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/24192522?s=40&v=4",
-          "name": "MithicSpirit",
-          "url": "https://github.com/MithicSpirit"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/7214961?s=40&v=4",
-          "name": "chaoscalm",
-          "url": "https://github.com/chaoscalm"
-        }
-      ]
-    },
-    {
       "title": "pppscn/SmsForwarder",
       "url": "https://github.com/pppscn/SmsForwarder",
       "description": "短信转发器——监控Android手机短信、来电、APP通知，并根据指定规则转发到其他手机：钉钉群自定义机器人、钉钉企业内机器人、企业微信群机器人、飞书机器人、企业微信应用消息、邮箱、bark、webhook、Telegram机器人、Server酱、PushPlus、手机短信等。包括主动控制服务端与客户端，让你轻松远程发短信、查短信、查通话、查话簿、查电量等。（V3.0 新增）PS.这个APK主要是学习与自用，如有BUG请提ISSUE，同时欢迎大家提PR指正",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "29,644",
+      "stars": "29,650",
       "forks": "3,616",
       "addStars": "238",
       "contributors": [
@@ -222,8 +185,8 @@
       "description": "A Kernel based root solution for Android",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "22,131",
-      "forks": "5,601",
+      "stars": "22,151",
+      "forks": "5,610",
       "addStars": "526",
       "contributors": [
         {
@@ -259,7 +222,7 @@
       "description": "A free, open-source Android music app with no ads, synced lyrics, background playback, and customisable themes.",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "1,405",
+      "stars": "1,419",
       "forks": "128",
       "addStars": "359",
       "contributors": [
@@ -291,56 +254,39 @@
       ]
     },
     {
-      "title": "kushagrasinghx/BitChord",
-      "url": "https://github.com/kushagrasinghx/BitChord",
-      "description": "BitChord - A modern YouTube music client with clean aesthetics inspired from Apple Music",
+      "title": "maxrave-dev/SimpMusic",
+      "url": "https://github.com/maxrave-dev/SimpMusic",
+      "description": "A cross-platform music app using YouTube Music for backend",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "8,786",
-      "forks": "1,142",
-      "addStars": "522",
+      "stars": "14,839",
+      "forks": "892",
+      "addStars": "347",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/105504280?s=40&v=4",
-          "name": "kushagrasinghx",
-          "url": "https://github.com/kushagrasinghx"
+          "avatar": "https://avatars.githubusercontent.com/u/113747128?s=40&v=4",
+          "name": "maxrave-dev",
+          "url": "https://github.com/maxrave-dev"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/291302249?s=40&v=4",
-          "name": "Galaxyyss",
-          "url": "https://github.com/Galaxyyss"
+          "avatar": "https://avatars.githubusercontent.com/u/87689078?s=40&v=4",
+          "name": "RounakDadsena",
+          "url": "https://github.com/RounakDadsena"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/312868055?s=40&v=4",
-          "name": "MaverickRox",
-          "url": "https://github.com/MaverickRox"
+          "avatar": "https://avatars.githubusercontent.com/u/8379824?s=40&v=4",
+          "name": "blimjoe",
+          "url": "https://github.com/blimjoe"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/103910860?s=40&v=4",
-          "name": "AbhiDevkota",
-          "url": "https://github.com/AbhiDevkota"
-        }
-      ]
-    },
-    {
-      "title": "aquamarine5/ChaoxingSignFaker",
-      "url": "https://github.com/aquamarine5/ChaoxingSignFaker",
-      "description": "伪造学习通的签到活动🙋学习通签到神器。支持滑动验证码签到、签退、人脸识别功能，支持自定义位置签到、动态二维码签到、自选照片进行拍照签到等全部签到形式以及给其他用户无限代签的功能 Falsifying the signing activity of Chaoxing, supporting slide captcha and signing out, and location-signing by custom position, selecting a picture from gallery for photo-signing and all types. Also supported signing for infinite accounts in only one device",
-      "language": "Kotlin",
-      "languageColor": "#A97BFF",
-      "stars": "1,938",
-      "forks": "133",
-      "addStars": "571",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/50990424?s=40&v=4",
-          "name": "aquamarine5",
-          "url": "https://github.com/aquamarine5"
+          "avatar": "https://avatars.githubusercontent.com/u/102886591?s=40&v=4",
+          "name": "spiicez21",
+          "url": "https://github.com/spiicez21"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/94974898?s=40&v=4",
-          "name": "TYOPXN360",
-          "url": "https://github.com/TYOPXN360"
+          "avatar": "https://avatars.githubusercontent.com/u/16017808?s=40&v=4",
+          "name": "cuong-tran",
+          "url": "https://github.com/cuong-tran"
         }
       ]
     },
@@ -350,7 +296,7 @@
       "description": "Morphe app patcher for Android",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "11,678",
+      "stars": "11,690",
       "forks": "336",
       "addStars": "296",
       "contributors": [
@@ -382,13 +328,104 @@
       ]
     },
     {
+      "title": "yuga-hashimoto/and-code",
+      "url": "https://github.com/yuga-hashimoto/and-code",
+      "description": "Native Android GUI for running AI coding agents locally on-device. No terminal or PC required.",
+      "language": "Kotlin",
+      "languageColor": "#A97BFF",
+      "stars": "541",
+      "forks": "63",
+      "addStars": "73",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/74749461?s=40&v=4",
+          "name": "yuga-hashimoto",
+          "url": "https://github.com/yuga-hashimoto"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/137410379?s=40&v=4",
+          "name": "Demonic1594",
+          "url": "https://github.com/Demonic1594"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/214969607?s=40&v=4",
+          "name": "Mayaskara25",
+          "url": "https://github.com/Mayaskara25"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/113795476?s=40&v=4",
+          "name": "liuyh06",
+          "url": "https://github.com/liuyh06"
+        }
+      ]
+    },
+    {
+      "title": "aquamarine5/ChaoxingSignFaker",
+      "url": "https://github.com/aquamarine5/ChaoxingSignFaker",
+      "description": "伪造学习通的签到活动🙋学习通签到神器。支持滑动验证码签到、签退、人脸识别功能，支持自定义位置签到、动态二维码签到、自选照片进行拍照签到等全部签到形式以及给其他用户无限代签的功能 Falsifying the signing activity of Chaoxing, supporting slide captcha and signing out, and location-signing by custom position, selecting a picture from gallery for photo-signing and all types. Also supported signing for infinite accounts in only one device",
+      "language": "Kotlin",
+      "languageColor": "#A97BFF",
+      "stars": "1,948",
+      "forks": "133",
+      "addStars": "571",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/50990424?s=40&v=4",
+          "name": "aquamarine5",
+          "url": "https://github.com/aquamarine5"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/94974898?s=40&v=4",
+          "name": "TYOPXN360",
+          "url": "https://github.com/TYOPXN360"
+        }
+      ]
+    },
+    {
+      "title": "breezy-weather/breezy-weather",
+      "url": "https://github.com/breezy-weather/breezy-weather",
+      "description": "A feature-rich weather app with good visualizations and more than 50 sources.",
+      "language": "Kotlin",
+      "languageColor": "#A97BFF",
+      "stars": "12,400",
+      "forks": "466",
+      "addStars": "121",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1449159?s=40&v=4",
+          "name": "papjul",
+          "url": "https://github.com/papjul"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/2017712?s=40&v=4",
+          "name": "chunshek",
+          "url": "https://github.com/chunshek"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81814888?s=40&v=4",
+          "name": "vertekplus",
+          "url": "https://github.com/vertekplus"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/40403606?s=40&v=4",
+          "name": "Fjuro",
+          "url": "https://github.com/Fjuro"
+        }
+      ]
+    },
+    {
       "title": "bmax121/APatch",
       "url": "https://github.com/bmax121/APatch",
       "description": "The patching of Android kernel and Android system",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "8,371",
-      "forks": "838",
+      "stars": "8,373",
+      "forks": "839",
       "addStars": "74",
       "contributors": [
         {
@@ -414,39 +451,71 @@
       ]
     },
     {
-      "title": "ReVanced/revanced-manager",
-      "url": "https://github.com/ReVanced/revanced-manager",
-      "description": "💊 Application to use ReVanced on Android",
+      "title": "SimonSchubert/omalauncher",
+      "url": "https://github.com/SimonSchubert/omalauncher",
+      "description": "Agentic Android launcher: build your own apps and widgets with AI agents, Omarchy themes, Arch Linux without root",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "30,469",
-      "forks": "1,201",
-      "addStars": "134",
+      "stars": "1,499",
+      "forks": "256",
+      "addStars": "246",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/93124920?s=40&v=4",
-          "name": "validcube",
-          "url": "https://github.com/validcube"
+          "avatar": "https://avatars.githubusercontent.com/u/1833337?s=40&v=4",
+          "name": "SimonSchubert",
+          "url": "https://github.com/SimonSchubert"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/28486288?s=40&v=4",
-          "name": "Axelen123",
-          "url": "https://github.com/Axelen123"
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/13122796?s=40&v=4",
-          "name": "oSumAtrIX",
-          "url": "https://github.com/oSumAtrIX"
+          "avatar": "https://avatars.githubusercontent.com/u/1113912?s=40&v=4",
+          "name": "petrzpav",
+          "url": "https://github.com/petrzpav"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/32174276?s=40&v=4",
-          "name": "semantic-release-bot",
-          "url": "https://github.com/semantic-release-bot"
+          "avatar": "https://avatars.githubusercontent.com/u/87143469?s=40&v=4",
+          "name": "Person1873",
+          "url": "https://github.com/Person1873"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/4687488?s=40&v=4",
-          "name": "ponces",
-          "url": "https://github.com/ponces"
+          "avatar": "https://avatars.githubusercontent.com/u/42377209?s=40&v=4",
+          "name": "PeterXMR",
+          "url": "https://github.com/PeterXMR"
+        }
+      ]
+    },
+    {
+      "title": "kushagrasinghx/BitChord",
+      "url": "https://github.com/kushagrasinghx/BitChord",
+      "description": "BitChord - A modern YouTube music client with clean aesthetics inspired from Apple Music",
+      "language": "Kotlin",
+      "languageColor": "#A97BFF",
+      "stars": "8,800",
+      "forks": "1,146",
+      "addStars": "522",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/105504280?s=40&v=4",
+          "name": "kushagrasinghx",
+          "url": "https://github.com/kushagrasinghx"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/291302249?s=40&v=4",
+          "name": "Galaxyyss",
+          "url": "https://github.com/Galaxyyss"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/312868055?s=40&v=4",
+          "name": "MaverickRox",
+          "url": "https://github.com/MaverickRox"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/103910860?s=40&v=4",
+          "name": "AbhiDevkota",
+          "url": "https://github.com/AbhiDevkota"
         }
       ]
     }

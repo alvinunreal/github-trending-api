@@ -2,7 +2,7 @@
   "title": "GitHub Perl Languages Monthly Trending",
   "description": "Monthly Trending of Perl Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Thu, 17 Dec 2026 07:09:56 GMT",
+  "pubDate": "Thu, 17 Dec 2026 13:07:08 GMT",
   "items": [
     {
       "title": "exiftool/exiftool",
@@ -10,8 +10,8 @@
       "description": "ExifTool meta information reader/writer",
       "language": "Perl",
       "languageColor": "#0298c3",
-      "stars": "5,432",
-      "forks": "520",
+      "stars": "5,435",
+      "forks": "522",
       "addStars": "175",
       "contributors": [
         {
@@ -60,6 +60,43 @@
           "avatar": "https://avatars.githubusercontent.com/u/601636?s=40&v=4",
           "name": "kkebo",
           "url": "https://github.com/kkebo"
+        }
+      ]
+    },
+    {
+      "title": "AlDanial/cloc",
+      "url": "https://github.com/AlDanial/cloc",
+      "description": "cloc counts blank lines, comment lines, and physical lines of source code in many programming languages.",
+      "language": "Perl",
+      "languageColor": "#0298c3",
+      "stars": "23,722",
+      "forks": "1,130",
+      "addStars": "75",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1459933?s=40&v=4",
+          "name": "AlDanial",
+          "url": "https://github.com/AlDanial"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/7748385?s=40&v=4",
+          "name": "stsnel",
+          "url": "https://github.com/stsnel"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1958551?s=40&v=4",
+          "name": "wonderbird",
+          "url": "https://github.com/wonderbird"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/3129230?s=40&v=4",
+          "name": "jolkdarr",
+          "url": "https://github.com/jolkdarr"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/31558169?s=40&v=4",
+          "name": "DecimalTurn",
+          "url": "https://github.com/DecimalTurn"
         }
       ]
     },
@@ -138,80 +175,6 @@
       ]
     },
     {
-      "title": "AlDanial/cloc",
-      "url": "https://github.com/AlDanial/cloc",
-      "description": "cloc counts blank lines, comment lines, and physical lines of source code in many programming languages.",
-      "language": "Perl",
-      "languageColor": "#0298c3",
-      "stars": "23,719",
-      "forks": "1,130",
-      "addStars": "75",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1459933?s=40&v=4",
-          "name": "AlDanial",
-          "url": "https://github.com/AlDanial"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/7748385?s=40&v=4",
-          "name": "stsnel",
-          "url": "https://github.com/stsnel"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1958551?s=40&v=4",
-          "name": "wonderbird",
-          "url": "https://github.com/wonderbird"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/3129230?s=40&v=4",
-          "name": "jolkdarr",
-          "url": "https://github.com/jolkdarr"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/31558169?s=40&v=4",
-          "name": "DecimalTurn",
-          "url": "https://github.com/DecimalTurn"
-        }
-      ]
-    },
-    {
-      "title": "docker-library/repo-info",
-      "url": "https://github.com/docker-library/repo-info",
-      "description": "Extended information (especially license and layer details) about the published Official Images",
-      "language": "Perl",
-      "languageColor": "#0298c3",
-      "stars": "611",
-      "forks": "357",
-      "addStars": "2",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/11618900?s=40&v=4",
-          "name": "docker-library-bot",
-          "url": "https://github.com/docker-library-bot"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/161631?s=40&v=4",
-          "name": "tianon",
-          "url": "https://github.com/tianon"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/896423?s=40&v=4",
-          "name": "yosifkit",
-          "url": "https://github.com/yosifkit"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/462287?s=40&v=4",
-          "name": "grooverdan",
-          "url": "https://github.com/grooverdan"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/157178321?s=40&v=4",
-          "name": "tianon-sso",
-          "url": "https://github.com/tianon-sso"
-        }
-      ]
-    },
-    {
       "title": "inverse-inc/packetfence",
       "url": "https://github.com/inverse-inc/packetfence",
       "description": "PacketFence is a fully supported, trusted, Free and Open Source network access control (NAC) solution. Boasting an impressive feature set including a captive-portal for registration and remediation, centralized wired and wireless management, powerful BYOD management options, 802.1X support, layer-2 isolation of problematic devices; PacketFence c…",
@@ -282,6 +245,43 @@
           "avatar": "https://avatars.githubusercontent.com/u/2149217?s=40&v=4",
           "name": "knittl",
           "url": "https://github.com/knittl"
+        }
+      ]
+    },
+    {
+      "title": "docker-library/repo-info",
+      "url": "https://github.com/docker-library/repo-info",
+      "description": "Extended information (especially license and layer details) about the published Official Images",
+      "language": "Perl",
+      "languageColor": "#0298c3",
+      "stars": "611",
+      "forks": "357",
+      "addStars": "2",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/11618900?s=40&v=4",
+          "name": "docker-library-bot",
+          "url": "https://github.com/docker-library-bot"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/161631?s=40&v=4",
+          "name": "tianon",
+          "url": "https://github.com/tianon"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/896423?s=40&v=4",
+          "name": "yosifkit",
+          "url": "https://github.com/yosifkit"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/462287?s=40&v=4",
+          "name": "grooverdan",
+          "url": "https://github.com/grooverdan"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/157178321?s=40&v=4",
+          "name": "tianon-sso",
+          "url": "https://github.com/tianon-sso"
         }
       ]
     },

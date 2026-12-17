@@ -2,7 +2,7 @@
   "title": "GitHub Assembly Languages Weekly Trending",
   "description": "Weekly Trending of Assembly Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Thu, 17 Dec 2026 07:09:56 GMT",
+  "pubDate": "Thu, 17 Dec 2026 13:07:08 GMT",
   "items": [
     {
       "title": "ZigZagBoi1/V14.00-v14.23-Research",
@@ -10,7 +10,7 @@
       "description": "Open-source PS5 14.00-14.23 jailbreak research. Proven WebKit code execution and forged-vtable RIP control on retail 14.00, a full WebKit-to-kernel chain in code with per-firmware offsets, 417 kernel decompilations, 4000+ on-console probes, and every confirmed bug and dead end. Kernel R/W in active development. Clone it and build your own.",
       "language": "Assembly",
       "languageColor": "#6E4C13",
-      "stars": "780",
+      "stars": "781",
       "forks": "153",
       "addStars": "186",
       "contributors": [
@@ -47,7 +47,7 @@
       "description": "Original Apollo 11 Guidance Computer (AGC) source code for the command and lunar modules.",
       "language": "Assembly",
       "languageColor": "#6E4C13",
-      "stars": "77,535",
+      "stars": "77,541",
       "forks": "8,352",
       "addStars": "202",
       "contributors": [
@@ -116,6 +116,43 @@
       ]
     },
     {
+      "title": "openhwfoundation/cva6",
+      "url": "https://github.com/openhwfoundation/cva6",
+      "description": "The CORE-V CVA6 is a highly configurable, 6-stage RISC-V core for both application and embedded applications. Application class configurations are capable of booting Linux.",
+      "language": "Assembly",
+      "languageColor": "#6E4C13",
+      "stars": "3,255",
+      "forks": "1,089",
+      "addStars": "15",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/55248931?s=40&v=4",
+          "name": "MikeOpenHWGroup",
+          "url": "https://github.com/MikeOpenHWGroup"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/56401023?s=40&v=4",
+          "name": "strichmo",
+          "url": "https://github.com/strichmo"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/56552370?s=40&v=4",
+          "name": "JeanRochCoulon",
+          "url": "https://github.com/JeanRochCoulon"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/58192903?s=40&v=4",
+          "name": "yanicasa",
+          "url": "https://github.com/yanicasa"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/75431602?s=40&v=4",
+          "name": "silabs-robin",
+          "url": "https://github.com/silabs-robin"
+        }
+      ]
+    },
+    {
       "title": "ROCm/rocm-libraries",
       "url": "https://github.com/ROCm/rocm-libraries",
       "description": "super repo for rocm libraries",
@@ -143,39 +180,34 @@
       ]
     },
     {
-      "title": "openhwfoundation/cva6",
-      "url": "https://github.com/openhwfoundation/cva6",
-      "description": "The CORE-V CVA6 is a highly configurable, 6-stage RISC-V core for both application and embedded applications. Application class configurations are capable of booting Linux.",
+      "title": "apache/arrow-go",
+      "url": "https://github.com/apache/arrow-go",
+      "description": "Official Go implementation of Apache Arrow",
       "language": "Assembly",
       "languageColor": "#6E4C13",
-      "stars": "3,254",
-      "forks": "1,087",
-      "addStars": "15",
+      "stars": "432",
+      "forks": "208",
+      "addStars": "2",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/55248931?s=40&v=4",
-          "name": "MikeOpenHWGroup",
-          "url": "https://github.com/MikeOpenHWGroup"
+          "avatar": "https://avatars.githubusercontent.com/u/555095?s=40&v=4",
+          "name": "zeroshade",
+          "url": "https://github.com/zeroshade"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/56401023?s=40&v=4",
-          "name": "strichmo",
-          "url": "https://github.com/strichmo"
+          "avatar": "https://avatars.githubusercontent.com/u/38443830?s=40&v=4",
+          "name": "fallintoplace",
+          "url": "https://github.com/fallintoplace"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/56552370?s=40&v=4",
-          "name": "JeanRochCoulon",
-          "url": "https://github.com/JeanRochCoulon"
+          "avatar": "https://avatars.githubusercontent.com/u/12689177?s=40&v=4",
+          "name": "hcrosse",
+          "url": "https://github.com/hcrosse"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/58192903?s=40&v=4",
-          "name": "yanicasa",
-          "url": "https://github.com/yanicasa"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/75431602?s=40&v=4",
-          "name": "silabs-robin",
-          "url": "https://github.com/silabs-robin"
+          "avatar": "https://avatars.githubusercontent.com/u/1070920?s=40&v=4",
+          "name": "sbinet",
+          "url": "https://github.com/sbinet"
         }
       ]
     },
@@ -217,43 +249,6 @@
       ]
     },
     {
-      "title": "BLAKE3-team/BLAKE3",
-      "url": "https://github.com/BLAKE3-team/BLAKE3",
-      "description": "the official Rust and C implementations of the BLAKE3 cryptographic hash function",
-      "language": "Assembly",
-      "languageColor": "#6E4C13",
-      "stars": "6,581",
-      "forks": "505",
-      "addStars": "13",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/860932?s=40&v=4",
-          "name": "oconnor663",
-          "url": "https://github.com/oconnor663"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1407263?s=40&v=4",
-          "name": "sneves",
-          "url": "https://github.com/sneves"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/3204810?s=40&v=4",
-          "name": "veorq",
-          "url": "https://github.com/veorq"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/5796962?s=40&v=4",
-          "name": "BurningEnlightenment",
-          "url": "https://github.com/BurningEnlightenment"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/13936020?s=40&v=4",
-          "name": "mkrupcale",
-          "url": "https://github.com/mkrupcale"
-        }
-      ]
-    },
-    {
       "title": "briansmith/ring",
       "url": "https://github.com/briansmith/ring",
       "description": "An experiment.",
@@ -287,6 +282,218 @@
           "avatar": "https://avatars.githubusercontent.com/u/653608?s=40&v=4",
           "name": "nharper",
           "url": "https://github.com/nharper"
+        }
+      ]
+    },
+    {
+      "title": "riscv/riscv-arch-test",
+      "url": "https://github.com/riscv/riscv-arch-test",
+      "description": "The RISC-V Architectural Certification Tests (ACTs) are a set of assembly language tests designed to certify that a design faithfully implements the RISC-V specification.",
+      "language": "Assembly",
+      "languageColor": "#6E4C13",
+      "stars": "826",
+      "forks": "403",
+      "addStars": "3",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/25440394?s=40&v=4",
+          "name": "jordancarlin",
+          "url": "https://github.com/jordancarlin"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/74973295?s=40&v=4",
+          "name": "davidharrishmc",
+          "url": "https://github.com/davidharrishmc"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/55623682?s=40&v=4",
+          "name": "UmerShahidengr",
+          "url": "https://github.com/UmerShahidengr"
+        }
+      ]
+    },
+    {
+      "title": "pret/pokecrystal",
+      "url": "https://github.com/pret/pokecrystal",
+      "description": "Disassembly of Pokémon Crystal",
+      "language": "Assembly",
+      "languageColor": "#6E4C13",
+      "stars": "2,573",
+      "forks": "1,012",
+      "addStars": "3",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1654211?s=40&v=4",
+          "name": "yenatch",
+          "url": "https://github.com/yenatch"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/35663410?s=40&v=4",
+          "name": "Rangi42",
+          "url": "https://github.com/Rangi42"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/101238?s=40&v=4",
+          "name": "kanzure",
+          "url": "https://github.com/kanzure"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1761576?s=40&v=4",
+          "name": "roukaour",
+          "url": "https://github.com/roukaour"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1895773?s=40&v=4",
+          "name": "PikalaxALT",
+          "url": "https://github.com/PikalaxALT"
+        }
+      ]
+    },
+    {
+      "title": "minio/minlz",
+      "url": "https://github.com/minio/minlz",
+      "description": "MinLZ is a LZ77 compressor, focused on realtime data compression",
+      "language": "Assembly",
+      "languageColor": "#6E4C13",
+      "stars": "198",
+      "forks": "23",
+      "addStars": "1",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/5663952?s=40&v=4",
+          "name": "klauspost",
+          "url": "https://github.com/klauspost"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/614704?s=40&v=4",
+          "name": "lizthegrey",
+          "url": "https://github.com/lizthegrey"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/6016937?s=40&v=4",
+          "name": "amstedy",
+          "url": "https://github.com/amstedy"
+        }
+      ]
+    },
+    {
+      "title": "pq-code-package/mlkem-native",
+      "url": "https://github.com/pq-code-package/mlkem-native",
+      "description": "Secure, fast, and portable C90 implementation of ML-KEM / FIPS 203",
+      "language": "Assembly",
+      "languageColor": "#6E4C13",
+      "stars": "295",
+      "forks": "94",
+      "addStars": "13",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/26892988?s=40&v=4",
+          "name": "hanno-becker",
+          "url": "https://github.com/hanno-becker"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/3984960?s=40&v=4",
+          "name": "mkannwischer",
+          "url": "https://github.com/mkannwischer"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/71467552?s=40&v=4",
+          "name": "oqs-bot",
+          "url": "https://github.com/oqs-bot"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/15379156?s=40&v=4",
+          "name": "potsrevennil",
+          "url": "https://github.com/potsrevennil"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/22537733?s=40&v=4",
+          "name": "rod-chapman",
+          "url": "https://github.com/rod-chapman"
+        }
+      ]
+    },
+    {
+      "title": "supranational/blst",
+      "url": "https://github.com/supranational/blst",
+      "description": "Multilingual BLS12-381 signature library",
+      "language": "Assembly",
+      "languageColor": "#6E4C13",
+      "stars": "584",
+      "forks": "243",
+      "addStars": "2",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/9038069?s=40&v=4",
+          "name": "dot-asm",
+          "url": "https://github.com/dot-asm"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/48062869?s=40&v=4",
+          "name": "simonatsn",
+          "url": "https://github.com/simonatsn"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/52000714?s=40&v=4",
+          "name": "sean-sn",
+          "url": "https://github.com/sean-sn"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/27878213?s=40&v=4",
+          "name": "kirk-baird",
+          "url": "https://github.com/kirk-baird"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/48074482?s=40&v=4",
+          "name": "hellosupranational",
+          "url": "https://github.com/hellosupranational"
+        }
+      ]
+    },
+    {
+      "title": "riscv-software-src/riscv-tests",
+      "url": "https://github.com/riscv-software-src/riscv-tests",
+      "description": "",
+      "language": "Assembly",
+      "languageColor": "#6E4C13",
+      "stars": "1,280",
+      "forks": "577",
+      "addStars": "4",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/16123885?s=40&v=4",
+          "name": "timsifive",
+          "url": "https://github.com/timsifive"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1031106?s=40&v=4",
+          "name": "aswaterman",
+          "url": "https://github.com/aswaterman"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/703957?s=40&v=4",
+          "name": "yunsup",
+          "url": "https://github.com/yunsup"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/17858596?s=40&v=4",
+          "name": "mwachs5",
+          "url": "https://github.com/mwachs5"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1383006?s=40&v=4",
+          "name": "palmer-dabbelt",
+          "url": "https://github.com/palmer-dabbelt"
         }
       ]
     },
@@ -333,7 +540,7 @@
       "description": "Project Mu UEFI Ports for ARM64-Based Devices",
       "language": "Assembly",
       "languageColor": "#6E4C13",
-      "stars": "667",
+      "stars": "668",
       "forks": "394",
       "addStars": "17",
       "contributors": [
@@ -360,214 +567,39 @@
       ]
     },
     {
-      "title": "apache/arrow-go",
-      "url": "https://github.com/apache/arrow-go",
-      "description": "Official Go implementation of Apache Arrow",
+      "title": "BLAKE3-team/BLAKE3",
+      "url": "https://github.com/BLAKE3-team/BLAKE3",
+      "description": "the official Rust and C implementations of the BLAKE3 cryptographic hash function",
       "language": "Assembly",
       "languageColor": "#6E4C13",
-      "stars": "432",
-      "forks": "208",
-      "addStars": "2",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/555095?s=40&v=4",
-          "name": "zeroshade",
-          "url": "https://github.com/zeroshade"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/38443830?s=40&v=4",
-          "name": "fallintoplace",
-          "url": "https://github.com/fallintoplace"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/12689177?s=40&v=4",
-          "name": "hcrosse",
-          "url": "https://github.com/hcrosse"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1070920?s=40&v=4",
-          "name": "sbinet",
-          "url": "https://github.com/sbinet"
-        }
-      ]
-    },
-    {
-      "title": "pq-code-package/mlkem-native",
-      "url": "https://github.com/pq-code-package/mlkem-native",
-      "description": "Secure, fast, and portable C90 implementation of ML-KEM / FIPS 203",
-      "language": "Assembly",
-      "languageColor": "#6E4C13",
-      "stars": "294",
-      "forks": "94",
+      "stars": "6,580",
+      "forks": "504",
       "addStars": "13",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/26892988?s=40&v=4",
-          "name": "hanno-becker",
-          "url": "https://github.com/hanno-becker"
+          "avatar": "https://avatars.githubusercontent.com/u/860932?s=40&v=4",
+          "name": "oconnor663",
+          "url": "https://github.com/oconnor663"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/3984960?s=40&v=4",
-          "name": "mkannwischer",
-          "url": "https://github.com/mkannwischer"
+          "avatar": "https://avatars.githubusercontent.com/u/1407263?s=40&v=4",
+          "name": "sneves",
+          "url": "https://github.com/sneves"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/71467552?s=40&v=4",
-          "name": "oqs-bot",
-          "url": "https://github.com/oqs-bot"
+          "avatar": "https://avatars.githubusercontent.com/u/3204810?s=40&v=4",
+          "name": "veorq",
+          "url": "https://github.com/veorq"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/15379156?s=40&v=4",
-          "name": "potsrevennil",
-          "url": "https://github.com/potsrevennil"
+          "avatar": "https://avatars.githubusercontent.com/u/5796962?s=40&v=4",
+          "name": "BurningEnlightenment",
+          "url": "https://github.com/BurningEnlightenment"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/22537733?s=40&v=4",
-          "name": "rod-chapman",
-          "url": "https://github.com/rod-chapman"
-        }
-      ]
-    },
-    {
-      "title": "riscv-software-src/riscv-tests",
-      "url": "https://github.com/riscv-software-src/riscv-tests",
-      "description": "",
-      "language": "Assembly",
-      "languageColor": "#6E4C13",
-      "stars": "1,280",
-      "forks": "578",
-      "addStars": "4",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/16123885?s=40&v=4",
-          "name": "timsifive",
-          "url": "https://github.com/timsifive"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1031106?s=40&v=4",
-          "name": "aswaterman",
-          "url": "https://github.com/aswaterman"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/703957?s=40&v=4",
-          "name": "yunsup",
-          "url": "https://github.com/yunsup"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/17858596?s=40&v=4",
-          "name": "mwachs5",
-          "url": "https://github.com/mwachs5"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1383006?s=40&v=4",
-          "name": "palmer-dabbelt",
-          "url": "https://github.com/palmer-dabbelt"
-        }
-      ]
-    },
-    {
-      "title": "minio/minlz",
-      "url": "https://github.com/minio/minlz",
-      "description": "MinLZ is a LZ77 compressor, focused on realtime data compression",
-      "language": "Assembly",
-      "languageColor": "#6E4C13",
-      "stars": "198",
-      "forks": "23",
-      "addStars": "1",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/5663952?s=40&v=4",
-          "name": "klauspost",
-          "url": "https://github.com/klauspost"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/614704?s=40&v=4",
-          "name": "lizthegrey",
-          "url": "https://github.com/lizthegrey"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/6016937?s=40&v=4",
-          "name": "amstedy",
-          "url": "https://github.com/amstedy"
-        }
-      ]
-    },
-    {
-      "title": "86Box/roms",
-      "url": "https://github.com/86Box/roms",
-      "description": "ROMs for the 86Box emulator. For development versions of 86Box, the recommended way to use this repository is to clone it instead of downloading the tagged releases.",
-      "language": "Assembly",
-      "languageColor": "#6E4C13",
-      "stars": "765",
-      "forks": "167",
-      "addStars": "5",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/10365853?s=40&v=4",
-          "name": "OBattler",
-          "url": "https://github.com/OBattler"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/185547947?s=40&v=4",
-          "name": "sentogahara",
-          "url": "https://github.com/sentogahara"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/9269715?s=40&v=4",
-          "name": "TC1995",
-          "url": "https://github.com/TC1995"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/3143407?s=40&v=4",
-          "name": "jriwanek",
-          "url": "https://github.com/jriwanek"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/121191375?s=40&v=4",
-          "name": "toggo9",
-          "url": "https://github.com/toggo9"
-        }
-      ]
-    },
-    {
-      "title": "supranational/blst",
-      "url": "https://github.com/supranational/blst",
-      "description": "Multilingual BLS12-381 signature library",
-      "language": "Assembly",
-      "languageColor": "#6E4C13",
-      "stars": "584",
-      "forks": "243",
-      "addStars": "2",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/9038069?s=40&v=4",
-          "name": "dot-asm",
-          "url": "https://github.com/dot-asm"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/48062869?s=40&v=4",
-          "name": "simonatsn",
-          "url": "https://github.com/simonatsn"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/52000714?s=40&v=4",
-          "name": "sean-sn",
-          "url": "https://github.com/sean-sn"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/27878213?s=40&v=4",
-          "name": "kirk-baird",
-          "url": "https://github.com/kirk-baird"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/48074482?s=40&v=4",
-          "name": "hellosupranational",
-          "url": "https://github.com/hellosupranational"
+          "avatar": "https://avatars.githubusercontent.com/u/13936020?s=40&v=4",
+          "name": "mkrupcale",
+          "url": "https://github.com/mkrupcale"
         }
       ]
     },
@@ -642,43 +674,6 @@
           "avatar": "https://avatars.githubusercontent.com/u/70773?s=40&v=4",
           "name": "pauloscustodio",
           "url": "https://github.com/pauloscustodio"
-        }
-      ]
-    },
-    {
-      "title": "pret/pokecrystal",
-      "url": "https://github.com/pret/pokecrystal",
-      "description": "Disassembly of Pokémon Crystal",
-      "language": "Assembly",
-      "languageColor": "#6E4C13",
-      "stars": "2,573",
-      "forks": "1,013",
-      "addStars": "3",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1654211?s=40&v=4",
-          "name": "yenatch",
-          "url": "https://github.com/yenatch"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/35663410?s=40&v=4",
-          "name": "Rangi42",
-          "url": "https://github.com/Rangi42"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/101238?s=40&v=4",
-          "name": "kanzure",
-          "url": "https://github.com/kanzure"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1761576?s=40&v=4",
-          "name": "roukaour",
-          "url": "https://github.com/roukaour"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1895773?s=40&v=4",
-          "name": "PikalaxALT",
-          "url": "https://github.com/PikalaxALT"
         }
       ]
     }
