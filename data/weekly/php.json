@@ -2,7 +2,7 @@
   "title": "GitHub Php Languages Weekly Trending",
   "description": "Weekly Trending of Php Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Fri, 18 Dec 2026 01:05:17 GMT",
+  "pubDate": "Fri, 18 Dec 2026 07:10:22 GMT",
   "items": [
     {
       "title": "invoiceninja/invoiceninja",
@@ -10,8 +10,8 @@
       "description": "A source-available invoice, quote, project and time-tracking app built with Laravel",
       "language": "PHP",
       "languageColor": "#4F5D95",
-      "stars": "10,739",
-      "forks": "2,862",
+      "stars": "10,740",
+      "forks": "2,865",
       "addStars": "79",
       "contributors": [
         {
@@ -47,8 +47,8 @@
       "description": "Personal CRM and backend for your agents. Remember everything about your friends, family and business relationships.",
       "language": "PHP",
       "languageColor": "#4F5D95",
-      "stars": "26,091",
-      "forks": "2,661",
+      "stars": "26,093",
+      "forks": "2,663",
       "addStars": "102",
       "contributors": [
         {
@@ -121,7 +121,7 @@
       "description": "SuiteCRM - Open source CRM for the world",
       "language": "PHP",
       "languageColor": "#4F5D95",
-      "stars": "5,922",
+      "stars": "5,924",
       "forks": "2,457",
       "addStars": "18",
       "contributors": [
@@ -159,7 +159,7 @@
       "language": "PHP",
       "languageColor": "#4F5D95",
       "stars": "1,022",
-      "forks": "682",
+      "forks": "684",
       "addStars": "8",
       "contributors": [
         {
@@ -264,7 +264,7 @@
       "description": "☁️ Nextcloud server, a safe home for all your data",
       "language": "PHP",
       "languageColor": "#4F5D95",
-      "stars": "37,886",
+      "stars": "37,887",
       "forks": "5,491",
       "addStars": "118",
       "contributors": [
@@ -296,13 +296,45 @@
       ]
     },
     {
+      "title": "PHPMailer/PHPMailer",
+      "url": "https://github.com/PHPMailer/PHPMailer",
+      "description": "The classic email sending library for PHP",
+      "language": "PHP",
+      "languageColor": "#4F5D95",
+      "stars": "22,363",
+      "forks": "9,753",
+      "addStars": "8",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81561?s=40&v=4",
+          "name": "Synchro",
+          "url": "https://github.com/Synchro"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/663378?s=40&v=4",
+          "name": "jrfnl",
+          "url": "https://github.com/jrfnl"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/84076?s=40&v=4",
+          "name": "jimjag",
+          "url": "https://github.com/jimjag"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/224787?s=40&v=4",
+          "name": "SirLouen",
+          "url": "https://github.com/SirLouen"
+        }
+      ]
+    },
+    {
       "title": "danielmiessler/SecLists",
       "url": "https://github.com/danielmiessler/SecLists",
       "description": "SecLists is the security tester's companion. It's a collection of multiple types of lists used during security assessments, collected in one place. List types include usernames, passwords, URLs, sensitive data patterns, fuzzing payloads, web shells, and many more.",
       "language": "PHP",
       "languageColor": "#4F5D95",
-      "stars": "75,383",
-      "forks": "25,207",
+      "stars": "75,388",
+      "forks": "25,211",
       "addStars": "162",
       "contributors": [
         {
@@ -333,7 +365,7 @@
       "description": "个人发卡源码，发卡系统，二次元发卡系统，二次元发卡源码，发卡程序，动漫发卡，PHP发卡源码，异次元发卡",
       "language": "PHP",
       "languageColor": "#4F5D95",
-      "stars": "6,128",
+      "stars": "6,130",
       "forks": "1,172",
       "addStars": "73",
       "contributors": [
@@ -439,8 +471,8 @@
       "description": "Kanban project management software",
       "language": "PHP",
       "languageColor": "#4F5D95",
-      "stars": "10,015",
-      "forks": "2,039",
+      "stars": "10,017",
+      "forks": "2,040",
       "addStars": "20",
       "contributors": [
         {
@@ -471,8 +503,8 @@
       "description": "MISP (core software) - Open Source Threat Intelligence and Sharing Platform",
       "language": "PHP",
       "languageColor": "#4F5D95",
-      "stars": "6,791",
-      "forks": "1,712",
+      "stars": "6,794",
+      "forks": "1,714",
       "addStars": "26",
       "contributors": [
         {
@@ -508,8 +540,8 @@
       "description": "The Symfony PHP framework",
       "language": "PHP",
       "languageColor": "#4F5D95",
-      "stars": "31,469",
-      "forks": "9,994",
+      "stars": "31,470",
+      "forks": "9,995",
       "addStars": "20",
       "contributors": [
         {
@@ -582,7 +614,7 @@
       "description": "Free and Open Source ERP software",
       "language": "PHP",
       "languageColor": "#4F5D95",
-      "stars": "12,467",
+      "stars": "12,468",
       "forks": "668",
       "addStars": "64",
       "contributors": [
@@ -620,7 +652,7 @@
       "language": "PHP",
       "languageColor": "#4F5D95",
       "stars": "3,490",
-      "forks": "1,230",
+      "forks": "1,231",
       "addStars": "4",
       "contributors": [
         {
@@ -656,8 +688,8 @@
       "description": "Open Source eCommerce & Multi-Vendor Marketplace Platform Built with Laravel for Enterprise-Scale Commerce, Supporting 10M+ SKUs",
       "language": "PHP",
       "languageColor": "#4F5D95",
-      "stars": "28,565",
-      "forks": "3,434",
+      "stars": "28,567",
+      "forks": "3,435",
       "addStars": "50",
       "contributors": [
         {
@@ -731,7 +763,7 @@
       "language": "PHP",
       "languageColor": "#4F5D95",
       "stars": "10,640",
-      "forks": "10,675",
+      "forks": "10,674",
       "addStars": "17",
       "contributors": [
         {
