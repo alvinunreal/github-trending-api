@@ -2,7 +2,7 @@
   "title": "GitHub Lua Languages Monthly Trending",
   "description": "Monthly Trending of Lua Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Fri, 18 Dec 2026 07:10:22 GMT",
+  "pubDate": "Fri, 18 Dec 2026 13:06:47 GMT",
   "items": [
     {
       "title": "Flowseal/zapret-discord-youtube",
@@ -10,7 +10,7 @@
       "description": "",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": "38,223",
+      "stars": "38,239",
       "forks": "2,857",
       "addStars": "2,056",
       "contributors": [
@@ -42,76 +42,12 @@
       ]
     },
     {
-      "title": "folke/lazy.nvim",
-      "url": "https://github.com/folke/lazy.nvim",
-      "description": "💤 A modern plugin manager for Neovim",
-      "language": "Lua",
-      "languageColor": "#000080",
-      "stars": "21,884",
-      "forks": "679",
-      "addStars": "303",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/292349?s=40&v=4",
-          "name": "folke",
-          "url": "https://github.com/folke"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81827001?s=40&v=4",
-          "name": "max397574",
-          "url": "https://github.com/max397574"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/20475201?s=40&v=4",
-          "name": "tsakirist",
-          "url": "https://github.com/tsakirist"
-        }
-      ]
-    },
-    {
-      "title": "koreader/koreader",
-      "url": "https://github.com/koreader/koreader",
-      "description": "An ebook reader application supporting PDF, DjVu, EPUB, FB2 and many more formats, running on Cervantes, Kindle, Kobo, PocketBook and Android devices",
-      "language": "Lua",
-      "languageColor": "#000080",
-      "stars": "31,867",
-      "forks": "2,105",
-      "addStars": "761",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/670302?s=40&v=4",
-          "name": "houqp",
-          "url": "https://github.com/houqp"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/751535?s=40&v=4",
-          "name": "chrox",
-          "url": "https://github.com/chrox"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/202757?s=40&v=4",
-          "name": "Frenzie",
-          "url": "https://github.com/Frenzie"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/111974?s=40&v=4",
-          "name": "NiLuJe",
-          "url": "https://github.com/NiLuJe"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/24273478?s=40&v=4",
-          "name": "poire-z",
-          "url": "https://github.com/poire-z"
-        }
-      ]
-    },
-    {
       "title": "iDvel/rime-ice",
       "url": "https://github.com/iDvel/rime-ice",
       "description": "Rime 配置：雾凇拼音 | 长期维护的简体词库",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": "20,758",
+      "stars": "20,763",
       "forks": "1,222",
       "addStars": "592",
       "contributors": [
@@ -134,6 +70,33 @@
           "avatar": "https://avatars.githubusercontent.com/u/153287866?s=40&v=4",
           "name": "hegotit",
           "url": "https://github.com/hegotit"
+        }
+      ]
+    },
+    {
+      "title": "folke/lazy.nvim",
+      "url": "https://github.com/folke/lazy.nvim",
+      "description": "💤 A modern plugin manager for Neovim",
+      "language": "Lua",
+      "languageColor": "#000080",
+      "stars": "21,883",
+      "forks": "679",
+      "addStars": "303",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/292349?s=40&v=4",
+          "name": "folke",
+          "url": "https://github.com/folke"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81827001?s=40&v=4",
+          "name": "max397574",
+          "url": "https://github.com/max397574"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/20475201?s=40&v=4",
+          "name": "tsakirist",
+          "url": "https://github.com/tsakirist"
         }
       ]
     },
@@ -165,13 +128,50 @@
       ]
     },
     {
+      "title": "koreader/koreader",
+      "url": "https://github.com/koreader/koreader",
+      "description": "An ebook reader application supporting PDF, DjVu, EPUB, FB2 and many more formats, running on Cervantes, Kindle, Kobo, PocketBook and Android devices",
+      "language": "Lua",
+      "languageColor": "#000080",
+      "stars": "31,875",
+      "forks": "2,105",
+      "addStars": "761",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/670302?s=40&v=4",
+          "name": "houqp",
+          "url": "https://github.com/houqp"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/751535?s=40&v=4",
+          "name": "chrox",
+          "url": "https://github.com/chrox"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/202757?s=40&v=4",
+          "name": "Frenzie",
+          "url": "https://github.com/Frenzie"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/111974?s=40&v=4",
+          "name": "NiLuJe",
+          "url": "https://github.com/NiLuJe"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/24273478?s=40&v=4",
+          "name": "poire-z",
+          "url": "https://github.com/poire-z"
+        }
+      ]
+    },
+    {
       "title": "PathOfBuildingCommunity/PathOfBuilding-PoE2",
       "url": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2",
       "description": "",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": "2,320",
-      "forks": "642",
+      "stars": "2,326",
+      "forks": "646",
       "addStars": "383",
       "contributors": [
         {
@@ -298,7 +298,7 @@
       "description": "Offline build planner for Path of Exile.",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": "5,612",
+      "stars": "5,613",
       "forks": "2,502",
       "addStars": "99",
       "contributors": [
@@ -336,7 +336,7 @@
       "language": "Lua",
       "languageColor": "#000080",
       "stars": "19,968",
-      "forks": "984",
+      "forks": "985",
       "addStars": "257",
       "contributors": [
         {
@@ -404,181 +404,6 @@
       ]
     },
     {
-      "title": "PortsMaster/PortMaster-New",
-      "url": "https://github.com/PortsMaster/PortMaster-New",
-      "description": "New PortMaster repo",
-      "language": "Lua",
-      "languageColor": "#000080",
-      "stars": "457",
-      "forks": "311",
-      "addStars": "51",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/9858145?s=40&v=4",
-          "name": "tabreturn",
-          "url": "https://github.com/tabreturn"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/7762208?s=40&v=4",
-          "name": "Cebion",
-          "url": "https://github.com/Cebion"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/4617076?s=40&v=4",
-          "name": "kloptops",
-          "url": "https://github.com/kloptops"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/172666798?s=40&v=4",
-          "name": "smiluredev",
-          "url": "https://github.com/smiluredev"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/143072466?s=40&v=4",
-          "name": "Ganimoth",
-          "url": "https://github.com/Ganimoth"
-        }
-      ]
-    },
-    {
-      "title": "Questie/Questie",
-      "url": "https://github.com/Questie/Questie",
-      "description": "Questie: The WoW Classic quest helper",
-      "language": "Lua",
-      "languageColor": "#000080",
-      "stars": "1,189",
-      "forks": "444",
-      "addStars": "30",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1155017?s=40&v=4",
-          "name": "Cabro",
-          "url": "https://github.com/Cabro"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/8261057?s=40&v=4",
-          "name": "Logonz",
-          "url": "https://github.com/Logonz"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/170130800?s=40&v=4",
-          "name": "coldpasta123",
-          "url": "https://github.com/coldpasta123"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/67269448?s=40&v=4",
-          "name": "anon1231823",
-          "url": "https://github.com/anon1231823"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/9335832?s=40&v=4",
-          "name": "AeroScripts",
-          "url": "https://github.com/AeroScripts"
-        }
-      ]
-    },
-    {
-      "title": "apache/apisix",
-      "url": "https://github.com/apache/apisix",
-      "description": "The Cloud-Native API Gateway and AI Gateway",
-      "language": "Lua",
-      "languageColor": "#000080",
-      "stars": "17,447",
-      "forks": "3,040",
-      "addStars": "134",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/4161644?s=40&v=4",
-          "name": "spacewander",
-          "url": "https://github.com/spacewander"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/6814606?s=40&v=4",
-          "name": "membphis",
-          "url": "https://github.com/membphis"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/61597896?s=40&v=4",
-          "name": "shreemaan-abhishek",
-          "url": "https://github.com/shreemaan-abhishek"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/26448043?s=40&v=4",
-          "name": "moonming",
-          "url": "https://github.com/moonming"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/22141303?s=40&v=4",
-          "name": "nic-6443",
-          "url": "https://github.com/nic-6443"
-        }
-      ]
-    },
-    {
-      "title": "amzxyz/rime-wanxiang",
-      "url": "https://github.com/amzxyz/rime-wanxiang",
-      "description": "「万象拼音」：把算法留在幕后，把纯粹还给指尖，用更优质的数据，接管你的候选。",
-      "language": "Lua",
-      "languageColor": "#000080",
-      "stars": "5,392",
-      "forks": "185",
-      "addStars": "292",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/129564993?s=40&v=4",
-          "name": "amzxyz",
-          "url": "https://github.com/amzxyz"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/97453940?s=40&v=4",
-          "name": "ShiningYangYXN",
-          "url": "https://github.com/ShiningYangYXN"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/56880674?s=40&v=4",
-          "name": "yuanz-12",
-          "url": "https://github.com/yuanz-12"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/295119686?s=40&v=4",
-          "name": "shoudaoshuangpin",
-          "url": "https://github.com/shoudaoshuangpin"
-        }
-      ]
-    },
-    {
-      "title": "LazyVim/LazyVim",
-      "url": "https://github.com/LazyVim/LazyVim",
-      "description": "Neovim config for the lazy",
-      "language": "Lua",
-      "languageColor": "#000080",
-      "stars": "28,014",
-      "forks": "1,841",
-      "addStars": "182",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/292349?s=40&v=4",
-          "name": "folke",
-          "url": "https://github.com/folke"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/12776461?s=40&v=4",
-          "name": "dpetka2001",
-          "url": "https://github.com/dpetka2001"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/29718261?s=40&v=4",
-          "name": "amaanq",
-          "url": "https://github.com/amaanq"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/8222059?s=40&v=4",
-          "name": "rubiin",
-          "url": "https://github.com/rubiin"
-        }
-      ]
-    },
-    {
       "title": "folke/tokyonight.nvim",
       "url": "https://github.com/folke/tokyonight.nvim",
       "description": "🏙 A clean, dark Neovim theme written in Lua, with support for lsp, treesitter and lots of plugins. Includes additional themes for Kitty, Alacritty, iTerm and Fish.",
@@ -611,13 +436,178 @@
       ]
     },
     {
+      "title": "apache/apisix",
+      "url": "https://github.com/apache/apisix",
+      "description": "The Cloud-Native API Gateway and AI Gateway",
+      "language": "Lua",
+      "languageColor": "#000080",
+      "stars": "17,449",
+      "forks": "3,040",
+      "addStars": "134",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/4161644?s=40&v=4",
+          "name": "spacewander",
+          "url": "https://github.com/spacewander"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/6814606?s=40&v=4",
+          "name": "membphis",
+          "url": "https://github.com/membphis"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/61597896?s=40&v=4",
+          "name": "shreemaan-abhishek",
+          "url": "https://github.com/shreemaan-abhishek"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/26448043?s=40&v=4",
+          "name": "moonming",
+          "url": "https://github.com/moonming"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/22141303?s=40&v=4",
+          "name": "nic-6443",
+          "url": "https://github.com/nic-6443"
+        }
+      ]
+    },
+    {
+      "title": "PortsMaster/PortMaster-New",
+      "url": "https://github.com/PortsMaster/PortMaster-New",
+      "description": "New PortMaster repo",
+      "language": "Lua",
+      "languageColor": "#000080",
+      "stars": "456",
+      "forks": "311",
+      "addStars": "51",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/9858145?s=40&v=4",
+          "name": "tabreturn",
+          "url": "https://github.com/tabreturn"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/7762208?s=40&v=4",
+          "name": "Cebion",
+          "url": "https://github.com/Cebion"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/4617076?s=40&v=4",
+          "name": "kloptops",
+          "url": "https://github.com/kloptops"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/172666798?s=40&v=4",
+          "name": "smiluredev",
+          "url": "https://github.com/smiluredev"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/143072466?s=40&v=4",
+          "name": "Ganimoth",
+          "url": "https://github.com/Ganimoth"
+        }
+      ]
+    },
+    {
+      "title": "amzxyz/rime-wanxiang",
+      "url": "https://github.com/amzxyz/rime-wanxiang",
+      "description": "「万象拼音」：把算法留在幕后，把纯粹还给指尖，用更优质的数据，接管你的候选。",
+      "language": "Lua",
+      "languageColor": "#000080",
+      "stars": "5,396",
+      "forks": "185",
+      "addStars": "292",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/129564993?s=40&v=4",
+          "name": "amzxyz",
+          "url": "https://github.com/amzxyz"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/97453940?s=40&v=4",
+          "name": "ShiningYangYXN",
+          "url": "https://github.com/ShiningYangYXN"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/56880674?s=40&v=4",
+          "name": "yuanz-12",
+          "url": "https://github.com/yuanz-12"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/295119686?s=40&v=4",
+          "name": "shoudaoshuangpin",
+          "url": "https://github.com/shoudaoshuangpin"
+        }
+      ]
+    },
+    {
+      "title": "LazyVim/LazyVim",
+      "url": "https://github.com/LazyVim/LazyVim",
+      "description": "Neovim config for the lazy",
+      "language": "Lua",
+      "languageColor": "#000080",
+      "stars": "28,017",
+      "forks": "1,841",
+      "addStars": "182",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/292349?s=40&v=4",
+          "name": "folke",
+          "url": "https://github.com/folke"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/12776461?s=40&v=4",
+          "name": "dpetka2001",
+          "url": "https://github.com/dpetka2001"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/29718261?s=40&v=4",
+          "name": "amaanq",
+          "url": "https://github.com/amaanq"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/8222059?s=40&v=4",
+          "name": "rubiin",
+          "url": "https://github.com/rubiin"
+        }
+      ]
+    },
+    {
+      "title": "Automaat/lightroom-mcp",
+      "url": "https://github.com/Automaat/lightroom-mcp",
+      "description": "MCP server for Adobe Lightroom Classic",
+      "language": "Lua",
+      "languageColor": "#000080",
+      "stars": "291",
+      "forks": "59",
+      "addStars": "71",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/9156357?s=40&v=4",
+          "name": "Automaat",
+          "url": "https://github.com/Automaat"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/7157790?s=40&v=4",
+          "name": "mpearon",
+          "url": "https://github.com/mpearon"
+        }
+      ]
+    },
+    {
       "title": "MeanderingProgrammer/render-markdown.nvim",
       "url": "https://github.com/MeanderingProgrammer/render-markdown.nvim",
       "description": "Improve viewing Markdown in Neovim",
       "language": "Lua",
       "languageColor": "#000080",
       "stars": "5,338",
-      "forks": "164",
+      "forks": "165",
       "addStars": "97",
       "contributors": [
         {
@@ -644,33 +634,6 @@
           "avatar": "https://avatars.githubusercontent.com/u/3357792?s=40&v=4",
           "name": "Zeioth",
           "url": "https://github.com/Zeioth"
-        }
-      ]
-    },
-    {
-      "title": "Automaat/lightroom-mcp",
-      "url": "https://github.com/Automaat/lightroom-mcp",
-      "description": "MCP server for Adobe Lightroom Classic",
-      "language": "Lua",
-      "languageColor": "#000080",
-      "stars": "288",
-      "forks": "59",
-      "addStars": "71",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/9156357?s=40&v=4",
-          "name": "Automaat",
-          "url": "https://github.com/Automaat"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/7157790?s=40&v=4",
-          "name": "mpearon",
-          "url": "https://github.com/mpearon"
         }
       ]
     },

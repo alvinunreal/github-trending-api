@@ -2,7 +2,7 @@
   "title": "GitHub Cmake Languages Monthly Trending",
   "description": "Monthly Trending of Cmake Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Fri, 18 Dec 2026 07:10:22 GMT",
+  "pubDate": "Fri, 18 Dec 2026 13:06:47 GMT",
   "items": [
     {
       "title": "microsoft/vcpkg",
@@ -11,7 +11,7 @@
       "language": "CMake",
       "languageColor": "#DA3434",
       "stars": "27,674",
-      "forks": "7,867",
+      "forks": "7,868",
       "addStars": "94",
       "contributors": [
         {
@@ -47,7 +47,7 @@
       "description": "CMake-based MinGW-w64 Cross Toolchain",
       "language": "CMake",
       "languageColor": "#DA3434",
-      "stars": "1,957",
+      "stars": "1,958",
       "forks": "294",
       "addStars": "74",
       "contributors": [
@@ -106,6 +106,38 @@
       ]
     },
     {
+      "title": "minecraft-linux/mcpelauncher-manifest",
+      "url": "https://github.com/minecraft-linux/mcpelauncher-manifest",
+      "description": "The main repository for the Linux and Mac OS Bedrock edition Minecraft launcher.",
+      "language": "CMake",
+      "languageColor": "#DA3434",
+      "stars": "1,741",
+      "forks": "147",
+      "addStars": "26",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/5191659?s=40&v=4",
+          "name": "MCMrARM",
+          "url": "https://github.com/MCMrARM"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/44845461?s=40&v=4",
+          "name": "ChristopherHX",
+          "url": "https://github.com/ChristopherHX"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/85067619?s=40&v=4",
+          "name": "GameParrot",
+          "url": "https://github.com/GameParrot"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/42083774?s=40&v=4",
+          "name": "0xCatPKG",
+          "url": "https://github.com/0xCatPKG"
+        }
+      ]
+    },
+    {
       "title": "KiCad/kicad-footprints",
       "url": "https://github.com/KiCad/kicad-footprints",
       "description": "Official KiCad Footprint Libraries for Kicad version 5",
@@ -139,38 +171,6 @@
           "avatar": "https://avatars.githubusercontent.com/u/25547797?s=40&v=4",
           "name": "Misca1234",
           "url": "https://github.com/Misca1234"
-        }
-      ]
-    },
-    {
-      "title": "minecraft-linux/mcpelauncher-manifest",
-      "url": "https://github.com/minecraft-linux/mcpelauncher-manifest",
-      "description": "The main repository for the Linux and Mac OS Bedrock edition Minecraft launcher.",
-      "language": "CMake",
-      "languageColor": "#DA3434",
-      "stars": "1,742",
-      "forks": "146",
-      "addStars": "26",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/5191659?s=40&v=4",
-          "name": "MCMrARM",
-          "url": "https://github.com/MCMrARM"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/44845461?s=40&v=4",
-          "name": "ChristopherHX",
-          "url": "https://github.com/ChristopherHX"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/85067619?s=40&v=4",
-          "name": "GameParrot",
-          "url": "https://github.com/GameParrot"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/42083774?s=40&v=4",
-          "name": "0xCatPKG",
-          "url": "https://github.com/0xCatPKG"
         }
       ]
     }

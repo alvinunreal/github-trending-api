@@ -2,7 +2,7 @@
   "title": "GitHub Batchfile Languages Monthly Trending",
   "description": "Monthly Trending of Batchfile Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Fri, 18 Dec 2026 07:10:22 GMT",
+  "pubDate": "Fri, 18 Dec 2026 13:06:47 GMT",
   "items": [
     {
       "title": "pal1000/mesa-dist-win",
@@ -10,7 +10,7 @@
       "description": "Pre-built Mesa3D drivers for Windows",
       "language": "Batchfile",
       "languageColor": "#C1F12E",
-      "stars": "1,467",
+      "stars": "1,468",
       "forks": "112",
       "addStars": "24",
       "contributors": [
@@ -64,12 +64,49 @@
       ]
     },
     {
+      "title": "CesiumGS/3d-tiles",
+      "url": "https://github.com/CesiumGS/3d-tiles",
+      "description": "Specification for streaming massive heterogeneous 3D geospatial datasets 🌎",
+      "language": "Batchfile",
+      "languageColor": "#C1F12E",
+      "stars": "2,667",
+      "forks": "502",
+      "addStars": "25",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/782098?s=40&v=4",
+          "name": "pjcozzi",
+          "url": "https://github.com/pjcozzi"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/915398?s=40&v=4",
+          "name": "lilleyse",
+          "url": "https://github.com/lilleyse"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/5597569?s=40&v=4",
+          "name": "javagl",
+          "url": "https://github.com/javagl"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/2489570?s=40&v=4",
+          "name": "lasalvavida",
+          "url": "https://github.com/lasalvavida"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/4439461?s=40&v=4",
+          "name": "ggetz",
+          "url": "https://github.com/ggetz"
+        }
+      ]
+    },
+    {
       "title": "ionuttbara/windows-defender-remover",
       "url": "https://github.com/ionuttbara/windows-defender-remover",
       "description": "A tool which is uses to remove Windows Defender in Windows 8.x, Windows 10 (every version) and Windows 11.",
       "language": "Batchfile",
       "languageColor": "#C1F12E",
-      "stars": "8,879",
+      "stars": "8,880",
       "forks": "554",
       "addStars": "206",
       "contributors": [
@@ -138,7 +175,7 @@
       "description": "一个纯净、强大、优雅的WinPE",
       "language": "Batchfile",
       "languageColor": "#C1F12E",
-      "stars": "2,411",
+      "stars": "2,412",
       "forks": "166",
       "addStars": "69",
       "contributors": [
@@ -151,6 +188,28 @@
           "avatar": "https://avatars.githubusercontent.com/u/46107264?s=40&v=4",
           "name": "shinpei710",
           "url": "https://github.com/shinpei710"
+        }
+      ]
+    },
+    {
+      "title": "xxmichibxx/Batch-CIA-3DS-Decryptor-Redux",
+      "url": "https://github.com/xxmichibxx/Batch-CIA-3DS-Decryptor-Redux",
+      "description": "Decrypting Nintendo 3DS games and applications (.3ds, .cia)",
+      "language": "Batchfile",
+      "languageColor": "#C1F12E",
+      "stars": "493",
+      "forks": "34",
+      "addStars": "29",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/14089929?s=40&v=4",
+          "name": "xxmichibxx",
+          "url": "https://github.com/xxmichibxx"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/102423466?s=40&v=4",
+          "name": "50t0r25",
+          "url": "https://github.com/50t0r25"
         }
       ]
     },
@@ -188,28 +247,6 @@
           "avatar": "https://avatars.githubusercontent.com/u/6711393?s=40&v=4",
           "name": "mpoulin",
           "url": "https://github.com/mpoulin"
-        }
-      ]
-    },
-    {
-      "title": "xxmichibxx/Batch-CIA-3DS-Decryptor-Redux",
-      "url": "https://github.com/xxmichibxx/Batch-CIA-3DS-Decryptor-Redux",
-      "description": "Decrypting Nintendo 3DS games and applications (.3ds, .cia)",
-      "language": "Batchfile",
-      "languageColor": "#C1F12E",
-      "stars": "493",
-      "forks": "34",
-      "addStars": "29",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/14089929?s=40&v=4",
-          "name": "xxmichibxx",
-          "url": "https://github.com/xxmichibxx"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/102423466?s=40&v=4",
-          "name": "50t0r25",
-          "url": "https://github.com/50t0r25"
         }
       ]
     }

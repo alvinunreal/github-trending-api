@@ -3,182 +3,7 @@
     <title>GitHub Rust Languages Weekly Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Weekly Trending of Rust Languages in GitHub</description>
-    <pubDate>Fri, 18 Dec 2026 07:10:22 GMT</pubDate>
-    <item>
-      <title>magnitudedev/magnitude</title>
-      <link>https://github.com/magnitudedev/magnitude</link>
-      <description>Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.</description>
-      <guid>https://github.com/magnitudedev/magnitude</guid>
-      <language>Rust</language>
-      <languageColor>#dea584</languageColor>
-      <stars>21,922</stars>
-      <forks>1,803</forks>
-      <addStars>5,835</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/28166244?s=40&amp;v=4</avatar>
-          <name>anerli</name>
-          <url>https://github.com/anerli</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/32600629?s=40&amp;v=4</avatar>
-          <name>thrgreenwald</name>
-          <url>https://github.com/thrgreenwald</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
-          <name>claude</name>
-          <url>https://github.com/claude</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/173187461?s=40&amp;v=4</avatar>
-          <name>RafaelK-F</name>
-          <url>https://github.com/RafaelK-F</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
-      <title>flectar/mail</title>
-      <link>https://github.com/flectar/mail</link>
-      <description>Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle.</description>
-      <guid>https://github.com/flectar/mail</guid>
-      <language>Rust</language>
-      <languageColor>#dea584</languageColor>
-      <stars>5,042</stars>
-      <forks>319</forks>
-      <addStars>1,178</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/15818451?s=40&amp;v=4</avatar>
-          <name>iamdarkle</name>
-          <url>https://github.com/iamdarkle</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/1499374?s=40&amp;v=4</avatar>
-          <name>springmin</name>
-          <url>https://github.com/springmin</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/1968736?s=40&amp;v=4</avatar>
-          <name>nickalie</name>
-          <url>https://github.com/nickalie</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/1607653?s=40&amp;v=4</avatar>
-          <name>weblate</name>
-          <url>https://github.com/weblate</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/95515188?s=40&amp;v=4</avatar>
-          <name>MoeShinX</name>
-          <url>https://github.com/MoeShinX</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
-      <title>AlexsJones/llmfit</title>
-      <link>https://github.com/AlexsJones/llmfit</link>
-      <description>Hundreds of models &amp; providers. One command to find what runs on your hardware.</description>
-      <guid>https://github.com/AlexsJones/llmfit</guid>
-      <language>Rust</language>
-      <languageColor>#dea584</languageColor>
-      <stars>41,496</stars>
-      <forks>2,730</forks>
-      <addStars>1,757</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/1235925?s=40&amp;v=4</avatar>
-          <name>AlexsJones</name>
-          <url>https://github.com/AlexsJones</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
-          <name>claude</name>
-          <url>https://github.com/claude</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/261414774?s=40&amp;v=4</avatar>
-          <name>three-foxes-in-a-trenchcoat</name>
-          <url>https://github.com/three-foxes-in-a-trenchcoat</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
-      <title>openai/codex</title>
-      <link>https://github.com/openai/codex</link>
-      <description>Coding agent that runs in your terminal</description>
-      <guid>https://github.com/openai/codex</guid>
-      <language>Rust</language>
-      <languageColor>#dea584</languageColor>
-      <stars>138,999</stars>
-      <forks>21,986</forks>
-      <addStars>1,223</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/230027070?s=40&amp;v=4</avatar>
-          <name>jif-oai</name>
-          <url>https://github.com/jif-oai</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/223546144?s=40&amp;v=4</avatar>
-          <name>etraut-openai</name>
-          <url>https://github.com/etraut-openai</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/655869?s=40&amp;v=4</avatar>
-          <name>bolinfest</name>
-          <url>https://github.com/bolinfest</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/219906144?s=40&amp;v=4</avatar>
-          <name>aibrahim-oai</name>
-          <url>https://github.com/aibrahim-oai</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/204937752?s=40&amp;v=4</avatar>
-          <name>pakrym-oai</name>
-          <url>https://github.com/pakrym-oai</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
-      <title>longbridge/gpui-kit</title>
-      <link>https://github.com/longbridge/gpui-kit</link>
-      <description>Rust GUI components for building fantastic cross-platform desktop application by using GPUI.</description>
-      <guid>https://github.com/longbridge/gpui-kit</guid>
-      <language>Rust</language>
-      <languageColor>#dea584</languageColor>
-      <stars>23,373</stars>
-      <forks>1,459</forks>
-      <addStars>1,068</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/5518?s=40&amp;v=4</avatar>
-          <name>huacnlee</name>
-          <url>https://github.com/huacnlee</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
-          <name>claude</name>
-          <url>https://github.com/claude</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/28998859?s=40&amp;v=4</avatar>
-          <name>madcodelife</name>
-          <url>https://github.com/madcodelife</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/151820093?s=40&amp;v=4</avatar>
-          <name>MSedgeMC</name>
-          <url>https://github.com/MSedgeMC</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/267193182?s=40&amp;v=4</avatar>
-          <name>codex</name>
-          <url>https://github.com/codex</url>
-        </contributor>
-      </contributors>
-    </item>
+    <pubDate>Fri, 18 Dec 2026 13:06:47 GMT</pubDate>
     <item>
       <title>Ray-lea/Argus</title>
       <link>https://github.com/Ray-lea/Argus</link>
@@ -186,8 +11,8 @@
       <guid>https://github.com/Ray-lea/Argus</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>25,005</stars>
-      <forks>848</forks>
+      <stars>25,528</stars>
+      <forks>863</forks>
       <addStars>11,560</addStars>
       <contributors>
         <contributor>
@@ -224,8 +49,8 @@
       <guid>https://github.com/zed-industries/gpui</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>7,605</stars>
-      <forks>333</forks>
+      <stars>7,679</stars>
+      <forks>336</forks>
       <addStars>3,244</addStars>
       <contributors>
         <contributor>
@@ -256,35 +81,35 @@
       </contributors>
     </item>
     <item>
-      <title>GeorgeXie2333/usque-app</title>
-      <link>https://github.com/GeorgeXie2333/usque-app</link>
-      <description>Unofficial Cloudflare WARP MASQUE Client for Windows, macOS, Linux and Android: system VPN, SOCKS5 and HTTP proxy over MASQUE, with chain proxy and routing rules.</description>
-      <guid>https://github.com/GeorgeXie2333/usque-app</guid>
+      <title>magnitudedev/magnitude</title>
+      <link>https://github.com/magnitudedev/magnitude</link>
+      <description>Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.</description>
+      <guid>https://github.com/magnitudedev/magnitude</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>1,843</stars>
-      <forks>301</forks>
-      <addStars>949</addStars>
+      <stars>22,087</stars>
+      <forks>1,825</forks>
+      <addStars>5,835</addStars>
       <contributors>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/65408965?s=40&amp;v=4</avatar>
-          <name>GeorgeXie2333</name>
-          <url>https://github.com/GeorgeXie2333</url>
+          <avatar>https://avatars.githubusercontent.com/u/28166244?s=40&amp;v=4</avatar>
+          <name>anerli</name>
+          <url>https://github.com/anerli</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/29148882?s=40&amp;v=4</avatar>
-          <name>Diniboy1123</name>
-          <url>https://github.com/Diniboy1123</url>
+          <avatar>https://avatars.githubusercontent.com/u/32600629?s=40&amp;v=4</avatar>
+          <name>thrgreenwald</name>
+          <url>https://github.com/thrgreenwald</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/20227709?s=40&amp;v=4</avatar>
-          <name>HynoR</name>
-          <url>https://github.com/HynoR</url>
+          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
+          <name>claude</name>
+          <url>https://github.com/claude</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/48514997?s=40&amp;v=4</avatar>
-          <name>DevonTM</name>
-          <url>https://github.com/DevonTM</url>
+          <avatar>https://avatars.githubusercontent.com/u/173187461?s=40&amp;v=4</avatar>
+          <name>RafaelK-F</name>
+          <url>https://github.com/RafaelK-F</url>
         </contributor>
       </contributors>
     </item>
@@ -295,8 +120,8 @@
       <guid>https://github.com/horizon-rust/horizon</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>15,170</stars>
-      <forks>2,536</forks>
+      <stars>15,196</stars>
+      <forks>2,537</forks>
       <addStars>3,221</addStars>
       <contributors>
         <contributor>
@@ -327,14 +152,227 @@
       </contributors>
     </item>
     <item>
+      <title>AlexsJones/llmfit</title>
+      <link>https://github.com/AlexsJones/llmfit</link>
+      <description>Hundreds of models &amp; providers. One command to find what runs on your hardware.</description>
+      <guid>https://github.com/AlexsJones/llmfit</guid>
+      <language>Rust</language>
+      <languageColor>#dea584</languageColor>
+      <stars>41,523</stars>
+      <forks>2,731</forks>
+      <addStars>1,757</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/1235925?s=40&amp;v=4</avatar>
+          <name>AlexsJones</name>
+          <url>https://github.com/AlexsJones</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
+          <name>claude</name>
+          <url>https://github.com/claude</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/261414774?s=40&amp;v=4</avatar>
+          <name>three-foxes-in-a-trenchcoat</name>
+          <url>https://github.com/three-foxes-in-a-trenchcoat</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>flectar/mail</title>
+      <link>https://github.com/flectar/mail</link>
+      <description>Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle.</description>
+      <guid>https://github.com/flectar/mail</guid>
+      <language>Rust</language>
+      <languageColor>#dea584</languageColor>
+      <stars>5,051</stars>
+      <forks>320</forks>
+      <addStars>1,178</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/15818451?s=40&amp;v=4</avatar>
+          <name>iamdarkle</name>
+          <url>https://github.com/iamdarkle</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/1499374?s=40&amp;v=4</avatar>
+          <name>springmin</name>
+          <url>https://github.com/springmin</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/1968736?s=40&amp;v=4</avatar>
+          <name>nickalie</name>
+          <url>https://github.com/nickalie</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/1607653?s=40&amp;v=4</avatar>
+          <name>weblate</name>
+          <url>https://github.com/weblate</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/95515188?s=40&amp;v=4</avatar>
+          <name>MoeShinX</name>
+          <url>https://github.com/MoeShinX</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>openai/codex</title>
+      <link>https://github.com/openai/codex</link>
+      <description>Coding agent that runs in your terminal</description>
+      <guid>https://github.com/openai/codex</guid>
+      <language>Rust</language>
+      <languageColor>#dea584</languageColor>
+      <stars>139,031</stars>
+      <forks>21,987</forks>
+      <addStars>1,223</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/230027070?s=40&amp;v=4</avatar>
+          <name>jif-oai</name>
+          <url>https://github.com/jif-oai</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/223546144?s=40&amp;v=4</avatar>
+          <name>etraut-openai</name>
+          <url>https://github.com/etraut-openai</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/655869?s=40&amp;v=4</avatar>
+          <name>bolinfest</name>
+          <url>https://github.com/bolinfest</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/219906144?s=40&amp;v=4</avatar>
+          <name>aibrahim-oai</name>
+          <url>https://github.com/aibrahim-oai</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/204937752?s=40&amp;v=4</avatar>
+          <name>pakrym-oai</name>
+          <url>https://github.com/pakrym-oai</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>longbridge/gpui-kit</title>
+      <link>https://github.com/longbridge/gpui-kit</link>
+      <description>Rust GUI components for building fantastic cross-platform desktop application by using GPUI.</description>
+      <guid>https://github.com/longbridge/gpui-kit</guid>
+      <language>Rust</language>
+      <languageColor>#dea584</languageColor>
+      <stars>23,419</stars>
+      <forks>1,465</forks>
+      <addStars>1,068</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/5518?s=40&amp;v=4</avatar>
+          <name>huacnlee</name>
+          <url>https://github.com/huacnlee</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
+          <name>claude</name>
+          <url>https://github.com/claude</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/28998859?s=40&amp;v=4</avatar>
+          <name>madcodelife</name>
+          <url>https://github.com/madcodelife</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/151820093?s=40&amp;v=4</avatar>
+          <name>MSedgeMC</name>
+          <url>https://github.com/MSedgeMC</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/267193182?s=40&amp;v=4</avatar>
+          <name>codex</name>
+          <url>https://github.com/codex</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>cube-js/cube</title>
+      <link>https://github.com/cube-js/cube</link>
+      <description>📊 Cube Core is open-source semantic layer for AI, BI and embedded analytics</description>
+      <guid>https://github.com/cube-js/cube</guid>
+      <language>Rust</language>
+      <languageColor>#dea584</languageColor>
+      <stars>21,451</stars>
+      <forks>2,233</forks>
+      <addStars>81</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/323320?s=40&amp;v=4</avatar>
+          <name>paveltiunov</name>
+          <url>https://github.com/paveltiunov</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/572096?s=40&amp;v=4</avatar>
+          <name>ovr</name>
+          <url>https://github.com/ovr</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/3852894?s=40&amp;v=4</avatar>
+          <name>igorlukanin</name>
+          <url>https://github.com/igorlukanin</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
+          <name>claude</name>
+          <url>https://github.com/claude</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/4973437?s=40&amp;v=4</avatar>
+          <name>vasilev-alex</name>
+          <url>https://github.com/vasilev-alex</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>GeorgeXie2333/usque-app</title>
+      <link>https://github.com/GeorgeXie2333/usque-app</link>
+      <description>Unofficial Cloudflare WARP MASQUE Client for Windows, macOS, Linux and Android: system VPN, SOCKS5 and HTTP proxy over MASQUE, with chain proxy and routing rules.</description>
+      <guid>https://github.com/GeorgeXie2333/usque-app</guid>
+      <language>Rust</language>
+      <languageColor>#dea584</languageColor>
+      <stars>1,857</stars>
+      <forks>303</forks>
+      <addStars>949</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/65408965?s=40&amp;v=4</avatar>
+          <name>GeorgeXie2333</name>
+          <url>https://github.com/GeorgeXie2333</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/29148882?s=40&amp;v=4</avatar>
+          <name>Diniboy1123</name>
+          <url>https://github.com/Diniboy1123</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/20227709?s=40&amp;v=4</avatar>
+          <name>HynoR</name>
+          <url>https://github.com/HynoR</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/48514997?s=40&amp;v=4</avatar>
+          <name>DevonTM</name>
+          <url>https://github.com/DevonTM</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
       <title>longbridge/nsh</title>
       <link>https://github.com/longbridge/nsh</link>
       <description>Native Shell is a native UI framework for iOS, Android, macOS, Windows, Linux and the web, built in Rust.</description>
       <guid>https://github.com/longbridge/nsh</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>4,961</stars>
-      <forks>426</forks>
+      <stars>5,031</stars>
+      <forks>434</forks>
       <addStars>563</addStars>
       <contributors>
         <contributor>
@@ -365,20 +403,20 @@
       </contributors>
     </item>
     <item>
-      <title>ruvnet/RuView</title>
-      <link>https://github.com/ruvnet/RuView</link>
-      <description>π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.</description>
-      <guid>https://github.com/ruvnet/RuView</guid>
+      <title>NORMAL-EX/LetRecovery</title>
+      <link>https://github.com/NORMAL-EX/LetRecovery</link>
+      <description>一款免费开源的 Windows 系统重装工具</description>
+      <guid>https://github.com/NORMAL-EX/LetRecovery</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>107,680</stars>
-      <forks>14,023</forks>
-      <addStars>884</addStars>
+      <stars>3,817</stars>
+      <forks>405</forks>
+      <addStars>890</addStars>
       <contributors>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/2934394?s=40&amp;v=4</avatar>
-          <name>ruvnet</name>
-          <url>https://github.com/ruvnet</url>
+          <avatar>https://avatars.githubusercontent.com/u/198231480?s=40&amp;v=4</avatar>
+          <name>NORMAL-EX</name>
+          <url>https://github.com/NORMAL-EX</url>
         </contributor>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
@@ -386,14 +424,9 @@
           <url>https://github.com/claude</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/214853444?s=40&amp;v=4</avatar>
-          <name>proffesor-for-testing</name>
-          <url>https://github.com/proffesor-for-testing</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/124563?s=40&amp;v=4</avatar>
-          <name>aepod</name>
-          <url>https://github.com/aepod</url>
+          <avatar>https://avatars.githubusercontent.com/u/19864447?s=40&amp;v=4</avatar>
+          <name>web-flow</name>
+          <url>https://github.com/web-flow</url>
         </contributor>
       </contributors>
     </item>

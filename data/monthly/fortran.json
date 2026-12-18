@@ -2,7 +2,7 @@
   "title": "GitHub Fortran Languages Monthly Trending",
   "description": "Monthly Trending of Fortran Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Fri, 18 Dec 2026 07:10:22 GMT",
+  "pubDate": "Fri, 18 Dec 2026 13:06:47 GMT",
   "items": [
     {
       "title": "cp2k/cp2k",
@@ -84,7 +84,7 @@
       "description": "Official git repository of Elmer FEM software",
       "language": "Fortran",
       "languageColor": "#4d41b1",
-      "stars": "1,827",
+      "stars": "1,831",
       "forks": "425",
       "addStars": "49",
       "contributors": [
@@ -227,12 +227,49 @@
       ]
     },
     {
+      "title": "ESCOMP/CTSM",
+      "url": "https://github.com/ESCOMP/CTSM",
+      "description": "Community Terrestrial Systems Model (includes the Community Land Model of CESM)",
+      "language": "Fortran",
+      "languageColor": "#4d41b1",
+      "stars": "361",
+      "forks": "375",
+      "addStars": "2",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/11545792?s=40&v=4",
+          "name": "ekluzek",
+          "url": "https://github.com/ekluzek"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/10454527?s=40&v=4",
+          "name": "samsrabin",
+          "url": "https://github.com/samsrabin"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/35322900?s=40&v=4",
+          "name": "slevis-lmwg",
+          "url": "https://github.com/slevis-lmwg"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/6266741?s=40&v=4",
+          "name": "billsacks",
+          "url": "https://github.com/billsacks"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/7565064?s=40&v=4",
+          "name": "glemieux",
+          "url": "https://github.com/glemieux"
+        }
+      ]
+    },
+    {
       "title": "firemodels/fds",
       "url": "https://github.com/firemodels/fds",
       "description": "Fire Dynamics Simulator",
       "language": "Fortran",
       "languageColor": "#4d41b1",
-      "stars": "930",
+      "stars": "931",
       "forks": "702",
       "addStars": "10",
       "contributors": [
