@@ -2,7 +2,7 @@
   "title": "GitHub Elixir Languages Monthly Trending",
   "description": "Monthly Trending of Elixir Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Fri, 18 Dec 2026 13:06:47 GMT",
+  "pubDate": "Fri, 18 Dec 2026 19:08:12 GMT",
   "items": [
     {
       "title": "Bennettxai/FounderOS",
@@ -10,8 +10,8 @@
       "description": "An open-source, single-operator business command center: run a one-person operated company as AI-assisted departments (comms, funnel, social, finances, agents, and a knowledge graph) from one live dashboard.",
       "language": "Elixir",
       "languageColor": "#8847B9",
-      "stars": "1,963",
-      "forks": "498",
+      "stars": "1,971",
+      "forks": "499",
       "addStars": "496",
       "contributors": [
         {
@@ -47,8 +47,8 @@
       "description": "Open source, privacy-first web analytics. Lightweight, cookie-free Google Analytics alternative. Self-hosted or cloud.",
       "language": "Elixir",
       "languageColor": "#8847B9",
-      "stars": "30,144",
-      "forks": "1,976",
+      "stars": "30,146",
+      "forks": "1,977",
       "addStars": "333",
       "contributors": [
         {
@@ -112,7 +112,7 @@
       "language": "Elixir",
       "languageColor": "#8847B9",
       "stars": "26,786",
-      "forks": "3,594",
+      "forks": "3,593",
       "addStars": "230",
       "contributors": [
         {
@@ -149,7 +149,7 @@
       "language": "Elixir",
       "languageColor": "#8847B9",
       "stars": "4,795",
-      "forks": "3,242",
+      "forks": "3,243",
       "addStars": "31",
       "contributors": [
         {
@@ -217,7 +217,7 @@
       "description": "Rich, real-time user experiences with server-rendered HTML",
       "language": "Elixir",
       "languageColor": "#8847B9",
-      "stars": "6,841",
+      "stars": "6,842",
       "forks": "1,079",
       "addStars": "13",
       "contributors": [
@@ -249,13 +249,50 @@
       ]
     },
     {
+      "title": "Tymeslot/tymeslot",
+      "url": "https://github.com/Tymeslot/tymeslot",
+      "description": "Open-source meeting scheduling platform built with Elixir/Phoenix LiveView. Self-host or use the managed cloud at tymeslot.app.",
+      "language": "Elixir",
+      "languageColor": "#8847B9",
+      "stars": "347",
+      "forks": "76",
+      "addStars": "34",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/24662784?s=40&v=4",
+          "name": "wahve3",
+          "url": "https://github.com/wahve3"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/3321655?s=40&v=4",
+          "name": "jacotec",
+          "url": "https://github.com/jacotec"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/105296759?s=40&v=4",
+          "name": "j-cvx",
+          "url": "https://github.com/j-cvx"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/16431273?s=40&v=4",
+          "name": "pavelsg",
+          "url": "https://github.com/pavelsg"
+        }
+      ]
+    },
+    {
       "title": "elixir-lsp/elixir-ls",
       "url": "https://github.com/elixir-lsp/elixir-ls",
       "description": "A frontend-independent IDE \"smartness\" server for Elixir. Implements the \"Language Server Protocol\" standard and provides debugger support via the \"Debug Adapter Protocol\"",
       "language": "Elixir",
       "languageColor": "#8847B9",
       "stars": "1,790",
-      "forks": "234",
+      "forks": "236",
       "addStars": "8",
       "contributors": [
         {
@@ -429,7 +466,7 @@
       "description": "Tuist builds infrastructure for faster, more reliable build and test workflows across developers, CI, and coding agents. Shared cache, tests, and insights that sit alongside your existing CI.",
       "language": "Elixir",
       "languageColor": "#8847B9",
-      "stars": "5,885",
+      "stars": "5,884",
       "forks": "783",
       "addStars": "34",
       "contributors": [
