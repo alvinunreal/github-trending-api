@@ -2,7 +2,7 @@
   "title": "GitHub Lean Languages Weekly Trending",
   "description": "Weekly Trending of Lean Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Fri, 18 Dec 2026 19:08:12 GMT",
+  "pubDate": "Sat, 19 Dec 2026 01:06:01 GMT",
   "items": [
     {
       "title": "leanprover-community/mathlib4",
@@ -10,8 +10,8 @@
       "description": "The math library of Lean 4",
       "language": "Lean",
       "languageColor": "#3d6ac9",
-      "stars": "4,877",
-      "forks": "2,082",
+      "stars": "4,878",
+      "forks": "2,085",
       "addStars": "57",
       "contributors": [
         {
@@ -49,7 +49,7 @@
       "languageColor": "#3d6ac9",
       "stars": "101",
       "forks": "77",
-      "addStars": "5",
+      "addStars": "6",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/10200200?s=40&v=4",
@@ -79,14 +79,51 @@
       ]
     },
     {
+      "title": "josevalim/lynx",
+      "url": "https://github.com/josevalim/lynx",
+      "description": "Formally verify Erlang/Elixir programs through embedded LEAN proofs",
+      "language": "Lean",
+      "languageColor": "#3d6ac9",
+      "stars": "466",
+      "forks": "36",
+      "addStars": "63",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/9582?s=40&v=4",
+          "name": "josevalim",
+          "url": "https://github.com/josevalim"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/923630?s=40&v=4",
+          "name": "rparcus",
+          "url": "https://github.com/rparcus"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/316890?s=40&v=4",
+          "name": "ericmj",
+          "url": "https://github.com/ericmj"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/17477730?s=40&v=4",
+          "name": "jeroen11dijk",
+          "url": "https://github.com/jeroen11dijk"
+        }
+      ]
+    },
+    {
       "title": "leanEthereum/leanVM",
       "url": "https://github.com/leanEthereum/leanVM",
       "description": "Minimal zkVM for Ethereum.",
       "language": "Lean",
       "languageColor": "#3d6ac9",
-      "stars": "236",
+      "stars": "237",
       "forks": "124",
-      "addStars": "16",
+      "addStars": "15",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/101908066?s=40&v=4",
@@ -121,9 +158,9 @@
       "description": "Lean 4 programming language and theorem prover",
       "language": "Lean",
       "languageColor": "#3d6ac9",
-      "stars": "11,050",
+      "stars": "11,052",
       "forks": "1,215",
-      "addStars": "188",
+      "addStars": "174",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/2778936?s=40&v=4",
@@ -159,8 +196,8 @@
       "language": "Lean",
       "languageColor": "#3d6ac9",
       "stars": "399",
-      "forks": "89",
-      "addStars": "26",
+      "forks": "90",
+      "addStars": "30",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/1993519?s=40&v=4",
@@ -195,7 +232,7 @@
       "description": "Lean 3's obsolete mathematical components library: please use mathlib4",
       "language": "Lean",
       "languageColor": "#3d6ac9",
-      "stars": "1,666",
+      "stars": "1,665",
       "forks": "293",
       "addStars": "0",
       "contributors": [
@@ -232,9 +269,9 @@
       "description": "A project to digitalise results from physics into Lean.",
       "language": "Lean",
       "languageColor": "#3d6ac9",
-      "stars": "978",
-      "forks": "295",
-      "addStars": "26",
+      "stars": "979",
+      "forks": "296",
+      "addStars": "23",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/72603918?s=40&v=4",
@@ -307,7 +344,7 @@
       "language": "Lean",
       "languageColor": "#3d6ac9",
       "stars": "909",
-      "forks": "256",
+      "forks": "257",
       "addStars": "11",
       "contributors": [
         {

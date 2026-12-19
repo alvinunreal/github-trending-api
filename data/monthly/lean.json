@@ -2,7 +2,7 @@
   "title": "GitHub Lean Languages Monthly Trending",
   "description": "Monthly Trending of Lean Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Fri, 18 Dec 2026 19:08:12 GMT",
+  "pubDate": "Sat, 19 Dec 2026 01:06:01 GMT",
   "items": [
     {
       "title": "anthropics/formal-math",
@@ -11,8 +11,8 @@
       "language": "Lean",
       "languageColor": "#3d6ac9",
       "stars": "2,544",
-      "forks": "302",
-      "addStars": "2,080",
+      "forks": "301",
+      "addStars": "2,088",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/254779305?s=40&v=4",
@@ -47,9 +47,9 @@
       "description": "Lean 4 programming language and theorem prover",
       "language": "Lean",
       "languageColor": "#3d6ac9",
-      "stars": "11,050",
+      "stars": "11,052",
       "forks": "1,215",
-      "addStars": "1,016",
+      "addStars": "1,029",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/2778936?s=40&v=4",
@@ -84,9 +84,9 @@
       "description": "The math library of Lean 4",
       "language": "Lean",
       "languageColor": "#3d6ac9",
-      "stars": "4,877",
-      "forks": "2,082",
-      "addStars": "386",
+      "stars": "4,878",
+      "forks": "2,085",
+      "addStars": "390",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/477956?s=40&v=4",
@@ -122,8 +122,8 @@
       "language": "Lean",
       "languageColor": "#3d6ac9",
       "stars": "1,555",
-      "forks": "936",
-      "addStars": "190",
+      "forks": "938",
+      "addStars": "194",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/3491627?s=40&v=4",
@@ -160,7 +160,7 @@
       "languageColor": "#3d6ac9",
       "stars": "239",
       "forks": "50",
-      "addStars": "5",
+      "addStars": "6",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/13901751?s=40&v=4",
@@ -197,7 +197,7 @@
       "languageColor": "#3d6ac9",
       "stars": "429",
       "forks": "63",
-      "addStars": "13",
+      "addStars": "14",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/529014?s=40&v=4",
@@ -271,7 +271,7 @@
       "languageColor": "#3d6ac9",
       "stars": "449",
       "forks": "184",
-      "addStars": "15",
+      "addStars": "16",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/477956?s=40&v=4",
@@ -308,7 +308,7 @@
       "languageColor": "#3d6ac9",
       "stars": "133",
       "forks": "29",
-      "addStars": "12",
+      "addStars": "11",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/477956?s=40&v=4",
@@ -345,7 +345,7 @@
       "languageColor": "#3d6ac9",
       "stars": "133",
       "forks": "32",
-      "addStars": "9",
+      "addStars": "8",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/10852073?s=40&v=4",
@@ -454,9 +454,9 @@
       "description": "A project to digitalise results from physics into Lean.",
       "language": "Lean",
       "languageColor": "#3d6ac9",
-      "stars": "978",
-      "forks": "295",
-      "addStars": "140",
+      "stars": "979",
+      "forks": "296",
+      "addStars": "142",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/72603918?s=40&v=4",
@@ -523,14 +523,51 @@
       ]
     },
     {
+      "title": "josevalim/lynx",
+      "url": "https://github.com/josevalim/lynx",
+      "description": "Formally verify Erlang/Elixir programs through embedded LEAN proofs",
+      "language": "Lean",
+      "languageColor": "#3d6ac9",
+      "stars": "466",
+      "forks": "36",
+      "addStars": "252",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/9582?s=40&v=4",
+          "name": "josevalim",
+          "url": "https://github.com/josevalim"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/923630?s=40&v=4",
+          "name": "rparcus",
+          "url": "https://github.com/rparcus"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/316890?s=40&v=4",
+          "name": "ericmj",
+          "url": "https://github.com/ericmj"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/17477730?s=40&v=4",
+          "name": "jeroen11dijk",
+          "url": "https://github.com/jeroen11dijk"
+        }
+      ]
+    },
+    {
       "title": "leanprover/cslib",
       "url": "https://github.com/leanprover/cslib",
       "description": "The Lean Computer Science Library (CSLib)",
       "language": "Lean",
       "languageColor": "#3d6ac9",
       "stars": "909",
-      "forks": "256",
-      "addStars": "94",
+      "forks": "257",
+      "addStars": "92",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/46805207?s=40&v=4",
@@ -565,9 +602,9 @@
       "description": "A verifier for automated and interactive proofs about transition systems.",
       "language": "Lean",
       "languageColor": "#3d6ac9",
-      "stars": "502",
+      "stars": "503",
       "forks": "43",
-      "addStars": "91",
+      "addStars": "92",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/1622998?s=40&v=4",
@@ -604,7 +641,7 @@
       "languageColor": "#3d6ac9",
       "stars": "145",
       "forks": "56",
-      "addStars": "42",
+      "addStars": "41",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
@@ -639,7 +676,7 @@
       "description": "Minimal zkVM for Ethereum.",
       "language": "Lean",
       "languageColor": "#3d6ac9",
-      "stars": "236",
+      "stars": "237",
       "forks": "124",
       "addStars": "49",
       "contributors": [
