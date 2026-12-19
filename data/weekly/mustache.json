@@ -2,7 +2,7 @@
   "title": "GitHub Mustache Languages Weekly Trending",
   "description": "Weekly Trending of Mustache Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sat, 19 Dec 2026 07:08:42 GMT",
+  "pubDate": "Sat, 19 Dec 2026 13:06:31 GMT",
   "items": [
     {
       "title": "renovatebot/helm-charts",
@@ -64,7 +64,7 @@
       "description": "The helm chart to deploy Harbor",
       "language": "Mustache",
       "languageColor": "#724b3b",
-      "stars": "1,544",
+      "stars": "1,545",
       "forks": "885",
       "addStars": "2",
       "contributors": [
@@ -96,34 +96,39 @@
       ]
     },
     {
-      "title": "argoproj/argo-helm",
-      "url": "https://github.com/argoproj/argo-helm",
-      "description": "ArgoProj Helm Charts",
+      "title": "temporalio/helm-charts",
+      "url": "https://github.com/temporalio/helm-charts",
+      "description": "Temporal Helm charts",
       "language": "Mustache",
       "languageColor": "#724b3b",
-      "stars": "2,408",
-      "forks": "2,150",
-      "addStars": "5",
+      "stars": "579",
+      "forks": "467",
+      "addStars": "1",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/7290987?s=40&v=4",
-          "name": "mkilchhofer",
-          "url": "https://github.com/mkilchhofer"
+          "avatar": "https://avatars.githubusercontent.com/u/71099796?s=40&v=4",
+          "name": "temporal-data",
+          "url": "https://github.com/temporal-data"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/30188755?s=40&v=4",
-          "name": "yu-croco",
-          "url": "https://github.com/yu-croco"
+          "avatar": "https://avatars.githubusercontent.com/u/9563?s=40&v=4",
+          "name": "robholland",
+          "url": "https://github.com/robholland"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/21042968?s=40&v=4",
-          "name": "mbevc1",
-          "url": "https://github.com/mbevc1"
+          "avatar": "https://avatars.githubusercontent.com/u/2232524?s=40&v=4",
+          "name": "alexshtin",
+          "url": "https://github.com/alexshtin"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/35014?s=40&v=4",
-          "name": "jmeridth",
-          "url": "https://github.com/jmeridth"
+          "avatar": "https://avatars.githubusercontent.com/u/8762893?s=40&v=4",
+          "name": "wxing1292",
+          "url": "https://github.com/wxing1292"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/5552381?s=40&v=4",
+          "name": "mastermanu",
+          "url": "https://github.com/mastermanu"
         }
       ]
     },
@@ -198,6 +203,38 @@
           "avatar": "https://avatars.githubusercontent.com/u/1215213?s=40&v=4",
           "name": "albundy83",
           "url": "https://github.com/albundy83"
+        }
+      ]
+    },
+    {
+      "title": "argoproj/argo-helm",
+      "url": "https://github.com/argoproj/argo-helm",
+      "description": "ArgoProj Helm Charts",
+      "language": "Mustache",
+      "languageColor": "#724b3b",
+      "stars": "2,408",
+      "forks": "2,150",
+      "addStars": "5",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/7290987?s=40&v=4",
+          "name": "mkilchhofer",
+          "url": "https://github.com/mkilchhofer"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/30188755?s=40&v=4",
+          "name": "yu-croco",
+          "url": "https://github.com/yu-croco"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/21042968?s=40&v=4",
+          "name": "mbevc1",
+          "url": "https://github.com/mbevc1"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/35014?s=40&v=4",
+          "name": "jmeridth",
+          "url": "https://github.com/jmeridth"
         }
       ]
     },

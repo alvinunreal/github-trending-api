@@ -3,7 +3,7 @@
     <title>GitHub C Languages Weekly Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Weekly Trending of C Languages in GitHub</description>
-    <pubDate>Sat, 19 Dec 2026 07:08:42 GMT</pubDate>
+    <pubDate>Sat, 19 Dec 2026 13:06:31 GMT</pubDate>
     <item>
       <title>Genymobile/scrcpy</title>
       <link>https://github.com/Genymobile/scrcpy</link>
@@ -11,8 +11,8 @@
       <guid>https://github.com/Genymobile/scrcpy</guid>
       <language>C</language>
       <languageColor>#555555</languageColor>
-      <stars>158,532</stars>
-      <forks>14,485</forks>
+      <stars>158,561</stars>
+      <forks>14,488</forks>
       <addStars>1,452</addStars>
       <contributors>
         <contributor>
@@ -49,8 +49,8 @@
       <guid>https://github.com/Gamer92000/echo-dot-assist</guid>
       <language>C</language>
       <languageColor>#555555</languageColor>
-      <stars>2,564</stars>
-      <forks>226</forks>
+      <stars>2,580</stars>
+      <forks>227</forks>
       <addStars>553</addStars>
       <contributors>
         <contributor>
@@ -81,52 +81,14 @@
       </contributors>
     </item>
     <item>
-      <title>Zagitta/gpu-unlock</title>
-      <link>https://github.com/Zagitta/gpu-unlock</link>
-      <description>Your GeForce runs AI at half speed. This fixes it for 20/30/40 series cards. Up to 2× FP16 / BF16 / TF32 tensor throughput</description>
-      <guid>https://github.com/Zagitta/gpu-unlock</guid>
-      <language>C</language>
-      <languageColor>#555555</languageColor>
-      <stars>24,309</stars>
-      <forks>2,511</forks>
-      <addStars>1,017</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
-          <name>claude</name>
-          <url>https://github.com/claude</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/865977?s=40&amp;v=4</avatar>
-          <name>Zagitta</name>
-          <url>https://github.com/Zagitta</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/158827?s=40&amp;v=4</avatar>
-          <name>jesvs</name>
-          <url>https://github.com/jesvs</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/64496590?s=40&amp;v=4</avatar>
-          <name>randomizedcoder</name>
-          <url>https://github.com/randomizedcoder</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/1146028?s=40&amp;v=4</avatar>
-          <name>foureight84</name>
-          <url>https://github.com/foureight84</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
       <title>meta/muse-gadget-sdk</title>
       <link>https://github.com/meta/muse-gadget-sdk</link>
       <description>Open source SDK to build Muse gadgets</description>
       <guid>https://github.com/meta/muse-gadget-sdk</guid>
       <language>C</language>
       <languageColor>#555555</languageColor>
-      <stars>3,318</stars>
-      <forks>812</forks>
+      <stars>3,325</stars>
+      <forks>815</forks>
       <addStars>165</addStars>
       <contributors>
         <contributor>
@@ -163,8 +125,8 @@
       <guid>https://github.com/daijro/camoucat</guid>
       <language>C</language>
       <languageColor>#555555</languageColor>
-      <stars>14,890</stars>
-      <forks>1,338</forks>
+      <stars>14,914</stars>
+      <forks>1,341</forks>
       <addStars>476</addStars>
       <contributors>
         <contributor>
@@ -195,40 +157,78 @@
       </contributors>
     </item>
     <item>
-      <title>libuv/libuv</title>
-      <link>https://github.com/libuv/libuv</link>
-      <description>Cross-platform asynchronous I/O</description>
-      <guid>https://github.com/libuv/libuv</guid>
+      <title>antirez/ds4</title>
+      <link>https://github.com/antirez/ds4</link>
+      <description>DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm</description>
+      <guid>https://github.com/antirez/ds4</guid>
       <language>C</language>
       <languageColor>#555555</languageColor>
-      <stars>27,392</stars>
-      <forks>4,043</forks>
-      <addStars>20</addStars>
+      <stars>24,764</stars>
+      <forks>2,445</forks>
+      <addStars>166</addStars>
       <contributors>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/275871?s=40&amp;v=4</avatar>
-          <name>bnoordhuis</name>
-          <url>https://github.com/bnoordhuis</url>
+          <avatar>https://avatars.githubusercontent.com/u/65632?s=40&amp;v=4</avatar>
+          <name>antirez</name>
+          <url>https://github.com/antirez</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/218257?s=40&amp;v=4</avatar>
-          <name>piscisaureus</name>
-          <url>https://github.com/piscisaureus</url>
+          <avatar>https://avatars.githubusercontent.com/u/260404?s=40&amp;v=4</avatar>
+          <name>kernelpool</name>
+          <url>https://github.com/kernelpool</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/317464?s=40&amp;v=4</avatar>
-          <name>saghul</name>
-          <url>https://github.com/saghul</url>
+          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
+          <name>claude</name>
+          <url>https://github.com/claude</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/80?s=40&amp;v=4</avatar>
-          <name>ry</name>
-          <url>https://github.com/ry</url>
+          <avatar>https://avatars.githubusercontent.com/u/6874658?s=40&amp;v=4</avatar>
+          <name>kyuz0</name>
+          <url>https://github.com/kyuz0</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/2512748?s=40&amp;v=4</avatar>
-          <name>cjihrig</name>
-          <url>https://github.com/cjihrig</url>
+          <avatar>https://avatars.githubusercontent.com/u/1069210?s=40&amp;v=4</avatar>
+          <name>ivanfioravanti</name>
+          <url>https://github.com/ivanfioravanti</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>jart/cosmopolitan</title>
+      <link>https://github.com/jart/cosmopolitan</link>
+      <description>build-once run-anywhere c library</description>
+      <guid>https://github.com/jart/cosmopolitan</guid>
+      <language>C</language>
+      <languageColor>#555555</languageColor>
+      <stars>22,014</stars>
+      <forks>813</forks>
+      <addStars>383</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/49262?s=40&amp;v=4</avatar>
+          <name>jart</name>
+          <url>https://github.com/jart</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/77071?s=40&amp;v=4</avatar>
+          <name>pkulchenko</name>
+          <url>https://github.com/pkulchenko</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/23019?s=40&amp;v=4</avatar>
+          <name>mrdomino</name>
+          <url>https://github.com/mrdomino</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/41098605?s=40&amp;v=4</avatar>
+          <name>ahgamut</name>
+          <url>https://github.com/ahgamut</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/2080147?s=40&amp;v=4</avatar>
+          <name>G4Vi</name>
+          <url>https://github.com/G4Vi</url>
         </contributor>
       </contributors>
     </item>
@@ -239,8 +239,8 @@
       <guid>https://github.com/VirtualBox/virtualbox</guid>
       <language>C</language>
       <languageColor>#555555</languageColor>
-      <stars>1,688</stars>
-      <forks>376</forks>
+      <stars>1,699</stars>
+      <forks>381</forks>
       <addStars>135</addStars>
       <contributors>
         <contributor>
@@ -271,14 +271,90 @@
       </contributors>
     </item>
     <item>
+      <title>KernelSU-Next/KernelSU-Next</title>
+      <link>https://github.com/KernelSU-Next/KernelSU-Next</link>
+      <description>An advanced Kernel based root solution for Android</description>
+      <guid>https://github.com/KernelSU-Next/KernelSU-Next</guid>
+      <language>C</language>
+      <languageColor>#555555</languageColor>
+      <stars>5,262</stars>
+      <forks>1,378</forks>
+      <addStars>111</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/4233744?s=40&amp;v=4</avatar>
+          <name>tiann</name>
+          <url>https://github.com/tiann</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/33044977?s=40&amp;v=4</avatar>
+          <name>rifsxd</name>
+          <url>https://github.com/rifsxd</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/271129047?s=40&amp;v=4</avatar>
+          <name>inforcqb-self</name>
+          <url>https://github.com/inforcqb-self</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/30978685?s=40&amp;v=4</avatar>
+          <name>Ylarod</name>
+          <url>https://github.com/Ylarod</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/56485584?s=40&amp;v=4</avatar>
+          <name>5ec1cff</name>
+          <url>https://github.com/5ec1cff</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>openwrt/openwrt</title>
+      <link>https://github.com/openwrt/openwrt</link>
+      <description>This repository is a mirror of https://git.openwrt.org/openwrt/openwrt.git It is for reference only and is not active for check-ins. We will continue to accept Pull Requests here. They will be merged via staging trees then into openwrt.git.</description>
+      <guid>https://github.com/openwrt/openwrt</guid>
+      <language>C</language>
+      <languageColor>#555555</languageColor>
+      <stars>29,722</stars>
+      <forks>13,726</forks>
+      <addStars>135</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/19352056?s=40&amp;v=4</avatar>
+          <name>juhosg</name>
+          <url>https://github.com/juhosg</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/2529314?s=40&amp;v=4</avatar>
+          <name>nbd168</name>
+          <url>https://github.com/nbd168</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/1110044?s=40&amp;v=4</avatar>
+          <name>ffainelli</name>
+          <url>https://github.com/ffainelli</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/78494?s=40&amp;v=4</avatar>
+          <name>hauke</name>
+          <url>https://github.com/hauke</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/2528802?s=40&amp;v=4</avatar>
+          <name>jow-</name>
+          <url>https://github.com/jow-</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
       <title>PureDarwin/PureDarwin</title>
       <link>https://github.com/PureDarwin/PureDarwin</link>
       <description>Darwin is the Open Source core of macOS, and PureDarwin is a community project to extend Darwin into a complete, usable operating system.</description>
       <guid>https://github.com/PureDarwin/PureDarwin</guid>
       <language>C</language>
       <languageColor>#555555</languageColor>
-      <stars>3,376</stars>
-      <forks>279</forks>
+      <stars>3,388</stars>
+      <forks>281</forks>
       <addStars>322</addStars>
       <contributors>
         <contributor>
@@ -353,8 +429,8 @@
       <guid>https://github.com/effekseer/Effekseer</guid>
       <language>C</language>
       <languageColor>#555555</languageColor>
-      <stars>2,727</stars>
-      <forks>443</forks>
+      <stars>2,731</stars>
+      <forks>444</forks>
       <addStars>203</addStars>
       <contributors>
         <contributor>
@@ -376,120 +452,6 @@
           <avatar>https://avatars.githubusercontent.com/u/8991185?s=40&amp;v=4</avatar>
           <name>lriki</name>
           <url>https://github.com/lriki</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
-      <title>openzfs/zfs</title>
-      <link>https://github.com/openzfs/zfs</link>
-      <description>OpenZFS on Linux and FreeBSD</description>
-      <guid>https://github.com/openzfs/zfs</guid>
-      <language>C</language>
-      <languageColor>#555555</languageColor>
-      <stars>12,642</stars>
-      <forks>2,128</forks>
-      <addStars>23</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/148917?s=40&amp;v=4</avatar>
-          <name>behlendorf</name>
-          <url>https://github.com/behlendorf</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/130670?s=40&amp;v=4</avatar>
-          <name>robn</name>
-          <url>https://github.com/robn</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/6709544?s=40&amp;v=4</avatar>
-          <name>nabijaczleweli</name>
-          <url>https://github.com/nabijaczleweli</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/5219480?s=40&amp;v=4</avatar>
-          <name>amotin</name>
-          <url>https://github.com/amotin</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/1386373?s=40&amp;v=4</avatar>
-          <name>ryao</name>
-          <url>https://github.com/ryao</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
-      <title>openwrt/openwrt</title>
-      <link>https://github.com/openwrt/openwrt</link>
-      <description>This repository is a mirror of https://git.openwrt.org/openwrt/openwrt.git It is for reference only and is not active for check-ins. We will continue to accept Pull Requests here. They will be merged via staging trees then into openwrt.git.</description>
-      <guid>https://github.com/openwrt/openwrt</guid>
-      <language>C</language>
-      <languageColor>#555555</languageColor>
-      <stars>29,717</stars>
-      <forks>13,724</forks>
-      <addStars>135</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/19352056?s=40&amp;v=4</avatar>
-          <name>juhosg</name>
-          <url>https://github.com/juhosg</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/2529314?s=40&amp;v=4</avatar>
-          <name>nbd168</name>
-          <url>https://github.com/nbd168</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/1110044?s=40&amp;v=4</avatar>
-          <name>ffainelli</name>
-          <url>https://github.com/ffainelli</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/78494?s=40&amp;v=4</avatar>
-          <name>hauke</name>
-          <url>https://github.com/hauke</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/2528802?s=40&amp;v=4</avatar>
-          <name>jow-</name>
-          <url>https://github.com/jow-</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
-      <title>libsdl-org/SDL</title>
-      <link>https://github.com/libsdl-org/SDL</link>
-      <description>Simple DirectMedia Layer</description>
-      <guid>https://github.com/libsdl-org/SDL</guid>
-      <language>C</language>
-      <languageColor>#555555</languageColor>
-      <stars>17,233</stars>
-      <forks>3,245</forks>
-      <addStars>61</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/2100061?s=40&amp;v=4</avatar>
-          <name>slouken</name>
-          <url>https://github.com/slouken</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/673562?s=40&amp;v=4</avatar>
-          <name>icculus</name>
-          <url>https://github.com/icculus</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/4138939?s=40&amp;v=4</avatar>
-          <name>madebr</name>
-          <url>https://github.com/madebr</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/4222725?s=40&amp;v=4</avatar>
-          <name>sezero</name>
-          <url>https://github.com/sezero</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/79332339?s=40&amp;v=4</avatar>
-          <name>SDLWikiBot</name>
-          <url>https://github.com/SDLWikiBot</url>
         </contributor>
       </contributors>
     </item>

@@ -3,7 +3,7 @@
     <title>GitHub Lean Languages Weekly Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Weekly Trending of Lean Languages in GitHub</description>
-    <pubDate>Sat, 19 Dec 2026 07:08:42 GMT</pubDate>
+    <pubDate>Sat, 19 Dec 2026 13:06:31 GMT</pubDate>
     <item>
       <title>leanprover-community/mathlib4</title>
       <link>https://github.com/leanprover-community/mathlib4</link>
@@ -12,7 +12,7 @@
       <language>Lean</language>
       <languageColor>#3d6ac9</languageColor>
       <stars>4,880</stars>
-      <forks>2,088</forks>
+      <forks>2,087</forks>
       <addStars>57</addStars>
       <contributors>
         <contributor>
@@ -39,6 +39,44 @@
           <avatar>https://avatars.githubusercontent.com/u/37772949?s=40&amp;v=4</avatar>
           <name>joelriou</name>
           <url>https://github.com/joelriou</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>josevalim/lynx</title>
+      <link>https://github.com/josevalim/lynx</link>
+      <description>Formally verify Erlang/Elixir programs through embedded LEAN proofs</description>
+      <guid>https://github.com/josevalim/lynx</guid>
+      <language>Lean</language>
+      <languageColor>#3d6ac9</languageColor>
+      <stars>468</stars>
+      <forks>36</forks>
+      <addStars>63</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/9582?s=40&amp;v=4</avatar>
+          <name>josevalim</name>
+          <url>https://github.com/josevalim</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
+          <name>claude</name>
+          <url>https://github.com/claude</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/923630?s=40&amp;v=4</avatar>
+          <name>rparcus</name>
+          <url>https://github.com/rparcus</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/316890?s=40&amp;v=4</avatar>
+          <name>ericmj</name>
+          <url>https://github.com/ericmj</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/17477730?s=40&amp;v=4</avatar>
+          <name>jeroen11dijk</name>
+          <url>https://github.com/jeroen11dijk</url>
         </contributor>
       </contributors>
     </item>
@@ -81,40 +119,40 @@
       </contributors>
     </item>
     <item>
-      <title>josevalim/lynx</title>
-      <link>https://github.com/josevalim/lynx</link>
-      <description>Formally verify Erlang/Elixir programs through embedded LEAN proofs</description>
-      <guid>https://github.com/josevalim/lynx</guid>
+      <title>leanprover-community/mathlib3</title>
+      <link>https://github.com/leanprover-community/mathlib3</link>
+      <description>Lean 3's obsolete mathematical components library: please use mathlib4</description>
+      <guid>https://github.com/leanprover-community/mathlib3</guid>
       <language>Lean</language>
       <languageColor>#3d6ac9</languageColor>
-      <stars>466</stars>
-      <forks>36</forks>
-      <addStars>63</addStars>
+      <stars>1,665</stars>
+      <forks>293</forks>
+      <addStars>0</addStars>
       <contributors>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/9582?s=40&amp;v=4</avatar>
-          <name>josevalim</name>
-          <url>https://github.com/josevalim</url>
+          <avatar>https://avatars.githubusercontent.com/u/188813?s=40&amp;v=4</avatar>
+          <name>urkud</name>
+          <url>https://github.com/urkud</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
-          <name>claude</name>
-          <url>https://github.com/claude</url>
+          <avatar>https://avatars.githubusercontent.com/u/425260?s=40&amp;v=4</avatar>
+          <name>eric-wieser</name>
+          <url>https://github.com/eric-wieser</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/923630?s=40&amp;v=4</avatar>
-          <name>rparcus</name>
-          <url>https://github.com/rparcus</url>
+          <avatar>https://avatars.githubusercontent.com/u/477956?s=40&amp;v=4</avatar>
+          <name>kim-em</name>
+          <url>https://github.com/kim-em</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/316890?s=40&amp;v=4</avatar>
-          <name>ericmj</name>
-          <url>https://github.com/ericmj</url>
+          <avatar>https://avatars.githubusercontent.com/u/14090593?s=40&amp;v=4</avatar>
+          <name>YaelDillies</name>
+          <url>https://github.com/YaelDillies</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/17477730?s=40&amp;v=4</avatar>
-          <name>jeroen11dijk</name>
-          <url>https://github.com/jeroen11dijk</url>
+          <avatar>https://avatars.githubusercontent.com/u/5636705?s=40&amp;v=4</avatar>
+          <name>jcommelin</name>
+          <url>https://github.com/jcommelin</url>
         </contributor>
       </contributors>
     </item>
@@ -157,13 +195,89 @@
       </contributors>
     </item>
     <item>
+      <title>leanprover/cslib</title>
+      <link>https://github.com/leanprover/cslib</link>
+      <description>The Lean Computer Science Library (CSLib)</description>
+      <guid>https://github.com/leanprover/cslib</guid>
+      <language>Lean</language>
+      <languageColor>#3d6ac9</languageColor>
+      <stars>911</stars>
+      <forks>257</forks>
+      <addStars>11</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/46805207?s=40&amp;v=4</avatar>
+          <name>chenson2018</name>
+          <url>https://github.com/chenson2018</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/5626521?s=40&amp;v=4</avatar>
+          <name>ctchou</name>
+          <url>https://github.com/ctchou</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/10200200?s=40&amp;v=4</avatar>
+          <name>SamuelSchlesinger</name>
+          <url>https://github.com/SamuelSchlesinger</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/477956?s=40&amp;v=4</avatar>
+          <name>kim-em</name>
+          <url>https://github.com/kim-em</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/51426330?s=40&amp;v=4</avatar>
+          <name>thomaskwaring</name>
+          <url>https://github.com/thomaskwaring</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>Verified-zkEVM/PolyFun</title>
+      <link>https://github.com/Verified-zkEVM/PolyFun</link>
+      <description>Lean 4 library for polynomial functors, interaction trees, and frameworks for modeling interactive and effectful protocols</description>
+      <guid>https://github.com/Verified-zkEVM/PolyFun</guid>
+      <language>Lean</language>
+      <languageColor>#3d6ac9</languageColor>
+      <stars>23</stars>
+      <forks>9</forks>
+      <addStars>0</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/23745784?s=40&amp;v=4</avatar>
+          <name>dtumad</name>
+          <url>https://github.com/dtumad</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
+          <name>claude</name>
+          <url>https://github.com/claude</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/22353552?s=40&amp;v=4</avatar>
+          <name>quangvdao</name>
+          <url>https://github.com/quangvdao</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/267193182?s=40&amp;v=4</avatar>
+          <name>codex</name>
+          <url>https://github.com/codex</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/210638?s=40&amp;v=4</avatar>
+          <name>spitters</name>
+          <url>https://github.com/spitters</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
       <title>leanprover/lean4</title>
       <link>https://github.com/leanprover/lean4</link>
       <description>Lean 4 programming language and theorem prover</description>
       <guid>https://github.com/leanprover/lean4</guid>
       <language>Lean</language>
       <languageColor>#3d6ac9</languageColor>
-      <stars>11,060</stars>
+      <stars>11,069</stars>
       <forks>1,216</forks>
       <addStars>174</addStars>
       <contributors>
@@ -233,25 +347,20 @@
       </contributors>
     </item>
     <item>
-      <title>leanprover-community/mathlib3</title>
-      <link>https://github.com/leanprover-community/mathlib3</link>
-      <description>Lean 3's obsolete mathematical components library: please use mathlib4</description>
-      <guid>https://github.com/leanprover-community/mathlib3</guid>
+      <title>leanprover/lean4export</title>
+      <link>https://github.com/leanprover/lean4export</link>
+      <description>Plain-text declaration export for Lean 4</description>
+      <guid>https://github.com/leanprover/lean4export</guid>
       <language>Lean</language>
       <languageColor>#3d6ac9</languageColor>
-      <stars>1,665</stars>
-      <forks>293</forks>
+      <stars>54</stars>
+      <forks>31</forks>
       <addStars>0</addStars>
       <contributors>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/188813?s=40&amp;v=4</avatar>
-          <name>urkud</name>
-          <url>https://github.com/urkud</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/425260?s=40&amp;v=4</avatar>
-          <name>eric-wieser</name>
-          <url>https://github.com/eric-wieser</url>
+          <avatar>https://avatars.githubusercontent.com/u/148037?s=40&amp;v=4</avatar>
+          <name>nomeata</name>
+          <url>https://github.com/nomeata</url>
         </contributor>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/477956?s=40&amp;v=4</avatar>
@@ -259,14 +368,133 @@
           <url>https://github.com/kim-em</url>
         </contributor>
         <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/11077553?s=40&amp;v=4</avatar>
+          <name>Garmelon</name>
+          <url>https://github.com/Garmelon</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/33270164?s=40&amp;v=4</avatar>
+          <name>hargoniX</name>
+          <url>https://github.com/hargoniX</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/46387933?s=40&amp;v=4</avatar>
+          <name>ammkrn</name>
+          <url>https://github.com/ammkrn</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>mit-pdos/perennial</title>
+      <link>https://github.com/mit-pdos/perennial</link>
+      <description>Verifying concurrent storage and distributed systems</description>
+      <guid>https://github.com/mit-pdos/perennial</guid>
+      <language>Lean</language>
+      <languageColor>#3d6ac9</languageColor>
+      <stars>287</stars>
+      <forks>59</forks>
+      <addStars>7</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
+          <name>claude</name>
+          <url>https://github.com/claude</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/10575923?s=40&amp;v=4</avatar>
+          <name>upamanyus</name>
+          <url>https://github.com/upamanyus</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/828308?s=40&amp;v=4</avatar>
+          <name>zeldovich</name>
+          <url>https://github.com/zeldovich</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/1111495?s=40&amp;v=4</avatar>
+          <name>kaashoek</name>
+          <url>https://github.com/kaashoek</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/329801667?s=40&amp;v=4</avatar>
+          <name>upamanyus-agent</name>
+          <url>https://github.com/upamanyus-agent</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>google-deepmind/formal-conjectures</title>
+      <link>https://github.com/google-deepmind/formal-conjectures</link>
+      <description>A collection of formalized statements of conjectures in Lean.</description>
+      <guid>https://github.com/google-deepmind/formal-conjectures</guid>
+      <language>Lean</language>
+      <languageColor>#3d6ac9</languageColor>
+      <stars>1,557</stars>
+      <forks>942</forks>
+      <addStars>34</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/3491627?s=40&amp;v=4</avatar>
+          <name>mo271</name>
+          <url>https://github.com/mo271</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/72892199?s=40&amp;v=4</avatar>
+          <name>Paul-Lez</name>
+          <url>https://github.com/Paul-Lez</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/47568553?s=40&amp;v=4</avatar>
+          <name>smmercuri</name>
+          <url>https://github.com/smmercuri</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/2724932?s=40&amp;v=4</avatar>
+          <name>veljjanoski</name>
+          <url>https://github.com/veljjanoski</url>
+        </contributor>
+        <contributor>
           <avatar>https://avatars.githubusercontent.com/u/14090593?s=40&amp;v=4</avatar>
           <name>YaelDillies</name>
           <url>https://github.com/YaelDillies</url>
         </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>ethereum/EthLib</title>
+      <link>https://github.com/ethereum/EthLib</link>
+      <description>Formally verified Ethereum primitives, written in Lean.</description>
+      <guid>https://github.com/ethereum/EthLib</guid>
+      <language>Lean</language>
+      <languageColor>#3d6ac9</languageColor>
+      <stars>146</stars>
+      <forks>56</forks>
+      <addStars>11</addStars>
+      <contributors>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/5636705?s=40&amp;v=4</avatar>
-          <name>jcommelin</name>
-          <url>https://github.com/jcommelin</url>
+          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
+          <name>claude</name>
+          <url>https://github.com/claude</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/60488569?s=40&amp;v=4</avatar>
+          <name>tcoratger</name>
+          <url>https://github.com/tcoratger</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/29233688?s=40&amp;v=4</avatar>
+          <name>Giulio2002</name>
+          <url>https://github.com/Giulio2002</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/347331431?s=40&amp;v=4</avatar>
+          <name>fradamt-agent</name>
+          <url>https://github.com/fradamt-agent</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/31305984?s=40&amp;v=4</avatar>
+          <name>casparschwa</name>
+          <url>https://github.com/casparschwa</url>
         </contributor>
       </contributors>
     </item>
@@ -309,68 +537,25 @@
       </contributors>
     </item>
     <item>
-      <title>Verified-zkEVM/PolyFun</title>
-      <link>https://github.com/Verified-zkEVM/PolyFun</link>
-      <description>Lean 4 library for polynomial functors, interaction trees, and frameworks for modeling interactive and effectful protocols</description>
-      <guid>https://github.com/Verified-zkEVM/PolyFun</guid>
+      <title>leanprover/verso</title>
+      <link>https://github.com/leanprover/verso</link>
+      <description>Lean documentation authoring tool</description>
+      <guid>https://github.com/leanprover/verso</guid>
       <language>Lean</language>
       <languageColor>#3d6ac9</languageColor>
-      <stars>23</stars>
-      <forks>9</forks>
-      <addStars>0</addStars>
+      <stars>437</stars>
+      <forks>137</forks>
+      <addStars>8</addStars>
       <contributors>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/23745784?s=40&amp;v=4</avatar>
-          <name>dtumad</name>
-          <url>https://github.com/dtumad</url>
+          <avatar>https://avatars.githubusercontent.com/u/115330?s=40&amp;v=4</avatar>
+          <name>david-christiansen</name>
+          <url>https://github.com/david-christiansen</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
-          <name>claude</name>
-          <url>https://github.com/claude</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/22353552?s=40&amp;v=4</avatar>
-          <name>quangvdao</name>
-          <url>https://github.com/quangvdao</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/267193182?s=40&amp;v=4</avatar>
-          <name>codex</name>
-          <url>https://github.com/codex</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/210638?s=40&amp;v=4</avatar>
-          <name>spitters</name>
-          <url>https://github.com/spitters</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
-      <title>leanprover/cslib</title>
-      <link>https://github.com/leanprover/cslib</link>
-      <description>The Lean Computer Science Library (CSLib)</description>
-      <guid>https://github.com/leanprover/cslib</guid>
-      <language>Lean</language>
-      <languageColor>#3d6ac9</languageColor>
-      <stars>909</stars>
-      <forks>257</forks>
-      <addStars>11</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/46805207?s=40&amp;v=4</avatar>
-          <name>chenson2018</name>
-          <url>https://github.com/chenson2018</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/5626521?s=40&amp;v=4</avatar>
-          <name>ctchou</name>
-          <url>https://github.com/ctchou</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/10200200?s=40&amp;v=4</avatar>
-          <name>SamuelSchlesinger</name>
-          <url>https://github.com/SamuelSchlesinger</url>
+          <avatar>https://avatars.githubusercontent.com/u/442315?s=40&amp;v=4</avatar>
+          <name>robsimmons</name>
+          <url>https://github.com/robsimmons</url>
         </contributor>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/477956?s=40&amp;v=4</avatar>
@@ -378,9 +563,9 @@
           <url>https://github.com/kim-em</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/51426330?s=40&amp;v=4</avatar>
-          <name>thomaskwaring</name>
-          <url>https://github.com/thomaskwaring</url>
+          <avatar>https://avatars.githubusercontent.com/u/2920383?s=40&amp;v=4</avatar>
+          <name>jakobvase</name>
+          <url>https://github.com/jakobvase</url>
         </contributor>
       </contributors>
     </item>

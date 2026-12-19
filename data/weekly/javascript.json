@@ -2,48 +2,16 @@
   "title": "GitHub Javascript Languages Weekly Trending",
   "description": "Weekly Trending of Javascript Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sat, 19 Dec 2026 07:08:42 GMT",
+  "pubDate": "Sat, 19 Dec 2026 13:06:31 GMT",
   "items": [
-    {
-      "title": "mksglu/context-mode",
-      "url": "https://github.com/mksglu/context-mode",
-      "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
-      "language": "JavaScript",
-      "languageColor": "#f1e05a",
-      "stars": "42,621",
-      "forks": "2,809",
-      "addStars": "6,346",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/6067714?s=40&v=4",
-          "name": "mksglu",
-          "url": "https://github.com/mksglu"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/380338?s=40&v=4",
-          "name": "ipedro",
-          "url": "https://github.com/ipedro"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/2910651?s=40&v=4",
-          "name": "ousamabenyounes",
-          "url": "https://github.com/ousamabenyounes"
-        }
-      ]
-    },
     {
       "title": "openai/plugins",
       "url": "https://github.com/openai/plugins",
       "description": "OpenAI Plugins",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "12,111",
-      "forks": "1,420",
+      "stars": "12,203",
+      "forks": "1,437",
       "addStars": "3,250",
       "contributors": [
         {
@@ -74,13 +42,45 @@
       ]
     },
     {
+      "title": "mksglu/context-mode",
+      "url": "https://github.com/mksglu/context-mode",
+      "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+      "language": "JavaScript",
+      "languageColor": "#f1e05a",
+      "stars": "42,718",
+      "forks": "2,812",
+      "addStars": "6,346",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/6067714?s=40&v=4",
+          "name": "mksglu",
+          "url": "https://github.com/mksglu"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/380338?s=40&v=4",
+          "name": "ipedro",
+          "url": "https://github.com/ipedro"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/2910651?s=40&v=4",
+          "name": "ousamabenyounes",
+          "url": "https://github.com/ousamabenyounes"
+        }
+      ]
+    },
+    {
       "title": "DietrichGebert/ponytail",
       "url": "https://github.com/DietrichGebert/ponytail",
       "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "216,184",
-      "forks": "12,712",
+      "stars": "216,342",
+      "forks": "12,727",
       "addStars": "7,072",
       "contributors": [
         {
@@ -116,8 +116,8 @@
       "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "112,210",
-      "forks": "7,694",
+      "stars": "112,272",
+      "forks": "7,698",
       "addStars": "4,421",
       "contributors": [
         {
@@ -148,8 +148,8 @@
       "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "88,850",
-      "forks": "6,116",
+      "stars": "88,911",
+      "forks": "6,124",
       "addStars": "4,118",
       "contributors": [
         {
@@ -180,12 +180,49 @@
       ]
     },
     {
+      "title": "juliangarnier/anime",
+      "url": "https://github.com/juliangarnier/anime",
+      "description": "JavaScript animation engine",
+      "language": "JavaScript",
+      "languageColor": "#f1e05a",
+      "stars": "76,157",
+      "forks": "5,199",
+      "addStars": "472",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1268691?s=40&v=4",
+          "name": "juliangarnier",
+          "url": "https://github.com/juliangarnier"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/59017897?s=40&v=4",
+          "name": "kn0wn",
+          "url": "https://github.com/kn0wn"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/2260302?s=40&v=4",
+          "name": "Maximilianos",
+          "url": "https://github.com/Maximilianos"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/5855893?s=40&v=4",
+          "name": "lukeed",
+          "url": "https://github.com/lukeed"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/404216?s=40&v=4",
+          "name": "fljot",
+          "url": "https://github.com/fljot"
+        }
+      ]
+    },
+    {
       "title": "amElnagdy/delegate-skills",
       "url": "https://github.com/amElnagdy/delegate-skills",
       "description": "Delegate a coding task to a separate coding agent CLI, review the diff, land the commit yourself — one per implementer.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "2,895",
+      "stars": "2,897",
       "forks": "238",
       "addStars": "142",
       "contributors": [
@@ -217,50 +254,13 @@
       ]
     },
     {
-      "title": "serhii-londar/open-source-mac-os-apps",
-      "url": "https://github.com/serhii-londar/open-source-mac-os-apps",
-      "description": "🚀 Awesome list of open source applications for macOS. https://serhii-londar.github.io/open-source-mac-os-apps https://t.me/s/opensourcemacosapps",
-      "language": "JavaScript",
-      "languageColor": "#f1e05a",
-      "stars": "52,420",
-      "forks": "3,827",
-      "addStars": "186",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/15808174?s=40&v=4",
-          "name": "serhii-londar",
-          "url": "https://github.com/serhii-londar"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/406299?s=40&v=4",
-          "name": "justinclift",
-          "url": "https://github.com/justinclift"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/24394485?s=40&v=4",
-          "name": "ThijmenDam",
-          "url": "https://github.com/ThijmenDam"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/58210622?s=40&v=4",
-          "name": "bot",
-          "url": "https://github.com/bot"
-        }
-      ]
-    },
-    {
       "title": "is-a-dev/register",
       "url": "https://github.com/is-a-dev/register",
       "description": "Grab your own sweet-looking '.is-a.dev' subdomain.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "12,175",
-      "forks": "39,011",
+      "stars": "12,179",
+      "forks": "39,040",
       "addStars": "138",
       "contributors": [
         {
@@ -291,39 +291,103 @@
       ]
     },
     {
-      "title": "juliangarnier/anime",
-      "url": "https://github.com/juliangarnier/anime",
-      "description": "JavaScript animation engine",
+      "title": "HiveForensics-AI/knolo-core",
+      "url": "https://github.com/HiveForensics-AI/knolo-core",
+      "description": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "76,143",
-      "forks": "5,198",
-      "addStars": "472",
+      "stars": "303",
+      "forks": "246",
+      "addStars": "66",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/1268691?s=40&v=4",
-          "name": "juliangarnier",
-          "url": "https://github.com/juliangarnier"
+          "avatar": "https://avatars.githubusercontent.com/u/48400442?s=40&v=4",
+          "name": "The3seus",
+          "url": "https://github.com/The3seus"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/59017897?s=40&v=4",
-          "name": "kn0wn",
-          "url": "https://github.com/kn0wn"
+          "avatar": "https://avatars.githubusercontent.com/u/55617089?s=40&v=4",
+          "name": "HiveForensicsAI",
+          "url": "https://github.com/HiveForensicsAI"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/2260302?s=40&v=4",
-          "name": "Maximilianos",
-          "url": "https://github.com/Maximilianos"
+          "avatar": "https://avatars.githubusercontent.com/u/229359664?s=40&v=4",
+          "name": "newgodev",
+          "url": "https://github.com/newgodev"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/5855893?s=40&v=4",
-          "name": "lukeed",
-          "url": "https://github.com/lukeed"
+          "avatar": "https://avatars.githubusercontent.com/u/80113774?s=40&v=4",
+          "name": "mahdikarray",
+          "url": "https://github.com/mahdikarray"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/404216?s=40&v=4",
-          "name": "fljot",
-          "url": "https://github.com/fljot"
+          "avatar": "https://avatars.githubusercontent.com/u/363481377?s=40&v=4",
+          "name": "Bxsi-ai",
+          "url": "https://github.com/Bxsi-ai"
+        }
+      ]
+    },
+    {
+      "title": "maboloshi/github-chinese",
+      "url": "https://github.com/maboloshi/github-chinese",
+      "description": "GitHub 汉化插件，GitHub 中文化界面。 (GitHub Translation To Chinese)",
+      "language": "JavaScript",
+      "languageColor": "#f1e05a",
+      "stars": "41,509",
+      "forks": "2,266",
+      "addStars": "977",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/7850715?s=40&v=4",
+          "name": "maboloshi",
+          "url": "https://github.com/maboloshi"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/88823709?s=40&v=4",
+          "name": "TC999",
+          "url": "https://github.com/TC999"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/5033310?s=40&v=4",
+          "name": "52cik",
+          "url": "https://github.com/52cik"
+        }
+      ]
+    },
+    {
+      "title": "Javis603/token-monitor",
+      "url": "https://github.com/Javis603/token-monitor",
+      "description": "Local-first desktop app with multi-device sync. Track token usage, costs, limits, and sessions across 56+ AI coding tools — Claude Code, Codex, Cursor, OpenCode, Antigravity, OpenClaw, and more.",
+      "language": "JavaScript",
+      "languageColor": "#f1e05a",
+      "stars": "4,728",
+      "forks": "450",
+      "addStars": "426",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81982673?s=40&v=4",
+          "name": "Javis603",
+          "url": "https://github.com/Javis603"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/88421348?s=40&v=4",
+          "name": "REMIXPLAYER",
+          "url": "https://github.com/REMIXPLAYER"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/300001664?s=40&v=4",
+          "name": "The-Minion-oOo",
+          "url": "https://github.com/The-Minion-oOo"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/151366153?s=40&v=4",
+          "name": "SunRicardo",
+          "url": "https://github.com/SunRicardo"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/52391318?s=40&v=4",
+          "name": "ump45nose",
+          "url": "https://github.com/ump45nose"
         }
       ]
     },
@@ -333,8 +397,8 @@
       "description": "The official repository of Mozilla's Firefox web browser.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "14,187",
-      "forks": "1,942",
+      "stars": "14,192",
+      "forks": "1,945",
       "addStars": "95",
       "contributors": [
         {
@@ -361,97 +425,6 @@
           "avatar": "https://avatars.githubusercontent.com/u/1038527?s=40&v=4",
           "name": "glandium",
           "url": "https://github.com/glandium"
-        }
-      ]
-    },
-    {
-      "title": "maboloshi/github-chinese",
-      "url": "https://github.com/maboloshi/github-chinese",
-      "description": "GitHub 汉化插件，GitHub 中文化界面。 (GitHub Translation To Chinese)",
-      "language": "JavaScript",
-      "languageColor": "#f1e05a",
-      "stars": "41,449",
-      "forks": "2,261",
-      "addStars": "977",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/7850715?s=40&v=4",
-          "name": "maboloshi",
-          "url": "https://github.com/maboloshi"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/88823709?s=40&v=4",
-          "name": "TC999",
-          "url": "https://github.com/TC999"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/5033310?s=40&v=4",
-          "name": "52cik",
-          "url": "https://github.com/52cik"
-        }
-      ]
-    },
-    {
-      "title": "poteto/hiring-without-whiteboards",
-      "url": "https://github.com/poteto/hiring-without-whiteboards",
-      "description": "⭐️ Companies that don't have a broken hiring process",
-      "language": "JavaScript",
-      "languageColor": "#f1e05a",
-      "stars": "54,402",
-      "forks": "4,034",
-      "addStars": "336",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1390709?s=40&v=4",
-          "name": "poteto",
-          "url": "https://github.com/poteto"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/147104355?s=40&v=4",
-          "name": "desjardinsalec",
-          "url": "https://github.com/desjardinsalec"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/25670682?s=40&v=4",
-          "name": "abdusabri",
-          "url": "https://github.com/abdusabri"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/7685578?s=40&v=4",
-          "name": "theflippedbit",
-          "url": "https://github.com/theflippedbit"
-        }
-      ]
-    },
-    {
-      "title": "T-Auto/dsh-ops",
-      "url": "https://github.com/T-Auto/dsh-ops",
-      "description": "A toolkit for low-level operations in DSH, designed to reduce token usage and task execution time / DSH 底层操作工具插件，旨在减少 Token 消耗与任务耗时",
-      "language": "JavaScript",
-      "languageColor": "#f1e05a",
-      "stars": "6,447",
-      "forks": "259",
-      "addStars": "282",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/183904010?s=40&v=4",
-          "name": "T-Auto",
-          "url": "https://github.com/T-Auto"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/318966379?s=40&v=4",
-          "name": "Nicholas023",
-          "url": "https://github.com/Nicholas023"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/167516473?s=40&v=4",
-          "name": "Haoming9527",
-          "url": "https://github.com/Haoming9527"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/365150631?s=40&v=4",
-          "name": "Thatgfsj-little",
-          "url": "https://github.com/Thatgfsj-little"
         }
       ]
     }

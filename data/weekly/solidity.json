@@ -2,7 +2,7 @@
   "title": "GitHub Solidity Languages Weekly Trending",
   "description": "Weekly Trending of Solidity Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sat, 19 Dec 2026 07:08:42 GMT",
+  "pubDate": "Sat, 19 Dec 2026 13:06:31 GMT",
   "items": [
     {
       "title": "OpenZeppelin/openzeppelin-contracts",
@@ -11,7 +11,7 @@
       "language": "Solidity",
       "languageColor": "#AA6746",
       "stars": "27,399",
-      "forks": "12,440",
+      "forks": "12,441",
       "addStars": "16",
       "contributors": [
         {
@@ -207,43 +207,6 @@
       ]
     },
     {
-      "title": "Arachnid/solidity-stringutils",
-      "url": "https://github.com/Arachnid/solidity-stringutils",
-      "description": "Basic string utilities for Solidity",
-      "language": "Solidity",
-      "languageColor": "#AA6746",
-      "stars": "1,156",
-      "forks": "372",
-      "addStars": "0",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/17865?s=40&v=4",
-          "name": "Arachnid",
-          "url": "https://github.com/Arachnid"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1032814?s=40&v=4",
-          "name": "ovangle",
-          "url": "https://github.com/ovangle"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/14809513?s=40&v=4",
-          "name": "RyanRHall",
-          "url": "https://github.com/RyanRHall"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/20340?s=40&v=4",
-          "name": "axic",
-          "url": "https://github.com/axic"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/4612986?s=40&v=4",
-          "name": "chknlittle",
-          "url": "https://github.com/chknlittle"
-        }
-      ]
-    },
-    {
       "title": "transmissions11/solmate",
       "url": "https://github.com/transmissions11/solmate",
       "description": "Modern, opinionated, and gas optimized building blocks for smart contract development.",
@@ -277,6 +240,70 @@
           "avatar": "https://avatars.githubusercontent.com/u/5889274?s=40&v=4",
           "name": "Vectorized",
           "url": "https://github.com/Vectorized"
+        }
+      ]
+    },
+    {
+      "title": "dmfxyz/murky",
+      "url": "https://github.com/dmfxyz/murky",
+      "description": "Merkle Proof Generator and Validator in Solidity",
+      "language": "Solidity",
+      "languageColor": "#AA6746",
+      "stars": "517",
+      "forks": "58",
+      "addStars": "1",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/100147743?s=40&v=4",
+          "name": "dmfxyz",
+          "url": "https://github.com/dmfxyz"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/69758390?s=40&v=4",
+          "name": "kootsZhin",
+          "url": "https://github.com/kootsZhin"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/6371847?s=40&v=4",
+          "name": "emo-eth",
+          "url": "https://github.com/emo-eth"
+        }
+      ]
+    },
+    {
+      "title": "PaulRBerg/prb-math",
+      "url": "https://github.com/PaulRBerg/prb-math",
+      "description": "Solidity library for advanced fixed-point math",
+      "language": "Solidity",
+      "languageColor": "#AA6746",
+      "stars": "1,008",
+      "forks": "152",
+      "addStars": "2",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/8782666?s=40&v=4",
+          "name": "PaulRBerg",
+          "url": "https://github.com/PaulRBerg"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/2432299?s=40&v=4",
+          "name": "Amxx",
+          "url": "https://github.com/Amxx"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/99738872?s=40&v=4",
+          "name": "andreivladbrg",
+          "url": "https://github.com/andreivladbrg"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/7013086?s=40&v=4",
+          "name": "Lumyo",
+          "url": "https://github.com/Lumyo"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/29640130?s=40&v=4",
+          "name": "ericglau",
+          "url": "https://github.com/ericglau"
         }
       ]
     },
@@ -318,29 +345,39 @@
       ]
     },
     {
-      "title": "dmfxyz/murky",
-      "url": "https://github.com/dmfxyz/murky",
-      "description": "Merkle Proof Generator and Validator in Solidity",
+      "title": "GNSPS/solidity-bytes-utils",
+      "url": "https://github.com/GNSPS/solidity-bytes-utils",
+      "description": "Utility Solidity library composed of basic operations for tightly packed bytes arrays",
       "language": "Solidity",
       "languageColor": "#AA6746",
-      "stars": "517",
-      "forks": "58",
+      "stars": "561",
+      "forks": "112",
       "addStars": "1",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/100147743?s=40&v=4",
-          "name": "dmfxyz",
-          "url": "https://github.com/dmfxyz"
+          "avatar": "https://avatars.githubusercontent.com/u/4008213?s=40&v=4",
+          "name": "GNSPS",
+          "url": "https://github.com/GNSPS"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/69758390?s=40&v=4",
-          "name": "kootsZhin",
-          "url": "https://github.com/kootsZhin"
+          "avatar": "https://avatars.githubusercontent.com/u/106437?s=40&v=4",
+          "name": "niran",
+          "url": "https://github.com/niran"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/6371847?s=40&v=4",
-          "name": "emo-eth",
-          "url": "https://github.com/emo-eth"
+          "avatar": "https://avatars.githubusercontent.com/u/7088778?s=40&v=4",
+          "name": "rotcivegaf",
+          "url": "https://github.com/rotcivegaf"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/547012?s=40&v=4",
+          "name": "cleanunicorn",
+          "url": "https://github.com/cleanunicorn"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1451480?s=40&v=4",
+          "name": "janjakubnanista",
+          "url": "https://github.com/janjakubnanista"
         }
       ]
     },
@@ -414,113 +451,39 @@
       ]
     },
     {
-      "title": "morpho-org/vault-v2",
-      "url": "https://github.com/morpho-org/vault-v2",
-      "description": "Morpho's non-custodial vault protocol",
+      "title": "coinbase/smart-wallet",
+      "url": "https://github.com/coinbase/smart-wallet",
+      "description": "",
       "language": "Solidity",
       "languageColor": "#AA6746",
-      "stars": "116",
-      "forks": "86",
+      "stars": "492",
+      "forks": "180",
       "addStars": "2",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/74971347?s=40&v=4",
-          "name": "MathisGD",
-          "url": "https://github.com/MathisGD"
+          "avatar": "https://avatars.githubusercontent.com/u/6678357?s=40&v=4",
+          "name": "wilsoncusack",
+          "url": "https://github.com/wilsoncusack"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/2977?s=40&v=4",
-          "name": "adhusson",
-          "url": "https://github.com/adhusson"
+          "avatar": "https://avatars.githubusercontent.com/u/33523487?s=40&v=4",
+          "name": "xenoliss",
+          "url": "https://github.com/xenoliss"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/22668539?s=40&v=4",
-          "name": "QGarchery",
-          "url": "https://github.com/QGarchery"
+          "avatar": "https://avatars.githubusercontent.com/u/84420280?s=40&v=4",
+          "name": "stevieraykatz",
+          "url": "https://github.com/stevieraykatz"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/40268131?s=40&v=4",
-          "name": "bhargavbh",
-          "url": "https://github.com/bhargavbh"
+          "avatar": "https://avatars.githubusercontent.com/u/58052996?s=40&v=4",
+          "name": "RedLikeRosesss",
+          "url": "https://github.com/RedLikeRosesss"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/321822223?s=40&v=4",
-          "name": "MorphoDevin",
-          "url": "https://github.com/MorphoDevin"
-        }
-      ]
-    },
-    {
-      "title": "PaulRBerg/prb-math",
-      "url": "https://github.com/PaulRBerg/prb-math",
-      "description": "Solidity library for advanced fixed-point math",
-      "language": "Solidity",
-      "languageColor": "#AA6746",
-      "stars": "1,008",
-      "forks": "151",
-      "addStars": "2",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/8782666?s=40&v=4",
-          "name": "PaulRBerg",
-          "url": "https://github.com/PaulRBerg"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/2432299?s=40&v=4",
-          "name": "Amxx",
-          "url": "https://github.com/Amxx"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/99738872?s=40&v=4",
-          "name": "andreivladbrg",
-          "url": "https://github.com/andreivladbrg"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/7013086?s=40&v=4",
-          "name": "Lumyo",
-          "url": "https://github.com/Lumyo"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/29640130?s=40&v=4",
-          "name": "ericglau",
-          "url": "https://github.com/ericglau"
-        }
-      ]
-    },
-    {
-      "title": "GNSPS/solidity-bytes-utils",
-      "url": "https://github.com/GNSPS/solidity-bytes-utils",
-      "description": "Utility Solidity library composed of basic operations for tightly packed bytes arrays",
-      "language": "Solidity",
-      "languageColor": "#AA6746",
-      "stars": "561",
-      "forks": "112",
-      "addStars": "1",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/4008213?s=40&v=4",
-          "name": "GNSPS",
-          "url": "https://github.com/GNSPS"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/106437?s=40&v=4",
-          "name": "niran",
-          "url": "https://github.com/niran"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/7088778?s=40&v=4",
-          "name": "rotcivegaf",
-          "url": "https://github.com/rotcivegaf"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/547012?s=40&v=4",
-          "name": "cleanunicorn",
-          "url": "https://github.com/cleanunicorn"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1451480?s=40&v=4",
-          "name": "janjakubnanista",
-          "url": "https://github.com/janjakubnanista"
+          "avatar": "https://avatars.githubusercontent.com/u/24928141?s=40&v=4",
+          "name": "amiecorso",
+          "url": "https://github.com/amiecorso"
         }
       ]
     },
@@ -599,39 +562,113 @@
       ]
     },
     {
-      "title": "bnb-chain/BEPs",
-      "url": "https://github.com/bnb-chain/BEPs",
-      "description": "BNB Evolution Proposals",
+      "title": "Uniswap/permit2",
+      "url": "https://github.com/Uniswap/permit2",
+      "description": "🔑🔑🔑 next generation token approvals mechanism",
       "language": "Solidity",
       "languageColor": "#AA6746",
-      "stars": "994",
-      "forks": "690",
+      "stars": "958",
+      "forks": "314",
       "addStars": "1",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/45141191?s=40&v=4",
-          "name": "zlacfzy",
-          "url": "https://github.com/zlacfzy"
+          "avatar": "https://avatars.githubusercontent.com/u/30504811?s=40&v=4",
+          "name": "snreynolds",
+          "url": "https://github.com/snreynolds"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/7995985?s=40&v=4",
-          "name": "buddh0",
-          "url": "https://github.com/buddh0"
+          "avatar": "https://avatars.githubusercontent.com/u/26209401?s=40&v=4",
+          "name": "transmissions11",
+          "url": "https://github.com/transmissions11"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/48426112?s=40&v=4",
-          "name": "chainwhisper",
-          "url": "https://github.com/chainwhisper"
+          "avatar": "https://avatars.githubusercontent.com/u/40770586?s=40&v=4",
+          "name": "marktoda",
+          "url": "https://github.com/marktoda"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/3760414?s=40&v=4",
+          "name": "NoahZinsmeister",
+          "url": "https://github.com/NoahZinsmeister"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/8782666?s=40&v=4",
+          "name": "PaulRBerg",
+          "url": "https://github.com/PaulRBerg"
+        }
+      ]
+    },
+    {
+      "title": "SunWeb3Sec/DeFiHackLabs",
+      "url": "https://github.com/SunWeb3Sec/DeFiHackLabs",
+      "description": "Reproduce DeFi hacked incidents using Foundry.",
+      "language": "Solidity",
+      "languageColor": "#AA6746",
+      "stars": "6,864",
+      "forks": "1,492",
+      "addStars": "8",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/107249780?s=40&v=4",
+          "name": "SunWeb3Sec",
+          "url": "https://github.com/SunWeb3Sec"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/53768199?s=40&v=4",
+          "name": "zhouxianyuan",
+          "url": "https://github.com/zhouxianyuan"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/209417172?s=40&v=4",
+          "name": "Z-Bra0",
+          "url": "https://github.com/Z-Bra0"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/152027898?s=40&v=4",
+          "name": "BhariGowda",
+          "url": "https://github.com/BhariGowda"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/224065307?s=40&v=4",
+          "name": "TracExp207",
+          "url": "https://github.com/TracExp207"
+        }
+      ]
+    },
+    {
+      "title": "morpho-org/midnight",
+      "url": "https://github.com/morpho-org/midnight",
+      "description": "Morpho's fixed rate markets protocol",
+      "language": "Solidity",
+      "languageColor": "#AA6746",
+      "stars": "126",
+      "forks": "55",
+      "addStars": "0",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/74971347?s=40&v=4",
+          "name": "MathisGD",
+          "url": "https://github.com/MathisGD"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/22668539?s=40&v=4",
+          "name": "QGarchery",
+          "url": "https://github.com/QGarchery"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/2977?s=40&v=4",
+          "name": "adhusson",
+          "url": "https://github.com/adhusson"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/50184410?s=40&v=4",
+          "name": "peyha",
+          "url": "https://github.com/peyha"
         },
         {
           "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
           "name": "claude",
           "url": "https://github.com/claude"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/152148891?s=40&v=4",
-          "name": "zzzckck",
-          "url": "https://github.com/zzzckck"
         }
       ]
     }

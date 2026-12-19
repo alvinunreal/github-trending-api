@@ -2,53 +2,16 @@
   "title": "GitHub C Languages Monthly Trending",
   "description": "Monthly Trending of C Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sat, 19 Dec 2026 07:08:42 GMT",
+  "pubDate": "Sat, 19 Dec 2026 13:06:31 GMT",
   "items": [
-    {
-      "title": "nginx/nginx",
-      "url": "https://github.com/nginx/nginx",
-      "description": "The official NGINX Open Source repository.",
-      "language": "C",
-      "languageColor": "#555555",
-      "stars": "34,531",
-      "forks": "8,537",
-      "addStars": "2,509",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/201187?s=40&v=4",
-          "name": "mdounin",
-          "url": "https://github.com/mdounin"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1236368?s=40&v=4",
-          "name": "arut",
-          "url": "https://github.com/arut"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/11629712?s=40&v=4",
-          "name": "vl-homutov",
-          "url": "https://github.com/vl-homutov"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/2750827?s=40&v=4",
-          "name": "VBart",
-          "url": "https://github.com/VBart"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/105847909?s=40&v=4",
-          "name": "pluknet",
-          "url": "https://github.com/pluknet"
-        }
-      ]
-    },
     {
       "title": "Genymobile/scrcpy",
       "url": "https://github.com/Genymobile/scrcpy",
       "description": "Display and control your Android device",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "158,532",
-      "forks": "14,485",
+      "stars": "158,561",
+      "forks": "14,488",
       "addStars": "3,610",
       "contributors": [
         {
@@ -79,76 +42,76 @@
       ]
     },
     {
-      "title": "Gamer92000/echo-dot-assist",
-      "url": "https://github.com/Gamer92000/echo-dot-assist",
-      "description": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
+      "title": "nginx/nginx",
+      "url": "https://github.com/nginx/nginx",
+      "description": "The official NGINX Open Source repository.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "2,564",
-      "forks": "226",
-      "addStars": "1,264",
+      "stars": "34,536",
+      "forks": "8,536",
+      "addStars": "2,509",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/42619277?s=40&v=4",
-          "name": "Gamer92000",
-          "url": "https://github.com/Gamer92000"
+          "avatar": "https://avatars.githubusercontent.com/u/201187?s=40&v=4",
+          "name": "mdounin",
+          "url": "https://github.com/mdounin"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
+          "avatar": "https://avatars.githubusercontent.com/u/1236368?s=40&v=4",
+          "name": "arut",
+          "url": "https://github.com/arut"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/86508179?s=40&v=4",
-          "name": "baudneo",
-          "url": "https://github.com/baudneo"
+          "avatar": "https://avatars.githubusercontent.com/u/11629712?s=40&v=4",
+          "name": "vl-homutov",
+          "url": "https://github.com/vl-homutov"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/122494589?s=40&v=4",
-          "name": "Nt-f",
-          "url": "https://github.com/Nt-f"
+          "avatar": "https://avatars.githubusercontent.com/u/2750827?s=40&v=4",
+          "name": "VBart",
+          "url": "https://github.com/VBart"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/625787?s=40&v=4",
-          "name": "Mongey",
-          "url": "https://github.com/Mongey"
+          "avatar": "https://avatars.githubusercontent.com/u/105847909?s=40&v=4",
+          "name": "pluknet",
+          "url": "https://github.com/pluknet"
         }
       ]
     },
     {
-      "title": "libsdl-org/SDL",
-      "url": "https://github.com/libsdl-org/SDL",
-      "description": "Simple DirectMedia Layer",
+      "title": "meta/zstd",
+      "url": "https://github.com/meta/zstd",
+      "description": "Zstandard - Fast real-time compression algorithm",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "17,233",
-      "forks": "3,245",
-      "addStars": "254",
+      "stars": "28,526",
+      "forks": "2,780",
+      "addStars": "390",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/2100061?s=40&v=4",
-          "name": "slouken",
-          "url": "https://github.com/slouken"
+          "avatar": "https://avatars.githubusercontent.com/u/750081?s=40&v=4",
+          "name": "Cyan4973",
+          "url": "https://github.com/Cyan4973"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/673562?s=40&v=4",
-          "name": "icculus",
-          "url": "https://github.com/icculus"
+          "avatar": "https://avatars.githubusercontent.com/u/6619134?s=40&v=4",
+          "name": "terrelln",
+          "url": "https://github.com/terrelln"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/4138939?s=40&v=4",
-          "name": "madebr",
-          "url": "https://github.com/madebr"
+          "avatar": "https://avatars.githubusercontent.com/u/15112322?s=40&v=4",
+          "name": "inikep",
+          "url": "https://github.com/inikep"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/4222725?s=40&v=4",
-          "name": "sezero",
-          "url": "https://github.com/sezero"
+          "avatar": "https://avatars.githubusercontent.com/u/1154694?s=40&v=4",
+          "name": "felixhandte",
+          "url": "https://github.com/felixhandte"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/79332339?s=40&v=4",
-          "name": "SDLWikiBot",
-          "url": "https://github.com/SDLWikiBot"
+          "avatar": "https://avatars.githubusercontent.com/u/7366343?s=40&v=4",
+          "name": "stellamplau",
+          "url": "https://github.com/stellamplau"
         }
       ]
     },
@@ -158,8 +121,8 @@
       "description": "Microsoft PowerToys is a collection of utilities that supercharge productivity and customization on Windows",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "142,536",
-      "forks": "8,775",
+      "stars": "142,544",
+      "forks": "8,774",
       "addStars": "1,738",
       "contributors": [
         {
@@ -190,13 +153,87 @@
       ]
     },
     {
+      "title": "LiberNT/LiberNT",
+      "url": "https://github.com/LiberNT/LiberNT",
+      "description": "A free Windows-compatible Operating System",
+      "language": "C",
+      "languageColor": "#555555",
+      "stars": "3,081",
+      "forks": "216",
+      "addStars": "1,814",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/17293844?s=40&v=4",
+          "name": "ahmedarif193",
+          "url": "https://github.com/ahmedarif193"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/313067?s=40&v=4",
+          "name": "tkreuzer",
+          "url": "https://github.com/tkreuzer"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/352225?s=40&v=4",
+          "name": "AmineKhaldi",
+          "url": "https://github.com/AmineKhaldi"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/32571919?s=40&v=4",
+          "name": "EricKohl",
+          "url": "https://github.com/EricKohl"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1969829?s=40&v=4",
+          "name": "HBelusca",
+          "url": "https://github.com/HBelusca"
+        }
+      ]
+    },
+    {
+      "title": "Gamer92000/echo-dot-assist",
+      "url": "https://github.com/Gamer92000/echo-dot-assist",
+      "description": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
+      "language": "C",
+      "languageColor": "#555555",
+      "stars": "2,580",
+      "forks": "227",
+      "addStars": "1,264",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/42619277?s=40&v=4",
+          "name": "Gamer92000",
+          "url": "https://github.com/Gamer92000"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/86508179?s=40&v=4",
+          "name": "baudneo",
+          "url": "https://github.com/baudneo"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/122494589?s=40&v=4",
+          "name": "Nt-f",
+          "url": "https://github.com/Nt-f"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/625787?s=40&v=4",
+          "name": "Mongey",
+          "url": "https://github.com/Mongey"
+        }
+      ]
+    },
+    {
       "title": "openwrt/openwrt",
       "url": "https://github.com/openwrt/openwrt",
       "description": "This repository is a mirror of https://git.openwrt.org/openwrt/openwrt.git It is for reference only and is not active for check-ins. We will continue to accept Pull Requests here. They will be merged via staging trees then into openwrt.git.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "29,717",
-      "forks": "13,724",
+      "stars": "29,722",
+      "forks": "13,726",
       "addStars": "507",
       "contributors": [
         {
@@ -223,6 +260,43 @@
           "avatar": "https://avatars.githubusercontent.com/u/2528802?s=40&v=4",
           "name": "jow-",
           "url": "https://github.com/jow-"
+        }
+      ]
+    },
+    {
+      "title": "libsdl-org/SDL",
+      "url": "https://github.com/libsdl-org/SDL",
+      "description": "Simple DirectMedia Layer",
+      "language": "C",
+      "languageColor": "#555555",
+      "stars": "17,234",
+      "forks": "3,247",
+      "addStars": "254",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/2100061?s=40&v=4",
+          "name": "slouken",
+          "url": "https://github.com/slouken"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/673562?s=40&v=4",
+          "name": "icculus",
+          "url": "https://github.com/icculus"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/4138939?s=40&v=4",
+          "name": "madebr",
+          "url": "https://github.com/madebr"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/4222725?s=40&v=4",
+          "name": "sezero",
+          "url": "https://github.com/sezero"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/79332339?s=40&v=4",
+          "name": "SDLWikiBot",
+          "url": "https://github.com/SDLWikiBot"
         }
       ]
     },
@@ -269,7 +343,7 @@
       "description": "A massively spiffy yet delicately unobtrusive compression library.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "7,433",
+      "stars": "7,435",
       "forks": "2,959",
       "addStars": "206",
       "contributors": [
@@ -301,39 +375,39 @@
       ]
     },
     {
-      "title": "meta/zstd",
-      "url": "https://github.com/meta/zstd",
-      "description": "Zstandard - Fast real-time compression algorithm",
+      "title": "openssh/openssh-portable",
+      "url": "https://github.com/openssh/openssh-portable",
+      "description": "Portable OpenSSH",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "28,523",
-      "forks": "2,780",
-      "addStars": "390",
+      "stars": "4,253",
+      "forks": "2,269",
+      "addStars": "152",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/750081?s=40&v=4",
-          "name": "Cyan4973",
-          "url": "https://github.com/Cyan4973"
+          "avatar": "https://avatars.githubusercontent.com/u/170281?s=40&v=4",
+          "name": "djmdjm",
+          "url": "https://github.com/djmdjm"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/6619134?s=40&v=4",
-          "name": "terrelln",
-          "url": "https://github.com/terrelln"
+          "avatar": "https://avatars.githubusercontent.com/u/4781274?s=40&v=4",
+          "name": "daztucker",
+          "url": "https://github.com/daztucker"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/15112322?s=40&v=4",
-          "name": "inikep",
-          "url": "https://github.com/inikep"
+          "avatar": "https://avatars.githubusercontent.com/u/270802?s=40&v=4",
+          "name": "mfriedl",
+          "url": "https://github.com/mfriedl"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/1154694?s=40&v=4",
-          "name": "felixhandte",
-          "url": "https://github.com/felixhandte"
+          "avatar": "https://avatars.githubusercontent.com/u/1737583?s=40&v=4",
+          "name": "jonathangray",
+          "url": "https://github.com/jonathangray"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/7366343?s=40&v=4",
-          "name": "stellamplau",
-          "url": "https://github.com/stellamplau"
+          "avatar": "https://avatars.githubusercontent.com/u/11229187?s=40&v=4",
+          "name": "botovq",
+          "url": "https://github.com/botovq"
         }
       ]
     },
@@ -343,8 +417,8 @@
       "description": "General purpose TLS and crypto library",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "31,746",
-      "forks": "11,741",
+      "stars": "31,748",
+      "forks": "11,742",
       "addStars": "322",
       "contributors": [
         {
@@ -375,50 +449,13 @@
       ]
     },
     {
-      "title": "karpathy/llama2.c",
-      "url": "https://github.com/karpathy/llama2.c",
-      "description": "Inference Llama 2 in one file of pure C",
-      "language": "C",
-      "languageColor": "#555555",
-      "stars": "20,578",
-      "forks": "2,708",
-      "addStars": "304",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/241138?s=40&v=4",
-          "name": "karpathy",
-          "url": "https://github.com/karpathy"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/80846125?s=40&v=4",
-          "name": "mpcusack-color",
-          "url": "https://github.com/mpcusack-color"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/120342?s=40&v=4",
-          "name": "atamurad",
-          "url": "https://github.com/atamurad"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1887673?s=40&v=4",
-          "name": "richinseattle",
-          "url": "https://github.com/richinseattle"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1090367?s=40&v=4",
-          "name": "tairov",
-          "url": "https://github.com/tairov"
-        }
-      ]
-    },
-    {
       "title": "daijro/camoucat",
       "url": "https://github.com/daijro/camoucat",
       "description": "🐱 Anti-detect browser based on Mozilla's Firefox",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "14,890",
-      "forks": "1,338",
+      "stars": "14,914",
+      "forks": "1,341",
       "addStars": "1,496",
       "contributors": [
         {
@@ -454,7 +491,7 @@
       "description": "Open-source vector similarity search for Postgres",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "24,061",
+      "stars": "24,062",
       "forks": "1,444",
       "addStars": "367",
       "contributors": [
@@ -482,43 +519,6 @@
           "avatar": "https://avatars.githubusercontent.com/u/42318777?s=40&v=4",
           "name": "lychen0618",
           "url": "https://github.com/lychen0618"
-        }
-      ]
-    },
-    {
-      "title": "curl/curl",
-      "url": "https://github.com/curl/curl",
-      "description": "A command line tool and library for transferring data with URL syntax, supporting DICT, FILE, FTP, FTPS, GOPHER, GOPHERS, HTTP, HTTPS, IMAP, IMAPS, LDAP, LDAPS, MQTT, MQTTS, POP3, POP3S, RTSP, SCP, SFTP, SMTP, SMTPS, TELNET, TFTP, WS and WSS. libcurl offers a myriad of powerful features",
-      "language": "C",
-      "languageColor": "#555555",
-      "stars": "43,862",
-      "forks": "7,586",
-      "addStars": "592",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/177011?s=40&v=4",
-          "name": "bagder",
-          "url": "https://github.com/bagder"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1446897?s=40&v=4",
-          "name": "vszakats",
-          "url": "https://github.com/vszakats"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/242954?s=40&v=4",
-          "name": "yangtse",
-          "url": "https://github.com/yangtse"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1523871?s=40&v=4",
-          "name": "captain-caveman2k",
-          "url": "https://github.com/captain-caveman2k"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/228259?s=40&v=4",
-          "name": "dfandrich",
-          "url": "https://github.com/dfandrich"
         }
       ]
     },
@@ -565,7 +565,7 @@
       "description": "Flipper Zero firmware source code",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "17,211",
+      "stars": "17,212",
       "forks": "3,601",
       "addStars": "310",
       "contributors": [
@@ -602,8 +602,8 @@
       "description": "Android application for running Windows applications with Wine and Box86/Box64",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "20,621",
-      "forks": "2,162",
+      "stars": "20,626",
+      "forks": "2,163",
       "addStars": "637",
       "contributors": [
         {

@@ -2,8 +2,45 @@
   "title": "GitHub Ocaml Languages Monthly Trending",
   "description": "Monthly Trending of Ocaml Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sat, 19 Dec 2026 07:08:42 GMT",
+  "pubDate": "Sat, 19 Dec 2026 13:06:31 GMT",
   "items": [
+    {
+      "title": "AeneasVerif/aeneas",
+      "url": "https://github.com/AeneasVerif/aeneas",
+      "description": "A verification toolchain for Rust programs",
+      "language": "OCaml",
+      "languageColor": "#ef7a08",
+      "stars": "1,527",
+      "forks": "201",
+      "addStars": "312",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/14029289?s=40&v=4",
+          "name": "sonmarcho",
+          "url": "https://github.com/sonmarcho"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/6783654?s=40&v=4",
+          "name": "Nadrieril",
+          "url": "https://github.com/Nadrieril"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/6841566?s=40&v=4",
+          "name": "R1kM",
+          "url": "https://github.com/R1kM"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/51876429?s=40&v=4",
+          "name": "oliver-butterley",
+          "url": "https://github.com/oliver-butterley"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/43295942?s=40&v=4",
+          "name": "ayhon",
+          "url": "https://github.com/ayhon"
+        }
+      ]
+    },
     {
       "title": "janestreet/magic-trace",
       "url": "https://github.com/janestreet/magic-trace",
@@ -42,49 +79,12 @@
       ]
     },
     {
-      "title": "AeneasVerif/aeneas",
-      "url": "https://github.com/AeneasVerif/aeneas",
-      "description": "A verification toolchain for Rust programs",
-      "language": "OCaml",
-      "languageColor": "#ef7a08",
-      "stars": "1,523",
-      "forks": "201",
-      "addStars": "312",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/14029289?s=40&v=4",
-          "name": "sonmarcho",
-          "url": "https://github.com/sonmarcho"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/6783654?s=40&v=4",
-          "name": "Nadrieril",
-          "url": "https://github.com/Nadrieril"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/6841566?s=40&v=4",
-          "name": "R1kM",
-          "url": "https://github.com/R1kM"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/51876429?s=40&v=4",
-          "name": "oliver-butterley",
-          "url": "https://github.com/oliver-butterley"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/43295942?s=40&v=4",
-          "name": "ayhon",
-          "url": "https://github.com/ayhon"
-        }
-      ]
-    },
-    {
       "title": "opengrep/opengrep",
       "url": "https://github.com/opengrep/opengrep",
       "description": "🔎 Static code analysis engine to find security issues in code.",
       "language": "OCaml",
       "languageColor": "#ef7a08",
-      "stars": "3,530",
+      "stars": "3,531",
       "forks": "308",
       "addStars": "185",
       "contributors": [
@@ -186,6 +186,38 @@
           "avatar": "https://avatars.githubusercontent.com/u/3487?s=40&v=4",
           "name": "nico",
           "url": "https://github.com/nico"
+        }
+      ]
+    },
+    {
+      "title": "rocq-prover/rocq",
+      "url": "https://github.com/rocq-prover/rocq",
+      "description": "The Rocq Prover is an interactive theorem prover, or proof assistant. It provides a formal language to write mathematical definitions, executable algorithms and theorems together with an environment for semi-interactive development of machine-checked proofs.",
+      "language": "OCaml",
+      "languageColor": "#ef7a08",
+      "stars": "5,718",
+      "forks": "785",
+      "addStars": "54",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1202327?s=40&v=4",
+          "name": "ppedrot",
+          "url": "https://github.com/ppedrot"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/2461932?s=40&v=4",
+          "name": "SkySkimmer",
+          "url": "https://github.com/SkySkimmer"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/460771?s=40&v=4",
+          "name": "herbelin",
+          "url": "https://github.com/herbelin"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/647105?s=40&v=4",
+          "name": "maximedenes",
+          "url": "https://github.com/maximedenes"
         }
       ]
     },

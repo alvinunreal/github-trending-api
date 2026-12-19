@@ -2,7 +2,7 @@
   "title": "GitHub Assembly Languages Monthly Trending",
   "description": "Monthly Trending of Assembly Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sat, 19 Dec 2026 07:08:42 GMT",
+  "pubDate": "Sat, 19 Dec 2026 13:06:31 GMT",
   "items": [
     {
       "title": "ThirteenAG/GTAIV.EFLC.FusionFix",
@@ -10,7 +10,7 @@
       "description": "This project aims to fix or address some issues in Grand Theft Auto IV: The Complete Edition",
       "language": "Assembly",
       "languageColor": "#6E4C13",
-      "stars": "3,835",
+      "stars": "3,838",
       "forks": "138",
       "addStars": "281",
       "contributors": [
@@ -42,13 +42,50 @@
       ]
     },
     {
+      "title": "ZigZagBoi1/V14.00-v14.23-Research",
+      "url": "https://github.com/ZigZagBoi1/V14.00-v14.23-Research",
+      "description": "Open-source PS5 14.00 Kernal R/W V14.00-14.23 jailbreak research. Kernel R/W Is Complete. Clone it and build your own.",
+      "language": "Assembly",
+      "languageColor": "#6E4C13",
+      "stars": "806",
+      "forks": "160",
+      "addStars": "280",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/225966405?s=40&v=4",
+          "name": "ng643",
+          "url": "https://github.com/ng643"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/66926735?s=40&v=4",
+          "name": "ZigZagBoi1",
+          "url": "https://github.com/ZigZagBoi1"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/268842018?s=40&v=4",
+          "name": "ArjunD717",
+          "url": "https://github.com/ArjunD717"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/62601652?s=40&v=4",
+          "name": "4TheDoctor",
+          "url": "https://github.com/4TheDoctor"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        }
+      ]
+    },
+    {
       "title": "aws/aws-lc",
       "url": "https://github.com/aws/aws-lc",
       "description": "AWS-LC is a general-purpose cryptographic library maintained by the AWS Cryptography team for AWS and their customers. It іs based on code from the Google BoringSSL project and the OpenSSL project.",
       "language": "Assembly",
       "languageColor": "#6E4C13",
       "stars": "903",
-      "forks": "262",
+      "forks": "263",
       "addStars": "42",
       "contributors": [
         {
@@ -79,38 +116,6 @@
       ]
     },
     {
-      "title": "apache/arrow-go",
-      "url": "https://github.com/apache/arrow-go",
-      "description": "Official Go implementation of Apache Arrow",
-      "language": "Assembly",
-      "languageColor": "#6E4C13",
-      "stars": "434",
-      "forks": "208",
-      "addStars": "12",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/555095?s=40&v=4",
-          "name": "zeroshade",
-          "url": "https://github.com/zeroshade"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/38443830?s=40&v=4",
-          "name": "fallintoplace",
-          "url": "https://github.com/fallintoplace"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/12689177?s=40&v=4",
-          "name": "hcrosse",
-          "url": "https://github.com/hcrosse"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1070920?s=40&v=4",
-          "name": "sbinet",
-          "url": "https://github.com/sbinet"
-        }
-      ]
-    },
-    {
       "title": "ROCm/rocm-libraries",
       "url": "https://github.com/ROCm/rocm-libraries",
       "description": "super repo for rocm libraries",
@@ -134,6 +139,38 @@
           "avatar": "https://avatars.githubusercontent.com/u/2676255?s=40&v=4",
           "name": "KKyang",
           "url": "https://github.com/KKyang"
+        }
+      ]
+    },
+    {
+      "title": "apache/arrow-go",
+      "url": "https://github.com/apache/arrow-go",
+      "description": "Official Go implementation of Apache Arrow",
+      "language": "Assembly",
+      "languageColor": "#6E4C13",
+      "stars": "434",
+      "forks": "209",
+      "addStars": "12",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/555095?s=40&v=4",
+          "name": "zeroshade",
+          "url": "https://github.com/zeroshade"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/38443830?s=40&v=4",
+          "name": "fallintoplace",
+          "url": "https://github.com/fallintoplace"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/12689177?s=40&v=4",
+          "name": "hcrosse",
+          "url": "https://github.com/hcrosse"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1070920?s=40&v=4",
+          "name": "sbinet",
+          "url": "https://github.com/sbinet"
         }
       ]
     },
@@ -244,43 +281,6 @@
       ]
     },
     {
-      "title": "ebitengine/purego",
-      "url": "https://github.com/ebitengine/purego",
-      "description": "A library for calling C functions from Go without Cgo",
-      "language": "Assembly",
-      "languageColor": "#6E4C13",
-      "stars": "4,197",
-      "forks": "148",
-      "addStars": "76",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/10792661?s=40&v=4",
-          "name": "TotallyGamerJet",
-          "url": "https://github.com/TotallyGamerJet"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/16950?s=40&v=4",
-          "name": "hajimehoshi",
-          "url": "https://github.com/hajimehoshi"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/3747816?s=40&v=4",
-          "name": "qmuntal",
-          "url": "https://github.com/qmuntal"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/20224954?s=40&v=4",
-          "name": "gdams",
-          "url": "https://github.com/gdams"
-        }
-      ]
-    },
-    {
       "title": "BLAKE3-team/BLAKE3",
       "url": "https://github.com/BLAKE3-team/BLAKE3",
       "description": "the official Rust and C implementations of the BLAKE3 cryptographic hash function",
@@ -318,19 +318,24 @@
       ]
     },
     {
-      "title": "virtualagc/virtualagc",
-      "url": "https://github.com/virtualagc/virtualagc",
-      "description": "Virtual Apollo Guidance Computer (AGC) software",
+      "title": "ebitengine/purego",
+      "url": "https://github.com/ebitengine/purego",
+      "description": "A library for calling C functions from Go without Cgo",
       "language": "Assembly",
       "languageColor": "#6E4C13",
-      "stars": "3,416",
-      "forks": "433",
-      "addStars": "62",
+      "stars": "4,197",
+      "forks": "149",
+      "addStars": "76",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/11841400?s=40&v=4",
-          "name": "rburkey2005",
-          "url": "https://github.com/rburkey2005"
+          "avatar": "https://avatars.githubusercontent.com/u/10792661?s=40&v=4",
+          "name": "TotallyGamerJet",
+          "url": "https://github.com/TotallyGamerJet"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/16950?s=40&v=4",
+          "name": "hajimehoshi",
+          "url": "https://github.com/hajimehoshi"
         },
         {
           "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
@@ -338,19 +343,14 @@
           "url": "https://github.com/claude"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/94056?s=40&v=4",
-          "name": "thewonderidiot",
-          "url": "https://github.com/thewonderidiot"
+          "avatar": "https://avatars.githubusercontent.com/u/3747816?s=40&v=4",
+          "name": "qmuntal",
+          "url": "https://github.com/qmuntal"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/3825050?s=40&v=4",
-          "name": "xxxxxxxxxxxxx",
-          "url": "https://github.com/xxxxxxxxxxxxx"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/505070?s=40&v=4",
-          "name": "jimlawton",
-          "url": "https://github.com/jimlawton"
+          "avatar": "https://avatars.githubusercontent.com/u/20224954?s=40&v=4",
+          "name": "gdams",
+          "url": "https://github.com/gdams"
         }
       ]
     },
@@ -392,6 +392,43 @@
       ]
     },
     {
+      "title": "virtualagc/virtualagc",
+      "url": "https://github.com/virtualagc/virtualagc",
+      "description": "Virtual Apollo Guidance Computer (AGC) software",
+      "language": "Assembly",
+      "languageColor": "#6E4C13",
+      "stars": "3,417",
+      "forks": "433",
+      "addStars": "62",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/11841400?s=40&v=4",
+          "name": "rburkey2005",
+          "url": "https://github.com/rburkey2005"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/94056?s=40&v=4",
+          "name": "thewonderidiot",
+          "url": "https://github.com/thewonderidiot"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/3825050?s=40&v=4",
+          "name": "xxxxxxxxxxxxx",
+          "url": "https://github.com/xxxxxxxxxxxxx"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/505070?s=40&v=4",
+          "name": "jimlawton",
+          "url": "https://github.com/jimlawton"
+        }
+      ]
+    },
+    {
       "title": "vxunderground/MalwareSourceCode",
       "url": "https://github.com/vxunderground/MalwareSourceCode",
       "description": "Collection of malware source code for a variety of platforms in an array of different programming languages.",
@@ -425,43 +462,6 @@
           "avatar": "https://avatars.githubusercontent.com/u/32627482?s=40&v=4",
           "name": "EduApps-CDG",
           "url": "https://github.com/EduApps-CDG"
-        }
-      ]
-    },
-    {
-      "title": "bitdump/BLHeli",
-      "url": "https://github.com/bitdump/BLHeli",
-      "description": "BLHeli for brushless ESC firmware",
-      "language": "Assembly",
-      "languageColor": "#6E4C13",
-      "stars": "2,250",
-      "forks": "1,157",
-      "addStars": "14",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1584497?s=40&v=4",
-          "name": "sskaug",
-          "url": "https://github.com/sskaug"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1628451?s=40&v=4",
-          "name": "4712",
-          "url": "https://github.com/4712"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/4254701?s=40&v=4",
-          "name": "Nick-HZ",
-          "url": "https://github.com/Nick-HZ"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/9960403?s=40&v=4",
-          "name": "JazzMaverick",
-          "url": "https://github.com/JazzMaverick"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/55472?s=40&v=4",
-          "name": "adamhope",
-          "url": "https://github.com/adamhope"
         }
       ]
     }

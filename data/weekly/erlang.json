@@ -2,7 +2,7 @@
   "title": "GitHub Erlang Languages Weekly Trending",
   "description": "Weekly Trending of Erlang Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sat, 19 Dec 2026 07:08:42 GMT",
+  "pubDate": "Sat, 19 Dec 2026 13:06:31 GMT",
   "items": [
     {
       "title": "apache/couchdb",
@@ -79,6 +79,43 @@
       ]
     },
     {
+      "title": "ninenines/cowboy",
+      "url": "https://github.com/ninenines/cowboy",
+      "description": "Small, fast, modern HTTP server for Erlang/OTP.",
+      "language": "Erlang",
+      "languageColor": "#B83998",
+      "stars": "7,526",
+      "forks": "1,178",
+      "addStars": "1",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/141739?s=40&v=4",
+          "name": "essen",
+          "url": "https://github.com/essen"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/373231?s=40&v=4",
+          "name": "asabil",
+          "url": "https://github.com/asabil"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/123095?s=40&v=4",
+          "name": "nox",
+          "url": "https://github.com/nox"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/335447068?s=40&v=4",
+          "name": "grok-99s",
+          "url": "https://github.com/grok-99s"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/135839?s=40&v=4",
+          "name": "teburd",
+          "url": "https://github.com/teburd"
+        }
+      ]
+    },
+    {
       "title": "WhatsApp/erlfmt",
       "url": "https://github.com/WhatsApp/erlfmt",
       "description": "An automated code formatter for Erlang",
@@ -112,80 +149,6 @@
           "avatar": "https://avatars.githubusercontent.com/u/93657?s=40&v=4",
           "name": "elbrujohalcon",
           "url": "https://github.com/elbrujohalcon"
-        }
-      ]
-    },
-    {
-      "title": "erlang/rebar3",
-      "url": "https://github.com/erlang/rebar3",
-      "description": "Erlang build tool that makes it easy to compile and test Erlang applications and releases.",
-      "language": "Erlang",
-      "languageColor": "#B83998",
-      "stars": "1,823",
-      "forks": "534",
-      "addStars": "1",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/111141?s=40&v=4",
-          "name": "ferd",
-          "url": "https://github.com/ferd"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/36227?s=40&v=4",
-          "name": "tsloughter",
-          "url": "https://github.com/tsloughter"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/20146?s=40&v=4",
-          "name": "dizzyd",
-          "url": "https://github.com/dizzyd"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/7303768?s=40&v=4",
-          "name": "paulo-ferraz-oliveira",
-          "url": "https://github.com/paulo-ferraz-oliveira"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/718326?s=40&v=4",
-          "name": "jaredmorrow",
-          "url": "https://github.com/jaredmorrow"
-        }
-      ]
-    },
-    {
-      "title": "vernemq/vernemq",
-      "url": "https://github.com/vernemq/vernemq",
-      "description": "A distributed MQTT message broker based on Erlang/OTP. Built for high quality & Industrial use cases. The VerneMQ mission is active & the project maintained. Thank you for your support!",
-      "language": "Erlang",
-      "languageColor": "#B83998",
-      "stars": "3,670",
-      "forks": "440",
-      "addStars": "3",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/155396?s=40&v=4",
-          "name": "dergraf",
-          "url": "https://github.com/dergraf"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/679187?s=40&v=4",
-          "name": "larshesel",
-          "url": "https://github.com/larshesel"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/282359?s=40&v=4",
-          "name": "ioolkos",
-          "url": "https://github.com/ioolkos"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/168440?s=40&v=4",
-          "name": "codeadict",
-          "url": "https://github.com/codeadict"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/68608970?s=40&v=4",
-          "name": "mths1",
-          "url": "https://github.com/mths1"
         }
       ]
     },
@@ -227,39 +190,39 @@
       ]
     },
     {
-      "title": "ninenines/cowboy",
-      "url": "https://github.com/ninenines/cowboy",
-      "description": "Small, fast, modern HTTP server for Erlang/OTP.",
+      "title": "vernemq/vernemq",
+      "url": "https://github.com/vernemq/vernemq",
+      "description": "A distributed MQTT message broker based on Erlang/OTP. Built for high quality & Industrial use cases. The VerneMQ mission is active & the project maintained. Thank you for your support!",
       "language": "Erlang",
       "languageColor": "#B83998",
-      "stars": "7,526",
-      "forks": "1,178",
-      "addStars": "1",
+      "stars": "3,670",
+      "forks": "440",
+      "addStars": "3",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/141739?s=40&v=4",
-          "name": "essen",
-          "url": "https://github.com/essen"
+          "avatar": "https://avatars.githubusercontent.com/u/155396?s=40&v=4",
+          "name": "dergraf",
+          "url": "https://github.com/dergraf"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/373231?s=40&v=4",
-          "name": "asabil",
-          "url": "https://github.com/asabil"
+          "avatar": "https://avatars.githubusercontent.com/u/679187?s=40&v=4",
+          "name": "larshesel",
+          "url": "https://github.com/larshesel"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/123095?s=40&v=4",
-          "name": "nox",
-          "url": "https://github.com/nox"
+          "avatar": "https://avatars.githubusercontent.com/u/282359?s=40&v=4",
+          "name": "ioolkos",
+          "url": "https://github.com/ioolkos"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/335447068?s=40&v=4",
-          "name": "grok-99s",
-          "url": "https://github.com/grok-99s"
+          "avatar": "https://avatars.githubusercontent.com/u/168440?s=40&v=4",
+          "name": "codeadict",
+          "url": "https://github.com/codeadict"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/135839?s=40&v=4",
-          "name": "teburd",
-          "url": "https://github.com/teburd"
+          "avatar": "https://avatars.githubusercontent.com/u/68608970?s=40&v=4",
+          "name": "mths1",
+          "url": "https://github.com/mths1"
         }
       ]
     },
@@ -270,7 +233,7 @@
       "language": "Erlang",
       "languageColor": "#B83998",
       "stars": "12,350",
-      "forks": "3,201",
+      "forks": "3,203",
       "addStars": "7",
       "contributors": [
         {
@@ -297,6 +260,43 @@
           "avatar": "https://avatars.githubusercontent.com/u/229591?s=40&v=4",
           "name": "sverker",
           "url": "https://github.com/sverker"
+        }
+      ]
+    },
+    {
+      "title": "erlang/rebar3",
+      "url": "https://github.com/erlang/rebar3",
+      "description": "Erlang build tool that makes it easy to compile and test Erlang applications and releases.",
+      "language": "Erlang",
+      "languageColor": "#B83998",
+      "stars": "1,823",
+      "forks": "534",
+      "addStars": "1",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/111141?s=40&v=4",
+          "name": "ferd",
+          "url": "https://github.com/ferd"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/36227?s=40&v=4",
+          "name": "tsloughter",
+          "url": "https://github.com/tsloughter"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/20146?s=40&v=4",
+          "name": "dizzyd",
+          "url": "https://github.com/dizzyd"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/7303768?s=40&v=4",
+          "name": "paulo-ferraz-oliveira",
+          "url": "https://github.com/paulo-ferraz-oliveira"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/718326?s=40&v=4",
+          "name": "jaredmorrow",
+          "url": "https://github.com/jaredmorrow"
         }
       ]
     }
