@@ -3,7 +3,7 @@
     <title>GitHub Emacs-lisp Languages Weekly Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Weekly Trending of Emacs-lisp Languages in GitHub</description>
-    <pubDate>Sun, 20 Dec 2026 07:10:34 GMT</pubDate>
+    <pubDate>Sun, 20 Dec 2026 13:06:37 GMT</pubDate>
     <item>
       <title>xenodium/agent-shell</title>
       <link>https://github.com/xenodium/agent-shell</link>
@@ -12,7 +12,7 @@
       <language>Emacs Lisp</language>
       <languageColor>#c065db</languageColor>
       <stars>2,175</stars>
-      <forks>283</forks>
+      <forks>284</forks>
       <addStars>29</addStars>
       <contributors>
         <contributor>
@@ -39,110 +39,6 @@
           <avatar>https://avatars.githubusercontent.com/u/255802?s=40&amp;v=4</avatar>
           <name>liaowang11</name>
           <url>https://github.com/liaowang11</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
-      <title>thkoch2001/rau</title>
-      <link>https://github.com/thkoch2001/rau</link>
-      <description>Emacs/Wayland based Window Manager in pure elisp with the help of River</description>
-      <guid>https://github.com/thkoch2001/rau</guid>
-      <language>Emacs Lisp</language>
-      <languageColor>#c065db</languageColor>
-      <stars>40</stars>
-      <forks>4</forks>
-      <addStars>6</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/94641?s=40&amp;v=4</avatar>
-          <name>thkoch2001</name>
-          <url>https://github.com/thkoch2001</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/1552853?s=40&amp;v=4</avatar>
-          <name>tazjin</name>
-          <url>https://github.com/tazjin</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/193264?s=40&amp;v=4</avatar>
-          <name>sarg</name>
-          <url>https://github.com/sarg</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
-      <title>melpa/melpa</title>
-      <link>https://github.com/melpa/melpa</link>
-      <description>Recipes and build machinery for the biggest Emacs package repo</description>
-      <guid>https://github.com/melpa/melpa</guid>
-      <language>Emacs Lisp</language>
-      <languageColor>#c065db</languageColor>
-      <stars>2,995</stars>
-      <forks>2,856</forks>
-      <addStars>4</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/5636?s=40&amp;v=4</avatar>
-          <name>purcell</name>
-          <url>https://github.com/purcell</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/25046?s=40&amp;v=4</avatar>
-          <name>tarsius</name>
-          <url>https://github.com/tarsius</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/38066?s=40&amp;v=4</avatar>
-          <name>milkypostman</name>
-          <url>https://github.com/milkypostman</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/554281?s=40&amp;v=4</avatar>
-          <name>syohex</name>
-          <url>https://github.com/syohex</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/3079551?s=40&amp;v=4</avatar>
-          <name>yasuyk</name>
-          <url>https://github.com/yasuyk</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
-      <title>doomemacs/core</title>
-      <link>https://github.com/doomemacs/core</link>
-      <description>An Emacs framework for the stubborn martian hacker</description>
-      <guid>https://github.com/doomemacs/core</guid>
-      <language>Emacs Lisp</language>
-      <languageColor>#c065db</languageColor>
-      <stars>22,871</stars>
-      <forks>3,134</forks>
-      <addStars>16</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/510883?s=40&amp;v=4</avatar>
-          <name>hlissner</name>
-          <url>https://github.com/hlissner</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/19792685?s=40&amp;v=4</avatar>
-          <name>iyefrat</name>
-          <url>https://github.com/iyefrat</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/20903656?s=40&amp;v=4</avatar>
-          <name>tecosaur</name>
-          <url>https://github.com/tecosaur</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/13229321?s=40&amp;v=4</avatar>
-          <name>patrl</name>
-          <url>https://github.com/patrl</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/2872862?s=40&amp;v=4</avatar>
-          <name>elken</name>
-          <url>https://github.com/elken</url>
         </contributor>
       </contributors>
     </item>
@@ -185,13 +81,89 @@
       </contributors>
     </item>
     <item>
+      <title>doomemacs/core</title>
+      <link>https://github.com/doomemacs/core</link>
+      <description>An Emacs framework for the stubborn martian hacker</description>
+      <guid>https://github.com/doomemacs/core</guid>
+      <language>Emacs Lisp</language>
+      <languageColor>#c065db</languageColor>
+      <stars>22,872</stars>
+      <forks>3,134</forks>
+      <addStars>16</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/510883?s=40&amp;v=4</avatar>
+          <name>hlissner</name>
+          <url>https://github.com/hlissner</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/19792685?s=40&amp;v=4</avatar>
+          <name>iyefrat</name>
+          <url>https://github.com/iyefrat</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/20903656?s=40&amp;v=4</avatar>
+          <name>tecosaur</name>
+          <url>https://github.com/tecosaur</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/13229321?s=40&amp;v=4</avatar>
+          <name>patrl</name>
+          <url>https://github.com/patrl</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/2872862?s=40&amp;v=4</avatar>
+          <name>elken</name>
+          <url>https://github.com/elken</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>syl20bnr/spacemacs</title>
+      <link>https://github.com/syl20bnr/spacemacs</link>
+      <description>A community-driven Emacs distribution - The best editor is neither Emacs nor Vim, it's Emacs *and* Vim!</description>
+      <guid>https://github.com/syl20bnr/spacemacs</guid>
+      <language>Emacs Lisp</language>
+      <languageColor>#c065db</languageColor>
+      <stars>24,557</stars>
+      <forks>4,804</forks>
+      <addStars>1</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/1243537?s=40&amp;v=4</avatar>
+          <name>syl20bnr</name>
+          <url>https://github.com/syl20bnr</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/18098560?s=40&amp;v=4</avatar>
+          <name>smile13241324</name>
+          <url>https://github.com/smile13241324</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/619375?s=40&amp;v=4</avatar>
+          <name>TheBB</name>
+          <url>https://github.com/TheBB</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/1239097?s=40&amp;v=4</avatar>
+          <name>bcc32</name>
+          <url>https://github.com/bcc32</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/1898905?s=40&amp;v=4</avatar>
+          <name>JAremko</name>
+          <url>https://github.com/JAremko</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
       <title>google/styleguide</title>
       <link>https://github.com/google/styleguide</link>
       <description>Style guides for Google-originated open-source projects</description>
       <guid>https://github.com/google/styleguide</guid>
       <language>Emacs Lisp</language>
       <languageColor>#c065db</languageColor>
-      <stars>39,959</stars>
+      <stars>39,960</stars>
       <forks>12,899</forks>
       <addStars>27</addStars>
       <contributors>
@@ -224,7 +196,7 @@
       <guid>https://github.com/emacs-mirror/emacs</guid>
       <language>Emacs Lisp</language>
       <languageColor>#c065db</languageColor>
-      <stars>5,271</stars>
+      <stars>5,270</stars>
       <forks>1,432</forks>
       <addStars>7</addStars>
       <contributors>
@@ -256,40 +228,78 @@
       </contributors>
     </item>
     <item>
-      <title>syl20bnr/spacemacs</title>
-      <link>https://github.com/syl20bnr/spacemacs</link>
-      <description>A community-driven Emacs distribution - The best editor is neither Emacs nor Vim, it's Emacs *and* Vim!</description>
-      <guid>https://github.com/syl20bnr/spacemacs</guid>
+      <title>magit/magit</title>
+      <link>https://github.com/magit/magit</link>
+      <description>It's Magit! A Git Porcelain inside Emacs.</description>
+      <guid>https://github.com/magit/magit</guid>
       <language>Emacs Lisp</language>
       <languageColor>#c065db</languageColor>
-      <stars>24,558</stars>
-      <forks>4,804</forks>
-      <addStars>1</addStars>
+      <stars>7,270</stars>
+      <forks>878</forks>
+      <addStars>4</addStars>
       <contributors>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/1243537?s=40&amp;v=4</avatar>
-          <name>syl20bnr</name>
-          <url>https://github.com/syl20bnr</url>
+          <avatar>https://avatars.githubusercontent.com/u/25046?s=40&amp;v=4</avatar>
+          <name>tarsius</name>
+          <url>https://github.com/tarsius</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/18098560?s=40&amp;v=4</avatar>
-          <name>smile13241324</name>
-          <url>https://github.com/smile13241324</url>
+          <avatar>https://avatars.githubusercontent.com/u/1297788?s=40&amp;v=4</avatar>
+          <name>kyleam</name>
+          <url>https://github.com/kyleam</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/619375?s=40&amp;v=4</avatar>
-          <name>TheBB</name>
-          <url>https://github.com/TheBB</url>
+          <avatar>https://avatars.githubusercontent.com/u/16090?s=40&amp;v=4</avatar>
+          <name>sigma</name>
+          <url>https://github.com/sigma</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/1239097?s=40&amp;v=4</avatar>
-          <name>bcc32</name>
-          <url>https://github.com/bcc32</url>
+          <avatar>https://avatars.githubusercontent.com/u/43794?s=40&amp;v=4</avatar>
+          <name>philjackson</name>
+          <url>https://github.com/philjackson</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/1898905?s=40&amp;v=4</avatar>
-          <name>JAremko</name>
-          <url>https://github.com/JAremko</url>
+          <avatar>https://avatars.githubusercontent.com/u/637127?s=40&amp;v=4</avatar>
+          <name>peweisberg-fadv</name>
+          <url>https://github.com/peweisberg-fadv</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>melpa/melpa</title>
+      <link>https://github.com/melpa/melpa</link>
+      <description>Recipes and build machinery for the biggest Emacs package repo</description>
+      <guid>https://github.com/melpa/melpa</guid>
+      <language>Emacs Lisp</language>
+      <languageColor>#c065db</languageColor>
+      <stars>2,995</stars>
+      <forks>2,856</forks>
+      <addStars>4</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/5636?s=40&amp;v=4</avatar>
+          <name>purcell</name>
+          <url>https://github.com/purcell</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/25046?s=40&amp;v=4</avatar>
+          <name>tarsius</name>
+          <url>https://github.com/tarsius</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/38066?s=40&amp;v=4</avatar>
+          <name>milkypostman</name>
+          <url>https://github.com/milkypostman</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/554281?s=40&amp;v=4</avatar>
+          <name>syohex</name>
+          <url>https://github.com/syohex</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/3079551?s=40&amp;v=4</avatar>
+          <name>yasuyk</name>
+          <url>https://github.com/yasuyk</url>
         </contributor>
       </contributors>
     </item>
@@ -301,7 +311,7 @@
       <language>Emacs Lisp</language>
       <languageColor>#c065db</languageColor>
       <stars>2,766</stars>
-      <forks>394</forks>
+      <forks>395</forks>
       <addStars>14</addStars>
       <contributors>
         <contributor>
@@ -366,44 +376,6 @@
           <avatar>https://avatars.githubusercontent.com/u/44319627?s=40&amp;v=4</avatar>
           <name>Cianidos</name>
           <url>https://github.com/Cianidos</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
-      <title>magit/magit</title>
-      <link>https://github.com/magit/magit</link>
-      <description>It's Magit! A Git Porcelain inside Emacs.</description>
-      <guid>https://github.com/magit/magit</guid>
-      <language>Emacs Lisp</language>
-      <languageColor>#c065db</languageColor>
-      <stars>7,270</stars>
-      <forks>878</forks>
-      <addStars>4</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/25046?s=40&amp;v=4</avatar>
-          <name>tarsius</name>
-          <url>https://github.com/tarsius</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/1297788?s=40&amp;v=4</avatar>
-          <name>kyleam</name>
-          <url>https://github.com/kyleam</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/16090?s=40&amp;v=4</avatar>
-          <name>sigma</name>
-          <url>https://github.com/sigma</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/43794?s=40&amp;v=4</avatar>
-          <name>philjackson</name>
-          <url>https://github.com/philjackson</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/637127?s=40&amp;v=4</avatar>
-          <name>peweisberg-fadv</name>
-          <url>https://github.com/peweisberg-fadv</url>
         </contributor>
       </contributors>
     </item>

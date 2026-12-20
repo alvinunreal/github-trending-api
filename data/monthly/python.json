@@ -2,7 +2,7 @@
   "title": "GitHub Python Languages Monthly Trending",
   "description": "Monthly Trending of Python Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sun, 20 Dec 2026 07:10:34 GMT",
+  "pubDate": "Sun, 20 Dec 2026 13:06:37 GMT",
   "items": [
     {
       "title": "elementalsouls/Claude-BugHunter",
@@ -10,8 +10,8 @@
       "description": "A Claude Code skill bundle for bug hunting and external red-team work - 87 skills, 17 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "39,760",
-      "forks": "3,660",
+      "stars": "39,813",
+      "forks": "3,661",
       "addStars": "28,307",
       "contributors": [
         {
@@ -42,8 +42,8 @@
       "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "85,970",
-      "forks": "7,797",
+      "stars": "86,033",
+      "forks": "7,804",
       "addStars": "15,712",
       "contributors": [
         {
@@ -69,13 +69,45 @@
       ]
     },
     {
+      "title": "p-e-w/heretic",
+      "url": "https://github.com/p-e-w/heretic",
+      "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "stars": "48,360",
+      "forks": "10,596",
+      "addStars": "6,031",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/2702526?s=40&v=4",
+          "name": "p-e-w",
+          "url": "https://github.com/p-e-w"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/175500353?s=40&v=4",
+          "name": "Vinay-Umrethe",
+          "url": "https://github.com/Vinay-Umrethe"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1325515?s=40&v=4",
+          "name": "anrp",
+          "url": "https://github.com/anrp"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/133602907?s=40&v=4",
+          "name": "spikymoth",
+          "url": "https://github.com/spikymoth"
+        }
+      ]
+    },
+    {
       "title": "HKUDS/CLI-Anything",
       "url": "https://github.com/HKUDS/CLI-Anything",
       "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "74,834",
-      "forks": "6,870",
+      "stars": "74,887",
+      "forks": "6,871",
       "addStars": "14,808",
       "contributors": [
         {
@@ -106,45 +138,13 @@
       ]
     },
     {
-      "title": "p-e-w/heretic",
-      "url": "https://github.com/p-e-w/heretic",
-      "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "stars": "48,142",
-      "forks": "10,486",
-      "addStars": "6,031",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/2702526?s=40&v=4",
-          "name": "p-e-w",
-          "url": "https://github.com/p-e-w"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/175500353?s=40&v=4",
-          "name": "Vinay-Umrethe",
-          "url": "https://github.com/Vinay-Umrethe"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1325515?s=40&v=4",
-          "name": "anrp",
-          "url": "https://github.com/anrp"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/133602907?s=40&v=4",
-          "name": "spikymoth",
-          "url": "https://github.com/spikymoth"
-        }
-      ]
-    },
-    {
       "title": "anthropics/skills",
       "url": "https://github.com/anthropics/skills",
       "description": "Public repository for Agent Skills",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "209,986",
-      "forks": "24,566",
+      "stars": "210,071",
+      "forks": "24,582",
       "addStars": "12,795",
       "contributors": [
         {
@@ -180,8 +180,8 @@
       "description": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "17,965",
-      "forks": "1,365",
+      "stars": "18,025",
+      "forks": "1,370",
       "addStars": "9,770",
       "contributors": [
         {
@@ -207,8 +207,8 @@
       "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "77,555",
-      "forks": "10,080",
+      "stars": "77,581",
+      "forks": "10,084",
       "addStars": "11,171",
       "contributors": [
         {
@@ -244,8 +244,8 @@
       "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "26,011",
-      "forks": "2,494",
+      "stars": "26,017",
+      "forks": "2,497",
       "addStars": "2,332",
       "contributors": [
         {
@@ -276,8 +276,8 @@
       "description": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "84,737",
-      "forks": "7,936",
+      "stars": "84,748",
+      "forks": "7,939",
       "addStars": "5,152",
       "contributors": [
         {
@@ -303,12 +303,86 @@
       ]
     },
     {
+      "title": "openai/skills",
+      "url": "https://github.com/openai/skills",
+      "description": "Skills Catalog for Codex",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "stars": "30,530",
+      "forks": "2,192",
+      "addStars": "1,779",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/200841172?s=40&v=4",
+          "name": "dkundel-openai",
+          "url": "https://github.com/dkundel-openai"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/235382312?s=40&v=4",
+          "name": "gverma-openai",
+          "url": "https://github.com/gverma-openai"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/250380837?s=40&v=4",
+          "name": "vb-openai",
+          "url": "https://github.com/vb-openai"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/173195103?s=40&v=4",
+          "name": "ae-openai",
+          "url": "https://github.com/ae-openai"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/32676955?s=40&v=4",
+          "name": "quuu",
+          "url": "https://github.com/quuu"
+        }
+      ]
+    },
+    {
+      "title": "ethanplusai/sellbird",
+      "url": "https://github.com/ethanplusai/sellbird",
+      "description": "Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies.",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "stars": "11,976",
+      "forks": "2,368",
+      "addStars": "5,327",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/249879463?s=40&v=4",
+          "name": "ethanplusai",
+          "url": "https://github.com/ethanplusai"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/324858924?s=40&v=4",
+          "name": "gabrielaoimevbore-beep",
+          "url": "https://github.com/gabrielaoimevbore-beep"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/113460291?s=40&v=4",
+          "name": "thekasyap",
+          "url": "https://github.com/thekasyap"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/336808523?s=40&v=4",
+          "name": "xiaoheiai4719-collab",
+          "url": "https://github.com/xiaoheiai4719-collab"
+        }
+      ]
+    },
+    {
       "title": "forcedotcom/sf-skills",
       "url": "https://github.com/forcedotcom/sf-skills",
       "description": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "1,781",
+      "stars": "1,782",
       "forks": "482",
       "addStars": "620",
       "contributors": [
@@ -340,124 +414,13 @@
       ]
     },
     {
-      "title": "ethanplusai/sellbird",
-      "url": "https://github.com/ethanplusai/sellbird",
-      "description": "Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies.",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "stars": "11,946",
-      "forks": "2,365",
-      "addStars": "5,327",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/249879463?s=40&v=4",
-          "name": "ethanplusai",
-          "url": "https://github.com/ethanplusai"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/324858924?s=40&v=4",
-          "name": "gabrielaoimevbore-beep",
-          "url": "https://github.com/gabrielaoimevbore-beep"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/113460291?s=40&v=4",
-          "name": "thekasyap",
-          "url": "https://github.com/thekasyap"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/336808523?s=40&v=4",
-          "name": "xiaoheiai4719-collab",
-          "url": "https://github.com/xiaoheiai4719-collab"
-        }
-      ]
-    },
-    {
-      "title": "openai/skills",
-      "url": "https://github.com/openai/skills",
-      "description": "Skills Catalog for Codex",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "stars": "30,521",
-      "forks": "2,193",
-      "addStars": "1,779",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/200841172?s=40&v=4",
-          "name": "dkundel-openai",
-          "url": "https://github.com/dkundel-openai"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/235382312?s=40&v=4",
-          "name": "gverma-openai",
-          "url": "https://github.com/gverma-openai"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/250380837?s=40&v=4",
-          "name": "vb-openai",
-          "url": "https://github.com/vb-openai"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/173195103?s=40&v=4",
-          "name": "ae-openai",
-          "url": "https://github.com/ae-openai"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/32676955?s=40&v=4",
-          "name": "quuu",
-          "url": "https://github.com/quuu"
-        }
-      ]
-    },
-    {
-      "title": "nextlevelbuilder/ui-ux-pro-max-skill",
-      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
-      "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "stars": "165,799",
-      "forks": "17,375",
-      "addStars": "14,542",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/3197896?s=40&v=4",
-          "name": "viettranx",
-          "url": "https://github.com/viettranx"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/6857382?s=40&v=4",
-          "name": "mrgoonie",
-          "url": "https://github.com/mrgoonie"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/127024890?s=40&v=4",
-          "name": "clark-cant",
-          "url": "https://github.com/clark-cant"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/45848842?s=40&v=4",
-          "name": "fivvvvvv",
-          "url": "https://github.com/fivvvvvv"
-        }
-      ]
-    },
-    {
       "title": "NousResearch/hermes-agent",
       "url": "https://github.com/NousResearch/hermes-agent",
       "description": "The agent that grows with you",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "274,667",
-      "forks": "62,755",
+      "stars": "274,727",
+      "forks": "62,784",
       "addStars": "11,107",
       "contributors": [
         {
@@ -488,39 +451,39 @@
       ]
     },
     {
-      "title": "blader/humanizer",
-      "url": "https://github.com/blader/humanizer",
-      "description": "Agent skill that removes signs of AI-generated writing from text",
+      "title": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "82,619",
-      "forks": "6,582",
-      "addStars": "11,605",
+      "stars": "165,891",
+      "forks": "17,380",
+      "addStars": "14,542",
       "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1672?s=40&v=4",
-          "name": "blader",
-          "url": "https://github.com/blader"
-        },
         {
           "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
           "name": "claude",
           "url": "https://github.com/claude"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/455140?s=40&v=4",
-          "name": "mvanhorn",
-          "url": "https://github.com/mvanhorn"
+          "avatar": "https://avatars.githubusercontent.com/u/3197896?s=40&v=4",
+          "name": "viettranx",
+          "url": "https://github.com/viettranx"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/8268155?s=40&v=4",
-          "name": "Scott-Emberson",
-          "url": "https://github.com/Scott-Emberson"
+          "avatar": "https://avatars.githubusercontent.com/u/6857382?s=40&v=4",
+          "name": "mrgoonie",
+          "url": "https://github.com/mrgoonie"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/26327140?s=40&v=4",
-          "name": "iglm",
-          "url": "https://github.com/iglm"
+          "avatar": "https://avatars.githubusercontent.com/u/127024890?s=40&v=4",
+          "name": "clark-cant",
+          "url": "https://github.com/clark-cant"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/45848842?s=40&v=4",
+          "name": "fivvvvvv",
+          "url": "https://github.com/fivvvvvv"
         }
       ]
     },
@@ -530,8 +493,8 @@
       "description": "Give Claude the ability to watch any video. /watch downloads, extracts frames, transcribes, hands it all to Claude.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "23,968",
-      "forks": "2,654",
+      "stars": "23,986",
+      "forks": "2,660",
       "addStars": "2,720",
       "contributors": [
         {
@@ -552,8 +515,8 @@
       "description": "Community plugin to control Blender 3D with any LLM of your choice. Not affiliated with the official Blender Foundation.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "40,170",
-      "forks": "3,777",
+      "stars": "40,229",
+      "forks": "3,785",
       "addStars": "5,165",
       "contributors": [
         {
@@ -584,13 +547,87 @@
       ]
     },
     {
+      "title": "blader/humanizer",
+      "url": "https://github.com/blader/humanizer",
+      "description": "Agent skill that removes signs of AI-generated writing from text",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "stars": "82,697",
+      "forks": "6,595",
+      "addStars": "11,605",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1672?s=40&v=4",
+          "name": "blader",
+          "url": "https://github.com/blader"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/455140?s=40&v=4",
+          "name": "mvanhorn",
+          "url": "https://github.com/mvanhorn"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/8268155?s=40&v=4",
+          "name": "Scott-Emberson",
+          "url": "https://github.com/Scott-Emberson"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/26327140?s=40&v=4",
+          "name": "iglm",
+          "url": "https://github.com/iglm"
+        }
+      ]
+    },
+    {
+      "title": "ayghri/i-have-adhd",
+      "url": "https://github.com/ayghri/i-have-adhd",
+      "description": "A skill to stop your coding agent from burying the answer. ADHD-friendly output.",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "stars": "67,199",
+      "forks": "3,973",
+      "addStars": "5,678",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/32200675?s=40&v=4",
+          "name": "ayghri",
+          "url": "https://github.com/ayghri"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/35212698?s=40&v=4",
+          "name": "thejesh23",
+          "url": "https://github.com/thejesh23"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/116559191?s=40&v=4",
+          "name": "SillyDark",
+          "url": "https://github.com/SillyDark"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/57289446?s=40&v=4",
+          "name": "commie70",
+          "url": "https://github.com/commie70"
+        }
+      ]
+    },
+    {
       "title": "yt-dlp/yt-dlp",
       "url": "https://github.com/yt-dlp/yt-dlp",
       "description": "A feature-rich command-line audio/video downloader",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "216,880",
-      "forks": "19,255",
+      "stars": "216,955",
+      "forks": "19,259",
       "addStars": "8,195",
       "contributors": [
         {
@@ -617,38 +654,6 @@
           "avatar": "https://avatars.githubusercontent.com/u/1239727?s=40&v=4",
           "name": "jaimeMF",
           "url": "https://github.com/jaimeMF"
-        }
-      ]
-    },
-    {
-      "title": "tradermonty/claude-trading-skills",
-      "url": "https://github.com/tradermonty/claude-trading-skills",
-      "description": "Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development.",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "stars": "11,114",
-      "forks": "1,623",
-      "addStars": "3,981",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/205491838?s=40&v=4",
-          "name": "tradermonty",
-          "url": "https://github.com/tradermonty"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/141511080?s=40&v=4",
-          "name": "pinewhite",
-          "url": "https://github.com/pinewhite"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/271589886?s=40&v=4",
-          "name": "charlie-morrison",
-          "url": "https://github.com/charlie-morrison"
         }
       ]
     }
