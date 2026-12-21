@@ -2,7 +2,7 @@
   "title": "GitHub Zig Languages Weekly Trending",
   "description": "Weekly Trending of Zig Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Mon, 21 Dec 2026 13:07:41 GMT",
+  "pubDate": "Mon, 21 Dec 2026 19:08:01 GMT",
   "items": [
     {
       "title": "lightpanda-io/browser",
@@ -10,8 +10,8 @@
       "description": "Lightpanda: the headless browser designed for AI and automation",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "43,588",
-      "forks": "2,232",
+      "stars": "43,594",
+      "forks": "2,231",
       "addStars": "433",
       "contributors": [
         {
@@ -47,7 +47,7 @@
       "description": "Sushi engine runs very high quality quant model in Apple Silicon, using both STQ and EXL3 format with special tuning technology to achieve frontier sub 4 bits compression.",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "741",
+      "stars": "742",
       "forks": "83",
       "addStars": "58",
       "contributors": [
@@ -79,13 +79,50 @@
       ]
     },
     {
+      "title": "tenderlove/zruby",
+      "url": "https://github.com/tenderlove/zruby",
+      "description": "A Ruby implementation in Zig",
+      "language": "Zig",
+      "languageColor": "#ec915c",
+      "stars": "399",
+      "forks": "18",
+      "addStars": "252",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/3124?s=40&v=4",
+          "name": "tenderlove",
+          "url": "https://github.com/tenderlove"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/919278?s=40&v=4",
+          "name": "FrancescoK",
+          "url": "https://github.com/FrancescoK"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/6938?s=40&v=4",
+          "name": "femto",
+          "url": "https://github.com/femto"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/8639?s=40&v=4",
+          "name": "kejadlen",
+          "url": "https://github.com/kejadlen"
+        }
+      ]
+    },
+    {
       "title": "ashhart/TensorFold",
       "url": "https://github.com/ashhart/TensorFold",
       "description": "LLM Inference Engine for Metal, CUDA and Vulkan.",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "2,825",
-      "forks": "620",
+      "stars": "2,827",
+      "forks": "599",
       "addStars": "79",
       "contributors": [
         {
@@ -116,8 +153,8 @@
       "description": "👻 Ghostty is a fast, feature-rich, and cross-platform terminal emulator that uses platform-native UI and GPU acceleration.",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "65,359",
-      "forks": "4,107",
+      "stars": "65,364",
+      "forks": "4,110",
       "addStars": "272",
       "contributors": [
         {
@@ -143,8 +180,8 @@
       "description": "Unix like coding agent",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "4,398",
-      "forks": "516",
+      "stars": "4,401",
+      "forks": "515",
       "addStars": "74",
       "contributors": [
         {
@@ -217,7 +254,7 @@
       "description": "A CLI tool to switch and manage Codex accounts",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "2,938",
+      "stars": "2,937",
       "forks": "172",
       "addStars": "21",
       "contributors": [
@@ -249,7 +286,7 @@
       "description": "The financial transactions database designed for mission critical safety and performance.",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "17,648",
+      "stars": "17,646",
       "forks": "963",
       "addStars": "36",
       "contributors": [
@@ -286,8 +323,8 @@
       "description": "Native LLM inference server for Apple Silicon. OpenAI + Anthropic API compatible. No Python. Zig backend, Swift frontend macOS app with chat, music, voice, video generation.",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "2,938",
-      "forks": "340",
+      "stars": "2,942",
+      "forks": "337",
       "addStars": "69",
       "contributors": [
         {
@@ -356,7 +393,7 @@
       "language": "Zig",
       "languageColor": "#ec915c",
       "stars": "4,546",
-      "forks": "225",
+      "forks": "222",
       "addStars": "12",
       "contributors": [
         {
@@ -392,8 +429,8 @@
       "description": "Build ultra fast, tiny, and cross-platform desktop apps with TypeScript, Zig, Rust, Go, or Odin.",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "13,161",
-      "forks": "390",
+      "stars": "13,163",
+      "forks": "392",
       "addStars": "18",
       "contributors": [
         {
@@ -430,7 +467,7 @@
       "language": "Zig",
       "languageColor": "#ec915c",
       "stars": "542",
-      "forks": "44",
+      "forks": "42",
       "addStars": "1",
       "contributors": [
         {
