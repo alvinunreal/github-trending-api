@@ -2,7 +2,7 @@
   "title": "GitHub Powershell Languages Monthly Trending",
   "description": "Monthly Trending of Powershell Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Mon, 21 Dec 2026 07:11:34 GMT",
+  "pubDate": "Mon, 21 Dec 2026 13:07:41 GMT",
   "items": [
     {
       "title": "Raphire/Win11Debloat",
@@ -10,8 +10,8 @@
       "description": "A simple, lightweight PowerShell script that allows you to remove pre-installed apps, disable telemetry, as well as perform various other changes to declutter and customize your Windows experience. Win11Debloat works for both Windows 10 and Windows 11.",
       "language": "PowerShell",
       "languageColor": "#012456",
-      "stars": "66,370",
-      "forks": "2,980",
+      "stars": "66,394",
+      "forks": "2,982",
       "addStars": "3,227",
       "contributors": [
         {
@@ -47,8 +47,8 @@
       "description": "An open and lightweight modification to Windows, designed to optimise performance, privacy and usability.",
       "language": "PowerShell",
       "languageColor": "#012456",
-      "stars": "22,710",
-      "forks": "808",
+      "stars": "22,720",
+      "forks": "809",
       "addStars": "640",
       "contributors": [
         {
@@ -84,7 +84,7 @@
       "description": "game of active directory",
       "language": "PowerShell",
       "languageColor": "#012456",
-      "stars": "8,891",
+      "stars": "8,893",
       "forks": "1,221",
       "addStars": "251",
       "contributors": [
@@ -121,7 +121,7 @@
       "description": "Complete reverse-skill (88 SKILL.md) as a DeepSeek Harness (dsh) Cordis plugin — reverse engineering, authorized pentesting and security research skill pack.",
       "language": "PowerShell",
       "languageColor": "#012456",
-      "stars": "642",
+      "stars": "645",
       "forks": "111",
       "addStars": "291",
       "contributors": [
@@ -153,8 +153,8 @@
       "description": "Chris Titus Tech's Windows Utility - Install Programs, Tweaks, Fixes, and Updates",
       "language": "PowerShell",
       "languageColor": "#012456",
-      "stars": "68,413",
-      "forks": "3,988",
+      "stars": "68,429",
+      "forks": "3,992",
       "addStars": "2,161",
       "contributors": [
         {
@@ -185,13 +185,45 @@
       ]
     },
     {
+      "title": "irzyxa/Volume2",
+      "url": "https://github.com/irzyxa/Volume2",
+      "description": "Volume² - advanced Windows volume control.",
+      "language": "PowerShell",
+      "languageColor": "#012456",
+      "stars": "1,481",
+      "forks": "63",
+      "addStars": "62",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/5119360?s=40&v=4",
+          "name": "irzyxa",
+          "url": "https://github.com/irzyxa"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/68866954?s=40&v=4",
+          "name": "alexandr-irza",
+          "url": "https://github.com/alexandr-irza"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/361383054?s=40&v=4",
+          "name": "PohpeDJH",
+          "url": "https://github.com/PohpeDJH"
+        }
+      ]
+    },
+    {
       "title": "ScoopInstaller/Extras",
       "url": "https://github.com/ScoopInstaller/Extras",
       "description": "📦 The Extras bucket for Scoop.",
       "language": "PowerShell",
       "languageColor": "#012456",
       "stars": "2,193",
-      "forks": "1,973",
+      "forks": "1,974",
       "addStars": "17",
       "contributors": [
         {
@@ -249,34 +281,24 @@
       ]
     },
     {
-      "title": "irzyxa/Volume2",
-      "url": "https://github.com/irzyxa/Volume2",
-      "description": "Volume² - advanced Windows volume control.",
+      "title": "yazdipour/unlimited-ticktick-windows",
+      "url": "https://github.com/yazdipour/unlimited-ticktick-windows",
+      "description": "Reverse engineered TickTick Windows",
       "language": "PowerShell",
       "languageColor": "#012456",
-      "stars": "1,480",
-      "forks": "62",
-      "addStars": "62",
+      "stars": "894",
+      "forks": "364",
+      "addStars": "29",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/5119360?s=40&v=4",
-          "name": "irzyxa",
-          "url": "https://github.com/irzyxa"
+          "avatar": "https://avatars.githubusercontent.com/u/8194807?s=40&v=4",
+          "name": "yazdipour",
+          "url": "https://github.com/yazdipour"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/68866954?s=40&v=4",
-          "name": "alexandr-irza",
-          "url": "https://github.com/alexandr-irza"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/361383054?s=40&v=4",
-          "name": "PohpeDJH",
-          "url": "https://github.com/PohpeDJH"
+          "avatar": "https://avatars.githubusercontent.com/u/68289584?s=40&v=4",
+          "name": "zzdark",
+          "url": "https://github.com/zzdark"
         }
       ]
     },
@@ -304,28 +326,6 @@
           "avatar": "https://avatars.githubusercontent.com/u/838216?s=40&v=4",
           "name": "katriendg",
           "url": "https://github.com/katriendg"
-        }
-      ]
-    },
-    {
-      "title": "yazdipour/unlimited-ticktick-windows",
-      "url": "https://github.com/yazdipour/unlimited-ticktick-windows",
-      "description": "Reverse engineered TickTick Windows",
-      "language": "PowerShell",
-      "languageColor": "#012456",
-      "stars": "894",
-      "forks": "364",
-      "addStars": "29",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/8194807?s=40&v=4",
-          "name": "yazdipour",
-          "url": "https://github.com/yazdipour"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/68289584?s=40&v=4",
-          "name": "zzdark",
-          "url": "https://github.com/zzdark"
         }
       ]
     },
@@ -400,6 +400,43 @@
           "avatar": "https://avatars.githubusercontent.com/u/14190564?s=40&v=4",
           "name": "michaeltlombardi",
           "url": "https://github.com/michaeltlombardi"
+        }
+      ]
+    },
+    {
+      "title": "Sycnex/Windows10Debloater",
+      "url": "https://github.com/Sycnex/Windows10Debloater",
+      "description": "Script to remove Windows 10 bloatware.",
+      "language": "PowerShell",
+      "languageColor": "#012456",
+      "stars": "18,791",
+      "forks": "2,040",
+      "addStars": "35",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/7380192?s=40&v=4",
+          "name": "Sycnex",
+          "url": "https://github.com/Sycnex"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/54670722?s=40&v=4",
+          "name": "Zoran-Jankov",
+          "url": "https://github.com/Zoran-Jankov"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/39830524?s=40&v=4",
+          "name": "Gray-0men",
+          "url": "https://github.com/Gray-0men"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/2172792?s=40&v=4",
+          "name": "danijeljw",
+          "url": "https://github.com/danijeljw"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1343960?s=40&v=4",
+          "name": "johnneijzen",
+          "url": "https://github.com/johnneijzen"
         }
       ]
     }

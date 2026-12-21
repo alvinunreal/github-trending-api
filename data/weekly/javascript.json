@@ -2,7 +2,7 @@
   "title": "GitHub Javascript Languages Weekly Trending",
   "description": "Weekly Trending of Javascript Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Mon, 21 Dec 2026 07:11:34 GMT",
+  "pubDate": "Mon, 21 Dec 2026 13:07:41 GMT",
   "items": [
     {
       "title": "openai/plugins",
@@ -10,8 +10,8 @@
       "description": "OpenAI Plugins",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "12,512",
-      "forks": "1,464",
+      "stars": "12,558",
+      "forks": "1,470",
       "addStars": "3,746",
       "contributors": [
         {
@@ -47,8 +47,8 @@
       "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "43,416",
-      "forks": "2,862",
+      "stars": "43,545",
+      "forks": "2,870",
       "addStars": "4,725",
       "contributors": [
         {
@@ -74,82 +74,13 @@
       ]
     },
     {
-      "title": "DietrichGebert/ponytail",
-      "url": "https://github.com/DietrichGebert/ponytail",
-      "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-      "language": "JavaScript",
-      "languageColor": "#f1e05a",
-      "stars": "217,383",
-      "forks": "12,816",
-      "addStars": "5,590",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/137048761?s=40&v=4",
-          "name": "DietrichGebert",
-          "url": "https://github.com/DietrichGebert"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/2910651?s=40&v=4",
-          "name": "ousamabenyounes",
-          "url": "https://github.com/ousamabenyounes"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/169168095?s=40&v=4",
-          "name": "Lakshya77089",
-          "url": "https://github.com/Lakshya77089"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/91044156?s=40&v=4",
-          "name": "dhedhialy",
-          "url": "https://github.com/dhedhialy"
-        }
-      ]
-    },
-    {
-      "title": "tt-a1i/archify",
-      "url": "https://github.com/tt-a1i/archify",
-      "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
-      "language": "JavaScript",
-      "languageColor": "#f1e05a",
-      "stars": "112,812",
-      "forks": "7,769",
-      "addStars": "3,225",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/53142663?s=40&v=4",
-          "name": "tt-a1i",
-          "url": "https://github.com/tt-a1i"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/198414770?s=40&v=4",
-          "name": "outlier27-cell",
-          "url": "https://github.com/outlier27-cell"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/55621390?s=40&v=4",
-          "name": "sunsunsun-java",
-          "url": "https://github.com/sunsunsun-java"
-        }
-      ]
-    },
-    {
       "title": "juliangarnier/anime",
       "url": "https://github.com/juliangarnier/anime",
       "description": "JavaScript animation engine",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "76,231",
-      "forks": "5,204",
+      "stars": "76,245",
+      "forks": "5,206",
       "addStars": "540",
       "contributors": [
         {
@@ -185,8 +116,8 @@
       "description": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "977",
-      "forks": "340",
+      "stars": "1,071",
+      "forks": "350",
       "addStars": "568",
       "contributors": [
         {
@@ -222,7 +153,7 @@
       "description": "Delegate a coding task to a separate coding agent CLI, review the diff, land the commit yourself — one per implementer.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "2,911",
+      "stars": "2,916",
       "forks": "239",
       "addStars": "157",
       "contributors": [
@@ -259,8 +190,8 @@
       "description": "GitHub 汉化插件，GitHub 中文化界面。 (GitHub Translation To Chinese)",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "41,743",
-      "forks": "2,277",
+      "stars": "41,803",
+      "forks": "2,278",
       "addStars": "1,095",
       "contributors": [
         {
@@ -281,13 +212,35 @@
       ]
     },
     {
+      "title": "dnshe/DNSHE-FreeDomains",
+      "url": "https://github.com/dnshe/DNSHE-FreeDomains",
+      "description": "🌐 DNSHE — Free subdomains for developers, with Anycast DNS, a REST API, and free renewal within 180 days before expiry. Available suffixes: us.ci, cc.cd, de5.net, ccwu.cc.",
+      "language": "JavaScript",
+      "languageColor": "#f1e05a",
+      "stars": "26,338",
+      "forks": "599",
+      "addStars": "1,214",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/234883652?s=40&v=4",
+          "name": "dnshe",
+          "url": "https://github.com/dnshe"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/130592153?s=40&v=4",
+          "name": "Taupehardy",
+          "url": "https://github.com/Taupehardy"
+        }
+      ]
+    },
+    {
       "title": "Javis603/token-monitor",
       "url": "https://github.com/Javis603/token-monitor",
       "description": "Local-first desktop app with multi-device sync. Track token usage, costs, limits, and sessions across 57+ AI coding tools — Claude Code, Codex, Cursor, OpenCode, Antigravity, OpenClaw, and more.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "4,823",
-      "forks": "459",
+      "stars": "4,841",
+      "forks": "462",
       "addStars": "471",
       "contributors": [
         {
@@ -318,24 +271,76 @@
       ]
     },
     {
-      "title": "dnshe/DNSHE-FreeDomains",
-      "url": "https://github.com/dnshe/DNSHE-FreeDomains",
-      "description": "🌐 DNSHE — Free subdomains for developers, with Anycast DNS, a REST API, and free renewal within 180 days before expiry. Available suffixes: us.ci, cc.cd, de5.net, ccwu.cc.",
+      "title": "DietrichGebert/ponytail",
+      "url": "https://github.com/DietrichGebert/ponytail",
+      "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "26,298",
-      "forks": "597",
-      "addStars": "1,214",
+      "stars": "217,546",
+      "forks": "12,826",
+      "addStars": "5,590",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/234883652?s=40&v=4",
-          "name": "dnshe",
-          "url": "https://github.com/dnshe"
+          "avatar": "https://avatars.githubusercontent.com/u/137048761?s=40&v=4",
+          "name": "DietrichGebert",
+          "url": "https://github.com/DietrichGebert"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/130592153?s=40&v=4",
-          "name": "Taupehardy",
-          "url": "https://github.com/Taupehardy"
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/2910651?s=40&v=4",
+          "name": "ousamabenyounes",
+          "url": "https://github.com/ousamabenyounes"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/169168095?s=40&v=4",
+          "name": "Lakshya77089",
+          "url": "https://github.com/Lakshya77089"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/91044156?s=40&v=4",
+          "name": "dhedhialy",
+          "url": "https://github.com/dhedhialy"
+        }
+      ]
+    },
+    {
+      "title": "openwrt/luci",
+      "url": "https://github.com/openwrt/luci",
+      "description": "LuCI - OpenWrt Configuration Interface",
+      "language": "JavaScript",
+      "languageColor": "#f1e05a",
+      "stars": "8,083",
+      "forks": "3,049",
+      "addStars": "25",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/2528802?s=40&v=4",
+          "name": "jow-",
+          "url": "https://github.com/jow-"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/7926856?s=40&v=4",
+          "name": "hnyman",
+          "url": "https://github.com/hnyman"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/2621634?s=40&v=4",
+          "name": "sbyx",
+          "url": "https://github.com/sbyx"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/553091?s=40&v=4",
+          "name": "feckert",
+          "url": "https://github.com/feckert"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/647633?s=40&v=4",
+          "name": "systemcrash",
+          "url": "https://github.com/systemcrash"
         }
       ]
     },
@@ -345,7 +350,7 @@
       "description": "⭐️ Companies that don't have a broken hiring process",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "54,464",
+      "stars": "54,470",
       "forks": "4,037",
       "addStars": "352",
       "contributors": [
@@ -372,19 +377,24 @@
       ]
     },
     {
-      "title": "HaD0Yun/CozyClay",
-      "url": "https://github.com/HaD0Yun/CozyClay",
-      "description": "Open source previs software in the browser: block a scene, pose characters, author camera moves and cuts, then take the same shots to an AI video model. CozyClay Desktop (Mac app) is a separate product: questions on Discord.",
+      "title": "tt-a1i/archify",
+      "url": "https://github.com/tt-a1i/archify",
+      "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "1,783",
-      "forks": "225",
-      "addStars": "163",
+      "stars": "112,903",
+      "forks": "7,774",
+      "addStars": "3,225",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/102889891?s=40&v=4",
-          "name": "HaD0Yun",
-          "url": "https://github.com/HaD0Yun"
+          "avatar": "https://avatars.githubusercontent.com/u/53142663?s=40&v=4",
+          "name": "tt-a1i",
+          "url": "https://github.com/tt-a1i"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/198414770?s=40&v=4",
+          "name": "outlier27-cell",
+          "url": "https://github.com/outlier27-cell"
         },
         {
           "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
@@ -392,19 +402,83 @@
           "url": "https://github.com/claude"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/238992291?s=40&v=4",
-          "name": "sisyphus-dev-ai",
-          "url": "https://github.com/sisyphus-dev-ai"
+          "avatar": "https://avatars.githubusercontent.com/u/55621390?s=40&v=4",
+          "name": "sunsunsun-java",
+          "url": "https://github.com/sunsunsun-java"
+        }
+      ]
+    },
+    {
+      "title": "InukaAsith/TwinDesk",
+      "url": "https://github.com/InukaAsith/TwinDesk",
+      "description": "All your computers and your phone/iPhone, working as one desk. Screens, apps, files, clipboard, calls, texts, notifications, mouse and keyboard, shared between Mac, Windows, Linux , Android, Web and ios / ipados . Free and open source. No account, no cloud, and no shared network needed.",
+      "language": "JavaScript",
+      "languageColor": "#f1e05a",
+      "stars": "7,335",
+      "forks": "635",
+      "addStars": "940",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/70461117?s=40&v=4",
+          "name": "InukaAsith",
+          "url": "https://github.com/InukaAsith"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/86390053?s=40&v=4",
-          "name": "Eastsidegunn",
-          "url": "https://github.com/Eastsidegunn"
+          "avatar": "https://avatars.githubusercontent.com/u/2768693?s=40&v=4",
+          "name": "icariantk",
+          "url": "https://github.com/icariantk"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/69761728?s=40&v=4",
-          "name": "jeongpiano",
-          "url": "https://github.com/jeongpiano"
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/199495357?s=40&v=4",
+          "name": "sitharapunchihewa",
+          "url": "https://github.com/sitharapunchihewa"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/228959921?s=40&v=4",
+          "name": "alexfoxtm",
+          "url": "https://github.com/alexfoxtm"
+        }
+      ]
+    },
+    {
+      "title": "Mintplex-Labs/anything-llm",
+      "url": "https://github.com/Mintplex-Labs/anything-llm",
+      "description": "Stop renting your intelligence. Own it with AnythingLLM. Everything you need for a powerful local-first agent experience",
+      "language": "JavaScript",
+      "languageColor": "#f1e05a",
+      "stars": "69,463",
+      "forks": "7,900",
+      "addStars": "286",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/16845892?s=40&v=4",
+          "name": "timothycarambat",
+          "url": "https://github.com/timothycarambat"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/2336488?s=40&v=4",
+          "name": "shatfield4",
+          "url": "https://github.com/shatfield4"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/106866560?s=40&v=4",
+          "name": "angelplusultra",
+          "url": "https://github.com/angelplusultra"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/271345736?s=40&v=4",
+          "name": "MarMarLabs",
+          "url": "https://github.com/MarMarLabs"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/184666560?s=40&v=4",
+          "name": "Fahmid-Arman",
+          "url": "https://github.com/Fahmid-Arman"
         }
       ]
     }

@@ -2,7 +2,7 @@
   "title": "GitHub Swift Languages Monthly Trending",
   "description": "Monthly Trending of Swift Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Mon, 21 Dec 2026 07:11:34 GMT",
+  "pubDate": "Mon, 21 Dec 2026 13:07:41 GMT",
   "items": [
     {
       "title": "swiftlang/swift",
@@ -10,7 +10,7 @@
       "description": "The Swift Programming Language",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "70,735",
+      "stars": "70,737",
       "forks": "11,053",
       "addStars": "246",
       "contributors": [
@@ -47,8 +47,8 @@
       "description": " This project is dedicated to collecting high-quality macOS software and organizing them systematically by different categories for easy search and use.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "121,406",
-      "forks": "11,572",
+      "stars": "121,423",
+      "forks": "11,590",
       "addStars": "2,664",
       "contributors": [
         {
@@ -79,8 +79,8 @@
       "description": "An an app that installs Sidestore on iOS 27, fully on-device",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "3,081",
-      "forks": "243",
+      "stars": "3,086",
+      "forks": "242",
       "addStars": "1,584",
       "contributors": [
         {
@@ -143,12 +143,123 @@
       ]
     },
     {
+      "title": "seemoo-lab/openhaystack",
+      "url": "https://github.com/seemoo-lab/openhaystack",
+      "description": "Build your own 'AirTags' 🏷 today! Framework for tracking personal Bluetooth devices via Apple's massive Find My network.",
+      "language": "Swift",
+      "languageColor": "#F05138",
+      "stars": "15,266",
+      "forks": "793",
+      "addStars": "1,077",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/5541715?s=40&v=4",
+          "name": "schmittner",
+          "url": "https://github.com/schmittner"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/3126229?s=40&v=4",
+          "name": "Sn0wfreezeDev",
+          "url": "https://github.com/Sn0wfreezeDev"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/82781994?s=40&v=4",
+          "name": "sebinbash",
+          "url": "https://github.com/sebinbash"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/26263044?s=40&v=4",
+          "name": "MaxGranzow",
+          "url": "https://github.com/MaxGranzow"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/4534203?s=40&v=4",
+          "name": "tomasharkema",
+          "url": "https://github.com/tomasharkema"
+        }
+      ]
+    },
+    {
+      "title": "TelegramMessenger/Telegram-iOS",
+      "url": "https://github.com/TelegramMessenger/Telegram-iOS",
+      "description": "Telegram-iOS",
+      "language": "Swift",
+      "languageColor": "#F05138",
+      "stars": "9,674",
+      "forks": "3,594",
+      "addStars": "236",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/491013?s=40&v=4",
+          "name": "laktyushin",
+          "url": "https://github.com/laktyushin"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1260850?s=40&v=4",
+          "name": "overtake",
+          "url": "https://github.com/overtake"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/34466874?s=40&v=4",
+          "name": "smohantty",
+          "url": "https://github.com/smohantty"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/45112094?s=40&v=4",
+          "name": "dfiosrunner",
+          "url": "https://github.com/dfiosrunner"
+        }
+      ]
+    },
+    {
+      "title": "exelban/stats",
+      "url": "https://github.com/exelban/stats",
+      "description": "macOS system monitor in your menu bar",
+      "language": "Swift",
+      "languageColor": "#F05138",
+      "stars": "44,159",
+      "forks": "1,714",
+      "addStars": "703",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/13332412?s=40&v=4",
+          "name": "exelban",
+          "url": "https://github.com/exelban"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/32911758?s=40&v=4",
+          "name": "jrthsr700tmax",
+          "url": "https://github.com/jrthsr700tmax"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/89069957?s=40&v=4",
+          "name": "Jerry23011",
+          "url": "https://github.com/Jerry23011"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/2065714?s=40&v=4",
+          "name": "Fighter456",
+          "url": "https://github.com/Fighter456"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/21986946?s=40&v=4",
+          "name": "Tai-Zhou",
+          "url": "https://github.com/Tai-Zhou"
+        }
+      ]
+    },
+    {
       "title": "driceroland/Search",
       "url": "https://github.com/driceroland/Search",
       "description": "A small, fast WebKit browser for macOS, by Office Commun.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "4,847",
+      "stars": "4,852",
       "forks": "611",
       "addStars": "1,451",
       "contributors": [
@@ -185,8 +296,8 @@
       "description": "Run iOS apps without actually installing them!",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "15,721",
-      "forks": "1,483",
+      "stars": "15,729",
+      "forks": "1,485",
       "addStars": "1,322",
       "contributors": [
         {
@@ -217,182 +328,29 @@
       ]
     },
     {
-      "title": "exelban/stats",
-      "url": "https://github.com/exelban/stats",
-      "description": "macOS system monitor in your menu bar",
+      "title": "finnmckenty/NTSCRT",
+      "url": "https://github.com/finnmckenty/NTSCRT",
+      "description": "VHS, CRT, NTSC and glitch effects for video and images, with fine control over every stage. Mac and Windows.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "44,155",
-      "forks": "1,713",
-      "addStars": "703",
+      "stars": "924",
+      "forks": "52",
+      "addStars": "409",
       "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/13332412?s=40&v=4",
-          "name": "exelban",
-          "url": "https://github.com/exelban"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/32911758?s=40&v=4",
-          "name": "jrthsr700tmax",
-          "url": "https://github.com/jrthsr700tmax"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/89069957?s=40&v=4",
-          "name": "Jerry23011",
-          "url": "https://github.com/Jerry23011"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/2065714?s=40&v=4",
-          "name": "Fighter456",
-          "url": "https://github.com/Fighter456"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/21986946?s=40&v=4",
-          "name": "Tai-Zhou",
-          "url": "https://github.com/Tai-Zhou"
-        }
-      ]
-    },
-    {
-      "title": "TelegramMessenger/Telegram-iOS",
-      "url": "https://github.com/TelegramMessenger/Telegram-iOS",
-      "description": "Telegram-iOS",
-      "language": "Swift",
-      "languageColor": "#F05138",
-      "stars": "9,673",
-      "forks": "3,592",
-      "addStars": "236",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/491013?s=40&v=4",
-          "name": "laktyushin",
-          "url": "https://github.com/laktyushin"
-        },
         {
           "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
           "name": "claude",
           "url": "https://github.com/claude"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/1260850?s=40&v=4",
-          "name": "overtake",
-          "url": "https://github.com/overtake"
+          "avatar": "https://avatars.githubusercontent.com/u/97977268?s=40&v=4",
+          "name": "finnmckenty",
+          "url": "https://github.com/finnmckenty"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/34466874?s=40&v=4",
-          "name": "smohantty",
-          "url": "https://github.com/smohantty"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/45112094?s=40&v=4",
-          "name": "dfiosrunner",
-          "url": "https://github.com/dfiosrunner"
-        }
-      ]
-    },
-    {
-      "title": "seemoo-lab/openhaystack",
-      "url": "https://github.com/seemoo-lab/openhaystack",
-      "description": "Build your own 'AirTags' 🏷 today! Framework for tracking personal Bluetooth devices via Apple's massive Find My network.",
-      "language": "Swift",
-      "languageColor": "#F05138",
-      "stars": "15,253",
-      "forks": "793",
-      "addStars": "1,077",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/5541715?s=40&v=4",
-          "name": "schmittner",
-          "url": "https://github.com/schmittner"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/3126229?s=40&v=4",
-          "name": "Sn0wfreezeDev",
-          "url": "https://github.com/Sn0wfreezeDev"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/82781994?s=40&v=4",
-          "name": "sebinbash",
-          "url": "https://github.com/sebinbash"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/26263044?s=40&v=4",
-          "name": "MaxGranzow",
-          "url": "https://github.com/MaxGranzow"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/4534203?s=40&v=4",
-          "name": "tomasharkema",
-          "url": "https://github.com/tomasharkema"
-        }
-      ]
-    },
-    {
-      "title": "osaurus-ai/osaurus",
-      "url": "https://github.com/osaurus-ai/osaurus",
-      "description": "Own your AI. The open-source agent harness for macOS. Run local or cloud models with persistent memory, skills, tools, and autonomous execution. Built in Swift.",
-      "language": "Swift",
-      "languageColor": "#F05138",
-      "stars": "8,325",
-      "forks": "506",
-      "addStars": "175",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/189663?s=40&v=4",
-          "name": "tpae",
-          "url": "https://github.com/tpae"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/138501656?s=40&v=4",
-          "name": "jjang-ai",
-          "url": "https://github.com/jjang-ai"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/61781996?s=40&v=4",
-          "name": "RaajeevChandran",
-          "url": "https://github.com/RaajeevChandran"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/264272563?s=40&v=4",
-          "name": "mimeding",
-          "url": "https://github.com/mimeding"
-        }
-      ]
-    },
-    {
-      "title": "jo32/tvbox-silicon",
-      "url": "https://github.com/jo32/tvbox-silicon",
-      "description": "Yingxia: a native SwiftUI TVBox player for Apple TV, iPhone, iPad and Mac.",
-      "language": "Swift",
-      "languageColor": "#F05138",
-      "stars": "839",
-      "forks": "224",
-      "addStars": "283",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/501632?s=40&v=4",
-          "name": "jo32",
-          "url": "https://github.com/jo32"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/228896937?s=40&v=4",
-          "name": "zhaohantao1360-hash",
-          "url": "https://github.com/zhaohantao1360-hash"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/106229379?s=40&v=4",
-          "name": "NingJingi",
-          "url": "https://github.com/NingJingi"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/346753089?s=40&v=4",
-          "name": "Kieux",
-          "url": "https://github.com/Kieux"
+          "avatar": "https://avatars.githubusercontent.com/u/162672813?s=40&v=4",
+          "name": "fuxkspecial",
+          "url": "https://github.com/fuxkspecial"
         }
       ]
     },
@@ -402,8 +360,8 @@
       "description": "The modern video player for macOS.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "47,620",
-      "forks": "3,043",
+      "stars": "47,621",
+      "forks": "3,044",
       "addStars": "486",
       "contributors": [
         {
@@ -434,12 +392,44 @@
       ]
     },
     {
+      "title": "osaurus-ai/osaurus",
+      "url": "https://github.com/osaurus-ai/osaurus",
+      "description": "Own your AI. The open-source agent harness for macOS. Run local or cloud models with persistent memory, skills, tools, and autonomous execution. Built in Swift.",
+      "language": "Swift",
+      "languageColor": "#F05138",
+      "stars": "8,329",
+      "forks": "506",
+      "addStars": "175",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/189663?s=40&v=4",
+          "name": "tpae",
+          "url": "https://github.com/tpae"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/138501656?s=40&v=4",
+          "name": "jjang-ai",
+          "url": "https://github.com/jjang-ai"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/61781996?s=40&v=4",
+          "name": "RaajeevChandran",
+          "url": "https://github.com/RaajeevChandran"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/264272563?s=40&v=4",
+          "name": "mimeding",
+          "url": "https://github.com/mimeding"
+        }
+      ]
+    },
+    {
       "title": "kaishi00/hermes-conduit",
       "url": "https://github.com/kaishi00/hermes-conduit",
       "description": "Conduit — native SwiftUI iOS client for Hermes Agent",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "909",
+      "stars": "914",
       "forks": "141",
       "addStars": "248",
       "contributors": [
@@ -471,50 +461,13 @@
       ]
     },
     {
-      "title": "slopus/happy",
-      "url": "https://github.com/slopus/happy",
-      "description": "Orchestrate Claude, Codex and Grok in one app. Open-source (MIT), reuses the subscriptions you already pay for.",
-      "language": "Swift",
-      "languageColor": "#F05138",
-      "stars": "25,154",
-      "forks": "2,180",
-      "addStars": "512",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/400659?s=40&v=4",
-          "name": "ex3ndr",
-          "url": "https://github.com/ex3ndr"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/12608159?s=40&v=4",
-          "name": "bra1nDump",
-          "url": "https://github.com/bra1nDump"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/228831800?s=40&v=4",
-          "name": "happy-otter",
-          "url": "https://github.com/happy-otter"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/55744?s=40&v=4",
-          "name": "ahundt",
-          "url": "https://github.com/ahundt"
-        }
-      ]
-    },
-    {
       "title": "github/CopilotForXcode",
       "url": "https://github.com/github/CopilotForXcode",
       "description": "AI coding assistant for Xcode",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "6,450",
-      "forks": "2,147",
+      "stars": "6,452",
+      "forks": "2,149",
       "addStars": "69",
       "contributors": [
         {
@@ -545,8 +498,8 @@
       "description": "Event-driven network application framework for high performance protocol servers & clients, non-blocking.",
       "language": "Swift",
       "languageColor": "#F05138",
-      "stars": "8,573",
-      "forks": "849",
+      "stars": "8,574",
+      "forks": "848",
       "addStars": "26",
       "contributors": [
         {
@@ -573,6 +526,43 @@
           "avatar": "https://avatars.githubusercontent.com/u/3491887?s=40&v=4",
           "name": "FranzBusch",
           "url": "https://github.com/FranzBusch"
+        }
+      ]
+    },
+    {
+      "title": "jo32/tvbox-silicon",
+      "url": "https://github.com/jo32/tvbox-silicon",
+      "description": "Yingxia: a native SwiftUI TVBox player for Apple TV, iPhone, iPad and Mac.",
+      "language": "Swift",
+      "languageColor": "#F05138",
+      "stars": "842",
+      "forks": "224",
+      "addStars": "283",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/501632?s=40&v=4",
+          "name": "jo32",
+          "url": "https://github.com/jo32"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/228896937?s=40&v=4",
+          "name": "zhaohantao1360-hash",
+          "url": "https://github.com/zhaohantao1360-hash"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/106229379?s=40&v=4",
+          "name": "NingJingi",
+          "url": "https://github.com/NingJingi"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/346753089?s=40&v=4",
+          "name": "Kieux",
+          "url": "https://github.com/Kieux"
         }
       ]
     }

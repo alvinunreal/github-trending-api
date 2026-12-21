@@ -3,7 +3,7 @@
     <title>GitHub Vim-script Languages Monthly Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Monthly Trending of Vim-script Languages in GitHub</description>
-    <pubDate>Mon, 21 Dec 2026 07:11:34 GMT</pubDate>
+    <pubDate>Mon, 21 Dec 2026 13:07:41 GMT</pubDate>
     <item>
       <title>neovim/neovim</title>
       <link>https://github.com/neovim/neovim</link>
@@ -11,8 +11,8 @@
       <guid>https://github.com/neovim/neovim</guid>
       <language>Vim Script</language>
       <languageColor>#199f4b</languageColor>
-      <stars>104,509</stars>
-      <forks>7,389</forks>
+      <stars>104,510</stars>
+      <forks>7,392</forks>
       <addStars>1,716</addStars>
       <contributors>
         <contributor>
@@ -49,7 +49,7 @@
       <guid>https://github.com/vim/vim</guid>
       <language>Vim Script</language>
       <languageColor>#199f4b</languageColor>
-      <stars>41,461</stars>
+      <stars>41,462</stars>
       <forks>6,263</forks>
       <addStars>578</addStars>
       <contributors>
@@ -180,44 +180,6 @@
       </contributors>
     </item>
     <item>
-      <title>vim-airline/vim-airline</title>
-      <link>https://github.com/vim-airline/vim-airline</link>
-      <description>lean &amp; mean status/tabline for vim that's light as air</description>
-      <guid>https://github.com/vim-airline/vim-airline</guid>
-      <language>Vim Script</language>
-      <languageColor>#199f4b</languageColor>
-      <stars>17,957</stars>
-      <forks>1,099</forks>
-      <addStars>8</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/244927?s=40&amp;v=4</avatar>
-          <name>chrisbra</name>
-          <url>https://github.com/chrisbra</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/306502?s=40&amp;v=4</avatar>
-          <name>bling</name>
-          <url>https://github.com/bling</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/36619465?s=40&amp;v=4</avatar>
-          <name>get-me-power</name>
-          <url>https://github.com/get-me-power</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/1847343?s=40&amp;v=4</avatar>
-          <name>mrmr1993</name>
-          <url>https://github.com/mrmr1993</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/9766?s=40&amp;v=4</avatar>
-          <name>blueyed</name>
-          <url>https://github.com/blueyed</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
       <title>junegunn/fzf.vim</title>
       <link>https://github.com/junegunn/fzf.vim</link>
       <description>fzf ❤️ vim</description>
@@ -256,13 +218,51 @@
       </contributors>
     </item>
     <item>
+      <title>vim-airline/vim-airline</title>
+      <link>https://github.com/vim-airline/vim-airline</link>
+      <description>lean &amp; mean status/tabline for vim that's light as air</description>
+      <guid>https://github.com/vim-airline/vim-airline</guid>
+      <language>Vim Script</language>
+      <languageColor>#199f4b</languageColor>
+      <stars>17,958</stars>
+      <forks>1,099</forks>
+      <addStars>8</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/244927?s=40&amp;v=4</avatar>
+          <name>chrisbra</name>
+          <url>https://github.com/chrisbra</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/306502?s=40&amp;v=4</avatar>
+          <name>bling</name>
+          <url>https://github.com/bling</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/36619465?s=40&amp;v=4</avatar>
+          <name>get-me-power</name>
+          <url>https://github.com/get-me-power</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/1847343?s=40&amp;v=4</avatar>
+          <name>mrmr1993</name>
+          <url>https://github.com/mrmr1993</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/9766?s=40&amp;v=4</avatar>
+          <name>blueyed</name>
+          <url>https://github.com/blueyed</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
       <title>morhetz/gruvbox</title>
       <link>https://github.com/morhetz/gruvbox</link>
       <description>Retro groove color scheme for Vim</description>
       <guid>https://github.com/morhetz/gruvbox</guid>
       <language>Vim Script</language>
       <languageColor>#199f4b</languageColor>
-      <stars>15,881</stars>
+      <stars>15,880</stars>
       <forks>1,119</forks>
       <addStars>63</addStars>
       <contributors>
@@ -370,6 +370,39 @@
       </contributors>
     </item>
     <item>
+      <title>kristijanhusak/vim-dadbod-completion</title>
+      <link>https://github.com/kristijanhusak/vim-dadbod-completion</link>
+      <description>Database autocompletion powered by https://github.com/tpope/vim-dadbod</description>
+      <guid>https://github.com/kristijanhusak/vim-dadbod-completion</guid>
+      <language>Vim Script</language>
+      <languageColor>#199f4b</languageColor>
+      <stars>801</stars>
+      <forks>43</forks>
+      <addStars>2</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/1782860?s=40&amp;v=4</avatar>
+          <name>kristijanhusak</name>
+          <url>https://github.com/kristijanhusak</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/717088?s=40&amp;v=4</avatar>
+          <name>tkopets</name>
+          <url>https://github.com/tkopets</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/36409591?s=40&amp;v=4</avatar>
+          <name>Iron-E</name>
+          <url>https://github.com/Iron-E</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/94425204?s=40&amp;v=4</avatar>
+          <name>joncrangle</name>
+          <url>https://github.com/joncrangle</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
       <title>preservim/nerdtree</title>
       <link>https://github.com/preservim/nerdtree</link>
       <description>A tree explorer plugin for vim.</description>
@@ -404,39 +437,6 @@
           <avatar>https://avatars.githubusercontent.com/u/173595?s=40&amp;v=4</avatar>
           <name>alerque</name>
           <url>https://github.com/alerque</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
-      <title>kristijanhusak/vim-dadbod-completion</title>
-      <link>https://github.com/kristijanhusak/vim-dadbod-completion</link>
-      <description>Database autocompletion powered by https://github.com/tpope/vim-dadbod</description>
-      <guid>https://github.com/kristijanhusak/vim-dadbod-completion</guid>
-      <language>Vim Script</language>
-      <languageColor>#199f4b</languageColor>
-      <stars>801</stars>
-      <forks>43</forks>
-      <addStars>2</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/1782860?s=40&amp;v=4</avatar>
-          <name>kristijanhusak</name>
-          <url>https://github.com/kristijanhusak</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/717088?s=40&amp;v=4</avatar>
-          <name>tkopets</name>
-          <url>https://github.com/tkopets</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/36409591?s=40&amp;v=4</avatar>
-          <name>Iron-E</name>
-          <url>https://github.com/Iron-E</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/94425204?s=40&amp;v=4</avatar>
-          <name>joncrangle</name>
-          <url>https://github.com/joncrangle</url>
         </contributor>
       </contributors>
     </item>

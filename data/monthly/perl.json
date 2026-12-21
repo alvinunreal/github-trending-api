@@ -2,7 +2,7 @@
   "title": "GitHub Perl Languages Monthly Trending",
   "description": "Monthly Trending of Perl Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Mon, 21 Dec 2026 07:11:34 GMT",
+  "pubDate": "Mon, 21 Dec 2026 13:07:41 GMT",
   "items": [
     {
       "title": "exiftool/exiftool",
@@ -33,7 +33,7 @@
       "language": "Perl",
       "languageColor": "#0298c3",
       "stars": "4,102",
-      "forks": "243",
+      "forks": "244",
       "addStars": "76",
       "contributors": [
         {
@@ -60,6 +60,43 @@
           "avatar": "https://avatars.githubusercontent.com/u/601636?s=40&v=4",
           "name": "kkebo",
           "url": "https://github.com/kkebo"
+        }
+      ]
+    },
+    {
+      "title": "AlDanial/cloc",
+      "url": "https://github.com/AlDanial/cloc",
+      "description": "cloc counts blank lines, comment lines, and physical lines of source code in many programming languages.",
+      "language": "Perl",
+      "languageColor": "#0298c3",
+      "stars": "23,726",
+      "forks": "1,131",
+      "addStars": "72",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1459933?s=40&v=4",
+          "name": "AlDanial",
+          "url": "https://github.com/AlDanial"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/7748385?s=40&v=4",
+          "name": "stsnel",
+          "url": "https://github.com/stsnel"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1958551?s=40&v=4",
+          "name": "wonderbird",
+          "url": "https://github.com/wonderbird"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/3129230?s=40&v=4",
+          "name": "jolkdarr",
+          "url": "https://github.com/jolkdarr"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/31558169?s=40&v=4",
+          "name": "DecimalTurn",
+          "url": "https://github.com/DecimalTurn"
         }
       ]
     },
@@ -101,50 +138,13 @@
       ]
     },
     {
-      "title": "AlDanial/cloc",
-      "url": "https://github.com/AlDanial/cloc",
-      "description": "cloc counts blank lines, comment lines, and physical lines of source code in many programming languages.",
-      "language": "Perl",
-      "languageColor": "#0298c3",
-      "stars": "23,728",
-      "forks": "1,131",
-      "addStars": "72",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1459933?s=40&v=4",
-          "name": "AlDanial",
-          "url": "https://github.com/AlDanial"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/7748385?s=40&v=4",
-          "name": "stsnel",
-          "url": "https://github.com/stsnel"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1958551?s=40&v=4",
-          "name": "wonderbird",
-          "url": "https://github.com/wonderbird"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/3129230?s=40&v=4",
-          "name": "jolkdarr",
-          "url": "https://github.com/jolkdarr"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/31558169?s=40&v=4",
-          "name": "DecimalTurn",
-          "url": "https://github.com/DecimalTurn"
-        }
-      ]
-    },
-    {
       "title": "inverse-inc/packetfence",
       "url": "https://github.com/inverse-inc/packetfence",
       "description": "PacketFence is a fully supported, trusted, Free and Open Source network access control (NAC) solution. Boasting an impressive feature set including a captive-portal for registration and remediation, centralized wired and wireless management, powerful BYOD management options, 802.1X support, layer-2 isolation of problematic devices; PacketFence c…",
       "language": "Perl",
       "languageColor": "#0298c3",
-      "stars": "1,741",
-      "forks": "345",
+      "stars": "1,746",
+      "forks": "347",
       "addStars": "26",
       "contributors": [
         {
@@ -249,33 +249,6 @@
       ]
     },
     {
-      "title": "Meliox/PVE-mods",
-      "url": "https://github.com/Meliox/PVE-mods",
-      "description": "PVE-mods is a Debian package that extends the Proxmox Virtual Environment (PVE) web interface with mods.",
-      "language": "Perl",
-      "languageColor": "#0298c3",
-      "stars": "2,066",
-      "forks": "117",
-      "addStars": "53",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/5264368?s=40&v=4",
-          "name": "Meliox",
-          "url": "https://github.com/Meliox"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/56274896?s=40&v=4",
-          "name": "eremem",
-          "url": "https://github.com/eremem"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/613988?s=40&v=4",
-          "name": "OiCkilL",
-          "url": "https://github.com/OiCkilL"
-        }
-      ]
-    },
-    {
       "title": "xcat2/xcat-core",
       "url": "https://github.com/xcat2/xcat-core",
       "description": "Code repo for xCAT core packages",
@@ -318,7 +291,7 @@
       "description": "Web application for archival and reading of manga/doujinshi. Lightweight and Docker-ready for NAS/servers.",
       "language": "Perl",
       "languageColor": "#0298c3",
-      "stars": "3,175",
+      "stars": "3,176",
       "forks": "240",
       "addStars": "32",
       "contributors": [
@@ -346,6 +319,43 @@
           "avatar": "https://avatars.githubusercontent.com/u/10560038?s=40&v=4",
           "name": "xiazeyu",
           "url": "https://github.com/xiazeyu"
+        }
+      ]
+    },
+    {
+      "title": "Perl/perl5",
+      "url": "https://github.com/Perl/perl5",
+      "description": "🐪 The Perl programming language",
+      "language": "Perl",
+      "languageColor": "#0298c3",
+      "stars": "2,377",
+      "forks": "674",
+      "addStars": "13",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/106911?s=40&v=4",
+          "name": "khwilliamson",
+          "url": "https://github.com/khwilliamson"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/223441?s=40&v=4",
+          "name": "jhi",
+          "url": "https://github.com/jhi"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/56631196?s=40&v=4",
+          "name": "nwc10",
+          "url": "https://github.com/nwc10"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/8632853?s=40&v=4",
+          "name": "iabyn",
+          "url": "https://github.com/iabyn"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/51701?s=40&v=4",
+          "name": "rgs",
+          "url": "https://github.com/rgs"
         }
       ]
     }
