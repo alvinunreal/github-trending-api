@@ -2,7 +2,7 @@
   "title": "GitHub Emacs-lisp Languages Weekly Trending",
   "description": "Weekly Trending of Emacs-lisp Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Tue, 22 Dec 2026 07:10:14 GMT",
+  "pubDate": "Tue, 22 Dec 2026 13:07:35 GMT",
   "items": [
     {
       "title": "xenodium/agent-shell",
@@ -79,43 +79,6 @@
       ]
     },
     {
-      "title": "emacs-lsp/lsp-mode",
-      "url": "https://github.com/emacs-lsp/lsp-mode",
-      "description": "Emacs client/library for the Language Server Protocol",
-      "language": "Emacs Lisp",
-      "languageColor": "#c065db",
-      "stars": "5,142",
-      "forks": "990",
-      "addStars": "1",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/13259670?s=40&v=4",
-          "name": "yyoncho",
-          "url": "https://github.com/yyoncho"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/2142872?s=40&v=4",
-          "name": "vibhavp",
-          "url": "https://github.com/vibhavp"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/7820865?s=40&v=4",
-          "name": "ericdallo",
-          "url": "https://github.com/ericdallo"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/8685505?s=40&v=4",
-          "name": "jcs090218",
-          "url": "https://github.com/jcs090218"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/33116358?s=40&v=4",
-          "name": "traviscibot",
-          "url": "https://github.com/traviscibot"
-        }
-      ]
-    },
-    {
       "title": "syl20bnr/spacemacs",
       "url": "https://github.com/syl20bnr/spacemacs",
       "description": "A community-driven Emacs distribution - The best editor is neither Emacs nor Vim, it's Emacs *and* Vim!",
@@ -149,6 +112,43 @@
           "avatar": "https://avatars.githubusercontent.com/u/1898905?s=40&v=4",
           "name": "JAremko",
           "url": "https://github.com/JAremko"
+        }
+      ]
+    },
+    {
+      "title": "emacs-lsp/lsp-mode",
+      "url": "https://github.com/emacs-lsp/lsp-mode",
+      "description": "Emacs client/library for the Language Server Protocol",
+      "language": "Emacs Lisp",
+      "languageColor": "#c065db",
+      "stars": "5,142",
+      "forks": "990",
+      "addStars": "1",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/13259670?s=40&v=4",
+          "name": "yyoncho",
+          "url": "https://github.com/yyoncho"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/2142872?s=40&v=4",
+          "name": "vibhavp",
+          "url": "https://github.com/vibhavp"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/7820865?s=40&v=4",
+          "name": "ericdallo",
+          "url": "https://github.com/ericdallo"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/8685505?s=40&v=4",
+          "name": "jcs090218",
+          "url": "https://github.com/jcs090218"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/33116358?s=40&v=4",
+          "name": "traviscibot",
+          "url": "https://github.com/traviscibot"
         }
       ]
     },
@@ -190,43 +190,6 @@
       ]
     },
     {
-      "title": "magit/magit",
-      "url": "https://github.com/magit/magit",
-      "description": "It's Magit! A Git Porcelain inside Emacs.",
-      "language": "Emacs Lisp",
-      "languageColor": "#c065db",
-      "stars": "7,270",
-      "forks": "878",
-      "addStars": "3",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/25046?s=40&v=4",
-          "name": "tarsius",
-          "url": "https://github.com/tarsius"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1297788?s=40&v=4",
-          "name": "kyleam",
-          "url": "https://github.com/kyleam"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/16090?s=40&v=4",
-          "name": "sigma",
-          "url": "https://github.com/sigma"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/43794?s=40&v=4",
-          "name": "philjackson",
-          "url": "https://github.com/philjackson"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/637127?s=40&v=4",
-          "name": "peweisberg-fadv",
-          "url": "https://github.com/peweisberg-fadv"
-        }
-      ]
-    },
-    {
       "title": "google/styleguide",
       "url": "https://github.com/google/styleguide",
       "description": "Style guides for Google-originated open-source projects",
@@ -255,43 +218,6 @@
           "avatar": "https://avatars.githubusercontent.com/u/68491?s=40&v=4",
           "name": "gpshead",
           "url": "https://github.com/gpshead"
-        }
-      ]
-    },
-    {
-      "title": "google-coral/coralnpu",
-      "url": "https://github.com/google-coral/coralnpu",
-      "description": "A machine learning accelerator core designed for energy-efficient AI at the edge.",
-      "language": "Emacs Lisp",
-      "languageColor": "#c065db",
-      "stars": "2,771",
-      "forks": "398",
-      "addStars": "11",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/168087?s=40&v=4",
-          "name": "atvrager",
-          "url": "https://github.com/atvrager"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1381752?s=40&v=4",
-          "name": "davidgao",
-          "url": "https://github.com/davidgao"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/605639?s=40&v=4",
-          "name": "unrepentantgeek",
-          "url": "https://github.com/unrepentantgeek"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/107084677?s=40&v=4",
-          "name": "derekjchow-google",
-          "url": "https://github.com/derekjchow-google"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/5769457?s=40&v=4",
-          "name": "mhoangy",
-          "url": "https://github.com/mhoangy"
         }
       ]
     },
@@ -333,6 +259,43 @@
       ]
     },
     {
+      "title": "magit/magit",
+      "url": "https://github.com/magit/magit",
+      "description": "It's Magit! A Git Porcelain inside Emacs.",
+      "language": "Emacs Lisp",
+      "languageColor": "#c065db",
+      "stars": "7,270",
+      "forks": "878",
+      "addStars": "3",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/25046?s=40&v=4",
+          "name": "tarsius",
+          "url": "https://github.com/tarsius"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1297788?s=40&v=4",
+          "name": "kyleam",
+          "url": "https://github.com/kyleam"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/16090?s=40&v=4",
+          "name": "sigma",
+          "url": "https://github.com/sigma"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/43794?s=40&v=4",
+          "name": "philjackson",
+          "url": "https://github.com/philjackson"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/637127?s=40&v=4",
+          "name": "peweisberg-fadv",
+          "url": "https://github.com/peweisberg-fadv"
+        }
+      ]
+    },
+    {
       "title": "melpa/melpa",
       "url": "https://github.com/melpa/melpa",
       "description": "Recipes and build machinery for the biggest Emacs package repo",
@@ -370,12 +333,49 @@
       ]
     },
     {
+      "title": "google-coral/coralnpu",
+      "url": "https://github.com/google-coral/coralnpu",
+      "description": "A machine learning accelerator core designed for energy-efficient AI at the edge.",
+      "language": "Emacs Lisp",
+      "languageColor": "#c065db",
+      "stars": "2,773",
+      "forks": "399",
+      "addStars": "11",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/168087?s=40&v=4",
+          "name": "atvrager",
+          "url": "https://github.com/atvrager"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1381752?s=40&v=4",
+          "name": "davidgao",
+          "url": "https://github.com/davidgao"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/605639?s=40&v=4",
+          "name": "unrepentantgeek",
+          "url": "https://github.com/unrepentantgeek"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/107084677?s=40&v=4",
+          "name": "derekjchow-google",
+          "url": "https://github.com/derekjchow-google"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/5769457?s=40&v=4",
+          "name": "mhoangy",
+          "url": "https://github.com/mhoangy"
+        }
+      ]
+    },
+    {
       "title": "karthink/gptel",
       "url": "https://github.com/karthink/gptel",
       "description": "A simple, extensible LLM client for Emacs",
       "language": "Emacs Lisp",
       "languageColor": "#c065db",
-      "stars": "3,584",
+      "stars": "3,585",
       "forks": "465",
       "addStars": "9",
       "contributors": [

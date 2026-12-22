@@ -2,16 +2,53 @@
   "title": "GitHub Zig Languages Monthly Trending",
   "description": "Monthly Trending of Zig Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Tue, 22 Dec 2026 07:10:14 GMT",
+  "pubDate": "Tue, 22 Dec 2026 13:07:35 GMT",
   "items": [
+    {
+      "title": "tigerbeetle/tigerbeetle",
+      "url": "https://github.com/tigerbeetle/tigerbeetle",
+      "description": "The financial transactions database designed for mission critical safety and performance.",
+      "language": "Zig",
+      "languageColor": "#ec915c",
+      "stars": "17,651",
+      "forks": "964",
+      "addStars": "340",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/461112?s=40&v=4",
+          "name": "sentientwaffle",
+          "url": "https://github.com/sentientwaffle"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1711539?s=40&v=4",
+          "name": "matklad",
+          "url": "https://github.com/matklad"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/5728002?s=40&v=4",
+          "name": "batiati",
+          "url": "https://github.com/batiati"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/703017?s=40&v=4",
+          "name": "cb22",
+          "url": "https://github.com/cb22"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/473672?s=40&v=4",
+          "name": "fabioarnold",
+          "url": "https://github.com/fabioarnold"
+        }
+      ]
+    },
     {
       "title": "ziglang/zig",
       "url": "https://github.com/ziglang/zig",
       "description": "Moved to Codeberg",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "43,474",
-      "forks": "3,063",
+      "stars": "43,482",
+      "forks": "3,067",
       "addStars": "555",
       "contributors": [
         {
@@ -47,8 +84,8 @@
       "description": "Sushi engine runs very high quality quant model in Apple Silicon, using both STQ and EXL3 format with special tuning technology to achieve frontier sub 4 bits compression.",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "745",
-      "forks": "84",
+      "stars": "747",
+      "forks": "83",
       "addStars": "243",
       "contributors": [
         {
@@ -84,7 +121,7 @@
       "description": "Unix like coding agent",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "4,402",
+      "stars": "4,404",
       "forks": "518",
       "addStars": "474",
       "contributors": [
@@ -112,43 +149,6 @@
           "avatar": "https://avatars.githubusercontent.com/u/865200?s=40&v=4",
           "name": "andresriancho",
           "url": "https://github.com/andresriancho"
-        }
-      ]
-    },
-    {
-      "title": "tigerbeetle/tigerbeetle",
-      "url": "https://github.com/tigerbeetle/tigerbeetle",
-      "description": "The financial transactions database designed for mission critical safety and performance.",
-      "language": "Zig",
-      "languageColor": "#ec915c",
-      "stars": "17,648",
-      "forks": "964",
-      "addStars": "340",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/461112?s=40&v=4",
-          "name": "sentientwaffle",
-          "url": "https://github.com/sentientwaffle"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1711539?s=40&v=4",
-          "name": "matklad",
-          "url": "https://github.com/matklad"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/5728002?s=40&v=4",
-          "name": "batiati",
-          "url": "https://github.com/batiati"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/703017?s=40&v=4",
-          "name": "cb22",
-          "url": "https://github.com/cb22"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/473672?s=40&v=4",
-          "name": "fabioarnold",
-          "url": "https://github.com/fabioarnold"
         }
       ]
     },
@@ -195,8 +195,8 @@
       "description": "👻 Ghostty is a fast, feature-rich, and cross-platform terminal emulator that uses platform-native UI and GPU acceleration.",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "65,377",
-      "forks": "4,111",
+      "stars": "65,387",
+      "forks": "4,112",
       "addStars": "1,333",
       "contributors": [
         {
@@ -222,7 +222,7 @@
       "description": "Native LLM inference server for Apple Silicon. OpenAI + Anthropic API compatible. No Python. Zig backend, Swift frontend macOS app with chat, music, voice, video generation.",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "2,947",
+      "stars": "2,951",
       "forks": "337",
       "addStars": "417",
       "contributors": [
@@ -254,8 +254,8 @@
       "description": "LLM Inference Engine for Metal, CUDA and Vulkan.",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "2,832",
-      "forks": "598",
+      "stars": "2,831",
+      "forks": "600",
       "addStars": "478",
       "contributors": [
         {
@@ -318,118 +318,12 @@
       ]
     },
     {
-      "title": "karlseguin/websocket.zig",
-      "url": "https://github.com/karlseguin/websocket.zig",
-      "description": "A websocket implementation for zig",
-      "language": "Zig",
-      "languageColor": "#ec915c",
-      "stars": "534",
-      "forks": "178",
-      "addStars": "7",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/206480?s=40&v=4",
-          "name": "karlseguin",
-          "url": "https://github.com/karlseguin"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/67233402?s=40&v=4",
-          "name": "Raiden1411",
-          "url": "https://github.com/Raiden1411"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/524033?s=40&v=4",
-          "name": "vsergeev",
-          "url": "https://github.com/vsergeev"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/44934418?s=40&v=4",
-          "name": "kwsantiago",
-          "url": "https://github.com/kwsantiago"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/105543974?s=40&v=4",
-          "name": "UTUBMIR",
-          "url": "https://github.com/UTUBMIR"
-        }
-      ]
-    },
-    {
-      "title": "mitchellh/libxev",
-      "url": "https://github.com/mitchellh/libxev",
-      "description": "libxev is a cross-platform, high-performance event loop that provides abstractions for non-blocking IO, timers, events, and more and works on Linux (io_uring or epoll), macOS (kqueue), and Wasm + WASI. Available as both a Zig and C API.",
-      "language": "Zig",
-      "languageColor": "#ec915c",
-      "stars": "3,635",
-      "forks": "280",
-      "addStars": "29",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1299?s=40&v=4",
-          "name": "mitchellh",
-          "url": "https://github.com/mitchellh"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1839807?s=40&v=4",
-          "name": "Corendos",
-          "url": "https://github.com/Corendos"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/26132682?s=40&v=4",
-          "name": "charlesrocket",
-          "url": "https://github.com/charlesrocket"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/35909?s=40&v=4",
-          "name": "ianic",
-          "url": "https://github.com/ianic"
-        }
-      ]
-    },
-    {
-      "title": "natecraddock/ziglua",
-      "url": "https://github.com/natecraddock/ziglua",
-      "description": "Zig bindings for the Lua C API",
-      "language": "Zig",
-      "languageColor": "#ec915c",
-      "stars": "557",
-      "forks": "153",
-      "addStars": "11",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/7967463?s=40&v=4",
-          "name": "natecraddock",
-          "url": "https://github.com/natecraddock"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/46907231?s=40&v=4",
-          "name": "robbielyman",
-          "url": "https://github.com/robbielyman"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/297823?s=40&v=4",
-          "name": "nurpax",
-          "url": "https://github.com/nurpax"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/134212?s=40&v=4",
-          "name": "kaid",
-          "url": "https://github.com/kaid"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/55039048?s=40&v=4",
-          "name": "axdank",
-          "url": "https://github.com/axdank"
-        }
-      ]
-    },
-    {
       "title": "Seafoam-Labs/Shelly-ALPM",
       "url": "https://github.com/Seafoam-Labs/Shelly-ALPM",
       "description": "Pacman alternative for ArchLinux, designed with you in mind.",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "1,337",
+      "stars": "1,338",
       "forks": "125",
       "addStars": "73",
       "contributors": [
@@ -457,6 +351,43 @@
           "avatar": "https://avatars.githubusercontent.com/u/71833988?s=40&v=4",
           "name": "treshaun",
           "url": "https://github.com/treshaun"
+        }
+      ]
+    },
+    {
+      "title": "natecraddock/ziglua",
+      "url": "https://github.com/natecraddock/ziglua",
+      "description": "Zig bindings for the Lua C API",
+      "language": "Zig",
+      "languageColor": "#ec915c",
+      "stars": "559",
+      "forks": "153",
+      "addStars": "11",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/7967463?s=40&v=4",
+          "name": "natecraddock",
+          "url": "https://github.com/natecraddock"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/46907231?s=40&v=4",
+          "name": "robbielyman",
+          "url": "https://github.com/robbielyman"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/297823?s=40&v=4",
+          "name": "nurpax",
+          "url": "https://github.com/nurpax"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/134212?s=40&v=4",
+          "name": "kaid",
+          "url": "https://github.com/kaid"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/55039048?s=40&v=4",
+          "name": "axdank",
+          "url": "https://github.com/axdank"
         }
       ]
     },
@@ -498,71 +429,71 @@
       ]
     },
     {
-      "title": "neurosnap/zmx",
-      "url": "https://github.com/neurosnap/zmx",
-      "description": "Session attach/detach for the terminal",
+      "title": "mitchellh/libxev",
+      "url": "https://github.com/mitchellh/libxev",
+      "description": "libxev is a cross-platform, high-performance event loop that provides abstractions for non-blocking IO, timers, events, and more and works on Linux (io_uring or epoll), macOS (kqueue), and Wasm + WASI. Available as both a Zig and C API.",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "2,349",
-      "forks": "191",
-      "addStars": "65",
+      "stars": "3,635",
+      "forks": "280",
+      "addStars": "29",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/1940365?s=40&v=4",
-          "name": "neurosnap",
-          "url": "https://github.com/neurosnap"
+          "avatar": "https://avatars.githubusercontent.com/u/1299?s=40&v=4",
+          "name": "mitchellh",
+          "url": "https://github.com/mitchellh"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/62671086?s=40&v=4",
-          "name": "barrettruth",
-          "url": "https://github.com/barrettruth"
+          "avatar": "https://avatars.githubusercontent.com/u/1839807?s=40&v=4",
+          "name": "Corendos",
+          "url": "https://github.com/Corendos"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/6214221?s=40&v=4",
-          "name": "chronologos",
-          "url": "https://github.com/chronologos"
+          "avatar": "https://avatars.githubusercontent.com/u/26132682?s=40&v=4",
+          "name": "charlesrocket",
+          "url": "https://github.com/charlesrocket"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/1400401?s=40&v=4",
-          "name": "chancez",
-          "url": "https://github.com/chancez"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1858057?s=40&v=4",
-          "name": "mdsakalu",
-          "url": "https://github.com/mdsakalu"
+          "avatar": "https://avatars.githubusercontent.com/u/35909?s=40&v=4",
+          "name": "ianic",
+          "url": "https://github.com/ianic"
         }
       ]
     },
     {
-      "title": "Loongphy/codex-auth",
-      "url": "https://github.com/Loongphy/codex-auth",
-      "description": "A CLI tool to switch and manage Codex accounts",
+      "title": "karlseguin/websocket.zig",
+      "url": "https://github.com/karlseguin/websocket.zig",
+      "description": "A websocket implementation for zig",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": "2,941",
-      "forks": "172",
-      "addStars": "75",
+      "stars": "534",
+      "forks": "178",
+      "addStars": "7",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/42089082?s=40&v=4",
-          "name": "Loongphy",
-          "url": "https://github.com/Loongphy"
+          "avatar": "https://avatars.githubusercontent.com/u/206480?s=40&v=4",
+          "name": "karlseguin",
+          "url": "https://github.com/karlseguin"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/198355839?s=40&v=4",
-          "name": "DRanger666",
-          "url": "https://github.com/DRanger666"
+          "avatar": "https://avatars.githubusercontent.com/u/67233402?s=40&v=4",
+          "name": "Raiden1411",
+          "url": "https://github.com/Raiden1411"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/199161495?s=40&v=4",
-          "name": "cursoragent",
-          "url": "https://github.com/cursoragent"
+          "avatar": "https://avatars.githubusercontent.com/u/524033?s=40&v=4",
+          "name": "vsergeev",
+          "url": "https://github.com/vsergeev"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/201271?s=40&v=4",
-          "name": "johnknott",
-          "url": "https://github.com/johnknott"
+          "avatar": "https://avatars.githubusercontent.com/u/44934418?s=40&v=4",
+          "name": "kwsantiago",
+          "url": "https://github.com/kwsantiago"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/105543974?s=40&v=4",
+          "name": "UTUBMIR",
+          "url": "https://github.com/UTUBMIR"
         }
       ]
     }

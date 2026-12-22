@@ -2,7 +2,7 @@
   "title": "GitHub Lean Languages Monthly Trending",
   "description": "Monthly Trending of Lean Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Tue, 22 Dec 2026 07:10:14 GMT",
+  "pubDate": "Tue, 22 Dec 2026 13:07:35 GMT",
   "items": [
     {
       "title": "anthropics/formal-math",
@@ -10,7 +10,7 @@
       "description": "",
       "language": "Lean",
       "languageColor": "#3d6ac9",
-      "stars": "2,573",
+      "stars": "2,574",
       "forks": "301",
       "addStars": "2,089",
       "contributors": [
@@ -42,12 +42,49 @@
       ]
     },
     {
+      "title": "google-deepmind/formal-conjectures",
+      "url": "https://github.com/google-deepmind/formal-conjectures",
+      "description": "A collection of formalized statements of conjectures in Lean.",
+      "language": "Lean",
+      "languageColor": "#3d6ac9",
+      "stars": "1,563",
+      "forks": "964",
+      "addStars": "192",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/3491627?s=40&v=4",
+          "name": "mo271",
+          "url": "https://github.com/mo271"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/72892199?s=40&v=4",
+          "name": "Paul-Lez",
+          "url": "https://github.com/Paul-Lez"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/47568553?s=40&v=4",
+          "name": "smmercuri",
+          "url": "https://github.com/smmercuri"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/2724932?s=40&v=4",
+          "name": "veljjanoski",
+          "url": "https://github.com/veljjanoski"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/14090593?s=40&v=4",
+          "name": "YaelDillies",
+          "url": "https://github.com/YaelDillies"
+        }
+      ]
+    },
+    {
       "title": "leanprover/lean4",
       "url": "https://github.com/leanprover/lean4",
       "description": "Lean 4 programming language and theorem prover",
       "language": "Lean",
       "languageColor": "#3d6ac9",
-      "stars": "11,140",
+      "stars": "11,147",
       "forks": "1,226",
       "addStars": "1,010",
       "contributors": [
@@ -79,50 +116,13 @@
       ]
     },
     {
-      "title": "google-deepmind/formal-conjectures",
-      "url": "https://github.com/google-deepmind/formal-conjectures",
-      "description": "A collection of formalized statements of conjectures in Lean.",
-      "language": "Lean",
-      "languageColor": "#3d6ac9",
-      "stars": "1,563",
-      "forks": "961",
-      "addStars": "192",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/3491627?s=40&v=4",
-          "name": "mo271",
-          "url": "https://github.com/mo271"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/72892199?s=40&v=4",
-          "name": "Paul-Lez",
-          "url": "https://github.com/Paul-Lez"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/47568553?s=40&v=4",
-          "name": "smmercuri",
-          "url": "https://github.com/smmercuri"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/2724932?s=40&v=4",
-          "name": "veljjanoski",
-          "url": "https://github.com/veljjanoski"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/14090593?s=40&v=4",
-          "name": "YaelDillies",
-          "url": "https://github.com/YaelDillies"
-        }
-      ]
-    },
-    {
       "title": "leanprover-community/mathlib4",
       "url": "https://github.com/leanprover-community/mathlib4",
       "description": "The math library of Lean 4",
       "language": "Lean",
       "languageColor": "#3d6ac9",
-      "stars": "4,894",
-      "forks": "2,105",
+      "stars": "4,895",
+      "forks": "2,106",
       "addStars": "359",
       "contributors": [
         {
@@ -158,7 +158,7 @@
       "description": "A project to digitalise results from physics into Lean.",
       "language": "Lean",
       "languageColor": "#3d6ac9",
-      "stars": "994",
+      "stars": "995",
       "forks": "297",
       "addStars": "135",
       "contributors": [
@@ -195,8 +195,8 @@
       "description": "The Lean Computer Science Library (CSLib)",
       "language": "Lean",
       "languageColor": "#3d6ac9",
-      "stars": "923",
-      "forks": "261",
+      "stars": "924",
+      "forks": "262",
       "addStars": "86",
       "contributors": [
         {
@@ -264,43 +264,6 @@
       ]
     },
     {
-      "title": "leanprover-community/ProofWidgets4",
-      "url": "https://github.com/leanprover-community/ProofWidgets4",
-      "description": "Helper toolkit for creating your own Lean 4 UserWidgets",
-      "language": "Lean",
-      "languageColor": "#3d6ac9",
-      "stars": "240",
-      "forks": "50",
-      "addStars": "6",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/13901751?s=40&v=4",
-          "name": "Vtec234",
-          "url": "https://github.com/Vtec234"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/477956?s=40&v=4",
-          "name": "kim-em",
-          "url": "https://github.com/kim-em"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/5064353?s=40&v=4",
-          "name": "EdAyers",
-          "url": "https://github.com/EdAyers"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/11077553?s=40&v=4",
-          "name": "Garmelon",
-          "url": "https://github.com/Garmelon"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/6596305?s=40&v=4",
-          "name": "lecopivo",
-          "url": "https://github.com/lecopivo"
-        }
-      ]
-    },
-    {
       "title": "leanprover-community/aesop",
       "url": "https://github.com/leanprover-community/aesop",
       "description": "White-box automation for Lean 4",
@@ -334,6 +297,43 @@
           "avatar": "https://avatars.githubusercontent.com/u/11077553?s=40&v=4",
           "name": "Garmelon",
           "url": "https://github.com/Garmelon"
+        }
+      ]
+    },
+    {
+      "title": "leanprover-community/ProofWidgets4",
+      "url": "https://github.com/leanprover-community/ProofWidgets4",
+      "description": "Helper toolkit for creating your own Lean 4 UserWidgets",
+      "language": "Lean",
+      "languageColor": "#3d6ac9",
+      "stars": "240",
+      "forks": "50",
+      "addStars": "6",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/13901751?s=40&v=4",
+          "name": "Vtec234",
+          "url": "https://github.com/Vtec234"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/477956?s=40&v=4",
+          "name": "kim-em",
+          "url": "https://github.com/kim-em"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/5064353?s=40&v=4",
+          "name": "EdAyers",
+          "url": "https://github.com/EdAyers"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/11077553?s=40&v=4",
+          "name": "Garmelon",
+          "url": "https://github.com/Garmelon"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/6596305?s=40&v=4",
+          "name": "lecopivo",
+          "url": "https://github.com/lecopivo"
         }
       ]
     },
@@ -566,7 +566,7 @@
       "language": "Lean",
       "languageColor": "#3d6ac9",
       "stars": "103",
-      "forks": "80",
+      "forks": "81",
       "addStars": "46",
       "contributors": [
         {
@@ -630,43 +630,6 @@
           "avatar": "https://avatars.githubusercontent.com/u/5636705?s=40&v=4",
           "name": "jcommelin",
           "url": "https://github.com/jcommelin"
-        }
-      ]
-    },
-    {
-      "title": "verse-lab/veil",
-      "url": "https://github.com/verse-lab/veil",
-      "description": "A verifier for automated and interactive proofs about transition systems.",
-      "language": "Lean",
-      "languageColor": "#3d6ac9",
-      "stars": "512",
-      "forks": "46",
-      "addStars": "86",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1622998?s=40&v=4",
-          "name": "dranov",
-          "url": "https://github.com/dranov"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/30336342?s=40&v=4",
-          "name": "zqy1018",
-          "url": "https://github.com/zqy1018"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/55004725?s=40&v=4",
-          "name": "volodeyka",
-          "url": "https://github.com/volodeyka"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/128224526?s=40&v=4",
-          "name": "zerrymore11",
-          "url": "https://github.com/zerrymore11"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/11412452?s=40&v=4",
-          "name": "Eladkay",
-          "url": "https://github.com/Eladkay"
         }
       ]
     }

@@ -3,7 +3,7 @@
     <title>GitHub Lean Languages Monthly Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Monthly Trending of Lean Languages in GitHub</description>
-    <pubDate>Tue, 22 Dec 2026 07:10:14 GMT</pubDate>
+    <pubDate>Tue, 22 Dec 2026 13:07:35 GMT</pubDate>
     <item>
       <title>anthropics/formal-math</title>
       <link>https://github.com/anthropics/formal-math</link>
@@ -11,7 +11,7 @@
       <guid>https://github.com/anthropics/formal-math</guid>
       <language>Lean</language>
       <languageColor>#3d6ac9</languageColor>
-      <stars>2,573</stars>
+      <stars>2,574</stars>
       <forks>301</forks>
       <addStars>2,089</addStars>
       <contributors>
@@ -43,13 +43,51 @@
       </contributors>
     </item>
     <item>
+      <title>google-deepmind/formal-conjectures</title>
+      <link>https://github.com/google-deepmind/formal-conjectures</link>
+      <description>A collection of formalized statements of conjectures in Lean.</description>
+      <guid>https://github.com/google-deepmind/formal-conjectures</guid>
+      <language>Lean</language>
+      <languageColor>#3d6ac9</languageColor>
+      <stars>1,563</stars>
+      <forks>964</forks>
+      <addStars>192</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/3491627?s=40&amp;v=4</avatar>
+          <name>mo271</name>
+          <url>https://github.com/mo271</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/72892199?s=40&amp;v=4</avatar>
+          <name>Paul-Lez</name>
+          <url>https://github.com/Paul-Lez</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/47568553?s=40&amp;v=4</avatar>
+          <name>smmercuri</name>
+          <url>https://github.com/smmercuri</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/2724932?s=40&amp;v=4</avatar>
+          <name>veljjanoski</name>
+          <url>https://github.com/veljjanoski</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/14090593?s=40&amp;v=4</avatar>
+          <name>YaelDillies</name>
+          <url>https://github.com/YaelDillies</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
       <title>leanprover/lean4</title>
       <link>https://github.com/leanprover/lean4</link>
       <description>Lean 4 programming language and theorem prover</description>
       <guid>https://github.com/leanprover/lean4</guid>
       <language>Lean</language>
       <languageColor>#3d6ac9</languageColor>
-      <stars>11,140</stars>
+      <stars>11,147</stars>
       <forks>1,226</forks>
       <addStars>1,010</addStars>
       <contributors>
@@ -81,52 +119,14 @@
       </contributors>
     </item>
     <item>
-      <title>google-deepmind/formal-conjectures</title>
-      <link>https://github.com/google-deepmind/formal-conjectures</link>
-      <description>A collection of formalized statements of conjectures in Lean.</description>
-      <guid>https://github.com/google-deepmind/formal-conjectures</guid>
-      <language>Lean</language>
-      <languageColor>#3d6ac9</languageColor>
-      <stars>1,563</stars>
-      <forks>961</forks>
-      <addStars>192</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/3491627?s=40&amp;v=4</avatar>
-          <name>mo271</name>
-          <url>https://github.com/mo271</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/72892199?s=40&amp;v=4</avatar>
-          <name>Paul-Lez</name>
-          <url>https://github.com/Paul-Lez</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/47568553?s=40&amp;v=4</avatar>
-          <name>smmercuri</name>
-          <url>https://github.com/smmercuri</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/2724932?s=40&amp;v=4</avatar>
-          <name>veljjanoski</name>
-          <url>https://github.com/veljjanoski</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/14090593?s=40&amp;v=4</avatar>
-          <name>YaelDillies</name>
-          <url>https://github.com/YaelDillies</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
       <title>leanprover-community/mathlib4</title>
       <link>https://github.com/leanprover-community/mathlib4</link>
       <description>The math library of Lean 4</description>
       <guid>https://github.com/leanprover-community/mathlib4</guid>
       <language>Lean</language>
       <languageColor>#3d6ac9</languageColor>
-      <stars>4,894</stars>
-      <forks>2,105</forks>
+      <stars>4,895</stars>
+      <forks>2,106</forks>
       <addStars>359</addStars>
       <contributors>
         <contributor>
@@ -163,7 +163,7 @@
       <guid>https://github.com/leanprover-community/physlib</guid>
       <language>Lean</language>
       <languageColor>#3d6ac9</languageColor>
-      <stars>994</stars>
+      <stars>995</stars>
       <forks>297</forks>
       <addStars>135</addStars>
       <contributors>
@@ -201,8 +201,8 @@
       <guid>https://github.com/leanprover/cslib</guid>
       <language>Lean</language>
       <languageColor>#3d6ac9</languageColor>
-      <stars>923</stars>
-      <forks>261</forks>
+      <stars>924</stars>
+      <forks>262</forks>
       <addStars>86</addStars>
       <contributors>
         <contributor>
@@ -271,44 +271,6 @@
       </contributors>
     </item>
     <item>
-      <title>leanprover-community/ProofWidgets4</title>
-      <link>https://github.com/leanprover-community/ProofWidgets4</link>
-      <description>Helper toolkit for creating your own Lean 4 UserWidgets</description>
-      <guid>https://github.com/leanprover-community/ProofWidgets4</guid>
-      <language>Lean</language>
-      <languageColor>#3d6ac9</languageColor>
-      <stars>240</stars>
-      <forks>50</forks>
-      <addStars>6</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/13901751?s=40&amp;v=4</avatar>
-          <name>Vtec234</name>
-          <url>https://github.com/Vtec234</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/477956?s=40&amp;v=4</avatar>
-          <name>kim-em</name>
-          <url>https://github.com/kim-em</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/5064353?s=40&amp;v=4</avatar>
-          <name>EdAyers</name>
-          <url>https://github.com/EdAyers</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/11077553?s=40&amp;v=4</avatar>
-          <name>Garmelon</name>
-          <url>https://github.com/Garmelon</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/6596305?s=40&amp;v=4</avatar>
-          <name>lecopivo</name>
-          <url>https://github.com/lecopivo</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
       <title>leanprover-community/aesop</title>
       <link>https://github.com/leanprover-community/aesop</link>
       <description>White-box automation for Lean 4</description>
@@ -343,6 +305,44 @@
           <avatar>https://avatars.githubusercontent.com/u/11077553?s=40&amp;v=4</avatar>
           <name>Garmelon</name>
           <url>https://github.com/Garmelon</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>leanprover-community/ProofWidgets4</title>
+      <link>https://github.com/leanprover-community/ProofWidgets4</link>
+      <description>Helper toolkit for creating your own Lean 4 UserWidgets</description>
+      <guid>https://github.com/leanprover-community/ProofWidgets4</guid>
+      <language>Lean</language>
+      <languageColor>#3d6ac9</languageColor>
+      <stars>240</stars>
+      <forks>50</forks>
+      <addStars>6</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/13901751?s=40&amp;v=4</avatar>
+          <name>Vtec234</name>
+          <url>https://github.com/Vtec234</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/477956?s=40&amp;v=4</avatar>
+          <name>kim-em</name>
+          <url>https://github.com/kim-em</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/5064353?s=40&amp;v=4</avatar>
+          <name>EdAyers</name>
+          <url>https://github.com/EdAyers</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/11077553?s=40&amp;v=4</avatar>
+          <name>Garmelon</name>
+          <url>https://github.com/Garmelon</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/6596305?s=40&amp;v=4</avatar>
+          <name>lecopivo</name>
+          <url>https://github.com/lecopivo</url>
         </contributor>
       </contributors>
     </item>
@@ -582,7 +582,7 @@
       <language>Lean</language>
       <languageColor>#3d6ac9</languageColor>
       <stars>103</stars>
-      <forks>80</forks>
+      <forks>81</forks>
       <addStars>46</addStars>
       <contributors>
         <contributor>
@@ -647,44 +647,6 @@
           <avatar>https://avatars.githubusercontent.com/u/5636705?s=40&amp;v=4</avatar>
           <name>jcommelin</name>
           <url>https://github.com/jcommelin</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
-      <title>verse-lab/veil</title>
-      <link>https://github.com/verse-lab/veil</link>
-      <description>A verifier for automated and interactive proofs about transition systems.</description>
-      <guid>https://github.com/verse-lab/veil</guid>
-      <language>Lean</language>
-      <languageColor>#3d6ac9</languageColor>
-      <stars>512</stars>
-      <forks>46</forks>
-      <addStars>86</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/1622998?s=40&amp;v=4</avatar>
-          <name>dranov</name>
-          <url>https://github.com/dranov</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/30336342?s=40&amp;v=4</avatar>
-          <name>zqy1018</name>
-          <url>https://github.com/zqy1018</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/55004725?s=40&amp;v=4</avatar>
-          <name>volodeyka</name>
-          <url>https://github.com/volodeyka</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/128224526?s=40&amp;v=4</avatar>
-          <name>zerrymore11</name>
-          <url>https://github.com/zerrymore11</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/11412452?s=40&amp;v=4</avatar>
-          <name>Eladkay</name>
-          <url>https://github.com/Eladkay</url>
         </contributor>
       </contributors>
     </item>

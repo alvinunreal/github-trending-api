@@ -2,40 +2,8 @@
   "title": "GitHub Emacs-lisp Languages Monthly Trending",
   "description": "Monthly Trending of Emacs-lisp Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Tue, 22 Dec 2026 07:10:14 GMT",
+  "pubDate": "Tue, 22 Dec 2026 13:07:35 GMT",
   "items": [
-    {
-      "title": "google/styleguide",
-      "url": "https://github.com/google/styleguide",
-      "description": "Style guides for Google-originated open-source projects",
-      "language": "Emacs Lisp",
-      "languageColor": "#c065db",
-      "stars": "39,970",
-      "forks": "12,901",
-      "addStars": "160",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/176950?s=40&v=4",
-          "name": "vapier",
-          "url": "https://github.com/vapier"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1343864?s=40&v=4",
-          "name": "tonyruscoe",
-          "url": "https://github.com/tonyruscoe"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/12462303?s=40&v=4",
-          "name": "tituswinters",
-          "url": "https://github.com/tituswinters"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/68491?s=40&v=4",
-          "name": "gpshead",
-          "url": "https://github.com/gpshead"
-        }
-      ]
-    },
     {
       "title": "melpa/melpa",
       "url": "https://github.com/melpa/melpa",
@@ -74,39 +42,34 @@
       ]
     },
     {
-      "title": "company-mode/company-mode",
-      "url": "https://github.com/company-mode/company-mode",
-      "description": "Modular in-buffer completion framework for Emacs",
+      "title": "google/styleguide",
+      "url": "https://github.com/google/styleguide",
+      "description": "Style guides for Google-originated open-source projects",
       "language": "Emacs Lisp",
       "languageColor": "#c065db",
-      "stars": "2,291",
-      "forks": "240",
-      "addStars": "3",
+      "stars": "39,970",
+      "forks": "12,901",
+      "addStars": "160",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/271877?s=40&v=4",
-          "name": "dgutov",
-          "url": "https://github.com/dgutov"
+          "avatar": "https://avatars.githubusercontent.com/u/176950?s=40&v=4",
+          "name": "vapier",
+          "url": "https://github.com/vapier"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/81999?s=40&v=4",
-          "name": "nschum",
-          "url": "https://github.com/nschum"
+          "avatar": "https://avatars.githubusercontent.com/u/1343864?s=40&v=4",
+          "name": "tonyruscoe",
+          "url": "https://github.com/tonyruscoe"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/296460?s=40&v=4",
-          "name": "yugaego",
-          "url": "https://github.com/yugaego"
+          "avatar": "https://avatars.githubusercontent.com/u/12462303?s=40&v=4",
+          "name": "tituswinters",
+          "url": "https://github.com/tituswinters"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/321194?s=40&v=4",
-          "name": "nikital",
-          "url": "https://github.com/nikital"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/3629383?s=40&v=4",
-          "name": "monnier",
-          "url": "https://github.com/monnier"
+          "avatar": "https://avatars.githubusercontent.com/u/68491?s=40&v=4",
+          "name": "gpshead",
+          "url": "https://github.com/gpshead"
         }
       ]
     },
@@ -153,8 +116,8 @@
       "description": "A machine learning accelerator core designed for energy-efficient AI at the edge.",
       "language": "Emacs Lisp",
       "languageColor": "#c065db",
-      "stars": "2,771",
-      "forks": "398",
+      "stars": "2,773",
+      "forks": "399",
       "addStars": "60",
       "contributors": [
         {
@@ -181,6 +144,43 @@
           "avatar": "https://avatars.githubusercontent.com/u/5769457?s=40&v=4",
           "name": "mhoangy",
           "url": "https://github.com/mhoangy"
+        }
+      ]
+    },
+    {
+      "title": "emacs-lsp/lsp-mode",
+      "url": "https://github.com/emacs-lsp/lsp-mode",
+      "description": "Emacs client/library for the Language Server Protocol",
+      "language": "Emacs Lisp",
+      "languageColor": "#c065db",
+      "stars": "5,142",
+      "forks": "990",
+      "addStars": "10",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/13259670?s=40&v=4",
+          "name": "yyoncho",
+          "url": "https://github.com/yyoncho"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/2142872?s=40&v=4",
+          "name": "vibhavp",
+          "url": "https://github.com/vibhavp"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/7820865?s=40&v=4",
+          "name": "ericdallo",
+          "url": "https://github.com/ericdallo"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/8685505?s=40&v=4",
+          "name": "jcs090218",
+          "url": "https://github.com/jcs090218"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/33116358?s=40&v=4",
+          "name": "traviscibot",
+          "url": "https://github.com/traviscibot"
         }
       ]
     },
