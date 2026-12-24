@@ -2,7 +2,7 @@
   "title": "GitHub Elixir Languages Monthly Trending",
   "description": "Monthly Trending of Elixir Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Thu, 24 Dec 2026 07:10:31 GMT",
+  "pubDate": "Thu, 24 Dec 2026 13:07:27 GMT",
   "items": [
     {
       "title": "plausible/analytics",
@@ -10,7 +10,7 @@
       "description": "Open source, privacy-first web analytics. Lightweight, cookie-free Google Analytics alternative. Self-hosted or cloud.",
       "language": "Elixir",
       "languageColor": "#8847B9",
-      "stars": "30,218",
+      "stars": "30,219",
       "forks": "1,986",
       "addStars": "369",
       "contributors": [
@@ -79,8 +79,8 @@
       "description": "A self-hosted data logger for your Tesla 🚘 [main maintainer=@JakobLichterfeld]",
       "language": "Elixir",
       "languageColor": "#8847B9",
-      "stars": "9,441",
-      "forks": "1,061",
+      "stars": "9,442",
+      "forks": "1,060",
       "addStars": "157",
       "contributors": [
         {
@@ -102,6 +102,43 @@
           "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
           "name": "claude",
           "url": "https://github.com/claude"
+        }
+      ]
+    },
+    {
+      "title": "livebook-dev/livebook",
+      "url": "https://github.com/livebook-dev/livebook",
+      "description": "Automate code & data workflows with interactive Elixir notebooks",
+      "language": "Elixir",
+      "languageColor": "#8847B9",
+      "stars": "6,098",
+      "forks": "548",
+      "addStars": "137",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/17034772?s=40&v=4",
+          "name": "jonatanklosko",
+          "url": "https://github.com/jonatanklosko"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/9582?s=40&v=4",
+          "name": "josevalim",
+          "url": "https://github.com/josevalim"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/6402997?s=40&v=4",
+          "name": "aleDsz",
+          "url": "https://github.com/aleDsz"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/76071?s=40&v=4",
+          "name": "wojtekmach",
+          "url": "https://github.com/wojtekmach"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/2719?s=40&v=4",
+          "name": "hugobarauna",
+          "url": "https://github.com/hugobarauna"
         }
       ]
     },
@@ -134,43 +171,6 @@
           "avatar": "https://avatars.githubusercontent.com/u/298259?s=40&v=4",
           "name": "KronicDeth",
           "url": "https://github.com/KronicDeth"
-        }
-      ]
-    },
-    {
-      "title": "livebook-dev/livebook",
-      "url": "https://github.com/livebook-dev/livebook",
-      "description": "Automate code & data workflows with interactive Elixir notebooks",
-      "language": "Elixir",
-      "languageColor": "#8847B9",
-      "stars": "6,094",
-      "forks": "548",
-      "addStars": "137",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/17034772?s=40&v=4",
-          "name": "jonatanklosko",
-          "url": "https://github.com/jonatanklosko"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/9582?s=40&v=4",
-          "name": "josevalim",
-          "url": "https://github.com/josevalim"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/6402997?s=40&v=4",
-          "name": "aleDsz",
-          "url": "https://github.com/aleDsz"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/76071?s=40&v=4",
-          "name": "wojtekmach",
-          "url": "https://github.com/wojtekmach"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/2719?s=40&v=4",
-          "name": "hugobarauna",
-          "url": "https://github.com/hugobarauna"
         }
       ]
     },
@@ -218,7 +218,7 @@
       "language": "Elixir",
       "languageColor": "#8847B9",
       "stars": "5,888",
-      "forks": "788",
+      "forks": "790",
       "addStars": "33",
       "contributors": [
         {
@@ -329,7 +329,7 @@
       "language": "Elixir",
       "languageColor": "#8847B9",
       "stars": "6,845",
-      "forks": "1,077",
+      "forks": "1,078",
       "addStars": "15",
       "contributors": [
         {
@@ -425,6 +425,33 @@
           "avatar": "https://avatars.githubusercontent.com/u/543859?s=40&v=4",
           "name": "sevenseacat",
           "url": "https://github.com/sevenseacat"
+        }
+      ]
+    },
+    {
+      "title": "agentjido/req_llm",
+      "url": "https://github.com/agentjido/req_llm",
+      "description": "Composable Elixir library for LLM interactions built on Req and Finch",
+      "language": "Elixir",
+      "languageColor": "#8847B9",
+      "stars": "616",
+      "forks": "233",
+      "addStars": "8",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/84222?s=40&v=4",
+          "name": "mikehostetler",
+          "url": "https://github.com/mikehostetler"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/37657?s=40&v=4",
+          "name": "neilberkman",
+          "url": "https://github.com/neilberkman"
         }
       ]
     }

@@ -2,7 +2,7 @@
   "title": "GitHub Rust Languages Monthly Trending",
   "description": "Monthly Trending of Rust Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Thu, 24 Dec 2026 07:10:31 GMT",
+  "pubDate": "Thu, 24 Dec 2026 13:07:27 GMT",
   "items": [
     {
       "title": "anomalyco/rune",
@@ -10,8 +10,8 @@
       "description": "Rune: Native UI framework",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "14,312",
-      "forks": "645",
+      "stars": "14,363",
+      "forks": "648",
       "addStars": "6,430",
       "contributors": [
         {
@@ -42,8 +42,8 @@
       "description": "An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "137,313",
-      "forks": "22,710",
+      "stars": "137,366",
+      "forks": "22,719",
       "addStars": "6,628",
       "contributors": [
         {
@@ -74,13 +74,45 @@
       ]
     },
     {
+      "title": "ruvnet/RuView",
+      "url": "https://github.com/ruvnet/RuView",
+      "description": "π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": "110,323",
+      "forks": "14,204",
+      "addStars": "5,411",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/2934394?s=40&v=4",
+          "name": "ruvnet",
+          "url": "https://github.com/ruvnet"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/214853444?s=40&v=4",
+          "name": "proffesor-for-testing",
+          "url": "https://github.com/proffesor-for-testing"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/124563?s=40&v=4",
+          "name": "aepod",
+          "url": "https://github.com/aepod"
+        }
+      ]
+    },
+    {
       "title": "longbridge/nsh",
       "url": "https://github.com/longbridge/nsh",
       "description": "Native Shell is a native UI framework for iOS, Android, macOS, Windows, Linux and the web, built in Rust.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "5,520",
-      "forks": "482",
+      "stars": "5,538",
+      "forks": "484",
       "addStars": "2,231",
       "contributors": [
         {
@@ -116,8 +148,8 @@
       "description": "Truly independent web browser",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "72,721",
-      "forks": "3,507",
+      "stars": "72,734",
+      "forks": "3,509",
       "addStars": "5,794",
       "contributors": [
         {
@@ -148,77 +180,13 @@
       ]
     },
     {
-      "title": "ruvnet/RuView",
-      "url": "https://github.com/ruvnet/RuView",
-      "description": "π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.",
-      "language": "Rust",
-      "languageColor": "#dea584",
-      "stars": "110,229",
-      "forks": "14,188",
-      "addStars": "5,411",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/2934394?s=40&v=4",
-          "name": "ruvnet",
-          "url": "https://github.com/ruvnet"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/214853444?s=40&v=4",
-          "name": "proffesor-for-testing",
-          "url": "https://github.com/proffesor-for-testing"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/124563?s=40&v=4",
-          "name": "aepod",
-          "url": "https://github.com/aepod"
-        }
-      ]
-    },
-    {
-      "title": "magnitudedev/magnitude",
-      "url": "https://github.com/magnitudedev/magnitude",
-      "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
-      "language": "Rust",
-      "languageColor": "#dea584",
-      "stars": "24,794",
-      "forks": "2,097",
-      "addStars": "16,573",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/28166244?s=40&v=4",
-          "name": "anerli",
-          "url": "https://github.com/anerli"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/32600629?s=40&v=4",
-          "name": "thrgreenwald",
-          "url": "https://github.com/thrgreenwald"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/47555435?s=40&v=4",
-          "name": "AdzerKI",
-          "url": "https://github.com/AdzerKI"
-        }
-      ]
-    },
-    {
       "title": "Ray-lea/Argus",
       "url": "https://github.com/Ray-lea/Argus",
       "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "35,170",
-      "forks": "1,148",
+      "stars": "35,646",
+      "forks": "1,160",
       "addStars": "31,784",
       "contributors": [
         {
@@ -249,13 +217,45 @@
       ]
     },
     {
+      "title": "magnitudedev/magnitude",
+      "url": "https://github.com/magnitudedev/magnitude",
+      "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": "24,866",
+      "forks": "2,101",
+      "addStars": "16,573",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/28166244?s=40&v=4",
+          "name": "anerli",
+          "url": "https://github.com/anerli"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/32600629?s=40&v=4",
+          "name": "thrgreenwald",
+          "url": "https://github.com/thrgreenwald"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/47555435?s=40&v=4",
+          "name": "AdzerKI",
+          "url": "https://github.com/AdzerKI"
+        }
+      ]
+    },
+    {
       "title": "FortoGraphy/prism-download-manager",
       "url": "https://github.com/FortoGraphy/prism-download-manager",
       "description": "Free, open-source IDM alternative for Windows, macOS and Linux — up to 32 connections, browser integration, video & MP3 downloads, torrents, crash-safe resume.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "6,648",
-      "forks": "362",
+      "stars": "6,691",
+      "forks": "365",
       "addStars": "5,337",
       "contributors": [
         {
@@ -291,8 +291,8 @@
       "description": "",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "24,181",
-      "forks": "3,407",
+      "stars": "24,188",
+      "forks": "3,410",
       "addStars": "4,703",
       "contributors": [
         {
@@ -328,7 +328,7 @@
       "description": "A refreshingly simple data-driven game engine built in Rust",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "50,790",
+      "stars": "50,803",
       "forks": "5,251",
       "addStars": "930",
       "contributors": [
@@ -360,12 +360,44 @@
       ]
     },
     {
+      "title": "1jehuang/jcode",
+      "url": "https://github.com/1jehuang/jcode",
+      "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": "23,993",
+      "forks": "2,795",
+      "addStars": "2,037",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/94247773?s=40&v=4",
+          "name": "1jehuang",
+          "url": "https://github.com/1jehuang"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/98006245?s=40&v=4",
+          "name": "SiavZ",
+          "url": "https://github.com/SiavZ"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/276261816?s=40&v=4",
+          "name": "gdamprint-cmyk",
+          "url": "https://github.com/gdamprint-cmyk"
+        }
+      ]
+    },
+    {
       "title": "CapSoftware/Cap",
       "url": "https://github.com/CapSoftware/Cap",
       "description": "Open source Loom alternative. Beautiful, shareable screen recordings.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "27,047",
+      "stars": "27,067",
       "forks": "2,713",
       "addStars": "1,611",
       "contributors": [
@@ -397,44 +429,12 @@
       ]
     },
     {
-      "title": "1jehuang/jcode",
-      "url": "https://github.com/1jehuang/jcode",
-      "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
-      "language": "Rust",
-      "languageColor": "#dea584",
-      "stars": "23,982",
-      "forks": "2,794",
-      "addStars": "2,037",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/94247773?s=40&v=4",
-          "name": "1jehuang",
-          "url": "https://github.com/1jehuang"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/98006245?s=40&v=4",
-          "name": "SiavZ",
-          "url": "https://github.com/SiavZ"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/276261816?s=40&v=4",
-          "name": "gdamprint-cmyk",
-          "url": "https://github.com/gdamprint-cmyk"
-        }
-      ]
-    },
-    {
       "title": "vectordotdev/vector",
       "url": "https://github.com/vectordotdev/vector",
       "description": "A high-performance observability data pipeline.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "23,203",
+      "stars": "23,204",
       "forks": "2,500",
       "addStars": "386",
       "contributors": [
@@ -461,13 +461,87 @@
       ]
     },
     {
+      "title": "dani-garcia/vaultwarden",
+      "url": "https://github.com/dani-garcia/vaultwarden",
+      "description": "Unofficial Bitwarden compatible server written in Rust, formerly known as bitwarden_rs",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": "73,224",
+      "forks": "3,687",
+      "addStars": "2,093",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/725423?s=40&v=4",
+          "name": "dani-garcia",
+          "url": "https://github.com/dani-garcia"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/610450?s=40&v=4",
+          "name": "BlackDex",
+          "url": "https://github.com/BlackDex"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/203380?s=40&v=4",
+          "name": "jjlin",
+          "url": "https://github.com/jjlin"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/8255364?s=40&v=4",
+          "name": "mprasil",
+          "url": "https://github.com/mprasil"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/509385?s=40&v=4",
+          "name": "stefan0xC",
+          "url": "https://github.com/stefan0xC"
+        }
+      ]
+    },
+    {
+      "title": "hyperium/hyper",
+      "url": "https://github.com/hyperium/hyper",
+      "description": "An HTTP library for Rust",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": "16,604",
+      "forks": "1,889",
+      "addStars": "281",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/51479?s=40&v=4",
+          "name": "seanmonstar",
+          "url": "https://github.com/seanmonstar"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/4745181?s=40&v=4",
+          "name": "reem",
+          "url": "https://github.com/reem"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/16907501?s=40&v=4",
+          "name": "tottoto",
+          "url": "https://github.com/tottoto"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/2781017?s=40&v=4",
+          "name": "pyfisch",
+          "url": "https://github.com/pyfisch"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/14314532?s=40&v=4",
+          "name": "weihanglo",
+          "url": "https://github.com/weihanglo"
+        }
+      ]
+    },
+    {
       "title": "dmtrKovalenko/fframes",
       "url": "https://github.com/dmtrKovalenko/fframes",
       "description": "programmatic video rendering framework that is actually fast",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "7,647",
-      "forks": "305",
+      "stars": "7,678",
+      "forks": "306",
       "addStars": "4,629",
       "contributors": [
         {
@@ -494,6 +568,38 @@
           "avatar": "https://avatars.githubusercontent.com/u/44445391?s=40&v=4",
           "name": "ashtonchew",
           "url": "https://github.com/ashtonchew"
+        }
+      ]
+    },
+    {
+      "title": "windmill-labs/windmill",
+      "url": "https://github.com/windmill-labs/windmill",
+      "description": "Code-first platform for workflows, apps and AI agents, on the fastest self-hostable orchestrator (benchmarked against Airflow, Prefect and Temporal). Business teams build with AI, engineers control what ships. Open-source alternative to Lovable, Retool and n8n.",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": "19,238",
+      "forks": "1,214",
+      "addStars": "552",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/275584?s=40&v=4",
+          "name": "rubenfiszel",
+          "url": "https://github.com/rubenfiszel"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/15649739?s=40&v=4",
+          "name": "hugocasa",
+          "url": "https://github.com/hugocasa"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/456655?s=40&v=4",
+          "name": "fatonramadani",
+          "url": "https://github.com/fatonramadani"
         }
       ]
     }

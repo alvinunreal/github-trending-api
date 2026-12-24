@@ -2,7 +2,7 @@
   "title": "GitHub Dart Languages Monthly Trending",
   "description": "Monthly Trending of Dart Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Thu, 24 Dec 2026 07:10:31 GMT",
+  "pubDate": "Thu, 24 Dec 2026 13:07:27 GMT",
   "items": [
     {
       "title": "localsend/localsend",
@@ -10,8 +10,8 @@
       "description": "An open-source cross-platform alternative to AirDrop",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "105,904",
-      "forks": "6,223",
+      "stars": "105,993",
+      "forks": "6,234",
       "addStars": "5,656",
       "contributors": [
         {
@@ -47,7 +47,7 @@
       "description": "Flutter 多端独立影视应用",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "5,064",
+      "stars": "5,072",
       "forks": "639",
       "addStars": "2,903",
       "contributors": [
@@ -79,8 +79,8 @@
       "description": "💚 End-to-end encrypted cloud for everything.",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "31,311",
-      "forks": "2,023",
+      "stars": "31,316",
+      "forks": "2,025",
       "addStars": "951",
       "contributors": [
         {
@@ -111,13 +111,45 @@
       ]
     },
     {
+      "title": "techjarves/Uncensored-Local-AI-Multiplatform",
+      "url": "https://github.com/techjarves/Uncensored-Local-AI-Multiplatform",
+      "description": "A cross-platform Flutter app that runs uncensored, 100% offline open-source AI models (GGUF) directly on your Android, iOS, or PC. No cloud, no filters, total privacy.",
+      "language": "Dart",
+      "languageColor": "#00B4AB",
+      "stars": "2,081",
+      "forks": "459",
+      "addStars": "377",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/54399984?s=40&v=4",
+          "name": "techjarves",
+          "url": "https://github.com/techjarves"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/102392763?s=40&v=4",
+          "name": "handel22",
+          "url": "https://github.com/handel22"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/37583483?s=40&v=4",
+          "name": "thereisnotime",
+          "url": "https://github.com/thereisnotime"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/223635574?s=40&v=4",
+          "name": "qwen-intl",
+          "url": "https://github.com/qwen-intl"
+        }
+      ]
+    },
+    {
       "title": "hiddify/hiddify-app",
       "url": "https://github.com/hiddify/hiddify-app",
       "description": "Multi-platform auto-proxy client, supporting Sing-box, X-ray, TUIC, Hysteria, Reality, Trojan, SSH etc. It’s an open-source, secure and ad-free.",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "35,358",
-      "forks": "3,372",
+      "stars": "35,372",
+      "forks": "3,373",
       "addStars": "1,142",
       "contributors": [
         {
@@ -148,45 +180,13 @@
       ]
     },
     {
-      "title": "techjarves/Uncensored-Local-AI-Multiplatform",
-      "url": "https://github.com/techjarves/Uncensored-Local-AI-Multiplatform",
-      "description": "A cross-platform Flutter app that runs uncensored, 100% offline open-source AI models (GGUF) directly on your Android, iOS, or PC. No cloud, no filters, total privacy.",
-      "language": "Dart",
-      "languageColor": "#00B4AB",
-      "stars": "2,079",
-      "forks": "459",
-      "addStars": "377",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/54399984?s=40&v=4",
-          "name": "techjarves",
-          "url": "https://github.com/techjarves"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/102392763?s=40&v=4",
-          "name": "handel22",
-          "url": "https://github.com/handel22"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/37583483?s=40&v=4",
-          "name": "thereisnotime",
-          "url": "https://github.com/thereisnotime"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/223635574?s=40&v=4",
-          "name": "qwen-intl",
-          "url": "https://github.com/qwen-intl"
-        }
-      ]
-    },
-    {
       "title": "venera-app/venera",
       "url": "https://github.com/venera-app/venera",
       "description": "A comic app",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "11,710",
-      "forks": "728",
+      "stars": "11,712",
+      "forks": "729",
       "addStars": "306",
       "contributors": [
         {
@@ -222,8 +222,8 @@
       "description": "A Flutter LLM Chat Client. Support Mobile & Desktop.",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "5,165",
-      "forks": "607",
+      "stars": "5,174",
+      "forks": "609",
       "addStars": "453",
       "contributors": [
         {
@@ -256,11 +256,11 @@
     {
       "title": "lollipopkit/ServerBox",
       "url": "https://github.com/lollipopkit/ServerBox",
-      "description": "ServerBox — Cross-platform server monitor & management app (SSH/Mosh, SFTP, Docker/Podman, Proxmox VE, BMC, AI Agent, and more) with self-hosted web Monitor, in Flutter & Rust.",
+      "description": "💚 ServerBox — Cross-platform server monitor & management app (SSH/Mosh, SFTP, Docker/Podman, Proxmox VE, BMC, AI Agent, and more) with self-hosted web Monitor, in Flutter & Rust.",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "9,382",
-      "forks": "622",
+      "stars": "9,388",
+      "forks": "625",
       "addStars": "352",
       "contributors": [
         {
@@ -291,8 +291,8 @@
       "description": "Offline gym log for Android. No account, no ads, no internet.",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "2,647",
-      "forks": "319",
+      "stars": "2,649",
+      "forks": "318",
       "addStars": "712",
       "contributors": [
         {
@@ -323,49 +323,12 @@
       ]
     },
     {
-      "title": "ImranR98/Obtainium",
-      "url": "https://github.com/ImranR98/Obtainium",
-      "description": "Get Android app updates straight from the source.",
-      "language": "Dart",
-      "languageColor": "#00B4AB",
-      "stars": "23,013",
-      "forks": "780",
-      "addStars": "1,261",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/30463115?s=40&v=4",
-          "name": "ImranR98",
-          "url": "https://github.com/ImranR98"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/11212632?s=40&v=4",
-          "name": "summoner001",
-          "url": "https://github.com/summoner001"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/101441707?s=40&v=4",
-          "name": "bluefly000",
-          "url": "https://github.com/bluefly000"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/4068977?s=40&v=4",
-          "name": "gidano",
-          "url": "https://github.com/gidano"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/114265068?s=40&v=4",
-          "name": "re7gog",
-          "url": "https://github.com/re7gog"
-        }
-      ]
-    },
-    {
       "title": "simonoppowa/OpenNutriTracker",
       "url": "https://github.com/simonoppowa/OpenNutriTracker",
       "description": "🍴 OpenNutriTracker is a free and open source calorie tracker with a focus on simplicity and privacy.",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "3,295",
+      "stars": "3,297",
       "forks": "482",
       "addStars": "283",
       "contributors": [
@@ -397,7 +360,7 @@
       "description": "App which allows you to use your health devices beyond subscriptions. Supports Workout Tracking, Nutrition Tracking, Wellness Excercise, Sleep, Recovery, Strain, and Many more.",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "1,202",
+      "stars": "1,205",
       "forks": "230",
       "addStars": "242",
       "contributors": [
@@ -429,12 +392,49 @@
       ]
     },
     {
+      "title": "ImranR98/Obtainium",
+      "url": "https://github.com/ImranR98/Obtainium",
+      "description": "Get Android app updates straight from the source.",
+      "language": "Dart",
+      "languageColor": "#00B4AB",
+      "stars": "23,018",
+      "forks": "781",
+      "addStars": "1,261",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/30463115?s=40&v=4",
+          "name": "ImranR98",
+          "url": "https://github.com/ImranR98"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/11212632?s=40&v=4",
+          "name": "summoner001",
+          "url": "https://github.com/summoner001"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/101441707?s=40&v=4",
+          "name": "bluefly000",
+          "url": "https://github.com/bluefly000"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/4068977?s=40&v=4",
+          "name": "gidano",
+          "url": "https://github.com/gidano"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/114265068?s=40&v=4",
+          "name": "re7gog",
+          "url": "https://github.com/re7gog"
+        }
+      ]
+    },
+    {
       "title": "Solido/awesome-flutter",
       "url": "https://github.com/Solido/awesome-flutter",
       "description": "An awesome list that curates the best Flutter libraries, tools, tutorials, articles and more.",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "62,306",
+      "stars": "62,309",
       "forks": "6,953",
       "addStars": "415",
       "contributors": [
@@ -466,86 +466,12 @@
       ]
     },
     {
-      "title": "bggRGjQaUbCoE/PiliPlus",
-      "url": "https://github.com/bggRGjQaUbCoE/PiliPlus",
-      "description": "PiliPlus",
-      "language": "Dart",
-      "languageColor": "#00B4AB",
-      "stars": "22,538",
-      "forks": "1,958",
-      "addStars": "1,332",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/114972867?s=40&v=4",
-          "name": "bggRGjQaUbCoE",
-          "url": "https://github.com/bggRGjQaUbCoE"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/25545225?s=40&v=4",
-          "name": "guozhigq",
-          "url": "https://github.com/guozhigq"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/17450420?s=40&v=4",
-          "name": "orz12",
-          "url": "https://github.com/orz12"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/107370289?s=40&v=4",
-          "name": "My-Responsitories",
-          "url": "https://github.com/My-Responsitories"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/89803422?s=40&v=4",
-          "name": "VillagerTom",
-          "url": "https://github.com/VillagerTom"
-        }
-      ]
-    },
-    {
-      "title": "AppFlowy-IO/AppFlowy",
-      "url": "https://github.com/AppFlowy-IO/AppFlowy",
-      "description": "Bring projects, wikis, and teams together with AI. AppFlowy is the AI collaborative workspace where you achieve more without losing control of your data. The leading open source Notion alternative.",
-      "language": "Dart",
-      "languageColor": "#00B4AB",
-      "stars": "80,846",
-      "forks": "6,531",
-      "addStars": "1,572",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/86001920?s=40&v=4",
-          "name": "appflowy",
-          "url": "https://github.com/appflowy"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/11863087?s=40&v=4",
-          "name": "LucasXu0",
-          "url": "https://github.com/LucasXu0"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/71320345?s=40&v=4",
-          "name": "richardshiue",
-          "url": "https://github.com/richardshiue"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/42929161?s=40&v=4",
-          "name": "Xazin",
-          "url": "https://github.com/Xazin"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/2352832?s=40&v=4",
-          "name": "vincentdchan",
-          "url": "https://github.com/vincentdchan"
-        }
-      ]
-    },
-    {
       "title": "Kyosee/VeneraX",
       "url": "https://github.com/Kyosee/VeneraX",
       "description": "基于 Venera 增强的跨平台漫画阅读器，支持 AI 翻译、鸿蒙系统及更多功能。 | An enhanced, cross-platform comic reader based on Venera, featuring AI translation, HarmonyOS support, and more.",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "1,472",
+      "stars": "1,477",
       "forks": "56",
       "addStars": "483",
       "contributors": [
@@ -577,7 +503,7 @@
       "description": "Clash Mihomo for iOS/MacOS/Android/Windows/Linux",
       "language": "Dart",
       "languageColor": "#00B4AB",
-      "stars": "11,355",
+      "stars": "11,363",
       "forks": "701",
       "addStars": "722",
       "contributors": [

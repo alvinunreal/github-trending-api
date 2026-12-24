@@ -2,7 +2,7 @@
   "title": "GitHub Scala Languages Monthly Trending",
   "description": "Monthly Trending of Scala Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Thu, 24 Dec 2026 07:10:31 GMT",
+  "pubDate": "Thu, 24 Dec 2026 13:07:27 GMT",
   "items": [
     {
       "title": "apache/spark",
@@ -10,8 +10,8 @@
       "description": "Apache Spark - A unified analytics engine for large-scale data processing",
       "language": "Scala",
       "languageColor": "#c22d40",
-      "stars": "44,846",
-      "forks": "29,580",
+      "stars": "44,847",
+      "forks": "29,579",
       "addStars": "348",
       "contributors": [
         {
@@ -47,7 +47,7 @@
       "description": "♞ lichess.org: the forever free, adless and open source chess server ♞",
       "language": "Scala",
       "languageColor": "#c22d40",
-      "stars": "19,190",
+      "stars": "19,192",
       "forks": "2,880",
       "addStars": "198",
       "contributors": [
@@ -112,43 +112,6 @@
           "avatar": "https://avatars.githubusercontent.com/u/35767095?s=40&v=4",
           "name": "Lemover",
           "url": "https://github.com/Lemover"
-        }
-      ]
-    },
-    {
-      "title": "apache/gluten",
-      "url": "https://github.com/apache/gluten",
-      "description": "Gluten is a middle layer responsible for offloading JVM-based SQL engines' execution to native engines.",
-      "language": "Scala",
-      "languageColor": "#c22d40",
-      "stars": "1,644",
-      "forks": "702",
-      "addStars": "16",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/11284395?s=40&v=4",
-          "name": "zhztheplayer",
-          "url": "https://github.com/zhztheplayer"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/137994563?s=40&v=4",
-          "name": "GlutenPerfBot",
-          "url": "https://github.com/GlutenPerfBot"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/13806761?s=40&v=4",
-          "name": "philo-he",
-          "url": "https://github.com/philo-he"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/43917?s=40&v=4",
-          "name": "zhouyuan",
-          "url": "https://github.com/zhouyuan"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/52736607?s=40&v=4",
-          "name": "marin-ma",
-          "url": "https://github.com/marin-ma"
         }
       ]
     },
@@ -223,6 +186,43 @@
           "avatar": "https://avatars.githubusercontent.com/u/186467000?s=40&v=4",
           "name": "Somay-kousis",
           "url": "https://github.com/Somay-kousis"
+        }
+      ]
+    },
+    {
+      "title": "apache/gluten",
+      "url": "https://github.com/apache/gluten",
+      "description": "Gluten is a middle layer responsible for offloading JVM-based SQL engines' execution to native engines.",
+      "language": "Scala",
+      "languageColor": "#c22d40",
+      "stars": "1,645",
+      "forks": "702",
+      "addStars": "16",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/11284395?s=40&v=4",
+          "name": "zhztheplayer",
+          "url": "https://github.com/zhztheplayer"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/137994563?s=40&v=4",
+          "name": "GlutenPerfBot",
+          "url": "https://github.com/GlutenPerfBot"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/13806761?s=40&v=4",
+          "name": "philo-he",
+          "url": "https://github.com/philo-he"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/43917?s=40&v=4",
+          "name": "zhouyuan",
+          "url": "https://github.com/zhouyuan"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/52736607?s=40&v=4",
+          "name": "marin-ma",
+          "url": "https://github.com/marin-ma"
         }
       ]
     },
@@ -306,7 +306,7 @@
       "description": "Source code for the X Recommendation Algorithm",
       "language": "Scala",
       "languageColor": "#c22d40",
-      "stars": "74,152",
+      "stars": "74,156",
       "forks": "13,197",
       "addStars": "147",
       "contributors": [
@@ -333,8 +333,8 @@
       "description": "An open-source storage framework that enables building a Lakehouse architecture with compute engines including Spark, PrestoDB, Flink, Trino, and Hive and APIs",
       "language": "Scala",
       "languageColor": "#c22d40",
-      "stars": "9,115",
-      "forks": "2,247",
+      "stars": "9,116",
+      "forks": "2,248",
       "addStars": "40",
       "contributors": [
         {
@@ -439,12 +439,44 @@
       ]
     },
     {
+      "title": "zio/zio",
+      "url": "https://github.com/zio/zio",
+      "description": "ZIO — A type-safe, composable library for async and concurrent programming in Scala",
+      "language": "Scala",
+      "languageColor": "#c22d40",
+      "stars": "4,448",
+      "forks": "1,605",
+      "addStars": "13",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/20825463?s=40&v=4",
+          "name": "adamgfraser",
+          "url": "https://github.com/adamgfraser"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/156745?s=40&v=4",
+          "name": "jdegoes",
+          "url": "https://github.com/jdegoes"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/235974?s=40&v=4",
+          "name": "khajavi",
+          "url": "https://github.com/khajavi"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/67301607?s=40&v=4",
+          "name": "kyri-petrou",
+          "url": "https://github.com/kyri-petrou"
+        }
+      ]
+    },
+    {
       "title": "ucb-bar/gemmini",
       "url": "https://github.com/ucb-bar/gemmini",
       "description": "Berkeley's Spatial Array Generator",
       "language": "Scala",
       "languageColor": "#c22d40",
-      "stars": "1,652",
+      "stars": "1,654",
       "forks": "320",
       "addStars": "61",
       "contributors": [
@@ -472,38 +504,6 @@
           "avatar": "https://avatars.githubusercontent.com/u/18318060?s=40&v=4",
           "name": "richardyrh",
           "url": "https://github.com/richardyrh"
-        }
-      ]
-    },
-    {
-      "title": "zio/zio",
-      "url": "https://github.com/zio/zio",
-      "description": "ZIO — A type-safe, composable library for async and concurrent programming in Scala",
-      "language": "Scala",
-      "languageColor": "#c22d40",
-      "stars": "4,448",
-      "forks": "1,604",
-      "addStars": "13",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/20825463?s=40&v=4",
-          "name": "adamgfraser",
-          "url": "https://github.com/adamgfraser"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/156745?s=40&v=4",
-          "name": "jdegoes",
-          "url": "https://github.com/jdegoes"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/235974?s=40&v=4",
-          "name": "khajavi",
-          "url": "https://github.com/khajavi"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/67301607?s=40&v=4",
-          "name": "kyri-petrou",
-          "url": "https://github.com/kyri-petrou"
         }
       ]
     },
@@ -550,7 +550,7 @@
       "description": "Chisel: A Modern Hardware Design Language",
       "language": "Scala",
       "languageColor": "#c22d40",
-      "stars": "4,861",
+      "stars": "4,862",
       "forks": "670",
       "addStars": "24",
       "contributors": [
