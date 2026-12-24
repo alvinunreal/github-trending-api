@@ -2,7 +2,7 @@
   "title": "GitHub Python Languages Weekly Trending",
   "description": "Weekly Trending of Python Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Thu, 24 Dec 2026 01:06:14 GMT",
+  "pubDate": "Thu, 24 Dec 2026 07:10:31 GMT",
   "items": [
     {
       "title": "google-gemini/gemini-skills",
@@ -10,8 +10,8 @@
       "description": "Skills for the Gemini API, SDK and model/agent interactions",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "7,886",
-      "forks": "779",
+      "stars": "7,946",
+      "forks": "784",
       "addStars": "2,498",
       "contributors": [
         {
@@ -42,8 +42,8 @@
       "description": "Autonomous Hacking Agent for Red Team",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "23,207",
-      "forks": "3,941",
+      "stars": "23,296",
+      "forks": "3,956",
       "addStars": "5,794",
       "contributors": [
         {
@@ -74,8 +74,8 @@
       "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "8,642",
-      "forks": "858",
+      "stars": "9,005",
+      "forks": "879",
       "addStars": "2,748",
       "contributors": [
         {
@@ -111,7 +111,7 @@
       "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "66,660",
+      "stars": "66,687",
       "forks": "11,703",
       "addStars": "1,937",
       "contributors": [
@@ -148,8 +148,8 @@
       "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "43,154",
-      "forks": "6,797",
+      "stars": "43,231",
+      "forks": "6,809",
       "addStars": "2,785",
       "contributors": [
         {
@@ -180,8 +180,8 @@
       "description": "3,925+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "54,702",
-      "forks": "7,818",
+      "stars": "54,765",
+      "forks": "7,827",
       "addStars": "2,983",
       "contributors": [
         {
@@ -212,8 +212,8 @@
       "description": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "16,565",
-      "forks": "3,374",
+      "stars": "16,601",
+      "forks": "3,379",
       "addStars": "2,008",
       "contributors": [
         {
@@ -229,13 +229,35 @@
       ]
     },
     {
+      "title": "t3dotgg/tstack",
+      "url": "https://github.com/t3dotgg/tstack",
+      "description": "The agent skills I use every day. Works with Claude Code and Codex.",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "stars": "5,404",
+      "forks": "439",
+      "addStars": "678",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/6751787?s=40&v=4",
+          "name": "t3dotgg",
+          "url": "https://github.com/t3dotgg"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        }
+      ]
+    },
+    {
       "title": "NVIDIA/garak",
       "url": "https://github.com/NVIDIA/garak",
       "description": "the LLM vulnerability scanner",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "12,915",
-      "forks": "1,906",
+      "stars": "12,933",
+      "forks": "1,912",
       "addStars": "2,364",
       "contributors": [
         {
@@ -266,8 +288,8 @@
       "description": "",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "33,049",
-      "forks": "3,242",
+      "stars": "33,119",
+      "forks": "3,248",
       "addStars": "3,847",
       "contributors": [
         {
@@ -303,8 +325,8 @@
       "description": "Wan: Open and Advanced Large-Scale Video Generative Models",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "20,655",
-      "forks": "2,959",
+      "stars": "20,677",
+      "forks": "2,963",
       "addStars": "569",
       "contributors": [
         {
@@ -340,8 +362,8 @@
       "description": "The agent that grows with you",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "275,747",
-      "forks": "63,181",
+      "stars": "275,829",
+      "forks": "63,213",
       "addStars": "2,565",
       "contributors": [
         {
@@ -377,7 +399,7 @@
       "description": "Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "3,854",
+      "stars": "4,011",
       "forks": "775",
       "addStars": "941",
       "contributors": [
@@ -414,7 +436,7 @@
       "description": "PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "4,430",
+      "stars": "4,437",
       "forks": "935",
       "addStars": "861",
       "contributors": [
@@ -451,8 +473,8 @@
       "description": "A lightweight, powerful framework for multi-agent workflows",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "31,519",
-      "forks": "5,308",
+      "stars": "31,515",
+      "forks": "5,298",
       "addStars": "231",
       "contributors": [
         {
@@ -478,7 +500,7 @@
       "description": "Experiential is the open source, zero markup gateway for BYOK, self-hosted and 1000+ marketplace models. It learns from your traffic to cut costs, recommend better models, and train a specialized model you own.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "25,725",
+      "stars": "25,757",
       "forks": "402",
       "addStars": "1,995",
       "contributors": [
