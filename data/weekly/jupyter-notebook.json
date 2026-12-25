@@ -2,7 +2,7 @@
   "title": "GitHub Jupyter-notebook Languages Weekly Trending",
   "description": "Weekly Trending of Jupyter-notebook Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Fri, 25 Dec 2026 01:06:04 GMT",
+  "pubDate": "Fri, 25 Dec 2026 07:10:25 GMT",
   "items": [
     {
       "title": "openai/openai-cookbook",
@@ -10,8 +10,8 @@
       "description": "Examples and guides for using the OpenAI API",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "78,691",
-      "forks": "13,229",
+      "stars": "78,704",
+      "forks": "13,231",
       "addStars": "325",
       "contributors": [
         {
@@ -37,12 +37,39 @@
       ]
     },
     {
+      "title": "The-Art-of-Hacking/h4cker",
+      "url": "https://github.com/The-Art-of-Hacking/h4cker",
+      "description": "This repository is maintained by Omar Santos (@santosomar) and includes thousands of resources related to ethical hacking, bug bounties, digital forensics and incident response (DFIR), AI security, vulnerability research, exploit development, reverse engineering, and more. 🔥 Also check: https://hackertraining.org",
+      "language": "Jupyter Notebook",
+      "languageColor": "#DA5B0B",
+      "stars": "30,795",
+      "forks": "5,526",
+      "addStars": "147",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1690898?s=40&v=4",
+          "name": "santosomar",
+          "url": "https://github.com/santosomar"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/160459796?s=40&v=4",
+          "name": "bad-antics",
+          "url": "https://github.com/bad-antics"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/3711627?s=40&v=4",
+          "name": "ogarrett",
+          "url": "https://github.com/ogarrett"
+        }
+      ]
+    },
+    {
       "title": "bloc97/Anime4K",
       "url": "https://github.com/bloc97/Anime4K",
       "description": "A High-Quality Real Time Upscaler for Anime Video",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "21,923",
+      "stars": "21,925",
       "forks": "1,417",
       "addStars": "151",
       "contributors": [
@@ -79,7 +106,7 @@
       "description": "The repository provides code for running inference with the SegmentAnything Model (SAM), links for downloading the trained model checkpoints, and example notebooks that show how to use the model.",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "55,321",
+      "stars": "55,323",
       "forks": "6,432",
       "addStars": "83",
       "contributors": [
@@ -116,8 +143,8 @@
       "description": "FinRL®: Financial Reinforcement Learning. 🔥",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "17,389",
-      "forks": "3,703",
+      "stars": "17,392",
+      "forks": "3,705",
       "addStars": "73",
       "contributors": [
         {
@@ -153,8 +180,8 @@
       "description": "This is a repo with links to everything you'd ever want to learn about data engineering",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "45,610",
-      "forks": "9,509",
+      "stars": "45,612",
+      "forks": "9,511",
       "addStars": "105",
       "contributors": [
         {
@@ -190,8 +217,8 @@
       "description": "Repo to accompany my mastering LLM engineering course",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "8,349",
-      "forks": "8,011",
+      "stars": "8,351",
+      "forks": "8,012",
       "addStars": "73",
       "contributors": [
         {
@@ -223,7 +250,7 @@
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
       "stars": "25,630",
-      "forks": "9,486",
+      "forks": "9,485",
       "addStars": "46",
       "contributors": [
         {
@@ -286,8 +313,8 @@
       "description": "Implement a ChatGPT-like LLM in PyTorch from scratch, step by step",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "110,480",
-      "forks": "17,094",
+      "stars": "110,489",
+      "forks": "17,093",
       "addStars": "397",
       "contributors": [
         {
@@ -323,8 +350,8 @@
       "description": "Materials for the Learn PyTorch for Deep Learning: Zero to Mastery course.",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "19,607",
-      "forks": "5,265",
+      "stars": "19,606",
+      "forks": "5,266",
       "addStars": "51",
       "contributors": [
         {
@@ -360,8 +387,8 @@
       "description": "[WIP] Resources for AI engineers. Also contains supporting materials for the book AI Engineering (Chip Huyen, 2025)",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "18,791",
-      "forks": "2,762",
+      "stars": "18,793",
+      "forks": "2,763",
       "addStars": "123",
       "contributors": [
         {
@@ -398,7 +425,7 @@
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
       "stars": "25,710",
-      "forks": "2,245",
+      "forks": "2,246",
       "addStars": "32",
       "contributors": [
         {
@@ -434,7 +461,7 @@
       "description": "Audiocraft is a library for audio processing and generation with deep learning. It features the state-of-the-art EnCodec audio compressor / tokenizer, along with MusicGen, a simple and controllable music generation LM with textual and melodic conditioning.",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "24,095",
+      "stars": "24,099",
       "forks": "2,741",
       "addStars": "58",
       "contributors": [
@@ -471,8 +498,8 @@
       "description": "",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "3,153",
-      "forks": "1,934",
+      "stars": "3,154",
+      "forks": "1,935",
       "addStars": "56",
       "contributors": [
         {
@@ -508,8 +535,8 @@
       "description": "Sample code and notebooks for Generative AI on Google Cloud, with Gemini platform",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "18,166",
-      "forks": "4,562",
+      "stars": "18,173",
+      "forks": "4,563",
       "addStars": "31",
       "contributors": [
         {
@@ -540,7 +567,7 @@
       "description": "LLM Zoomcamp - a free online course about real-life applications of LLMs. In 10 weeks you will learn how to build an AI system that answers questions about your knowledge base. Register here 👇🏼",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "7,992",
+      "stars": "7,993",
       "forks": "1,481",
       "addStars": "60",
       "contributors": [
@@ -577,7 +604,7 @@
       "description": "A series of Jupyter notebooks that walk you through the fundamentals of Machine Learning and Deep Learning in Python using Scikit-Learn, PyTorch, and Hugging Face libraries.",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "2,369",
+      "stars": "2,371",
       "forks": "734",
       "addStars": "21",
       "contributors": [
