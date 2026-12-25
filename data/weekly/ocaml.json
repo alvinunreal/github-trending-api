@@ -2,7 +2,7 @@
   "title": "GitHub Ocaml Languages Weekly Trending",
   "description": "Weekly Trending of Ocaml Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Fri, 25 Dec 2026 07:10:25 GMT",
+  "pubDate": "Fri, 25 Dec 2026 13:07:32 GMT",
   "items": [
     {
       "title": "AeneasVerif/aeneas",
@@ -10,7 +10,7 @@
       "description": "A verification toolchain for Rust programs",
       "language": "OCaml",
       "languageColor": "#ef7a08",
-      "stars": "1,585",
+      "stars": "1,586",
       "forks": "206",
       "addStars": "80",
       "contributors": [
@@ -38,6 +38,43 @@
           "avatar": "https://avatars.githubusercontent.com/u/43295942?s=40&v=4",
           "name": "ayhon",
           "url": "https://github.com/ayhon"
+        }
+      ]
+    },
+    {
+      "title": "ocaml/dune",
+      "url": "https://github.com/ocaml/dune",
+      "description": "A composable build system for OCaml.",
+      "language": "OCaml",
+      "languageColor": "#ef7a08",
+      "stars": "1,961",
+      "forks": "521",
+      "addStars": "6",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/139003?s=40&v=4",
+          "name": "rgrinberg",
+          "url": "https://github.com/rgrinberg"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/8614547?s=40&v=4",
+          "name": "Alizter",
+          "url": "https://github.com/Alizter"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/661909?s=40&v=4",
+          "name": "anmonteiro",
+          "url": "https://github.com/anmonteiro"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/496345?s=40&v=4",
+          "name": "emillon",
+          "url": "https://github.com/emillon"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/617530?s=40&v=4",
+          "name": "mefyl",
+          "url": "https://github.com/mefyl"
         }
       ]
     },
@@ -185,76 +222,39 @@
       ]
     },
     {
-      "title": "ocaml/dune",
-      "url": "https://github.com/ocaml/dune",
-      "description": "A composable build system for OCaml.",
+      "title": "oxcaml/oxcaml",
+      "url": "https://github.com/oxcaml/oxcaml",
+      "description": "OCaml - Oxidized!",
       "language": "OCaml",
       "languageColor": "#ef7a08",
-      "stars": "1,961",
-      "forks": "521",
-      "addStars": "6",
+      "stars": "995",
+      "forks": "224",
+      "addStars": "16",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/139003?s=40&v=4",
-          "name": "rgrinberg",
-          "url": "https://github.com/rgrinberg"
+          "avatar": "https://avatars.githubusercontent.com/u/5250680?s=40&v=4",
+          "name": "dra27",
+          "url": "https://github.com/dra27"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/8614547?s=40&v=4",
-          "name": "Alizter",
-          "url": "https://github.com/Alizter"
+          "avatar": "https://avatars.githubusercontent.com/u/118852?s=40&v=4",
+          "name": "trefis",
+          "url": "https://github.com/trefis"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/661909?s=40&v=4",
-          "name": "anmonteiro",
-          "url": "https://github.com/anmonteiro"
+          "avatar": "https://avatars.githubusercontent.com/u/1315488?s=40&v=4",
+          "name": "mshinwell",
+          "url": "https://github.com/mshinwell"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/496345?s=40&v=4",
-          "name": "emillon",
-          "url": "https://github.com/emillon"
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/617530?s=40&v=4",
-          "name": "mefyl",
-          "url": "https://github.com/mefyl"
-        }
-      ]
-    },
-    {
-      "title": "CatalaLang/catala",
-      "url": "https://github.com/CatalaLang/catala",
-      "description": "Programming language for literate programming law specification",
-      "language": "OCaml",
-      "languageColor": "#ef7a08",
-      "stars": "2,514",
-      "forks": "135",
-      "addStars": "15",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1766128?s=40&v=4",
-          "name": "denismerigoux",
-          "url": "https://github.com/denismerigoux"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/807966?s=40&v=4",
-          "name": "AltGr",
-          "url": "https://github.com/AltGr"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/2117049?s=40&v=4",
-          "name": "vincent-botbol",
-          "url": "https://github.com/vincent-botbol"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/44124798?s=40&v=4",
-          "name": "EmileRolley",
-          "url": "https://github.com/EmileRolley"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/90894311?s=40&v=4",
-          "name": "adelaett",
-          "url": "https://github.com/adelaett"
+          "avatar": "https://avatars.githubusercontent.com/u/835209?s=40&v=4",
+          "name": "hhugo",
+          "url": "https://github.com/hhugo"
         }
       ]
     },
@@ -296,75 +296,6 @@
       ]
     },
     {
-      "title": "opengrep/opengrep",
-      "url": "https://github.com/opengrep/opengrep",
-      "description": "🔎 Static code analysis engine to find security issues in code.",
-      "language": "OCaml",
-      "languageColor": "#ef7a08",
-      "stars": "3,554",
-      "forks": "311",
-      "addStars": "31",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/22649114?s=40&v=4",
-          "name": "dimitris-m",
-          "url": "https://github.com/dimitris-m"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/5981553?s=40&v=4",
-          "name": "maciejpirog",
-          "url": "https://github.com/maciejpirog"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/6498855?s=40&v=4",
-          "name": "brendongo",
-          "url": "https://github.com/brendongo"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/4414634?s=40&v=4",
-          "name": "corneliuhoffman",
-          "url": "https://github.com/corneliuhoffman"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/343265?s=40&v=4",
-          "name": "mjambon",
-          "url": "https://github.com/mjambon"
-        }
-      ]
-    },
-    {
-      "title": "caffeinelabs/motoko",
-      "url": "https://github.com/caffeinelabs/motoko",
-      "description": "Simple high-level language for writing Internet Computer canisters",
-      "language": "OCaml",
-      "languageColor": "#ef7a08",
-      "stars": "597",
-      "forks": "131",
-      "addStars": "3",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/148037?s=40&v=4",
-          "name": "nomeata",
-          "url": "https://github.com/nomeata"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/85788?s=40&v=4",
-          "name": "crusso",
-          "url": "https://github.com/crusso"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1312006?s=40&v=4",
-          "name": "ggreif",
-          "url": "https://github.com/ggreif"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/58022693?s=40&v=4",
-          "name": "dfinity-bot",
-          "url": "https://github.com/dfinity-bot"
-        }
-      ]
-    },
-    {
       "title": "savonet/liquidsoap",
       "url": "https://github.com/savonet/liquidsoap",
       "description": "Liquidsoap is a statically typed scripting general-purpose language with dedicated operators and backend for all thing media, streaming, file generation, automation, HTTP backend and more.",
@@ -397,39 +328,39 @@
       ]
     },
     {
-      "title": "oxcaml/oxcaml",
-      "url": "https://github.com/oxcaml/oxcaml",
-      "description": "OCaml - Oxidized!",
+      "title": "CatalaLang/catala",
+      "url": "https://github.com/CatalaLang/catala",
+      "description": "Programming language for literate programming law specification",
       "language": "OCaml",
       "languageColor": "#ef7a08",
-      "stars": "995",
-      "forks": "223",
-      "addStars": "16",
+      "stars": "2,514",
+      "forks": "135",
+      "addStars": "15",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/5250680?s=40&v=4",
-          "name": "dra27",
-          "url": "https://github.com/dra27"
+          "avatar": "https://avatars.githubusercontent.com/u/1766128?s=40&v=4",
+          "name": "denismerigoux",
+          "url": "https://github.com/denismerigoux"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/118852?s=40&v=4",
-          "name": "trefis",
-          "url": "https://github.com/trefis"
+          "avatar": "https://avatars.githubusercontent.com/u/807966?s=40&v=4",
+          "name": "AltGr",
+          "url": "https://github.com/AltGr"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/1315488?s=40&v=4",
-          "name": "mshinwell",
-          "url": "https://github.com/mshinwell"
+          "avatar": "https://avatars.githubusercontent.com/u/2117049?s=40&v=4",
+          "name": "vincent-botbol",
+          "url": "https://github.com/vincent-botbol"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
+          "avatar": "https://avatars.githubusercontent.com/u/44124798?s=40&v=4",
+          "name": "EmileRolley",
+          "url": "https://github.com/EmileRolley"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/835209?s=40&v=4",
-          "name": "hhugo",
-          "url": "https://github.com/hhugo"
+          "avatar": "https://avatars.githubusercontent.com/u/90894311?s=40&v=4",
+          "name": "adelaett",
+          "url": "https://github.com/adelaett"
         }
       ]
     }

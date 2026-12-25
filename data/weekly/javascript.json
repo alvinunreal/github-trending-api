@@ -2,53 +2,16 @@
   "title": "GitHub Javascript Languages Weekly Trending",
   "description": "Weekly Trending of Javascript Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Fri, 25 Dec 2026 07:10:25 GMT",
+  "pubDate": "Fri, 25 Dec 2026 13:07:32 GMT",
   "items": [
-    {
-      "title": "openai/plugins",
-      "url": "https://github.com/openai/plugins",
-      "description": "OpenAI Plugins",
-      "language": "JavaScript",
-      "languageColor": "#f1e05a",
-      "stars": "13,102",
-      "forks": "1,521",
-      "addStars": "2,416",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/239646192?s=40&v=4",
-          "name": "cching-openai",
-          "url": "https://github.com/cching-openai"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/264544061?s=40&v=4",
-          "name": "ashwinm-oai",
-          "url": "https://github.com/ashwinm-oai"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/24821844?s=40&v=4",
-          "name": "Aismit",
-          "url": "https://github.com/Aismit"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/250380837?s=40&v=4",
-          "name": "vb-openai",
-          "url": "https://github.com/vb-openai"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/235382312?s=40&v=4",
-          "name": "gverma-openai",
-          "url": "https://github.com/gverma-openai"
-        }
-      ]
-    },
     {
       "title": "mrdoob/three.js",
       "url": "https://github.com/mrdoob/three.js",
       "description": "JavaScript 3D Library.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "122,591",
-      "forks": "37,491",
+      "stars": "122,622",
+      "forks": "37,493",
       "addStars": "1,090",
       "contributors": [
         {
@@ -79,12 +42,145 @@
       ]
     },
     {
+      "title": "sveltejs/svelte",
+      "url": "https://github.com/sveltejs/svelte",
+      "description": "web development for the rest of us",
+      "language": "JavaScript",
+      "languageColor": "#f1e05a",
+      "stars": "90,382",
+      "forks": "5,451",
+      "addStars": "351",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1162160?s=40&v=4",
+          "name": "Rich-Harris",
+          "url": "https://github.com/Rich-Harris"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/5968653?s=40&v=4",
+          "name": "dummdidumm",
+          "url": "https://github.com/dummdidumm"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/16696352?s=40&v=4",
+          "name": "Conduitry",
+          "url": "https://github.com/Conduitry"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1519870?s=40&v=4",
+          "name": "trueadm",
+          "url": "https://github.com/trueadm"
+        }
+      ]
+    },
+    {
+      "title": "mui/material-ui",
+      "url": "https://github.com/mui/material-ui",
+      "description": "Material UI: Comprehensive React component library that implements Google's Material Design. Free forever.",
+      "language": "JavaScript",
+      "languageColor": "#f1e05a",
+      "stars": "99,574",
+      "forks": "32,456",
+      "addStars": "92",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/3165635?s=40&v=4",
+          "name": "oliviertassinari",
+          "url": "https://github.com/oliviertassinari"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/16926049?s=40&v=4",
+          "name": "dmtrKovalenko",
+          "url": "https://github.com/dmtrKovalenko"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/12292047?s=40&v=4",
+          "name": "eps1lon",
+          "url": "https://github.com/eps1lon"
+        }
+      ]
+    },
+    {
+      "title": "openai/plugins",
+      "url": "https://github.com/openai/plugins",
+      "description": "OpenAI Plugins",
+      "language": "JavaScript",
+      "languageColor": "#f1e05a",
+      "stars": "13,130",
+      "forks": "1,525",
+      "addStars": "2,416",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/239646192?s=40&v=4",
+          "name": "cching-openai",
+          "url": "https://github.com/cching-openai"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/264544061?s=40&v=4",
+          "name": "ashwinm-oai",
+          "url": "https://github.com/ashwinm-oai"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/24821844?s=40&v=4",
+          "name": "Aismit",
+          "url": "https://github.com/Aismit"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/250380837?s=40&v=4",
+          "name": "vb-openai",
+          "url": "https://github.com/vb-openai"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/235382312?s=40&v=4",
+          "name": "gverma-openai",
+          "url": "https://github.com/gverma-openai"
+        }
+      ]
+    },
+    {
+      "title": "HiveForensics-AI/knolo-core",
+      "url": "https://github.com/HiveForensics-AI/knolo-core",
+      "description": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
+      "language": "JavaScript",
+      "languageColor": "#f1e05a",
+      "stars": "1,413",
+      "forks": "414",
+      "addStars": "1,198",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/48400442?s=40&v=4",
+          "name": "The3seus",
+          "url": "https://github.com/The3seus"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/55617089?s=40&v=4",
+          "name": "HiveForensicsAI",
+          "url": "https://github.com/HiveForensicsAI"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/229359664?s=40&v=4",
+          "name": "newgodev",
+          "url": "https://github.com/newgodev"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/80113774?s=40&v=4",
+          "name": "mahdikarray",
+          "url": "https://github.com/mahdikarray"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/363481377?s=40&v=4",
+          "name": "Bxsi-ai",
+          "url": "https://github.com/Bxsi-ai"
+        }
+      ]
+    },
+    {
       "title": "nodejs/node",
       "url": "https://github.com/nodejs/node",
       "description": "Node.js JavaScript runtime ✨🐢🚀✨",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "122,612",
+      "stars": "122,623",
       "forks": "37,557",
       "addStars": "287",
       "contributors": [
@@ -116,163 +212,13 @@
       ]
     },
     {
-      "title": "HiveForensics-AI/knolo-core",
-      "url": "https://github.com/HiveForensics-AI/knolo-core",
-      "description": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
-      "language": "JavaScript",
-      "languageColor": "#f1e05a",
-      "stars": "1,408",
-      "forks": "410",
-      "addStars": "1,198",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/48400442?s=40&v=4",
-          "name": "The3seus",
-          "url": "https://github.com/The3seus"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/55617089?s=40&v=4",
-          "name": "HiveForensicsAI",
-          "url": "https://github.com/HiveForensicsAI"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/229359664?s=40&v=4",
-          "name": "newgodev",
-          "url": "https://github.com/newgodev"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/80113774?s=40&v=4",
-          "name": "mahdikarray",
-          "url": "https://github.com/mahdikarray"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/363481377?s=40&v=4",
-          "name": "Bxsi-ai",
-          "url": "https://github.com/Bxsi-ai"
-        }
-      ]
-    },
-    {
-      "title": "mui/material-ui",
-      "url": "https://github.com/mui/material-ui",
-      "description": "Material UI: Comprehensive React component library that implements Google's Material Design. Free forever.",
-      "language": "JavaScript",
-      "languageColor": "#f1e05a",
-      "stars": "99,571",
-      "forks": "32,457",
-      "addStars": "92",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/3165635?s=40&v=4",
-          "name": "oliviertassinari",
-          "url": "https://github.com/oliviertassinari"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/16926049?s=40&v=4",
-          "name": "dmtrKovalenko",
-          "url": "https://github.com/dmtrKovalenko"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/12292047?s=40&v=4",
-          "name": "eps1lon",
-          "url": "https://github.com/eps1lon"
-        }
-      ]
-    },
-    {
-      "title": "webpack/webpack",
-      "url": "https://github.com/webpack/webpack",
-      "description": "A bundler for javascript and friends. Packs many modules into a few bundled assets. Code Splitting allows for loading parts of the application on demand. Through \"loaders\", modules can be CommonJs, AMD, ES6 modules, CSS, Images, JSON, Coffeescript, LESS, ... and your custom stuff.",
-      "language": "JavaScript",
-      "languageColor": "#f1e05a",
-      "stars": "66,023",
-      "forks": "9,499",
-      "addStars": "48",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1365881?s=40&v=4",
-          "name": "sokra",
-          "url": "https://github.com/sokra"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/4567934?s=40&v=4",
-          "name": "alexander-akait",
-          "url": "https://github.com/alexander-akait"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/3408176?s=40&v=4",
-          "name": "TheLarkInn",
-          "url": "https://github.com/TheLarkInn"
-        }
-      ]
-    },
-    {
-      "title": "sveltejs/svelte",
-      "url": "https://github.com/sveltejs/svelte",
-      "description": "web development for the rest of us",
-      "language": "JavaScript",
-      "languageColor": "#f1e05a",
-      "stars": "90,365",
-      "forks": "5,449",
-      "addStars": "351",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1162160?s=40&v=4",
-          "name": "Rich-Harris",
-          "url": "https://github.com/Rich-Harris"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/5968653?s=40&v=4",
-          "name": "dummdidumm",
-          "url": "https://github.com/dummdidumm"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/16696352?s=40&v=4",
-          "name": "Conduitry",
-          "url": "https://github.com/Conduitry"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1519870?s=40&v=4",
-          "name": "trueadm",
-          "url": "https://github.com/trueadm"
-        }
-      ]
-    },
-    {
-      "title": "maboloshi/github-chinese",
-      "url": "https://github.com/maboloshi/github-chinese",
-      "description": "GitHub 汉化插件，GitHub 中文化界面。 (GitHub Translation To Chinese)",
-      "language": "JavaScript",
-      "languageColor": "#f1e05a",
-      "stars": "42,326",
-      "forks": "2,301",
-      "addStars": "1,076",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/7850715?s=40&v=4",
-          "name": "maboloshi",
-          "url": "https://github.com/maboloshi"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/88823709?s=40&v=4",
-          "name": "TC999",
-          "url": "https://github.com/TC999"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/5033310?s=40&v=4",
-          "name": "52cik",
-          "url": "https://github.com/52cik"
-        }
-      ]
-    },
-    {
       "title": "chartjs/Chart.js",
       "url": "https://github.com/chartjs/Chart.js",
       "description": "Simple HTML5 Charts using the <canvas> tag",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
       "stars": "67,909",
-      "forks": "12,037",
+      "forks": "12,042",
       "addStars": "59",
       "contributors": [
         {
@@ -303,12 +249,39 @@
       ]
     },
     {
+      "title": "webpack/webpack",
+      "url": "https://github.com/webpack/webpack",
+      "description": "A bundler for javascript and friends. Packs many modules into a few bundled assets. Code Splitting allows for loading parts of the application on demand. Through \"loaders\", modules can be CommonJs, AMD, ES6 modules, CSS, Images, JSON, Coffeescript, LESS, ... and your custom stuff.",
+      "language": "JavaScript",
+      "languageColor": "#f1e05a",
+      "stars": "66,022",
+      "forks": "9,499",
+      "addStars": "48",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1365881?s=40&v=4",
+          "name": "sokra",
+          "url": "https://github.com/sokra"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/4567934?s=40&v=4",
+          "name": "alexander-akait",
+          "url": "https://github.com/alexander-akait"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/3408176?s=40&v=4",
+          "name": "TheLarkInn",
+          "url": "https://github.com/TheLarkInn"
+        }
+      ]
+    },
+    {
       "title": "greensock/GSAP",
       "url": "https://github.com/greensock/GSAP",
       "description": "GSAP (GreenSock Animation Platform): high-performance JavaScript animation for anything JavaScript can touch. 100% free, including every plugin.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "32,997",
+      "stars": "33,011",
       "forks": "2,682",
       "addStars": "540",
       "contributors": [
@@ -325,71 +298,34 @@
       ]
     },
     {
-      "title": "Javis603/token-monitor",
-      "url": "https://github.com/Javis603/token-monitor",
-      "description": "Local-first desktop app with multi-device sync. Track token usage, costs, limits, and sessions across 59+ AI coding tools — Claude Code, Codex, Cursor, OpenCode, Antigravity, OpenClaw, and more.",
+      "title": "twbs/bootstrap",
+      "url": "https://github.com/twbs/bootstrap",
+      "description": "The most popular HTML, CSS, and JavaScript framework for developing responsive, mobile first projects on the web.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "4,947",
-      "forks": "477",
-      "addStars": "412",
+      "stars": "175,667",
+      "forks": "78,578",
+      "addStars": "529",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/81982673?s=40&v=4",
-          "name": "Javis603",
-          "url": "https://github.com/Javis603"
+          "avatar": "https://avatars.githubusercontent.com/u/98681?s=40&v=4",
+          "name": "mdo",
+          "url": "https://github.com/mdo"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/88421348?s=40&v=4",
-          "name": "REMIXPLAYER",
-          "url": "https://github.com/REMIXPLAYER"
+          "avatar": "https://avatars.githubusercontent.com/u/419884?s=40&v=4",
+          "name": "cvrebert",
+          "url": "https://github.com/cvrebert"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/300001664?s=40&v=4",
-          "name": "The-Minion-oOo",
-          "url": "https://github.com/The-Minion-oOo"
+          "avatar": "https://avatars.githubusercontent.com/u/349621?s=40&v=4",
+          "name": "XhmikosR",
+          "url": "https://github.com/XhmikosR"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/151366153?s=40&v=4",
-          "name": "SunRicardo",
-          "url": "https://github.com/SunRicardo"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/52391318?s=40&v=4",
-          "name": "ump45nose",
-          "url": "https://github.com/ump45nose"
-        }
-      ]
-    },
-    {
-      "title": "fastify/fastify",
-      "url": "https://github.com/fastify/fastify",
-      "description": "Fast and low overhead web framework, for Node.js",
-      "language": "JavaScript",
-      "languageColor": "#f1e05a",
-      "stars": "37,566",
-      "forks": "3,121",
-      "addStars": "67",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/52195?s=40&v=4",
-          "name": "mcollina",
-          "url": "https://github.com/mcollina"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/4865608?s=40&v=4",
-          "name": "delvedor",
-          "url": "https://github.com/delvedor"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/11404065?s=40&v=4",
-          "name": "Eomm",
-          "url": "https://github.com/Eomm"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/43814140?s=40&v=4",
-          "name": "Fdawgs",
-          "url": "https://github.com/Fdawgs"
+          "avatar": "https://avatars.githubusercontent.com/u/169705?s=40&v=4",
+          "name": "fat",
+          "url": "https://github.com/fat"
         }
       ]
     },
@@ -399,8 +335,8 @@
       "description": "All your computers and your phone/iPhone, working as one desk. Screens, apps, files, clipboard, calls, texts, notifications, mouse and keyboard, shared between Mac, Windows, Linux , Android, Web and ios / ipados . Free and open source. No account, no cloud, and no shared network needed.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "7,794",
-      "forks": "671",
+      "stars": "7,813",
+      "forks": "673",
       "addStars": "1,095",
       "contributors": [
         {
@@ -431,34 +367,66 @@
       ]
     },
     {
-      "title": "twbs/bootstrap",
-      "url": "https://github.com/twbs/bootstrap",
-      "description": "The most popular HTML, CSS, and JavaScript framework for developing responsive, mobile first projects on the web.",
+      "title": "maboloshi/github-chinese",
+      "url": "https://github.com/maboloshi/github-chinese",
+      "description": "GitHub 汉化插件，GitHub 中文化界面。 (GitHub Translation To Chinese)",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "175,663",
-      "forks": "78,580",
-      "addStars": "529",
+      "stars": "42,377",
+      "forks": "2,302",
+      "addStars": "1,076",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/98681?s=40&v=4",
-          "name": "mdo",
-          "url": "https://github.com/mdo"
+          "avatar": "https://avatars.githubusercontent.com/u/7850715?s=40&v=4",
+          "name": "maboloshi",
+          "url": "https://github.com/maboloshi"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/419884?s=40&v=4",
-          "name": "cvrebert",
-          "url": "https://github.com/cvrebert"
+          "avatar": "https://avatars.githubusercontent.com/u/88823709?s=40&v=4",
+          "name": "TC999",
+          "url": "https://github.com/TC999"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/349621?s=40&v=4",
-          "name": "XhmikosR",
-          "url": "https://github.com/XhmikosR"
+          "avatar": "https://avatars.githubusercontent.com/u/5033310?s=40&v=4",
+          "name": "52cik",
+          "url": "https://github.com/52cik"
+        }
+      ]
+    },
+    {
+      "title": "playcanvas/engine",
+      "url": "https://github.com/playcanvas/engine",
+      "description": "Open-source web graphics engine built on WebGPU and WebGL2",
+      "language": "JavaScript",
+      "languageColor": "#f1e05a",
+      "stars": "17,587",
+      "forks": "2,112",
+      "addStars": "74",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/697563?s=40&v=4",
+          "name": "willeastcott",
+          "url": "https://github.com/willeastcott"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/169705?s=40&v=4",
-          "name": "fat",
-          "url": "https://github.com/fat"
+          "avatar": "https://avatars.githubusercontent.com/u/59932779?s=40&v=4",
+          "name": "mvaligursky",
+          "url": "https://github.com/mvaligursky"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/504980?s=40&v=4",
+          "name": "daredevildave",
+          "url": "https://github.com/daredevildave"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/7008423?s=40&v=4",
+          "name": "guycalledfrank",
+          "url": "https://github.com/guycalledfrank"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/850969?s=40&v=4",
+          "name": "vkalpias",
+          "url": "https://github.com/vkalpias"
         }
       ]
     },
@@ -468,8 +436,8 @@
       "description": "🌐 DNSHE — Free subdomains for developers, with Anycast DNS, a REST API, and free renewal within 180 days before expiry. Available suffixes: us.ci, cc.cd, de5.net, ccwu.cc.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "26,845",
-      "forks": "609",
+      "stars": "26,901",
+      "forks": "610",
       "addStars": "1,171",
       "contributors": [
         {
@@ -485,39 +453,39 @@
       ]
     },
     {
-      "title": "juliangarnier/anime",
-      "url": "https://github.com/juliangarnier/anime",
-      "description": "JavaScript animation engine",
+      "title": "Javis603/token-monitor",
+      "url": "https://github.com/Javis603/token-monitor",
+      "description": "Local-first desktop app with multi-device sync. Track token usage, costs, limits, and sessions across 59+ AI coding tools — Claude Code, Codex, Cursor, OpenCode, Antigravity, OpenClaw, and more.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "76,477",
-      "forks": "5,218",
-      "addStars": "451",
+      "stars": "4,955",
+      "forks": "479",
+      "addStars": "412",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/1268691?s=40&v=4",
-          "name": "juliangarnier",
-          "url": "https://github.com/juliangarnier"
+          "avatar": "https://avatars.githubusercontent.com/u/81982673?s=40&v=4",
+          "name": "Javis603",
+          "url": "https://github.com/Javis603"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/59017897?s=40&v=4",
-          "name": "kn0wn",
-          "url": "https://github.com/kn0wn"
+          "avatar": "https://avatars.githubusercontent.com/u/88421348?s=40&v=4",
+          "name": "REMIXPLAYER",
+          "url": "https://github.com/REMIXPLAYER"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/2260302?s=40&v=4",
-          "name": "Maximilianos",
-          "url": "https://github.com/Maximilianos"
+          "avatar": "https://avatars.githubusercontent.com/u/300001664?s=40&v=4",
+          "name": "The-Minion-oOo",
+          "url": "https://github.com/The-Minion-oOo"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/5855893?s=40&v=4",
-          "name": "lukeed",
-          "url": "https://github.com/lukeed"
+          "avatar": "https://avatars.githubusercontent.com/u/151366153?s=40&v=4",
+          "name": "SunRicardo",
+          "url": "https://github.com/SunRicardo"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/404216?s=40&v=4",
-          "name": "fljot",
-          "url": "https://github.com/fljot"
+          "avatar": "https://avatars.githubusercontent.com/u/52391318?s=40&v=4",
+          "name": "ump45nose",
+          "url": "https://github.com/ump45nose"
         }
       ]
     }

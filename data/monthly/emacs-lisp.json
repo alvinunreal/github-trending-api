@@ -2,8 +2,45 @@
   "title": "GitHub Emacs-lisp Languages Monthly Trending",
   "description": "Monthly Trending of Emacs-lisp Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Fri, 25 Dec 2026 07:10:25 GMT",
+  "pubDate": "Fri, 25 Dec 2026 13:07:32 GMT",
   "items": [
+    {
+      "title": "melpa/melpa",
+      "url": "https://github.com/melpa/melpa",
+      "description": "Recipes and build machinery for the biggest Emacs package repo",
+      "language": "Emacs Lisp",
+      "languageColor": "#c065db",
+      "stars": "2,996",
+      "forks": "2,859",
+      "addStars": "9",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/5636?s=40&v=4",
+          "name": "purcell",
+          "url": "https://github.com/purcell"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/25046?s=40&v=4",
+          "name": "tarsius",
+          "url": "https://github.com/tarsius"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/38066?s=40&v=4",
+          "name": "milkypostman",
+          "url": "https://github.com/milkypostman"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/554281?s=40&v=4",
+          "name": "syohex",
+          "url": "https://github.com/syohex"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/3079551?s=40&v=4",
+          "name": "yasuyk",
+          "url": "https://github.com/yasuyk"
+        }
+      ]
+    },
     {
       "title": "xenodium/agent-shell",
       "url": "https://github.com/xenodium/agent-shell",
@@ -38,75 +75,6 @@
           "avatar": "https://avatars.githubusercontent.com/u/255802?s=40&v=4",
           "name": "liaowang11",
           "url": "https://github.com/liaowang11"
-        }
-      ]
-    },
-    {
-      "title": "melpa/melpa",
-      "url": "https://github.com/melpa/melpa",
-      "description": "Recipes and build machinery for the biggest Emacs package repo",
-      "language": "Emacs Lisp",
-      "languageColor": "#c065db",
-      "stars": "2,995",
-      "forks": "2,858",
-      "addStars": "9",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/5636?s=40&v=4",
-          "name": "purcell",
-          "url": "https://github.com/purcell"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/25046?s=40&v=4",
-          "name": "tarsius",
-          "url": "https://github.com/tarsius"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/38066?s=40&v=4",
-          "name": "milkypostman",
-          "url": "https://github.com/milkypostman"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/554281?s=40&v=4",
-          "name": "syohex",
-          "url": "https://github.com/syohex"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/3079551?s=40&v=4",
-          "name": "yasuyk",
-          "url": "https://github.com/yasuyk"
-        }
-      ]
-    },
-    {
-      "title": "google/styleguide",
-      "url": "https://github.com/google/styleguide",
-      "description": "Style guides for Google-originated open-source projects",
-      "language": "Emacs Lisp",
-      "languageColor": "#c065db",
-      "stars": "39,980",
-      "forks": "12,898",
-      "addStars": "157",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/176950?s=40&v=4",
-          "name": "vapier",
-          "url": "https://github.com/vapier"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1343864?s=40&v=4",
-          "name": "tonyruscoe",
-          "url": "https://github.com/tonyruscoe"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/12462303?s=40&v=4",
-          "name": "tituswinters",
-          "url": "https://github.com/tituswinters"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/68491?s=40&v=4",
-          "name": "gpshead",
-          "url": "https://github.com/gpshead"
         }
       ]
     },
@@ -148,43 +116,6 @@
       ]
     },
     {
-      "title": "google-coral/coralnpu",
-      "url": "https://github.com/google-coral/coralnpu",
-      "description": "A machine learning accelerator core designed for energy-efficient AI at the edge.",
-      "language": "Emacs Lisp",
-      "languageColor": "#c065db",
-      "stars": "2,782",
-      "forks": "401",
-      "addStars": "65",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/168087?s=40&v=4",
-          "name": "atvrager",
-          "url": "https://github.com/atvrager"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1381752?s=40&v=4",
-          "name": "davidgao",
-          "url": "https://github.com/davidgao"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/605639?s=40&v=4",
-          "name": "unrepentantgeek",
-          "url": "https://github.com/unrepentantgeek"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/107084677?s=40&v=4",
-          "name": "derekjchow-google",
-          "url": "https://github.com/derekjchow-google"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/5769457?s=40&v=4",
-          "name": "mhoangy",
-          "url": "https://github.com/mhoangy"
-        }
-      ]
-    },
-    {
       "title": "emacs-lsp/lsp-mode",
       "url": "https://github.com/emacs-lsp/lsp-mode",
       "description": "Emacs client/library for the Language Server Protocol",
@@ -222,6 +153,112 @@
       ]
     },
     {
+      "title": "google/styleguide",
+      "url": "https://github.com/google/styleguide",
+      "description": "Style guides for Google-originated open-source projects",
+      "language": "Emacs Lisp",
+      "languageColor": "#c065db",
+      "stars": "39,981",
+      "forks": "12,897",
+      "addStars": "157",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/176950?s=40&v=4",
+          "name": "vapier",
+          "url": "https://github.com/vapier"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1343864?s=40&v=4",
+          "name": "tonyruscoe",
+          "url": "https://github.com/tonyruscoe"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/12462303?s=40&v=4",
+          "name": "tituswinters",
+          "url": "https://github.com/tituswinters"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/68491?s=40&v=4",
+          "name": "gpshead",
+          "url": "https://github.com/gpshead"
+        }
+      ]
+    },
+    {
+      "title": "google-coral/coralnpu",
+      "url": "https://github.com/google-coral/coralnpu",
+      "description": "A machine learning accelerator core designed for energy-efficient AI at the edge.",
+      "language": "Emacs Lisp",
+      "languageColor": "#c065db",
+      "stars": "2,783",
+      "forks": "401",
+      "addStars": "65",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/168087?s=40&v=4",
+          "name": "atvrager",
+          "url": "https://github.com/atvrager"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1381752?s=40&v=4",
+          "name": "davidgao",
+          "url": "https://github.com/davidgao"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/605639?s=40&v=4",
+          "name": "unrepentantgeek",
+          "url": "https://github.com/unrepentantgeek"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/107084677?s=40&v=4",
+          "name": "derekjchow-google",
+          "url": "https://github.com/derekjchow-google"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/5769457?s=40&v=4",
+          "name": "mhoangy",
+          "url": "https://github.com/mhoangy"
+        }
+      ]
+    },
+    {
+      "title": "emacs-mirror/emacs",
+      "url": "https://github.com/emacs-mirror/emacs",
+      "description": "Mirror of GNU Emacs",
+      "language": "Emacs Lisp",
+      "languageColor": "#c065db",
+      "stars": "5,278",
+      "forks": "1,432",
+      "addStars": "31",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/20908835?s=40&v=4",
+          "name": "Eli-Zaretskii",
+          "url": "https://github.com/Eli-Zaretskii"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/4054496?s=40&v=4",
+          "name": "rgmorris",
+          "url": "https://github.com/rgmorris"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/3629383?s=40&v=4",
+          "name": "monnier",
+          "url": "https://github.com/monnier"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/572024?s=40&v=4",
+          "name": "eggert",
+          "url": "https://github.com/eggert"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/553982?s=40&v=4",
+          "name": "larsmagne",
+          "url": "https://github.com/larsmagne"
+        }
+      ]
+    },
+    {
       "title": "company-mode/company-mode",
       "url": "https://github.com/company-mode/company-mode",
       "description": "Modular in-buffer completion framework for Emacs",
@@ -255,43 +292,6 @@
           "avatar": "https://avatars.githubusercontent.com/u/3629383?s=40&v=4",
           "name": "monnier",
           "url": "https://github.com/monnier"
-        }
-      ]
-    },
-    {
-      "title": "emacs-mirror/emacs",
-      "url": "https://github.com/emacs-mirror/emacs",
-      "description": "Mirror of GNU Emacs",
-      "language": "Emacs Lisp",
-      "languageColor": "#c065db",
-      "stars": "5,277",
-      "forks": "1,432",
-      "addStars": "31",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/20908835?s=40&v=4",
-          "name": "Eli-Zaretskii",
-          "url": "https://github.com/Eli-Zaretskii"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/4054496?s=40&v=4",
-          "name": "rgmorris",
-          "url": "https://github.com/rgmorris"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/3629383?s=40&v=4",
-          "name": "monnier",
-          "url": "https://github.com/monnier"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/572024?s=40&v=4",
-          "name": "eggert",
-          "url": "https://github.com/eggert"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/553982?s=40&v=4",
-          "name": "larsmagne",
-          "url": "https://github.com/larsmagne"
         }
       ]
     }

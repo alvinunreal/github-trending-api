@@ -2,7 +2,7 @@
   "title": "GitHub Perl Languages Weekly Trending",
   "description": "Weekly Trending of Perl Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Fri, 25 Dec 2026 07:10:25 GMT",
+  "pubDate": "Fri, 25 Dec 2026 13:07:32 GMT",
   "items": [
     {
       "title": "Perl/perl5",
@@ -79,49 +79,12 @@
       ]
     },
     {
-      "title": "inverse-inc/packetfence",
-      "url": "https://github.com/inverse-inc/packetfence",
-      "description": "PacketFence is a fully supported, trusted, Free and Open Source network access control (NAC) solution. Boasting an impressive feature set including a captive-portal for registration and remediation, centralized wired and wireless management, powerful BYOD management options, 802.1X support, layer-2 isolation of problematic devices; PacketFence c…",
-      "language": "Perl",
-      "languageColor": "#0298c3",
-      "stars": "1,760",
-      "forks": "349",
-      "addStars": "34",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/2727473?s=40&v=4",
-          "name": "jrouzierinverse",
-          "url": "https://github.com/jrouzierinverse"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/3857942?s=40&v=4",
-          "name": "julsemaan",
-          "url": "https://github.com/julsemaan"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1553962?s=40&v=4",
-          "name": "fdurand",
-          "url": "https://github.com/fdurand"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/3904468?s=40&v=4",
-          "name": "satkunas",
-          "url": "https://github.com/satkunas"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/10830260?s=40&v=4",
-          "name": "nqb",
-          "url": "https://github.com/nqb"
-        }
-      ]
-    },
-    {
       "title": "LMS-Community/slimserver",
       "url": "https://github.com/LMS-Community/slimserver",
       "description": "Server for Squeezebox and compatible players. This server is also called Lyrion Music Server.",
       "language": "Perl",
       "languageColor": "#0298c3",
-      "stars": "1,848",
+      "stars": "1,849",
       "forks": "397",
       "addStars": "4",
       "contributors": [
@@ -149,6 +112,43 @@
           "avatar": "https://avatars.githubusercontent.com/u/9712599?s=40&v=4",
           "name": "philippe44",
           "url": "https://github.com/philippe44"
+        }
+      ]
+    },
+    {
+      "title": "inverse-inc/packetfence",
+      "url": "https://github.com/inverse-inc/packetfence",
+      "description": "PacketFence is a fully supported, trusted, Free and Open Source network access control (NAC) solution. Boasting an impressive feature set including a captive-portal for registration and remediation, centralized wired and wireless management, powerful BYOD management options, 802.1X support, layer-2 isolation of problematic devices; PacketFence c…",
+      "language": "Perl",
+      "languageColor": "#0298c3",
+      "stars": "1,761",
+      "forks": "349",
+      "addStars": "34",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/2727473?s=40&v=4",
+          "name": "jrouzierinverse",
+          "url": "https://github.com/jrouzierinverse"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/3857942?s=40&v=4",
+          "name": "julsemaan",
+          "url": "https://github.com/julsemaan"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1553962?s=40&v=4",
+          "name": "fdurand",
+          "url": "https://github.com/fdurand"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/3904468?s=40&v=4",
+          "name": "satkunas",
+          "url": "https://github.com/satkunas"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/10830260?s=40&v=4",
+          "name": "nqb",
+          "url": "https://github.com/nqb"
         }
       ]
     },
@@ -186,28 +186,6 @@
           "avatar": "https://avatars.githubusercontent.com/u/5668922?s=40&v=4",
           "name": "immarvin",
           "url": "https://github.com/immarvin"
-        }
-      ]
-    },
-    {
-      "title": "exiftool/exiftool",
-      "url": "https://github.com/exiftool/exiftool",
-      "description": "ExifTool meta information reader/writer",
-      "language": "Perl",
-      "languageColor": "#0298c3",
-      "stars": "5,470",
-      "forks": "525",
-      "addStars": "32",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/596983?s=40&v=4",
-          "name": "boardhead",
-          "url": "https://github.com/boardhead"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/26515643?s=40&v=4",
-          "name": "r-downing",
-          "url": "https://github.com/r-downing"
         }
       ]
     },
@@ -254,7 +232,7 @@
       "description": "A terminal for iOS, with multiple windows",
       "language": "Perl",
       "languageColor": "#0298c3",
-      "stars": "4,112",
+      "stars": "4,113",
       "forks": "245",
       "addStars": "23",
       "contributors": [
@@ -291,7 +269,7 @@
       "description": "Stack trace visualizer",
       "language": "Perl",
       "languageColor": "#0298c3",
-      "stars": "19,885",
+      "stars": "19,883",
       "forks": "2,107",
       "addStars": "7",
       "contributors": [
@@ -319,43 +297,6 @@
           "avatar": "https://avatars.githubusercontent.com/u/2149217?s=40&v=4",
           "name": "knittl",
           "url": "https://github.com/knittl"
-        }
-      ]
-    },
-    {
-      "title": "AlDanial/cloc",
-      "url": "https://github.com/AlDanial/cloc",
-      "description": "cloc counts blank lines, comment lines, and physical lines of source code in many programming languages.",
-      "language": "Perl",
-      "languageColor": "#0298c3",
-      "stars": "23,737",
-      "forks": "1,133",
-      "addStars": "20",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1459933?s=40&v=4",
-          "name": "AlDanial",
-          "url": "https://github.com/AlDanial"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/7748385?s=40&v=4",
-          "name": "stsnel",
-          "url": "https://github.com/stsnel"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1958551?s=40&v=4",
-          "name": "wonderbird",
-          "url": "https://github.com/wonderbird"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/3129230?s=40&v=4",
-          "name": "jolkdarr",
-          "url": "https://github.com/jolkdarr"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/31558169?s=40&v=4",
-          "name": "DecimalTurn",
-          "url": "https://github.com/DecimalTurn"
         }
       ]
     },
@@ -403,7 +344,7 @@
       "language": "Perl",
       "languageColor": "#0298c3",
       "stars": "139",
-      "forks": "164",
+      "forks": "165",
       "addStars": "0",
       "contributors": [
         {
@@ -434,39 +375,61 @@
       ]
     },
     {
-      "title": "glpi-project/glpi-agent",
-      "url": "https://github.com/glpi-project/glpi-agent",
-      "description": "GLPI Agent",
+      "title": "exiftool/exiftool",
+      "url": "https://github.com/exiftool/exiftool",
+      "description": "ExifTool meta information reader/writer",
       "language": "Perl",
       "languageColor": "#0298c3",
-      "stars": "539",
-      "forks": "130",
-      "addStars": "2",
+      "stars": "5,474",
+      "forks": "526",
+      "addStars": "32",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/49379?s=40&v=4",
-          "name": "goneri",
-          "url": "https://github.com/goneri"
+          "avatar": "https://avatars.githubusercontent.com/u/596983?s=40&v=4",
+          "name": "boardhead",
+          "url": "https://github.com/boardhead"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/293223?s=40&v=4",
-          "name": "guillomovitch",
-          "url": "https://github.com/guillomovitch"
+          "avatar": "https://avatars.githubusercontent.com/u/26515643?s=40&v=4",
+          "name": "r-downing",
+          "url": "https://github.com/r-downing"
+        }
+      ]
+    },
+    {
+      "title": "AlDanial/cloc",
+      "url": "https://github.com/AlDanial/cloc",
+      "description": "cloc counts blank lines, comment lines, and physical lines of source code in many programming languages.",
+      "language": "Perl",
+      "languageColor": "#0298c3",
+      "stars": "23,738",
+      "forks": "1,133",
+      "addStars": "20",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1459933?s=40&v=4",
+          "name": "AlDanial",
+          "url": "https://github.com/AlDanial"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/12514489?s=40&v=4",
-          "name": "g-bougard",
-          "url": "https://github.com/g-bougard"
+          "avatar": "https://avatars.githubusercontent.com/u/7748385?s=40&v=4",
+          "name": "stsnel",
+          "url": "https://github.com/stsnel"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/239744?s=40&v=4",
-          "name": "ddurieux",
-          "url": "https://github.com/ddurieux"
+          "avatar": "https://avatars.githubusercontent.com/u/1958551?s=40&v=4",
+          "name": "wonderbird",
+          "url": "https://github.com/wonderbird"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/5585133?s=40&v=4",
-          "name": "devtom30",
-          "url": "https://github.com/devtom30"
+          "avatar": "https://avatars.githubusercontent.com/u/3129230?s=40&v=4",
+          "name": "jolkdarr",
+          "url": "https://github.com/jolkdarr"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/31558169?s=40&v=4",
+          "name": "DecimalTurn",
+          "url": "https://github.com/DecimalTurn"
         }
       ]
     }

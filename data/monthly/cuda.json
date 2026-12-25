@@ -2,7 +2,7 @@
   "title": "GitHub Cuda Languages Monthly Trending",
   "description": "Monthly Trending of Cuda Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Fri, 25 Dec 2026 07:10:25 GMT",
+  "pubDate": "Fri, 25 Dec 2026 13:07:32 GMT",
   "items": [
     {
       "title": "flashinfer-ai/flashinfer",
@@ -10,8 +10,8 @@
       "description": "FlashInfer: Kernel Library for LLM Serving",
       "language": "Cuda",
       "languageColor": "#3A4E3A",
-      "stars": "7,174",
-      "forks": "2,026",
+      "stars": "7,178",
+      "forks": "2,028",
       "addStars": "175",
       "contributors": [
         {
@@ -38,6 +38,43 @@
           "avatar": "https://avatars.githubusercontent.com/u/43616432?s=40&v=4",
           "name": "bkryu",
           "url": "https://github.com/bkryu"
+        }
+      ]
+    },
+    {
+      "title": "HenryNdubuaku/intelligent-systems-compendium",
+      "url": "https://github.com/HenryNdubuaku/intelligent-systems-compendium",
+      "description": "Become a cracked researcher/engineer with this unconventional textbook covering maths, computing, cognition, ML and Neuro.",
+      "language": "Cuda",
+      "languageColor": "#3A4E3A",
+      "stars": "7,885",
+      "forks": "983",
+      "addStars": "161",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/26547576?s=40&v=4",
+          "name": "HenryNdubuaku",
+          "url": "https://github.com/HenryNdubuaku"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/68513852?s=40&v=4",
+          "name": "KDachev4",
+          "url": "https://github.com/KDachev4"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/18315?s=40&v=4",
+          "name": "hemanth",
+          "url": "https://github.com/hemanth"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/76952202?s=40&v=4",
+          "name": "shmWorks",
+          "url": "https://github.com/shmWorks"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/100251269?s=40&v=4",
+          "name": "nitturkaryash",
+          "url": "https://github.com/nitturkaryash"
         }
       ]
     },
@@ -79,50 +116,13 @@
       ]
     },
     {
-      "title": "HenryNdubuaku/intelligent-systems-compendium",
-      "url": "https://github.com/HenryNdubuaku/intelligent-systems-compendium",
-      "description": "Become a cracked researcher/engineer with this unconventional textbook covering maths, computing, cognition, ML and Neuro.",
-      "language": "Cuda",
-      "languageColor": "#3A4E3A",
-      "stars": "7,884",
-      "forks": "983",
-      "addStars": "161",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/26547576?s=40&v=4",
-          "name": "HenryNdubuaku",
-          "url": "https://github.com/HenryNdubuaku"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/68513852?s=40&v=4",
-          "name": "KDachev4",
-          "url": "https://github.com/KDachev4"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/18315?s=40&v=4",
-          "name": "hemanth",
-          "url": "https://github.com/hemanth"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/76952202?s=40&v=4",
-          "name": "shmWorks",
-          "url": "https://github.com/shmWorks"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/100251269?s=40&v=4",
-          "name": "nitturkaryash",
-          "url": "https://github.com/nitturkaryash"
-        }
-      ]
-    },
-    {
       "title": "NVIDIA/cuvs",
       "url": "https://github.com/NVIDIA/cuvs",
       "description": "cuVS - a library for vector search and clustering on the GPU",
       "language": "Cuda",
       "languageColor": "#3A4E3A",
       "stars": "923",
-      "forks": "284",
+      "forks": "285",
       "addStars": "19",
       "contributors": [
         {
@@ -158,8 +158,8 @@
       "description": "DeepEP: an efficient expert-parallel communication library",
       "language": "Cuda",
       "languageColor": "#3A4E3A",
-      "stars": "10,552",
-      "forks": "1,591",
+      "stars": "10,553",
+      "forks": "1,592",
       "addStars": "90",
       "contributors": [
         {
@@ -186,43 +186,6 @@
           "avatar": "https://avatars.githubusercontent.com/u/37924463?s=40&v=4",
           "name": "polarstormx",
           "url": "https://github.com/polarstormx"
-        }
-      ]
-    },
-    {
-      "title": "bpx03/QEngine",
-      "url": "https://github.com/bpx03/QEngine",
-      "description": "Fast open-source (MIT) LLM engine for NVIDIA RTX 3000/4000/5000 cards, Linux and Windows. Runs Mistral 5 Nano, Muse Glimmer 1.5, Qwen4-35B-A3B, Qwen3.8-27B, Qwen3.8-Flash-Next, DeepSeek-V4.1-Flash, GLM-5.3-Flash, gpt-oss-120B and Inkling-2-Mini on one to three 24 GB cards. OpenAI and Anthropic API, up to 1M context.",
-      "language": "C++",
-      "languageColor": "#f34b7d",
-      "stars": "305",
-      "forks": "45",
-      "addStars": "222",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/16701034?s=40&v=4",
-          "name": "bpx03",
-          "url": "https://github.com/bpx03"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/110658790?s=40&v=4",
-          "name": "Hazelhof",
-          "url": "https://github.com/Hazelhof"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/222142?s=40&v=4",
-          "name": "aarisr",
-          "url": "https://github.com/aarisr"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1401249?s=40&v=4",
-          "name": "jorgermp",
-          "url": "https://github.com/jorgermp"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/10742901?s=40&v=4",
-          "name": "noonghunna",
-          "url": "https://github.com/noonghunna"
         }
       ]
     },
@@ -269,8 +232,8 @@
       "description": "DeepGEMM: clean and efficient BLAS kernel library on GPU",
       "language": "Cuda",
       "languageColor": "#3A4E3A",
-      "stars": "9,299",
-      "forks": "1,622",
+      "stars": "9,298",
+      "forks": "1,624",
       "addStars": "88",
       "contributors": [
         {
@@ -297,6 +260,43 @@
           "avatar": "https://avatars.githubusercontent.com/u/16716991?s=40&v=4",
           "name": "ko3n1g",
           "url": "https://github.com/ko3n1g"
+        }
+      ]
+    },
+    {
+      "title": "NVlabs/instant-ngp",
+      "url": "https://github.com/NVlabs/instant-ngp",
+      "description": "Instant neural graphics primitives: lightning fast NeRF and more",
+      "language": "Cuda",
+      "languageColor": "#3A4E3A",
+      "stars": "17,646",
+      "forks": "2,066",
+      "addStars": "53",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/4923655?s=40&v=4",
+          "name": "Tom94",
+          "url": "https://github.com/Tom94"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/7601391?s=40&v=4",
+          "name": "FlorisE",
+          "url": "https://github.com/FlorisE"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/29726242?s=40&v=4",
+          "name": "jc211",
+          "url": "https://github.com/jc211"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/24607227?s=40&v=4",
+          "name": "ziyi-zhang",
+          "url": "https://github.com/ziyi-zhang"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/7057863?s=40&v=4",
+          "name": "yenchenlin",
+          "url": "https://github.com/yenchenlin"
         }
       ]
     },
@@ -334,43 +334,6 @@
           "avatar": "https://avatars.githubusercontent.com/u/24669680?s=40&v=4",
           "name": "Bonjourz",
           "url": "https://github.com/Bonjourz"
-        }
-      ]
-    },
-    {
-      "title": "NVlabs/instant-ngp",
-      "url": "https://github.com/NVlabs/instant-ngp",
-      "description": "Instant neural graphics primitives: lightning fast NeRF and more",
-      "language": "Cuda",
-      "languageColor": "#3A4E3A",
-      "stars": "17,645",
-      "forks": "2,066",
-      "addStars": "53",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/4923655?s=40&v=4",
-          "name": "Tom94",
-          "url": "https://github.com/Tom94"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/7601391?s=40&v=4",
-          "name": "FlorisE",
-          "url": "https://github.com/FlorisE"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/29726242?s=40&v=4",
-          "name": "jc211",
-          "url": "https://github.com/jc211"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/24607227?s=40&v=4",
-          "name": "ziyi-zhang",
-          "url": "https://github.com/ziyi-zhang"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/7057863?s=40&v=4",
-          "name": "yenchenlin",
-          "url": "https://github.com/yenchenlin"
         }
       ]
     }

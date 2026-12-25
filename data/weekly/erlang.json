@@ -2,45 +2,8 @@
   "title": "GitHub Erlang Languages Weekly Trending",
   "description": "Weekly Trending of Erlang Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Fri, 25 Dec 2026 07:10:25 GMT",
+  "pubDate": "Fri, 25 Dec 2026 13:07:32 GMT",
   "items": [
-    {
-      "title": "emqx/emqx",
-      "url": "https://github.com/emqx/emqx",
-      "description": "The most scalable and reliable MQTT broker for AI, IoT, IIoT and connected vehicles",
-      "language": "Erlang",
-      "languageColor": "#B83998",
-      "stars": "17,032",
-      "forks": "2,606",
-      "addStars": "22",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/164324?s=40&v=4",
-          "name": "zmstone",
-          "url": "https://github.com/zmstone"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/16166434?s=40&v=4",
-          "name": "thalesmg",
-          "url": "https://github.com/thalesmg"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1148366?s=40&v=4",
-          "name": "keynslug",
-          "url": "https://github.com/keynslug"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/4236?s=40&v=4",
-          "name": "savonarola",
-          "url": "https://github.com/savonarola"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/13825269?s=40&v=4",
-          "name": "hjianbo",
-          "url": "https://github.com/hjianbo"
-        }
-      ]
-    },
     {
       "title": "erlang/otp",
       "url": "https://github.com/erlang/otp",
@@ -75,43 +38,6 @@
           "avatar": "https://avatars.githubusercontent.com/u/229591?s=40&v=4",
           "name": "sverker",
           "url": "https://github.com/sverker"
-        }
-      ]
-    },
-    {
-      "title": "apache/couchdb-couch",
-      "url": "https://github.com/apache/couchdb-couch",
-      "description": "Mirror of Apache CouchDB",
-      "language": "Erlang",
-      "languageColor": "#B83998",
-      "stars": "45",
-      "forks": "41",
-      "addStars": "1",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/170624?s=40&v=4",
-          "name": "fdmanana",
-          "url": "https://github.com/fdmanana"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/47223?s=40&v=4",
-          "name": "rnewson",
-          "url": "https://github.com/rnewson"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/19929?s=40&v=4",
-          "name": "davisp",
-          "url": "https://github.com/davisp"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/16679?s=40&v=4",
-          "name": "kocolosk",
-          "url": "https://github.com/kocolosk"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/253?s=40&v=4",
-          "name": "jchris",
-          "url": "https://github.com/jchris"
         }
       ]
     },
@@ -153,6 +79,80 @@
       ]
     },
     {
+      "title": "apache/couchdb-couch",
+      "url": "https://github.com/apache/couchdb-couch",
+      "description": "Mirror of Apache CouchDB",
+      "language": "Erlang",
+      "languageColor": "#B83998",
+      "stars": "45",
+      "forks": "41",
+      "addStars": "1",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/170624?s=40&v=4",
+          "name": "fdmanana",
+          "url": "https://github.com/fdmanana"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/47223?s=40&v=4",
+          "name": "rnewson",
+          "url": "https://github.com/rnewson"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/19929?s=40&v=4",
+          "name": "davisp",
+          "url": "https://github.com/davisp"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/16679?s=40&v=4",
+          "name": "kocolosk",
+          "url": "https://github.com/kocolosk"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/253?s=40&v=4",
+          "name": "jchris",
+          "url": "https://github.com/jchris"
+        }
+      ]
+    },
+    {
+      "title": "emqx/emqx",
+      "url": "https://github.com/emqx/emqx",
+      "description": "The most scalable and reliable MQTT broker for AI, IoT, IIoT and connected vehicles",
+      "language": "Erlang",
+      "languageColor": "#B83998",
+      "stars": "17,032",
+      "forks": "2,606",
+      "addStars": "22",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/164324?s=40&v=4",
+          "name": "zmstone",
+          "url": "https://github.com/zmstone"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/16166434?s=40&v=4",
+          "name": "thalesmg",
+          "url": "https://github.com/thalesmg"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1148366?s=40&v=4",
+          "name": "keynslug",
+          "url": "https://github.com/keynslug"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/4236?s=40&v=4",
+          "name": "savonarola",
+          "url": "https://github.com/savonarola"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/13825269?s=40&v=4",
+          "name": "hjianbo",
+          "url": "https://github.com/hjianbo"
+        }
+      ]
+    },
+    {
       "title": "erlang/rebar3",
       "url": "https://github.com/erlang/rebar3",
       "description": "Erlang build tool that makes it easy to compile and test Erlang applications and releases.",
@@ -186,43 +186,6 @@
           "avatar": "https://avatars.githubusercontent.com/u/718326?s=40&v=4",
           "name": "jaredmorrow",
           "url": "https://github.com/jaredmorrow"
-        }
-      ]
-    },
-    {
-      "title": "vernemq/vernemq",
-      "url": "https://github.com/vernemq/vernemq",
-      "description": "A distributed MQTT message broker based on Erlang/OTP. Built for high quality & Industrial use cases. The VerneMQ mission is active & the project maintained. Thank you for your support!",
-      "language": "Erlang",
-      "languageColor": "#B83998",
-      "stars": "3,669",
-      "forks": "441",
-      "addStars": "2",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/155396?s=40&v=4",
-          "name": "dergraf",
-          "url": "https://github.com/dergraf"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/679187?s=40&v=4",
-          "name": "larshesel",
-          "url": "https://github.com/larshesel"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/282359?s=40&v=4",
-          "name": "ioolkos",
-          "url": "https://github.com/ioolkos"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/168440?s=40&v=4",
-          "name": "codeadict",
-          "url": "https://github.com/codeadict"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/68608970?s=40&v=4",
-          "name": "mths1",
-          "url": "https://github.com/mths1"
         }
       ]
     },
@@ -264,76 +227,39 @@
       ]
     },
     {
-      "title": "WhatsApp/erlfmt",
-      "url": "https://github.com/WhatsApp/erlfmt",
-      "description": "An automated code formatter for Erlang",
+      "title": "vernemq/vernemq",
+      "url": "https://github.com/vernemq/vernemq",
+      "description": "A distributed MQTT message broker based on Erlang/OTP. Built for high quality & Industrial use cases. The VerneMQ mission is active & the project maintained. Thank you for your support!",
       "language": "Erlang",
       "languageColor": "#B83998",
-      "stars": "473",
-      "forks": "72",
-      "addStars": "3",
+      "stars": "3,669",
+      "forks": "441",
+      "addStars": "2",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/477062?s=40&v=4",
-          "name": "michalmuskala",
-          "url": "https://github.com/michalmuskala"
+          "avatar": "https://avatars.githubusercontent.com/u/155396?s=40&v=4",
+          "name": "dergraf",
+          "url": "https://github.com/dergraf"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/1829933?s=40&v=4",
-          "name": "awalterschulze",
-          "url": "https://github.com/awalterschulze"
+          "avatar": "https://avatars.githubusercontent.com/u/679187?s=40&v=4",
+          "name": "larshesel",
+          "url": "https://github.com/larshesel"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/53991702?s=40&v=4",
-          "name": "slaykachu",
-          "url": "https://github.com/slaykachu"
+          "avatar": "https://avatars.githubusercontent.com/u/282359?s=40&v=4",
+          "name": "ioolkos",
+          "url": "https://github.com/ioolkos"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/167957?s=40&v=4",
-          "name": "pergu",
-          "url": "https://github.com/pergu"
+          "avatar": "https://avatars.githubusercontent.com/u/168440?s=40&v=4",
+          "name": "codeadict",
+          "url": "https://github.com/codeadict"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/93657?s=40&v=4",
-          "name": "elbrujohalcon",
-          "url": "https://github.com/elbrujohalcon"
-        }
-      ]
-    },
-    {
-      "title": "zotonic/zotonic",
-      "url": "https://github.com/zotonic/zotonic",
-      "description": "Zotonic - The Erlang Web Framework & CMS",
-      "language": "Erlang",
-      "languageColor": "#B83998",
-      "stars": "849",
-      "forks": "210",
-      "addStars": "0",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/38268?s=40&v=4",
-          "name": "mworrell",
-          "url": "https://github.com/mworrell"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1306897?s=40&v=4",
-          "name": "michielklonhammer",
-          "url": "https://github.com/michielklonhammer"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1024972?s=40&v=4",
-          "name": "mmzeeman",
-          "url": "https://github.com/mmzeeman"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/350303?s=40&v=4",
-          "name": "ArthurClemens",
-          "url": "https://github.com/ArthurClemens"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/89267?s=40&v=4",
-          "name": "ddeboer",
-          "url": "https://github.com/ddeboer"
+          "avatar": "https://avatars.githubusercontent.com/u/68608970?s=40&v=4",
+          "name": "mths1",
+          "url": "https://github.com/mths1"
         }
       ]
     }

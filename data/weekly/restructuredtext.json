@@ -2,7 +2,7 @@
   "title": "GitHub Restructuredtext Languages Weekly Trending",
   "description": "Weekly Trending of Restructuredtext Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Fri, 25 Dec 2026 07:10:25 GMT",
+  "pubDate": "Fri, 25 Dec 2026 13:07:32 GMT",
   "items": [
     {
       "title": "godotengine/godot-docs",
@@ -42,6 +42,43 @@
       ]
     },
     {
+      "title": "python/peps",
+      "url": "https://github.com/python/peps",
+      "description": "Python Enhancement Proposals",
+      "language": "reStructuredText",
+      "languageColor": "#141414",
+      "stars": "5,056",
+      "forks": "1,825",
+      "addStars": "6",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/54418?s=40&v=4",
+          "name": "brettcannon",
+          "url": "https://github.com/brettcannon"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/2894642?s=40&v=4",
+          "name": "gvanrossum",
+          "url": "https://github.com/gvanrossum"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/210184?s=40&v=4",
+          "name": "warsaw",
+          "url": "https://github.com/warsaw"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1324225?s=40&v=4",
+          "name": "hugovk",
+          "url": "https://github.com/hugovk"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1026649?s=40&v=4",
+          "name": "ncoghlan",
+          "url": "https://github.com/ncoghlan"
+        }
+      ]
+    },
+    {
       "title": "odoo/documentation",
       "url": "https://github.com/odoo/documentation",
       "description": "Odoo documentation sources",
@@ -75,43 +112,6 @@
           "avatar": "https://avatars.githubusercontent.com/u/15896813?s=40&v=4",
           "name": "AntoineVDV",
           "url": "https://github.com/AntoineVDV"
-        }
-      ]
-    },
-    {
-      "title": "python/peps",
-      "url": "https://github.com/python/peps",
-      "description": "Python Enhancement Proposals",
-      "language": "reStructuredText",
-      "languageColor": "#141414",
-      "stars": "5,055",
-      "forks": "1,825",
-      "addStars": "6",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/54418?s=40&v=4",
-          "name": "brettcannon",
-          "url": "https://github.com/brettcannon"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/2894642?s=40&v=4",
-          "name": "gvanrossum",
-          "url": "https://github.com/gvanrossum"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/210184?s=40&v=4",
-          "name": "warsaw",
-          "url": "https://github.com/warsaw"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1324225?s=40&v=4",
-          "name": "hugovk",
-          "url": "https://github.com/hugovk"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1026649?s=40&v=4",
-          "name": "ncoghlan",
-          "url": "https://github.com/ncoghlan"
         }
       ]
     }

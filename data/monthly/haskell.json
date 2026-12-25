@@ -2,7 +2,7 @@
   "title": "GitHub Haskell Languages Monthly Trending",
   "description": "Monthly Trending of Haskell Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Fri, 25 Dec 2026 07:10:25 GMT",
+  "pubDate": "Fri, 25 Dec 2026 13:07:32 GMT",
   "items": [
     {
       "title": "simplex-chat/simplex-chat",
@@ -10,7 +10,7 @@
       "description": "SimpleX - the first messaging network operating without user identifiers of any kind - 100% private by design! iOS, Android and desktop apps 📱!",
       "language": "Haskell",
       "languageColor": "#5e5086",
-      "stars": "19,951",
+      "stars": "19,954",
       "forks": "1,286",
       "addStars": "252",
       "contributors": [
@@ -47,7 +47,7 @@
       "description": "Dockerfile linter, validate inline bash, written in Haskell",
       "language": "Haskell",
       "languageColor": "#5e5086",
-      "stars": "12,602",
+      "stars": "12,603",
       "forks": "525",
       "addStars": "71",
       "contributors": [
@@ -79,7 +79,7 @@
       "description": "ShellCheck, a static analysis tool for shell scripts",
       "language": "Haskell",
       "languageColor": "#5e5086",
-      "stars": "40,570",
+      "stars": "40,580",
       "forks": "2,003",
       "addStars": "228",
       "contributors": [
@@ -148,38 +148,6 @@
       ]
     },
     {
-      "title": "reanimate/reanimate",
-      "url": "https://github.com/reanimate/reanimate",
-      "description": "Haskell library for building declarative animations based on SVG graphics",
-      "language": "Haskell",
-      "languageColor": "#5e5086",
-      "stars": "1,542",
-      "forks": "105",
-      "addStars": "116",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1443107?s=40&v=4",
-          "name": "lemmih",
-          "url": "https://github.com/lemmih"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/2716069?s=40&v=4",
-          "name": "jhrcek",
-          "url": "https://github.com/jhrcek"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/14206448?s=40&v=4",
-          "name": "mpilgrem",
-          "url": "https://github.com/mpilgrem"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/17098235?s=40&v=4",
-          "name": "Krantz-XRF",
-          "url": "https://github.com/Krantz-XRF"
-        }
-      ]
-    },
-    {
       "title": "IntersectMBO/cardano-node",
       "url": "https://github.com/IntersectMBO/cardano-node",
       "description": "The core component that is used to participate in a Cardano decentralised blockchain.",
@@ -212,12 +180,44 @@
       ]
     },
     {
+      "title": "reanimate/reanimate",
+      "url": "https://github.com/reanimate/reanimate",
+      "description": "Haskell library for building declarative animations based on SVG graphics",
+      "language": "Haskell",
+      "languageColor": "#5e5086",
+      "stars": "1,542",
+      "forks": "105",
+      "addStars": "116",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1443107?s=40&v=4",
+          "name": "lemmih",
+          "url": "https://github.com/lemmih"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/2716069?s=40&v=4",
+          "name": "jhrcek",
+          "url": "https://github.com/jhrcek"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/14206448?s=40&v=4",
+          "name": "mpilgrem",
+          "url": "https://github.com/mpilgrem"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/17098235?s=40&v=4",
+          "name": "Krantz-XRF",
+          "url": "https://github.com/Krantz-XRF"
+        }
+      ]
+    },
+    {
       "title": "jgm/pandoc",
       "url": "https://github.com/jgm/pandoc",
       "description": "Universal markup converter",
       "language": "Haskell",
       "languageColor": "#5e5086",
-      "stars": "47,377",
+      "stars": "47,379",
       "forks": "4,086",
       "addStars": "502",
       "contributors": [
@@ -286,33 +286,6 @@
       ]
     },
     {
-      "title": "monoscope-tech/monoscope",
-      "url": "https://github.com/monoscope-tech/monoscope",
-      "description": "Monoscope lets you ingest and explore your logs, traces and metrics. We store these in S3 compatible buckets. Query in natural language via LLMs.",
-      "language": "Haskell",
-      "languageColor": "#5e5086",
-      "stars": "2,279",
-      "forks": "98",
-      "addStars": "147",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/6564482?s=40&v=4",
-          "name": "tonyalaribe",
-          "url": "https://github.com/tonyalaribe"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/49823605?s=40&v=4",
-          "name": "dawkaka",
-          "url": "https://github.com/dawkaka"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/99889673?s=40&v=4",
-          "name": "jesseamos",
-          "url": "https://github.com/jesseamos"
-        }
-      ]
-    },
-    {
       "title": "hledgerorg/hledger",
       "url": "https://github.com/hledgerorg/hledger",
       "description": "Robust, fast, intuitive plain text accounting tool with CLI, TUI and web interfaces.",
@@ -356,7 +329,7 @@
       "language": "Haskell",
       "languageColor": "#5e5086",
       "stars": "6,850",
-      "forks": "316",
+      "forks": "315",
       "addStars": "53",
       "contributors": [
         {
@@ -383,6 +356,33 @@
           "avatar": "https://avatars.githubusercontent.com/u/750648?s=40&v=4",
           "name": "dolio",
           "url": "https://github.com/dolio"
+        }
+      ]
+    },
+    {
+      "title": "monoscope-tech/monoscope",
+      "url": "https://github.com/monoscope-tech/monoscope",
+      "description": "Monoscope lets you ingest and explore your logs, traces and metrics. We store these in S3 compatible buckets. Query in natural language via LLMs.",
+      "language": "Haskell",
+      "languageColor": "#5e5086",
+      "stars": "2,281",
+      "forks": "98",
+      "addStars": "147",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/6564482?s=40&v=4",
+          "name": "tonyalaribe",
+          "url": "https://github.com/tonyalaribe"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/49823605?s=40&v=4",
+          "name": "dawkaka",
+          "url": "https://github.com/dawkaka"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/99889673?s=40&v=4",
+          "name": "jesseamos",
+          "url": "https://github.com/jesseamos"
         }
       ]
     }

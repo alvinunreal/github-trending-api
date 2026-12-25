@@ -3,45 +3,7 @@
     <title>GitHub Erlang Languages Weekly Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Weekly Trending of Erlang Languages in GitHub</description>
-    <pubDate>Fri, 25 Dec 2026 07:10:25 GMT</pubDate>
-    <item>
-      <title>emqx/emqx</title>
-      <link>https://github.com/emqx/emqx</link>
-      <description>The most scalable and reliable MQTT broker for AI, IoT, IIoT and connected vehicles</description>
-      <guid>https://github.com/emqx/emqx</guid>
-      <language>Erlang</language>
-      <languageColor>#B83998</languageColor>
-      <stars>17,032</stars>
-      <forks>2,606</forks>
-      <addStars>22</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/164324?s=40&amp;v=4</avatar>
-          <name>zmstone</name>
-          <url>https://github.com/zmstone</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/16166434?s=40&amp;v=4</avatar>
-          <name>thalesmg</name>
-          <url>https://github.com/thalesmg</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/1148366?s=40&amp;v=4</avatar>
-          <name>keynslug</name>
-          <url>https://github.com/keynslug</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/4236?s=40&amp;v=4</avatar>
-          <name>savonarola</name>
-          <url>https://github.com/savonarola</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/13825269?s=40&amp;v=4</avatar>
-          <name>hjianbo</name>
-          <url>https://github.com/hjianbo</url>
-        </contributor>
-      </contributors>
-    </item>
+    <pubDate>Fri, 25 Dec 2026 13:07:32 GMT</pubDate>
     <item>
       <title>erlang/otp</title>
       <link>https://github.com/erlang/otp</link>
@@ -77,44 +39,6 @@
           <avatar>https://avatars.githubusercontent.com/u/229591?s=40&amp;v=4</avatar>
           <name>sverker</name>
           <url>https://github.com/sverker</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
-      <title>apache/couchdb-couch</title>
-      <link>https://github.com/apache/couchdb-couch</link>
-      <description>Mirror of Apache CouchDB</description>
-      <guid>https://github.com/apache/couchdb-couch</guid>
-      <language>Erlang</language>
-      <languageColor>#B83998</languageColor>
-      <stars>45</stars>
-      <forks>41</forks>
-      <addStars>1</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/170624?s=40&amp;v=4</avatar>
-          <name>fdmanana</name>
-          <url>https://github.com/fdmanana</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/47223?s=40&amp;v=4</avatar>
-          <name>rnewson</name>
-          <url>https://github.com/rnewson</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/19929?s=40&amp;v=4</avatar>
-          <name>davisp</name>
-          <url>https://github.com/davisp</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/16679?s=40&amp;v=4</avatar>
-          <name>kocolosk</name>
-          <url>https://github.com/kocolosk</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/253?s=40&amp;v=4</avatar>
-          <name>jchris</name>
-          <url>https://github.com/jchris</url>
         </contributor>
       </contributors>
     </item>
@@ -157,6 +81,82 @@
       </contributors>
     </item>
     <item>
+      <title>apache/couchdb-couch</title>
+      <link>https://github.com/apache/couchdb-couch</link>
+      <description>Mirror of Apache CouchDB</description>
+      <guid>https://github.com/apache/couchdb-couch</guid>
+      <language>Erlang</language>
+      <languageColor>#B83998</languageColor>
+      <stars>45</stars>
+      <forks>41</forks>
+      <addStars>1</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/170624?s=40&amp;v=4</avatar>
+          <name>fdmanana</name>
+          <url>https://github.com/fdmanana</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/47223?s=40&amp;v=4</avatar>
+          <name>rnewson</name>
+          <url>https://github.com/rnewson</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/19929?s=40&amp;v=4</avatar>
+          <name>davisp</name>
+          <url>https://github.com/davisp</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/16679?s=40&amp;v=4</avatar>
+          <name>kocolosk</name>
+          <url>https://github.com/kocolosk</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/253?s=40&amp;v=4</avatar>
+          <name>jchris</name>
+          <url>https://github.com/jchris</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>emqx/emqx</title>
+      <link>https://github.com/emqx/emqx</link>
+      <description>The most scalable and reliable MQTT broker for AI, IoT, IIoT and connected vehicles</description>
+      <guid>https://github.com/emqx/emqx</guid>
+      <language>Erlang</language>
+      <languageColor>#B83998</languageColor>
+      <stars>17,032</stars>
+      <forks>2,606</forks>
+      <addStars>22</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/164324?s=40&amp;v=4</avatar>
+          <name>zmstone</name>
+          <url>https://github.com/zmstone</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/16166434?s=40&amp;v=4</avatar>
+          <name>thalesmg</name>
+          <url>https://github.com/thalesmg</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/1148366?s=40&amp;v=4</avatar>
+          <name>keynslug</name>
+          <url>https://github.com/keynslug</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/4236?s=40&amp;v=4</avatar>
+          <name>savonarola</name>
+          <url>https://github.com/savonarola</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/13825269?s=40&amp;v=4</avatar>
+          <name>hjianbo</name>
+          <url>https://github.com/hjianbo</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
       <title>erlang/rebar3</title>
       <link>https://github.com/erlang/rebar3</link>
       <description>Erlang build tool that makes it easy to compile and test Erlang applications and releases.</description>
@@ -191,44 +191,6 @@
           <avatar>https://avatars.githubusercontent.com/u/718326?s=40&amp;v=4</avatar>
           <name>jaredmorrow</name>
           <url>https://github.com/jaredmorrow</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
-      <title>vernemq/vernemq</title>
-      <link>https://github.com/vernemq/vernemq</link>
-      <description>A distributed MQTT message broker based on Erlang/OTP. Built for high quality &amp; Industrial use cases. The VerneMQ mission is active &amp; the project maintained. Thank you for your support!</description>
-      <guid>https://github.com/vernemq/vernemq</guid>
-      <language>Erlang</language>
-      <languageColor>#B83998</languageColor>
-      <stars>3,669</stars>
-      <forks>441</forks>
-      <addStars>2</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/155396?s=40&amp;v=4</avatar>
-          <name>dergraf</name>
-          <url>https://github.com/dergraf</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/679187?s=40&amp;v=4</avatar>
-          <name>larshesel</name>
-          <url>https://github.com/larshesel</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/282359?s=40&amp;v=4</avatar>
-          <name>ioolkos</name>
-          <url>https://github.com/ioolkos</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/168440?s=40&amp;v=4</avatar>
-          <name>codeadict</name>
-          <url>https://github.com/codeadict</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/68608970?s=40&amp;v=4</avatar>
-          <name>mths1</name>
-          <url>https://github.com/mths1</url>
         </contributor>
       </contributors>
     </item>
@@ -271,78 +233,40 @@
       </contributors>
     </item>
     <item>
-      <title>WhatsApp/erlfmt</title>
-      <link>https://github.com/WhatsApp/erlfmt</link>
-      <description>An automated code formatter for Erlang</description>
-      <guid>https://github.com/WhatsApp/erlfmt</guid>
+      <title>vernemq/vernemq</title>
+      <link>https://github.com/vernemq/vernemq</link>
+      <description>A distributed MQTT message broker based on Erlang/OTP. Built for high quality &amp; Industrial use cases. The VerneMQ mission is active &amp; the project maintained. Thank you for your support!</description>
+      <guid>https://github.com/vernemq/vernemq</guid>
       <language>Erlang</language>
       <languageColor>#B83998</languageColor>
-      <stars>473</stars>
-      <forks>72</forks>
-      <addStars>3</addStars>
+      <stars>3,669</stars>
+      <forks>441</forks>
+      <addStars>2</addStars>
       <contributors>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/477062?s=40&amp;v=4</avatar>
-          <name>michalmuskala</name>
-          <url>https://github.com/michalmuskala</url>
+          <avatar>https://avatars.githubusercontent.com/u/155396?s=40&amp;v=4</avatar>
+          <name>dergraf</name>
+          <url>https://github.com/dergraf</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/1829933?s=40&amp;v=4</avatar>
-          <name>awalterschulze</name>
-          <url>https://github.com/awalterschulze</url>
+          <avatar>https://avatars.githubusercontent.com/u/679187?s=40&amp;v=4</avatar>
+          <name>larshesel</name>
+          <url>https://github.com/larshesel</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/53991702?s=40&amp;v=4</avatar>
-          <name>slaykachu</name>
-          <url>https://github.com/slaykachu</url>
+          <avatar>https://avatars.githubusercontent.com/u/282359?s=40&amp;v=4</avatar>
+          <name>ioolkos</name>
+          <url>https://github.com/ioolkos</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/167957?s=40&amp;v=4</avatar>
-          <name>pergu</name>
-          <url>https://github.com/pergu</url>
+          <avatar>https://avatars.githubusercontent.com/u/168440?s=40&amp;v=4</avatar>
+          <name>codeadict</name>
+          <url>https://github.com/codeadict</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/93657?s=40&amp;v=4</avatar>
-          <name>elbrujohalcon</name>
-          <url>https://github.com/elbrujohalcon</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
-      <title>zotonic/zotonic</title>
-      <link>https://github.com/zotonic/zotonic</link>
-      <description>Zotonic - The Erlang Web Framework &amp; CMS</description>
-      <guid>https://github.com/zotonic/zotonic</guid>
-      <language>Erlang</language>
-      <languageColor>#B83998</languageColor>
-      <stars>849</stars>
-      <forks>210</forks>
-      <addStars>0</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/38268?s=40&amp;v=4</avatar>
-          <name>mworrell</name>
-          <url>https://github.com/mworrell</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/1306897?s=40&amp;v=4</avatar>
-          <name>michielklonhammer</name>
-          <url>https://github.com/michielklonhammer</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/1024972?s=40&amp;v=4</avatar>
-          <name>mmzeeman</name>
-          <url>https://github.com/mmzeeman</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/350303?s=40&amp;v=4</avatar>
-          <name>ArthurClemens</name>
-          <url>https://github.com/ArthurClemens</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/89267?s=40&amp;v=4</avatar>
-          <name>ddeboer</name>
-          <url>https://github.com/ddeboer</url>
+          <avatar>https://avatars.githubusercontent.com/u/68608970?s=40&amp;v=4</avatar>
+          <name>mths1</name>
+          <url>https://github.com/mths1</url>
         </contributor>
       </contributors>
     </item>

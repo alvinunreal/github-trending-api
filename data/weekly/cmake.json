@@ -2,7 +2,7 @@
   "title": "GitHub Cmake Languages Weekly Trending",
   "description": "Weekly Trending of Cmake Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Fri, 25 Dec 2026 07:10:25 GMT",
+  "pubDate": "Fri, 25 Dec 2026 13:07:32 GMT",
   "items": [
     {
       "title": "microsoft/vcpkg",
@@ -11,7 +11,7 @@
       "language": "CMake",
       "languageColor": "#DA3434",
       "stars": "27,689",
-      "forks": "7,882",
+      "forks": "7,881",
       "addStars": "22",
       "contributors": [
         {
@@ -74,43 +74,6 @@
       ]
     },
     {
-      "title": "corrosion-rs/corrosion",
-      "url": "https://github.com/corrosion-rs/corrosion",
-      "description": "Marrying Rust and CMake - Easy Rust and C/C++ Integration!",
-      "language": "CMake",
-      "languageColor": "#DA3434",
-      "stars": "1,527",
-      "forks": "160",
-      "addStars": "3",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/55576758?s=40&v=4",
-          "name": "jschwe",
-          "url": "https://github.com/jschwe"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/2292643?s=40&v=4",
-          "name": "AndrewGaspar",
-          "url": "https://github.com/AndrewGaspar"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1486?s=40&v=4",
-          "name": "tronical",
-          "url": "https://github.com/tronical"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/959326?s=40&v=4",
-          "name": "ogoffart",
-          "url": "https://github.com/ogoffart"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/60313747?s=40&v=4",
-          "name": "yuval-nextsilicon",
-          "url": "https://github.com/yuval-nextsilicon"
-        }
-      ]
-    },
-    {
       "title": "tier4/tier4_autoware_msgs",
       "url": "https://github.com/tier4/tier4_autoware_msgs",
       "description": "TIER IV's extension messages for Autoware",
@@ -138,29 +101,24 @@
       ]
     },
     {
-      "title": "steinbergmedia/vst3sdk",
-      "url": "https://github.com/steinbergmedia/vst3sdk",
-      "description": "VST 3 Plug-In SDK",
+      "title": "autowarefoundation/autoware_msgs",
+      "url": "https://github.com/autowarefoundation/autoware_msgs",
+      "description": "",
       "language": "CMake",
       "languageColor": "#DA3434",
-      "stars": "2,430",
-      "forks": "241",
-      "addStars": "7",
+      "stars": "42",
+      "forks": "75",
+      "addStars": "0",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/16340258?s=40&v=4",
-          "name": "ygrabit",
-          "url": "https://github.com/ygrabit"
+          "avatar": "https://avatars.githubusercontent.com/u/31987104?s=40&v=4",
+          "name": "kenji-miyake",
+          "url": "https://github.com/kenji-miyake"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/5485512?s=40&v=4",
-          "name": "scheffle",
-          "url": "https://github.com/scheffle"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/22274925?s=40&v=4",
-          "name": "Msixty7",
-          "url": "https://github.com/Msixty7"
+          "avatar": "https://avatars.githubusercontent.com/u/10751153?s=40&v=4",
+          "name": "xmfcx",
+          "url": "https://github.com/xmfcx"
         }
       ]
     },
@@ -198,6 +156,70 @@
           "avatar": "https://avatars.githubusercontent.com/u/25547797?s=40&v=4",
           "name": "Misca1234",
           "url": "https://github.com/Misca1234"
+        }
+      ]
+    },
+    {
+      "title": "corrosion-rs/corrosion",
+      "url": "https://github.com/corrosion-rs/corrosion",
+      "description": "Marrying Rust and CMake - Easy Rust and C/C++ Integration!",
+      "language": "CMake",
+      "languageColor": "#DA3434",
+      "stars": "1,526",
+      "forks": "160",
+      "addStars": "3",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/55576758?s=40&v=4",
+          "name": "jschwe",
+          "url": "https://github.com/jschwe"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/2292643?s=40&v=4",
+          "name": "AndrewGaspar",
+          "url": "https://github.com/AndrewGaspar"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1486?s=40&v=4",
+          "name": "tronical",
+          "url": "https://github.com/tronical"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/959326?s=40&v=4",
+          "name": "ogoffart",
+          "url": "https://github.com/ogoffart"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/60313747?s=40&v=4",
+          "name": "yuval-nextsilicon",
+          "url": "https://github.com/yuval-nextsilicon"
+        }
+      ]
+    },
+    {
+      "title": "steinbergmedia/vst3sdk",
+      "url": "https://github.com/steinbergmedia/vst3sdk",
+      "description": "VST 3 Plug-In SDK",
+      "language": "CMake",
+      "languageColor": "#DA3434",
+      "stars": "2,430",
+      "forks": "241",
+      "addStars": "7",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/16340258?s=40&v=4",
+          "name": "ygrabit",
+          "url": "https://github.com/ygrabit"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/5485512?s=40&v=4",
+          "name": "scheffle",
+          "url": "https://github.com/scheffle"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/22274925?s=40&v=4",
+          "name": "Msixty7",
+          "url": "https://github.com/Msixty7"
         }
       ]
     },
@@ -244,7 +266,7 @@
       "description": "CMake-based MinGW-w64 Cross Toolchain",
       "language": "CMake",
       "languageColor": "#DA3434",
-      "stars": "1,967",
+      "stars": "1,968",
       "forks": "299",
       "addStars": "12",
       "contributors": [

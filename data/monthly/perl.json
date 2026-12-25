@@ -2,37 +2,15 @@
   "title": "GitHub Perl Languages Monthly Trending",
   "description": "Monthly Trending of Perl Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Fri, 25 Dec 2026 07:10:25 GMT",
+  "pubDate": "Fri, 25 Dec 2026 13:07:32 GMT",
   "items": [
-    {
-      "title": "exiftool/exiftool",
-      "url": "https://github.com/exiftool/exiftool",
-      "description": "ExifTool meta information reader/writer",
-      "language": "Perl",
-      "languageColor": "#0298c3",
-      "stars": "5,470",
-      "forks": "525",
-      "addStars": "174",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/596983?s=40&v=4",
-          "name": "boardhead",
-          "url": "https://github.com/boardhead"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/26515643?s=40&v=4",
-          "name": "r-downing",
-          "url": "https://github.com/r-downing"
-        }
-      ]
-    },
     {
       "title": "holzschu/a-shell",
       "url": "https://github.com/holzschu/a-shell",
       "description": "A terminal for iOS, with multiple windows",
       "language": "Perl",
       "languageColor": "#0298c3",
-      "stars": "4,112",
+      "stars": "4,113",
       "forks": "245",
       "addStars": "79",
       "contributors": [
@@ -64,12 +42,34 @@
       ]
     },
     {
+      "title": "exiftool/exiftool",
+      "url": "https://github.com/exiftool/exiftool",
+      "description": "ExifTool meta information reader/writer",
+      "language": "Perl",
+      "languageColor": "#0298c3",
+      "stars": "5,474",
+      "forks": "526",
+      "addStars": "174",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/596983?s=40&v=4",
+          "name": "boardhead",
+          "url": "https://github.com/boardhead"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/26515643?s=40&v=4",
+          "name": "r-downing",
+          "url": "https://github.com/r-downing"
+        }
+      ]
+    },
+    {
       "title": "AlDanial/cloc",
       "url": "https://github.com/AlDanial/cloc",
       "description": "cloc counts blank lines, comment lines, and physical lines of source code in many programming languages.",
       "language": "Perl",
       "languageColor": "#0298c3",
-      "stars": "23,737",
+      "stars": "23,738",
       "forks": "1,133",
       "addStars": "79",
       "contributors": [
@@ -101,49 +101,12 @@
       ]
     },
     {
-      "title": "LMS-Community/slimserver",
-      "url": "https://github.com/LMS-Community/slimserver",
-      "description": "Server for Squeezebox and compatible players. This server is also called Lyrion Music Server.",
-      "language": "Perl",
-      "languageColor": "#0298c3",
-      "stars": "1,848",
-      "forks": "397",
-      "addStars": "19",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1515327?s=40&v=4",
-          "name": "mherger",
-          "url": "https://github.com/mherger"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/2789989?s=40&v=4",
-          "name": "michaelherger",
-          "url": "https://github.com/michaelherger"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1750332?s=40&v=4",
-          "name": "triode",
-          "url": "https://github.com/triode"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1647178?s=40&v=4",
-          "name": "logitech-replication",
-          "url": "https://github.com/logitech-replication"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/9712599?s=40&v=4",
-          "name": "philippe44",
-          "url": "https://github.com/philippe44"
-        }
-      ]
-    },
-    {
       "title": "inverse-inc/packetfence",
       "url": "https://github.com/inverse-inc/packetfence",
       "description": "PacketFence is a fully supported, trusted, Free and Open Source network access control (NAC) solution. Boasting an impressive feature set including a captive-portal for registration and remediation, centralized wired and wireless management, powerful BYOD management options, 802.1X support, layer-2 isolation of problematic devices; PacketFence c…",
       "language": "Perl",
       "languageColor": "#0298c3",
-      "stars": "1,760",
+      "stars": "1,761",
       "forks": "349",
       "addStars": "48",
       "contributors": [
@@ -254,7 +217,7 @@
       "description": "Stack trace visualizer",
       "language": "Perl",
       "languageColor": "#0298c3",
-      "stars": "19,885",
+      "stars": "19,883",
       "forks": "2,107",
       "addStars": "47",
       "contributors": [
@@ -319,6 +282,43 @@
           "avatar": "https://avatars.githubusercontent.com/u/5668922?s=40&v=4",
           "name": "immarvin",
           "url": "https://github.com/immarvin"
+        }
+      ]
+    },
+    {
+      "title": "RotherOSS/otobo",
+      "url": "https://github.com/RotherOSS/otobo",
+      "description": "OTOBO is one of the most flexible web-based ticketing systems used for Customer Service, Help Desk, IT Service Management. https://otobo.io/",
+      "language": "Perl",
+      "languageColor": "#0298c3",
+      "stars": "351",
+      "forks": "91",
+      "addStars": "6",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/46019?s=40&v=4",
+          "name": "bschmalhofer",
+          "url": "https://github.com/bschmalhofer"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/46650328?s=40&v=4",
+          "name": "stefanhaerter",
+          "url": "https://github.com/stefanhaerter"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/5321317?s=40&v=4",
+          "name": "MichaelThumes",
+          "url": "https://github.com/MichaelThumes"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/149764210?s=40&v=4",
+          "name": "chzauleck",
+          "url": "https://github.com/chzauleck"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/108396552?s=40&v=4",
+          "name": "KhalilHamada-OTOBO",
+          "url": "https://github.com/KhalilHamada-OTOBO"
         }
       ]
     },
