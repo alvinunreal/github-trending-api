@@ -2,7 +2,7 @@
   "title": "GitHub Javascript Languages Daily Trending",
   "description": "Daily Trending of Javascript Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Thu, 24 Dec 2026 19:08:17 GMT",
+  "pubDate": "Fri, 25 Dec 2026 01:06:04 GMT",
   "items": [
     {
       "title": "google-gemini/demolab",
@@ -10,9 +10,9 @@
       "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "9,247",
-      "forks": "584",
-      "addStars": "550",
+      "stars": "9,404",
+      "forks": "589",
+      "addStars": "560",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/352363009?s=40&v=4",
@@ -37,9 +37,9 @@
       "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "327,921",
-      "forks": "47,814",
-      "addStars": "494",
+      "stars": "328,159",
+      "forks": "47,841",
+      "addStars": "530",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/124439313?s=40&v=4",
@@ -74,9 +74,9 @@
       "description": "Production-grade engineering skills for AI coding agents.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "126,605",
-      "forks": "13,167",
-      "addStars": "202",
+      "stars": "126,630",
+      "forks": "13,170",
+      "addStars": "179",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/110953?s=40&v=4",
@@ -106,14 +106,51 @@
       ]
     },
     {
+      "title": "Minglink/dsh-infinite-gen-5",
+      "url": "https://github.com/Minglink/dsh-infinite-gen-5",
+      "description": "无限五代 IG5 — Full-Auto AI Reverse Engineering Workbench & MCP Server for DeepSeek Harness, Claude Code, Antigravity & Codex (Ghidra + x64dbg + Unicorn + Built-in xdec + Auto-Unpacker)",
+      "language": "JavaScript",
+      "languageColor": "#f1e05a",
+      "stars": "5,344",
+      "forks": "796",
+      "addStars": "38",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/108618469?s=40&v=4",
+          "name": "Minglink",
+          "url": "https://github.com/Minglink"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/64361320?s=40&v=4",
+          "name": "JacksonsY",
+          "url": "https://github.com/JacksonsY"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/105552936?s=40&v=4",
+          "name": "mc-zhonghuang",
+          "url": "https://github.com/mc-zhonghuang"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/237037184?s=40&v=4",
+          "name": "XAN9xXx",
+          "url": "https://github.com/XAN9xXx"
+        }
+      ]
+    },
+    {
       "title": "twbs/bootstrap",
       "url": "https://github.com/twbs/bootstrap",
       "description": "The most popular HTML, CSS, and JavaScript framework for developing responsive, mobile first projects on the web.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "175,656",
-      "forks": "78,584",
-      "addStars": "148",
+      "stars": "175,658",
+      "forks": "78,583",
+      "addStars": "88",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/98681?s=40&v=4",
@@ -143,9 +180,9 @@
       "description": "Community curated list of templates for the nuclei engine to find security vulnerabilities.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "13,608",
-      "forks": "3,882",
-      "addStars": "8",
+      "stars": "13,611",
+      "forks": "3,883",
+      "addStars": "5",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/65916846?s=40&v=4",
@@ -180,14 +217,19 @@
       "description": "收录某些奇怪的视频。",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "3,985",
-      "forks": "267",
-      "addStars": "1,735",
+      "stars": "4,117",
+      "forks": "272",
+      "addStars": "1,935",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/56676566?s=40&v=4",
           "name": "RxinnotRstar",
           "url": "https://github.com/RxinnotRstar"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/213371072?s=40&v=4",
+          "name": "xyss415",
+          "url": "https://github.com/xyss415"
         },
         {
           "avatar": "https://avatars.githubusercontent.com/u/139828046?s=40&v=4",
@@ -203,11 +245,43 @@
           "avatar": "https://avatars.githubusercontent.com/u/194209004?s=40&v=4",
           "name": "yororoA",
           "url": "https://github.com/yororoA"
+        }
+      ]
+    },
+    {
+      "title": "elvisc06/antigravity-context-viewer",
+      "url": "https://github.com/elvisc06/antigravity-context-viewer",
+      "description": "Real-time context window inspector, 5H/7D model quota tracker, multi-account auto-switcher, generation speed & 52-week token analytics for Google Antigravity Desktop & CLI (21 UI languages).",
+      "language": "JavaScript",
+      "languageColor": "#f1e05a",
+      "stars": "3,808",
+      "forks": "216",
+      "addStars": "232",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/222974762?s=40&v=4",
+          "name": "elvisc06",
+          "url": "https://github.com/elvisc06"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/166158155?s=40&v=4",
-          "name": "Dragon0000-0",
-          "url": "https://github.com/Dragon0000-0"
+          "avatar": "https://avatars.githubusercontent.com/u/76124728?s=40&v=4",
+          "name": "Leon40818",
+          "url": "https://github.com/Leon40818"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/19864447?s=40&v=4",
+          "name": "web-flow",
+          "url": "https://github.com/web-flow"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/137604312?s=40&v=4",
+          "name": "NUTTCHGROUP",
+          "url": "https://github.com/NUTTCHGROUP"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/58653471?s=40&v=4",
+          "name": "Blackwatch927",
+          "url": "https://github.com/Blackwatch927"
         }
       ]
     },
@@ -217,9 +291,9 @@
       "description": "免费无广告的追剧资源指南，人工精选资源、每天检测资源有效性。收录在线影视、影视APP、网盘搜索、磁力BT、字幕、TVBox / 影视仓空壳软件/配置地址、IPTV直播源、会员拼团、影视相关开源项目。开源，社区共同维护。",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "19,259",
-      "forks": "1,391",
-      "addStars": "98",
+      "stars": "19,265",
+      "forks": "1,393",
+      "addStars": "90",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/169715751?s=40&v=4",
@@ -234,9 +308,9 @@
       "description": "Spec-driven workflow that takes AI coding agents from plan to verified ship. Claude Code and other runtimes.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "12,565",
+      "stars": "12,567",
       "forks": "927",
-      "addStars": "26",
+      "addStars": "32",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/4738965?s=40&v=4",
@@ -266,9 +340,9 @@
       "description": "Skill that audits and rewrites content to remove AI writing patterns. Use it with your favorite agents including Claude Code, OpenClaw, Codex, and Hermes.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "7,017",
+      "stars": "7,031",
       "forks": "598",
-      "addStars": "106",
+      "addStars": "137",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/120674402?s=40&v=4",
@@ -303,9 +377,9 @@
       "description": "One home instead of many subscriptions. Yuvomi is a self-hosted family planner: tasks, calendar, budget, meals, shopping, health and more in one PWA on your own server or NAS. Docker, Podman, TrueNAS, Umbrel, Unraid, Portainer, Home Assistant, YunoHost, Proxmox. No tracking, MIT.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "2,707",
+      "stars": "2,708",
       "forks": "273",
-      "addStars": "25",
+      "addStars": "16",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/108589275?s=40&v=4",
@@ -340,9 +414,9 @@
       "description": "Unofficial community study wiki for Stanford's CS 329Z: lecture guides, field notes, and study paths for building, testing, and debugging AI agents.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "885",
-      "forks": "81",
-      "addStars": "25",
+      "stars": "888",
+      "forks": "82",
+      "addStars": "26",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/45831880?s=40&v=4",
