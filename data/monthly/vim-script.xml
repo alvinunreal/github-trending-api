@@ -3,7 +3,7 @@
     <title>GitHub Vim-script Languages Monthly Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Monthly Trending of Vim-script Languages in GitHub</description>
-    <pubDate>Sat, 26 Dec 2026 07:09:34 GMT</pubDate>
+    <pubDate>Sat, 26 Dec 2026 13:06:00 GMT</pubDate>
     <item>
       <title>neovim/neovim</title>
       <link>https://github.com/neovim/neovim</link>
@@ -11,7 +11,7 @@
       <guid>https://github.com/neovim/neovim</guid>
       <language>Vim Script</language>
       <languageColor>#199f4b</languageColor>
-      <stars>104,539</stars>
+      <stars>104,549</stars>
       <forks>7,411</forks>
       <addStars>1,573</addStars>
       <contributors>
@@ -49,7 +49,7 @@
       <guid>https://github.com/vim/vim</guid>
       <language>Vim Script</language>
       <languageColor>#199f4b</languageColor>
-      <stars>41,570</stars>
+      <stars>41,578</stars>
       <forks>6,268</forks>
       <addStars>520</addStars>
       <contributors>
@@ -157,29 +157,6 @@
       </contributors>
     </item>
     <item>
-      <title>github/copilot.vim</title>
-      <link>https://github.com/github/copilot.vim</link>
-      <description>Neovim plugin for GitHub Copilot</description>
-      <guid>https://github.com/github/copilot.vim</guid>
-      <language>Vim Script</language>
-      <languageColor>#199f4b</languageColor>
-      <stars>11,735</stars>
-      <forks>857</forks>
-      <addStars>27</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/378?s=40&amp;v=4</avatar>
-          <name>tpope</name>
-          <url>https://github.com/tpope</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/782512?s=40&amp;v=4</avatar>
-          <name>djensenius</name>
-          <url>https://github.com/djensenius</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
       <title>tpope/vim-fugitive</title>
       <link>https://github.com/tpope/vim-fugitive</link>
       <description>fugitive.vim: A Git wrapper so awesome, it should be illegal</description>
@@ -214,44 +191,6 @@
           <avatar>https://avatars.githubusercontent.com/u/2235277?s=40&amp;v=4</avatar>
           <name>qstrahl</name>
           <url>https://github.com/qstrahl</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
-      <title>dense-analysis/ale</title>
-      <link>https://github.com/dense-analysis/ale</link>
-      <description>Check syntax in Vim/Neovim asynchronously and fix files, with Language Server Protocol (LSP) support</description>
-      <guid>https://github.com/dense-analysis/ale</guid>
-      <language>Vim Script</language>
-      <languageColor>#199f4b</languageColor>
-      <stars>14,027</stars>
-      <forks>1,493</forks>
-      <addStars>14</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/3518142?s=40&amp;v=4</avatar>
-          <name>w0rp</name>
-          <url>https://github.com/w0rp</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/900716?s=40&amp;v=4</avatar>
-          <name>hsanson</name>
-          <url>https://github.com/hsanson</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/3816565?s=40&amp;v=4</avatar>
-          <name>thindil</name>
-          <url>https://github.com/thindil</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/1872836?s=40&amp;v=4</avatar>
-          <name>jhlink</name>
-          <url>https://github.com/jhlink</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/1049222?s=40&amp;v=4</avatar>
-          <name>neersighted</name>
-          <url>https://github.com/neersighted</url>
         </contributor>
       </contributors>
     </item>
@@ -294,40 +233,63 @@
       </contributors>
     </item>
     <item>
-      <title>junegunn/fzf.vim</title>
-      <link>https://github.com/junegunn/fzf.vim</link>
-      <description>fzf ❤️ vim</description>
-      <guid>https://github.com/junegunn/fzf.vim</guid>
+      <title>dense-analysis/ale</title>
+      <link>https://github.com/dense-analysis/ale</link>
+      <description>Check syntax in Vim/Neovim asynchronously and fix files, with Language Server Protocol (LSP) support</description>
+      <guid>https://github.com/dense-analysis/ale</guid>
       <language>Vim Script</language>
       <languageColor>#199f4b</languageColor>
-      <stars>10,287</stars>
-      <forks>606</forks>
-      <addStars>12</addStars>
+      <stars>14,027</stars>
+      <forks>1,494</forks>
+      <addStars>14</addStars>
       <contributors>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/700826?s=40&amp;v=4</avatar>
-          <name>junegunn</name>
-          <url>https://github.com/junegunn</url>
+          <avatar>https://avatars.githubusercontent.com/u/3518142?s=40&amp;v=4</avatar>
+          <name>w0rp</name>
+          <url>https://github.com/w0rp</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/8740057?s=40&amp;v=4</avatar>
-          <name>janlazo</name>
-          <url>https://github.com/janlazo</url>
+          <avatar>https://avatars.githubusercontent.com/u/900716?s=40&amp;v=4</avatar>
+          <name>hsanson</name>
+          <url>https://github.com/hsanson</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/9766?s=40&amp;v=4</avatar>
-          <name>blueyed</name>
-          <url>https://github.com/blueyed</url>
+          <avatar>https://avatars.githubusercontent.com/u/3816565?s=40&amp;v=4</avatar>
+          <name>thindil</name>
+          <url>https://github.com/thindil</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/300342?s=40&amp;v=4</avatar>
-          <name>liskin</name>
-          <url>https://github.com/liskin</url>
+          <avatar>https://avatars.githubusercontent.com/u/1872836?s=40&amp;v=4</avatar>
+          <name>jhlink</name>
+          <url>https://github.com/jhlink</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/4507647?s=40&amp;v=4</avatar>
-          <name>Frederick888</name>
-          <url>https://github.com/Frederick888</url>
+          <avatar>https://avatars.githubusercontent.com/u/1049222?s=40&amp;v=4</avatar>
+          <name>neersighted</name>
+          <url>https://github.com/neersighted</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>github/copilot.vim</title>
+      <link>https://github.com/github/copilot.vim</link>
+      <description>Neovim plugin for GitHub Copilot</description>
+      <guid>https://github.com/github/copilot.vim</guid>
+      <language>Vim Script</language>
+      <languageColor>#199f4b</languageColor>
+      <stars>11,734</stars>
+      <forks>857</forks>
+      <addStars>27</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/378?s=40&amp;v=4</avatar>
+          <name>tpope</name>
+          <url>https://github.com/tpope</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/782512?s=40&amp;v=4</avatar>
+          <name>djensenius</name>
+          <url>https://github.com/djensenius</url>
         </contributor>
       </contributors>
     </item>
@@ -370,13 +332,51 @@
       </contributors>
     </item>
     <item>
+      <title>junegunn/fzf.vim</title>
+      <link>https://github.com/junegunn/fzf.vim</link>
+      <description>fzf ❤️ vim</description>
+      <guid>https://github.com/junegunn/fzf.vim</guid>
+      <language>Vim Script</language>
+      <languageColor>#199f4b</languageColor>
+      <stars>10,287</stars>
+      <forks>606</forks>
+      <addStars>12</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/700826?s=40&amp;v=4</avatar>
+          <name>junegunn</name>
+          <url>https://github.com/junegunn</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/8740057?s=40&amp;v=4</avatar>
+          <name>janlazo</name>
+          <url>https://github.com/janlazo</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/9766?s=40&amp;v=4</avatar>
+          <name>blueyed</name>
+          <url>https://github.com/blueyed</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/300342?s=40&amp;v=4</avatar>
+          <name>liskin</name>
+          <url>https://github.com/liskin</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/4507647?s=40&amp;v=4</avatar>
+          <name>Frederick888</name>
+          <url>https://github.com/Frederick888</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
       <title>tpope/vim-surround</title>
       <link>https://github.com/tpope/vim-surround</link>
       <description>surround.vim: Delete/change/add parentheses/quotes/XML-tags/much more with ease</description>
       <guid>https://github.com/tpope/vim-surround</guid>
       <language>Vim Script</language>
       <languageColor>#199f4b</languageColor>
-      <stars>14,105</stars>
+      <stars>14,106</stars>
       <forks>451</forks>
       <addStars>15</addStars>
       <contributors>
@@ -446,40 +446,40 @@
       </contributors>
     </item>
     <item>
-      <title>tpope/vim-dadbod</title>
-      <link>https://github.com/tpope/vim-dadbod</link>
-      <description>dadbod.vim: Modern database interface for Vim</description>
-      <guid>https://github.com/tpope/vim-dadbod</guid>
+      <title>morhetz/gruvbox</title>
+      <link>https://github.com/morhetz/gruvbox</link>
+      <description>Retro groove color scheme for Vim</description>
+      <guid>https://github.com/morhetz/gruvbox</guid>
       <language>Vim Script</language>
       <languageColor>#199f4b</languageColor>
-      <stars>4,469</stars>
-      <forks>166</forks>
-      <addStars>12</addStars>
+      <stars>15,877</stars>
+      <forks>1,118</forks>
+      <addStars>64</addStars>
       <contributors>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/378?s=40&amp;v=4</avatar>
-          <name>tpope</name>
-          <url>https://github.com/tpope</url>
+          <avatar>https://avatars.githubusercontent.com/u/554231?s=40&amp;v=4</avatar>
+          <name>morhetz</name>
+          <url>https://github.com/morhetz</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/1782860?s=40&amp;v=4</avatar>
-          <name>kristijanhusak</name>
-          <url>https://github.com/kristijanhusak</url>
+          <avatar>https://avatars.githubusercontent.com/u/423311?s=40&amp;v=4</avatar>
+          <name>ok100</name>
+          <url>https://github.com/ok100</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/7629614?s=40&amp;v=4</avatar>
-          <name>deathlyfrantic</name>
-          <url>https://github.com/deathlyfrantic</url>
+          <avatar>https://avatars.githubusercontent.com/u/545480?s=40&amp;v=4</avatar>
+          <name>cryptomilk</name>
+          <url>https://github.com/cryptomilk</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/37849?s=40&amp;v=4</avatar>
-          <name>meunierd</name>
-          <url>https://github.com/meunierd</url>
+          <avatar>https://avatars.githubusercontent.com/u/1590756?s=40&amp;v=4</avatar>
+          <name>magicmark</name>
+          <url>https://github.com/magicmark</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/808052?s=40&amp;v=4</avatar>
-          <name>joaomsa</name>
-          <url>https://github.com/joaomsa</url>
+          <avatar>https://avatars.githubusercontent.com/u/7128551?s=40&amp;v=4</avatar>
+          <name>gmoe</name>
+          <url>https://github.com/gmoe</url>
         </contributor>
       </contributors>
     </item>
@@ -522,73 +522,40 @@
       </contributors>
     </item>
     <item>
-      <title>morhetz/gruvbox</title>
-      <link>https://github.com/morhetz/gruvbox</link>
-      <description>Retro groove color scheme for Vim</description>
-      <guid>https://github.com/morhetz/gruvbox</guid>
+      <title>tpope/vim-dadbod</title>
+      <link>https://github.com/tpope/vim-dadbod</link>
+      <description>dadbod.vim: Modern database interface for Vim</description>
+      <guid>https://github.com/tpope/vim-dadbod</guid>
       <language>Vim Script</language>
       <languageColor>#199f4b</languageColor>
-      <stars>15,877</stars>
-      <forks>1,118</forks>
-      <addStars>64</addStars>
+      <stars>4,469</stars>
+      <forks>166</forks>
+      <addStars>12</addStars>
       <contributors>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/554231?s=40&amp;v=4</avatar>
-          <name>morhetz</name>
-          <url>https://github.com/morhetz</url>
+          <avatar>https://avatars.githubusercontent.com/u/378?s=40&amp;v=4</avatar>
+          <name>tpope</name>
+          <url>https://github.com/tpope</url>
         </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/423311?s=40&amp;v=4</avatar>
-          <name>ok100</name>
-          <url>https://github.com/ok100</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/545480?s=40&amp;v=4</avatar>
-          <name>cryptomilk</name>
-          <url>https://github.com/cryptomilk</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/1590756?s=40&amp;v=4</avatar>
-          <name>magicmark</name>
-          <url>https://github.com/magicmark</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/7128551?s=40&amp;v=4</avatar>
-          <name>gmoe</name>
-          <url>https://github.com/gmoe</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
-      <title>kristijanhusak/vim-dadbod-completion</title>
-      <link>https://github.com/kristijanhusak/vim-dadbod-completion</link>
-      <description>Database autocompletion powered by https://github.com/tpope/vim-dadbod</description>
-      <guid>https://github.com/kristijanhusak/vim-dadbod-completion</guid>
-      <language>Vim Script</language>
-      <languageColor>#199f4b</languageColor>
-      <stars>801</stars>
-      <forks>43</forks>
-      <addStars>2</addStars>
-      <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/1782860?s=40&amp;v=4</avatar>
           <name>kristijanhusak</name>
           <url>https://github.com/kristijanhusak</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/717088?s=40&amp;v=4</avatar>
-          <name>tkopets</name>
-          <url>https://github.com/tkopets</url>
+          <avatar>https://avatars.githubusercontent.com/u/7629614?s=40&amp;v=4</avatar>
+          <name>deathlyfrantic</name>
+          <url>https://github.com/deathlyfrantic</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/36409591?s=40&amp;v=4</avatar>
-          <name>Iron-E</name>
-          <url>https://github.com/Iron-E</url>
+          <avatar>https://avatars.githubusercontent.com/u/37849?s=40&amp;v=4</avatar>
+          <name>meunierd</name>
+          <url>https://github.com/meunierd</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/94425204?s=40&amp;v=4</avatar>
-          <name>joncrangle</name>
-          <url>https://github.com/joncrangle</url>
+          <avatar>https://avatars.githubusercontent.com/u/808052?s=40&amp;v=4</avatar>
+          <name>joaomsa</name>
+          <url>https://github.com/joaomsa</url>
         </contributor>
       </contributors>
     </item>
@@ -626,30 +593,73 @@
       </contributors>
     </item>
     <item>
-      <title>derekhe/msfs2020-map-enhancement</title>
-      <link>https://github.com/derekhe/msfs2020-map-enhancement</link>
-      <description>MSFS2020 Map Enhancement</description>
-      <guid>https://github.com/derekhe/msfs2020-map-enhancement</guid>
+      <title>mhinz/vim-galore</title>
+      <link>https://github.com/mhinz/vim-galore</link>
+      <description>🎓 All things Vim!</description>
+      <guid>https://github.com/mhinz/vim-galore</guid>
       <language>Vim Script</language>
       <languageColor>#199f4b</languageColor>
-      <stars>367</stars>
-      <forks>44</forks>
-      <addStars>5</addStars>
+      <stars>18,090</stars>
+      <forks>624</forks>
+      <addStars>46</addStars>
       <contributors>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/1734077?s=40&amp;v=4</avatar>
-          <name>derekhe</name>
-          <url>https://github.com/derekhe</url>
+          <avatar>https://avatars.githubusercontent.com/u/972014?s=40&amp;v=4</avatar>
+          <name>mhinz</name>
+          <url>https://github.com/mhinz</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/6196903?s=40&amp;v=4</avatar>
-          <name>kn007</name>
-          <url>https://github.com/kn007</url>
+          <avatar>https://avatars.githubusercontent.com/u/306238?s=40&amp;v=4</avatar>
+          <name>codeurge</name>
+          <url>https://github.com/codeurge</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/25180681?s=40&amp;v=4</avatar>
-          <name>renovate-bot</name>
-          <url>https://github.com/renovate-bot</url>
+          <avatar>https://avatars.githubusercontent.com/u/63876?s=40&amp;v=4</avatar>
+          <name>ahmedelgabri</name>
+          <url>https://github.com/ahmedelgabri</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/227907?s=40&amp;v=4</avatar>
+          <name>xero</name>
+          <url>https://github.com/xero</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/3017675?s=40&amp;v=4</avatar>
+          <name>g0xA52A2A</name>
+          <url>https://github.com/g0xA52A2A</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>kristijanhusak/vim-dadbod-completion</title>
+      <link>https://github.com/kristijanhusak/vim-dadbod-completion</link>
+      <description>Database autocompletion powered by https://github.com/tpope/vim-dadbod</description>
+      <guid>https://github.com/kristijanhusak/vim-dadbod-completion</guid>
+      <language>Vim Script</language>
+      <languageColor>#199f4b</languageColor>
+      <stars>801</stars>
+      <forks>43</forks>
+      <addStars>2</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/1782860?s=40&amp;v=4</avatar>
+          <name>kristijanhusak</name>
+          <url>https://github.com/kristijanhusak</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/717088?s=40&amp;v=4</avatar>
+          <name>tkopets</name>
+          <url>https://github.com/tkopets</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/36409591?s=40&amp;v=4</avatar>
+          <name>Iron-E</name>
+          <url>https://github.com/Iron-E</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/94425204?s=40&amp;v=4</avatar>
+          <name>joncrangle</name>
+          <url>https://github.com/joncrangle</url>
         </contributor>
       </contributors>
     </item>

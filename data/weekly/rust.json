@@ -2,7 +2,7 @@
   "title": "GitHub Rust Languages Weekly Trending",
   "description": "Weekly Trending of Rust Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sat, 26 Dec 2026 07:09:34 GMT",
+  "pubDate": "Sat, 26 Dec 2026 13:06:00 GMT",
   "items": [
     {
       "title": "fastrepl/anarlog",
@@ -10,8 +10,8 @@
       "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "14,531",
-      "forks": "1,068",
+      "stars": "14,587",
+      "forks": "1,072",
       "addStars": "4,169",
       "contributors": [
         {
@@ -42,8 +42,8 @@
       "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "37,726",
-      "forks": "1,230",
+      "stars": "38,144",
+      "forks": "1,242",
       "addStars": "11,506",
       "contributors": [
         {
@@ -79,7 +79,7 @@
       "description": "Rune: Native UI framework",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "14,729",
+      "stars": "14,775",
       "forks": "685",
       "addStars": "2,885",
       "contributors": [
@@ -111,8 +111,8 @@
       "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "24,110",
-      "forks": "2,814",
+      "stars": "24,125",
+      "forks": "2,813",
       "addStars": "1,435",
       "contributors": [
         {
@@ -143,7 +143,7 @@
       "description": "OP Studio (formerly OpenPencil) is an open-source AI-native editor for vector design, prototypes and editable 3D scenes. Built with Rust and Jian, with a built-in MCP server and GLB export.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "8,064",
+      "stars": "8,071",
       "forks": "697",
       "addStars": "406",
       "contributors": [
@@ -175,13 +175,87 @@
       ]
     },
     {
+      "title": "rust-lang/rust",
+      "url": "https://github.com/rust-lang/rust",
+      "description": "Empowering everyone to build reliable and efficient software.",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": "122,153",
+      "forks": "16,239",
+      "addStars": "679",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/3372342?s=40&v=4",
+          "name": "bors",
+          "url": "https://github.com/bors"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/476013?s=40&v=4",
+          "name": "matthiaskrgr",
+          "url": "https://github.com/matthiaskrgr"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/330628?s=40&v=4",
+          "name": "RalfJung",
+          "url": "https://github.com/RalfJung"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/3050060?s=40&v=4",
+          "name": "GuillaumeGomez",
+          "url": "https://github.com/GuillaumeGomez"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1711539?s=40&v=4",
+          "name": "matklad",
+          "url": "https://github.com/matklad"
+        }
+      ]
+    },
+    {
+      "title": "opengeos/RustGIS",
+      "url": "https://github.com/opengeos/RustGIS",
+      "description": "A fast, free and open-source GIS in pure Rust.",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": "3,705",
+      "forks": "574",
+      "addStars": "320",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/5016453?s=40&v=4",
+          "name": "giswqs",
+          "url": "https://github.com/giswqs"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/240104191?s=40&v=4",
+          "name": "Mavrick-F",
+          "url": "https://github.com/Mavrick-F"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/13458271?s=40&v=4",
+          "name": "jgregoriorincon",
+          "url": "https://github.com/jgregoriorincon"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/262988855?s=40&v=4",
+          "name": "elpidioassinaturas",
+          "url": "https://github.com/elpidioassinaturas"
+        }
+      ]
+    },
+    {
       "title": "pydantic/monty",
       "url": "https://github.com/pydantic/monty",
       "description": "A secure Python sandbox, written in Rust, for code written by AI.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "10,315",
-      "forks": "613",
+      "stars": "10,365",
+      "forks": "617",
       "addStars": "756",
       "contributors": [
         {
@@ -217,8 +291,8 @@
       "description": "Incredibly fast JavaScript runtime, bundler, test runner, and package manager – all in one",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "97,549",
-      "forks": "5,296",
+      "stars": "97,557",
+      "forks": "5,297",
       "addStars": "368",
       "contributors": [
         {
@@ -249,8 +323,8 @@
       "description": "The open source coding agent.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "236,428",
-      "forks": "32,711",
+      "stars": "236,501",
+      "forks": "32,725",
       "addStars": "2,339",
       "contributors": [
         {
@@ -276,76 +350,39 @@
       ]
     },
     {
-      "title": "opengeos/RustGIS",
-      "url": "https://github.com/opengeos/RustGIS",
-      "description": "A fast, free and open-source GIS in pure Rust.",
+      "title": "nautechsystems/nautilus_trader",
+      "url": "https://github.com/nautechsystems/nautilus_trader",
+      "description": "Production-grade Rust-native trading engine with deterministic event-driven architecture",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "3,700",
-      "forks": "572",
-      "addStars": "320",
+      "stars": "32,853",
+      "forks": "4,580",
+      "addStars": "407",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/5016453?s=40&v=4",
-          "name": "giswqs",
-          "url": "https://github.com/giswqs"
+          "avatar": "https://avatars.githubusercontent.com/u/22510164?s=40&v=4",
+          "name": "cjdsellers",
+          "url": "https://github.com/cjdsellers"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/240104191?s=40&v=4",
-          "name": "Mavrick-F",
-          "url": "https://github.com/Mavrick-F"
+          "avatar": "https://avatars.githubusercontent.com/u/893862?s=40&v=4",
+          "name": "faysou",
+          "url": "https://github.com/faysou"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
+          "avatar": "https://avatars.githubusercontent.com/u/4816153?s=40&v=4",
+          "name": "limx0",
+          "url": "https://github.com/limx0"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/13458271?s=40&v=4",
-          "name": "jgregoriorincon",
-          "url": "https://github.com/jgregoriorincon"
+          "avatar": "https://avatars.githubusercontent.com/u/16453976?s=40&v=4",
+          "name": "filipmacek",
+          "url": "https://github.com/filipmacek"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/262988855?s=40&v=4",
-          "name": "elpidioassinaturas",
-          "url": "https://github.com/elpidioassinaturas"
-        }
-      ]
-    },
-    {
-      "title": "rust-lang/rust",
-      "url": "https://github.com/rust-lang/rust",
-      "description": "Empowering everyone to build reliable and efficient software.",
-      "language": "Rust",
-      "languageColor": "#dea584",
-      "stars": "122,129",
-      "forks": "16,234",
-      "addStars": "679",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/3372342?s=40&v=4",
-          "name": "bors",
-          "url": "https://github.com/bors"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/476013?s=40&v=4",
-          "name": "matthiaskrgr",
-          "url": "https://github.com/matthiaskrgr"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/330628?s=40&v=4",
-          "name": "RalfJung",
-          "url": "https://github.com/RalfJung"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/3050060?s=40&v=4",
-          "name": "GuillaumeGomez",
-          "url": "https://github.com/GuillaumeGomez"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1711539?s=40&v=4",
-          "name": "matklad",
-          "url": "https://github.com/matklad"
+          "avatar": "https://avatars.githubusercontent.com/u/49148?s=40&v=4",
+          "name": "davidsblom",
+          "url": "https://github.com/davidsblom"
         }
       ]
     },
@@ -355,7 +392,7 @@
       "description": "π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "110,473",
+      "stars": "110,484",
       "forks": "14,215",
       "addStars": "2,869",
       "contributors": [
@@ -387,8 +424,8 @@
       "description": "Free, open-source Chromium browser with Arc's sidebar, Dia's polish, uBlock Origin, and a CLI for your own agents. Mac, Windows, Linux, iOS & Android.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "6,045",
-      "forks": "753",
+      "stars": "6,061",
+      "forks": "758",
       "addStars": "1,293",
       "contributors": [
         {
@@ -424,7 +461,7 @@
       "description": "A free, open-source Stardock Fences alternative for Windows 11 and 10. Glass fences, live folders, tabs, Peek. Rust, a few MB of RAM at rest, 11 languages, portable.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "2,085",
+      "stars": "2,102",
       "forks": "136",
       "addStars": "617",
       "contributors": [
@@ -456,76 +493,39 @@
       ]
     },
     {
-      "title": "pnpm/pnpm",
-      "url": "https://github.com/pnpm/pnpm",
-      "description": "Fast, disk space efficient package manager",
+      "title": "grapedjuice/ytm-rs",
+      "url": "https://github.com/grapedjuice/ytm-rs",
+      "description": "Fast, native YouTube Music desktop app for Windows, macOS and Linux, built in Rust. No Electron, synced karaoke lyrics, 30 themes.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "37,373",
-      "forks": "2,066",
-      "addStars": "97",
+      "stars": "6,602",
+      "forks": "587",
+      "addStars": "1,466",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/1927579?s=40&v=4",
-          "name": "zkochan",
-          "url": "https://github.com/zkochan"
+          "avatar": "https://avatars.githubusercontent.com/u/82706397?s=40&v=4",
+          "name": "grapedjuice",
+          "url": "https://github.com/grapedjuice"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
+          "avatar": "https://avatars.githubusercontent.com/u/63070779?s=40&v=4",
+          "name": "Sukooo",
+          "url": "https://github.com/Sukooo"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/11488886?s=40&v=4",
-          "name": "KSXGitHub",
-          "url": "https://github.com/KSXGitHub"
+          "avatar": "https://avatars.githubusercontent.com/u/88944321?s=40&v=4",
+          "name": "Ninso112",
+          "url": "https://github.com/Ninso112"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/74385?s=40&v=4",
-          "name": "rstacruz",
-          "url": "https://github.com/rstacruz"
+          "avatar": "https://avatars.githubusercontent.com/u/45769595?s=40&v=4",
+          "name": "Pelotrio",
+          "url": "https://github.com/Pelotrio"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/25180681?s=40&v=4",
-          "name": "renovate-bot",
-          "url": "https://github.com/renovate-bot"
-        }
-      ]
-    },
-    {
-      "title": "cube-js/cube",
-      "url": "https://github.com/cube-js/cube",
-      "description": "📊 Cube Core is open-source semantic layer for AI, BI and embedded analytics",
-      "language": "Rust",
-      "languageColor": "#dea584",
-      "stars": "21,795",
-      "forks": "2,273",
-      "addStars": "345",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/323320?s=40&v=4",
-          "name": "paveltiunov",
-          "url": "https://github.com/paveltiunov"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/572096?s=40&v=4",
-          "name": "ovr",
-          "url": "https://github.com/ovr"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/3852894?s=40&v=4",
-          "name": "igorlukanin",
-          "url": "https://github.com/igorlukanin"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/4973437?s=40&v=4",
-          "name": "vasilev-alex",
-          "url": "https://github.com/vasilev-alex"
+          "avatar": "https://avatars.githubusercontent.com/u/156310846?s=40&v=4",
+          "name": "Twil3akine",
+          "url": "https://github.com/Twil3akine"
         }
       ]
     }

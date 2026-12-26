@@ -2,7 +2,7 @@
   "title": "GitHub Ocaml Languages Weekly Trending",
   "description": "Weekly Trending of Ocaml Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sat, 26 Dec 2026 07:09:34 GMT",
+  "pubDate": "Sat, 26 Dec 2026 13:06:00 GMT",
   "items": [
     {
       "title": "AeneasVerif/aeneas",
@@ -11,7 +11,7 @@
       "language": "OCaml",
       "languageColor": "#ef7a08",
       "stars": "1,591",
-      "forks": "208",
+      "forks": "209",
       "addStars": "70",
       "contributors": [
         {
@@ -148,6 +148,43 @@
       ]
     },
     {
+      "title": "ocaml/ocaml",
+      "url": "https://github.com/ocaml/ocaml",
+      "description": "The core OCaml system: compilers, runtime system, base libraries",
+      "language": "OCaml",
+      "languageColor": "#ef7a08",
+      "stars": "6,689",
+      "forks": "1,341",
+      "addStars": "13",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/3845810?s=40&v=4",
+          "name": "xavierleroy",
+          "url": "https://github.com/xavierleroy"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/426238?s=40&v=4",
+          "name": "gasche",
+          "url": "https://github.com/gasche"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/5250680?s=40&v=4",
+          "name": "dra27",
+          "url": "https://github.com/dra27"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/7689388?s=40&v=4",
+          "name": "Octachron",
+          "url": "https://github.com/Octachron"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/3305274?s=40&v=4",
+          "name": "alainfrisch",
+          "url": "https://github.com/alainfrisch"
+        }
+      ]
+    },
+    {
       "title": "rescript-lang/rescript",
       "url": "https://github.com/rescript-lang/rescript",
       "description": "ReScript is a robustly typed language that compiles to efficient and human-readable JavaScript.",
@@ -181,43 +218,6 @@
           "avatar": "https://avatars.githubusercontent.com/u/3487?s=40&v=4",
           "name": "nico",
           "url": "https://github.com/nico"
-        }
-      ]
-    },
-    {
-      "title": "ocaml/ocaml",
-      "url": "https://github.com/ocaml/ocaml",
-      "description": "The core OCaml system: compilers, runtime system, base libraries",
-      "language": "OCaml",
-      "languageColor": "#ef7a08",
-      "stars": "6,688",
-      "forks": "1,341",
-      "addStars": "13",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/3845810?s=40&v=4",
-          "name": "xavierleroy",
-          "url": "https://github.com/xavierleroy"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/426238?s=40&v=4",
-          "name": "gasche",
-          "url": "https://github.com/gasche"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/5250680?s=40&v=4",
-          "name": "dra27",
-          "url": "https://github.com/dra27"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/7689388?s=40&v=4",
-          "name": "Octachron",
-          "url": "https://github.com/Octachron"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/3305274?s=40&v=4",
-          "name": "alainfrisch",
-          "url": "https://github.com/alainfrisch"
         }
       ]
     },
@@ -259,6 +259,38 @@
       ]
     },
     {
+      "title": "savonet/liquidsoap",
+      "url": "https://github.com/savonet/liquidsoap",
+      "description": "Liquidsoap is a statically typed scripting general-purpose language with dedicated operators and backend for all thing media, streaming, file generation, automation, HTTP backend and more.",
+      "language": "OCaml",
+      "languageColor": "#ef7a08",
+      "stars": "1,783",
+      "forks": "165",
+      "addStars": "4",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/871060?s=40&v=4",
+          "name": "toots",
+          "url": "https://github.com/toots"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/2012073?s=40&v=4",
+          "name": "smimram",
+          "url": "https://github.com/smimram"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/2473063?s=40&v=4",
+          "name": "dbaelde",
+          "url": "https://github.com/dbaelde"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/35035879?s=40&v=4",
+          "name": "vitoyucepi",
+          "url": "https://github.com/vitoyucepi"
+        }
+      ]
+    },
+    {
       "title": "meta/infer",
       "url": "https://github.com/meta/infer",
       "description": "A static analyzer for Java, C, C++, and Objective-C",
@@ -292,38 +324,6 @@
           "avatar": "https://avatars.githubusercontent.com/u/3513142?s=40&v=4",
           "name": "sblackshear",
           "url": "https://github.com/sblackshear"
-        }
-      ]
-    },
-    {
-      "title": "savonet/liquidsoap",
-      "url": "https://github.com/savonet/liquidsoap",
-      "description": "Liquidsoap is a statically typed scripting general-purpose language with dedicated operators and backend for all thing media, streaming, file generation, automation, HTTP backend and more.",
-      "language": "OCaml",
-      "languageColor": "#ef7a08",
-      "stars": "1,783",
-      "forks": "165",
-      "addStars": "4",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/871060?s=40&v=4",
-          "name": "toots",
-          "url": "https://github.com/toots"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/2012073?s=40&v=4",
-          "name": "smimram",
-          "url": "https://github.com/smimram"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/2473063?s=40&v=4",
-          "name": "dbaelde",
-          "url": "https://github.com/dbaelde"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/35035879?s=40&v=4",
-          "name": "vitoyucepi",
-          "url": "https://github.com/vitoyucepi"
         }
       ]
     },

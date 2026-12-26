@@ -2,7 +2,7 @@
   "title": "GitHub Scala Languages Monthly Trending",
   "description": "Monthly Trending of Scala Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sat, 26 Dec 2026 07:09:34 GMT",
+  "pubDate": "Sat, 26 Dec 2026 13:06:00 GMT",
   "items": [
     {
       "title": "apache/spark",
@@ -10,8 +10,8 @@
       "description": "Apache Spark - A unified analytics engine for large-scale data processing",
       "language": "Scala",
       "languageColor": "#c22d40",
-      "stars": "44,851",
-      "forks": "29,583",
+      "stars": "44,853",
+      "forks": "29,584",
       "addStars": "347",
       "contributors": [
         {
@@ -47,7 +47,7 @@
       "description": "♞ lichess.org: the forever free, adless and open source chess server ♞",
       "language": "Scala",
       "languageColor": "#c22d40",
-      "stars": "19,198",
+      "stars": "19,200",
       "forks": "2,882",
       "addStars": "198",
       "contributors": [
@@ -85,7 +85,7 @@
       "language": "Scala",
       "languageColor": "#c22d40",
       "stars": "7,497",
-      "forks": "1,016",
+      "forks": "1,018",
       "addStars": "72",
       "contributors": [
         {
@@ -122,7 +122,7 @@
       "language": "Scala",
       "languageColor": "#c22d40",
       "stars": "4,166",
-      "forks": "740",
+      "forks": "739",
       "addStars": "10",
       "contributors": [
         {
@@ -159,7 +159,7 @@
       "language": "Scala",
       "languageColor": "#c22d40",
       "stars": "1,647",
-      "forks": "702",
+      "forks": "703",
       "addStars": "17",
       "contributors": [
         {
@@ -375,7 +375,7 @@
       "description": "Source code for the X Recommendation Algorithm",
       "language": "Scala",
       "languageColor": "#c22d40",
-      "stars": "74,154",
+      "stars": "74,157",
       "forks": "13,196",
       "addStars": "135",
       "contributors": [
@@ -430,6 +430,43 @@
           "avatar": "https://avatars.githubusercontent.com/u/12025282?s=40&v=4",
           "name": "ulysses-you",
           "url": "https://github.com/ulysses-you"
+        }
+      ]
+    },
+    {
+      "title": "joernio/joern",
+      "url": "https://github.com/joernio/joern",
+      "description": "Open-source code analysis platform for C/C++/Java/Binary/Javascript/Python/Kotlin based on code property graphs. Discord https://discord.gg/vv4MH284Hc",
+      "language": "Scala",
+      "languageColor": "#c22d40",
+      "stars": "3,735",
+      "forks": "485",
+      "addStars": "69",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1417198?s=40&v=4",
+          "name": "max-leuthaeuser",
+          "url": "https://github.com/max-leuthaeuser"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1379115?s=40&v=4",
+          "name": "fabsx00",
+          "url": "https://github.com/fabsx00"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/3519109?s=40&v=4",
+          "name": "xavierpinho",
+          "url": "https://github.com/xavierpinho"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/497951?s=40&v=4",
+          "name": "ursachec",
+          "url": "https://github.com/ursachec"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/506752?s=40&v=4",
+          "name": "mpollmeier",
+          "url": "https://github.com/mpollmeier"
         }
       ]
     },
@@ -508,70 +545,6 @@
       ]
     },
     {
-      "title": "joernio/joern",
-      "url": "https://github.com/joernio/joern",
-      "description": "Open-source code analysis platform for C/C++/Java/Binary/Javascript/Python/Kotlin based on code property graphs. Discord https://discord.gg/vv4MH284Hc",
-      "language": "Scala",
-      "languageColor": "#c22d40",
-      "stars": "3,732",
-      "forks": "484",
-      "addStars": "69",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1417198?s=40&v=4",
-          "name": "max-leuthaeuser",
-          "url": "https://github.com/max-leuthaeuser"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1379115?s=40&v=4",
-          "name": "fabsx00",
-          "url": "https://github.com/fabsx00"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/3519109?s=40&v=4",
-          "name": "xavierpinho",
-          "url": "https://github.com/xavierpinho"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/497951?s=40&v=4",
-          "name": "ursachec",
-          "url": "https://github.com/ursachec"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/506752?s=40&v=4",
-          "name": "mpollmeier",
-          "url": "https://github.com/mpollmeier"
-        }
-      ]
-    },
-    {
-      "title": "chipsalliance/chisel",
-      "url": "https://github.com/chipsalliance/chisel",
-      "description": "Chisel: A Modern Hardware Design Language",
-      "language": "Scala",
-      "languageColor": "#c22d40",
-      "stars": "4,862",
-      "forks": "670",
-      "addStars": "23",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/8584418?s=40&v=4",
-          "name": "jackkoenig",
-          "url": "https://github.com/jackkoenig"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1018530?s=40&v=4",
-          "name": "seldridge",
-          "url": "https://github.com/seldridge"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/6845888?s=40&v=4",
-          "name": "ucbjrl",
-          "url": "https://github.com/ucbjrl"
-        }
-      ]
-    },
-    {
       "title": "gatling/gatling",
       "url": "https://github.com/gatling/gatling",
       "description": "Modern Load Testing as Code",
@@ -604,39 +577,61 @@
       ]
     },
     {
-      "title": "lampepfl/atc",
-      "url": "https://github.com/lampepfl/atc",
-      "description": "A Safe Agent With Tracked Capabilities",
+      "title": "chipsalliance/chisel",
+      "url": "https://github.com/chipsalliance/chisel",
+      "description": "Chisel: A Modern Hardware Design Language",
       "language": "Scala",
       "languageColor": "#c22d40",
-      "stars": "65",
-      "forks": "10",
-      "addStars": "24",
+      "stars": "4,862",
+      "forks": "670",
+      "addStars": "23",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/8036790?s=40&v=4",
-          "name": "noti0na1",
-          "url": "https://github.com/noti0na1"
+          "avatar": "https://avatars.githubusercontent.com/u/8584418?s=40&v=4",
+          "name": "jackkoenig",
+          "url": "https://github.com/jackkoenig"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
+          "avatar": "https://avatars.githubusercontent.com/u/1018530?s=40&v=4",
+          "name": "seldridge",
+          "url": "https://github.com/seldridge"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/9061737?s=40&v=4",
-          "name": "natsukagami",
-          "url": "https://github.com/natsukagami"
+          "avatar": "https://avatars.githubusercontent.com/u/6845888?s=40&v=4",
+          "name": "ucbjrl",
+          "url": "https://github.com/ucbjrl"
+        }
+      ]
+    },
+    {
+      "title": "scala-js/scala-js",
+      "url": "https://github.com/scala-js/scala-js",
+      "description": "Scala.js, the Scala to JavaScript compiler",
+      "language": "Scala",
+      "languageColor": "#c22d40",
+      "stars": "4,715",
+      "forks": "405",
+      "addStars": "6",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/535934?s=40&v=4",
+          "name": "sjrd",
+          "url": "https://github.com/sjrd"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/1140496?s=40&v=4",
-          "name": "bracevac",
-          "url": "https://github.com/bracevac"
+          "avatar": "https://avatars.githubusercontent.com/u/1140323?s=40&v=4",
+          "name": "gzm0",
+          "url": "https://github.com/gzm0"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/11204124?s=40&v=4",
-          "name": "Linyxus",
-          "url": "https://github.com/Linyxus"
+          "avatar": "https://avatars.githubusercontent.com/u/3648029?s=40&v=4",
+          "name": "nicolasstucki",
+          "url": "https://github.com/nicolasstucki"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/64685?s=40&v=4",
+          "name": "er1c",
+          "url": "https://github.com/er1c"
         }
       ]
     },
@@ -646,7 +641,7 @@
       "description": "An Agile RISC-V SoC Design Framework with in-order cores, out-of-order cores, accelerators, and more",
       "language": "Scala",
       "languageColor": "#c22d40",
-      "stars": "2,519",
+      "stars": "2,518",
       "forks": "964",
       "addStars": "53",
       "contributors": [

@@ -2,7 +2,7 @@
   "title": "GitHub Verilog Languages Weekly Trending",
   "description": "Weekly Trending of Verilog Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sat, 26 Dec 2026 07:09:34 GMT",
+  "pubDate": "Sat, 26 Dec 2026 13:06:00 GMT",
   "items": [
     {
       "title": "The-OpenROAD-Project/OpenROAD",
@@ -11,7 +11,7 @@
       "language": "Verilog",
       "languageColor": "#b2b7f8",
       "stars": "3,437",
-      "forks": "1,135",
+      "forks": "1,136",
       "addStars": "29",
       "contributors": [
         {
@@ -48,7 +48,7 @@
       "language": "Verilog",
       "languageColor": "#b2b7f8",
       "stars": "3,818",
-      "forks": "693",
+      "forks": "694",
       "addStars": "15",
       "contributors": [
         {
@@ -70,6 +70,43 @@
           "avatar": "https://avatars.githubusercontent.com/u/4000916?s=40&v=4",
           "name": "martinwhitaker",
           "url": "https://github.com/martinwhitaker"
+        }
+      ]
+    },
+    {
+      "title": "The-OpenROAD-Project/OpenROAD-flow-scripts",
+      "url": "https://github.com/The-OpenROAD-Project/OpenROAD-flow-scripts",
+      "description": "OpenROAD's scripts implementing an RTL-to-GDS Flow. Documentation at https://openroad-flow-scripts.readthedocs.io/en/latest/",
+      "language": "Verilog",
+      "languageColor": "#b2b7f8",
+      "stars": "866",
+      "forks": "579",
+      "addStars": "8",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/761514?s=40&v=4",
+          "name": "maliberty",
+          "url": "https://github.com/maliberty"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/9001905?s=40&v=4",
+          "name": "vvbandeira",
+          "url": "https://github.com/vvbandeira"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/2798822?s=40&v=4",
+          "name": "oharboe",
+          "url": "https://github.com/oharboe"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/43450810?s=40&v=4",
+          "name": "eder-matheus",
+          "url": "https://github.com/eder-matheus"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/71403620?s=40&v=4",
+          "name": "ravi-varadarajan",
+          "url": "https://github.com/ravi-varadarajan"
         }
       ]
     },
@@ -111,86 +148,12 @@
       ]
     },
     {
-      "title": "The-OpenROAD-Project/OpenROAD-flow-scripts",
-      "url": "https://github.com/The-OpenROAD-Project/OpenROAD-flow-scripts",
-      "description": "OpenROAD's scripts implementing an RTL-to-GDS Flow. Documentation at https://openroad-flow-scripts.readthedocs.io/en/latest/",
-      "language": "Verilog",
-      "languageColor": "#b2b7f8",
-      "stars": "866",
-      "forks": "578",
-      "addStars": "8",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/761514?s=40&v=4",
-          "name": "maliberty",
-          "url": "https://github.com/maliberty"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/9001905?s=40&v=4",
-          "name": "vvbandeira",
-          "url": "https://github.com/vvbandeira"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/2798822?s=40&v=4",
-          "name": "oharboe",
-          "url": "https://github.com/oharboe"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/43450810?s=40&v=4",
-          "name": "eder-matheus",
-          "url": "https://github.com/eder-matheus"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/71403620?s=40&v=4",
-          "name": "ravi-varadarajan",
-          "url": "https://github.com/ravi-varadarajan"
-        }
-      ]
-    },
-    {
-      "title": "Jondalar/TRX64U-MultiCore",
-      "url": "https://github.com/Jondalar/TRX64U-MultiCore",
-      "description": "TRX64 Ultimate multi-core firmware: one host, swappable cores for the C64 Ultimate / U64 Elite II",
-      "language": "C++",
-      "languageColor": "#f34b7d",
-      "stars": "59",
-      "forks": "13",
-      "addStars": "9",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/682272?s=40&v=4",
-          "name": "Jondalar",
-          "url": "https://github.com/Jondalar"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81668787?s=40&v=4",
-          "name": "OldMan2525",
-          "url": "https://github.com/OldMan2525"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/337837863?s=40&v=4",
-          "name": "Retro-Modern",
-          "url": "https://github.com/Retro-Modern"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/3969147?s=40&v=4",
-          "name": "chrisgleissner",
-          "url": "https://github.com/chrisgleissner"
-        }
-      ]
-    },
-    {
       "title": "FeSens/openTPU",
       "url": "https://github.com/FeSens/openTPU",
       "description": "An open-source AI accelerator, developed by AI: RTL, ISA, simulator, compiler and profiler in one repo. Runs Qwen3, LFM2.5 and Qwen3.5 on a Kintex-7 PCIe card.",
       "language": "Verilog",
       "languageColor": "#b2b7f8",
-      "stars": "1,113",
+      "stars": "1,114",
       "forks": "123",
       "addStars": "20",
       "contributors": [

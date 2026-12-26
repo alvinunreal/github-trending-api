@@ -2,7 +2,7 @@
   "title": "GitHub Ruby Languages Monthly Trending",
   "description": "Monthly Trending of Ruby Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sat, 26 Dec 2026 07:09:34 GMT",
+  "pubDate": "Sat, 26 Dec 2026 13:06:00 GMT",
   "items": [
     {
       "title": "ruby/ruby",
@@ -10,8 +10,8 @@
       "description": "The Ruby Programming Language",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "23,940",
-      "forks": "5,746",
+      "stars": "23,941",
+      "forks": "5,747",
       "addStars": "140",
       "contributors": [
         {
@@ -116,12 +116,49 @@
       ]
     },
     {
+      "title": "spree/spree",
+      "url": "https://github.com/spree/spree",
+      "description": "Open Source Platform for DTC, B2B Commerce, Marketplaces & Omnichannel. REST APIs, TypeScript SDKs, and production-ready Next.js storefront. Self-host it. Own your data. No vendor lock-in. Zero platform fees.",
+      "language": "Ruby",
+      "languageColor": "#701516",
+      "stars": "15,905",
+      "forks": "5,339",
+      "addStars": "76",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/55154?s=40&v=4",
+          "name": "damianlegawiec",
+          "url": "https://github.com/damianlegawiec"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/2687?s=40&v=4",
+          "name": "radar",
+          "url": "https://github.com/radar"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/85518?s=40&v=4",
+          "name": "schof",
+          "url": "https://github.com/schof"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1240766?s=40&v=4",
+          "name": "MatthewKennedy",
+          "url": "https://github.com/MatthewKennedy"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        }
+      ]
+    },
+    {
       "title": "github-linguist/linguist",
       "url": "https://github.com/github-linguist/linguist",
       "description": "Language Savant. If your repository's language is being reported incorrectly, send us a pull request!",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "13,911",
+      "stars": "13,914",
       "forks": "5,586",
       "addStars": "132",
       "contributors": [
@@ -153,49 +190,12 @@
       ]
     },
     {
-      "title": "chatwoot/chatwoot",
-      "url": "https://github.com/chatwoot/chatwoot",
-      "description": "Open-source live-chat, email support, omni-channel desk. An alternative to Intercom, Zendesk, Salesforce Service Cloud etc. 🔥💬",
-      "language": "Ruby",
-      "languageColor": "#701516",
-      "stars": "41,940",
-      "forks": "10,248",
-      "addStars": "1,452",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/73185?s=40&v=4",
-          "name": "sojan-official",
-          "url": "https://github.com/sojan-official"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/2246121?s=40&v=4",
-          "name": "pranavrajs",
-          "url": "https://github.com/pranavrajs"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/64252451?s=40&v=4",
-          "name": "iamsivin",
-          "url": "https://github.com/iamsivin"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/12408980?s=40&v=4",
-          "name": "muhsin-k",
-          "url": "https://github.com/muhsin-k"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/18097732?s=40&v=4",
-          "name": "scmmishra",
-          "url": "https://github.com/scmmishra"
-        }
-      ]
-    },
-    {
       "title": "opf/openproject",
       "url": "https://github.com/opf/openproject",
       "description": "OpenProject is the leading open source project management software for product, project and portfolio management. A powerful Jira alternative with agile planning, issue tracking, roadmaps, Gantt charts, time tracking, collaboration features, and more. Available on premises or in the cloud. ⭐ Star us on GitHub",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "18,591",
+      "stars": "18,596",
       "forks": "4,011",
       "addStars": "869",
       "contributors": [
@@ -227,34 +227,71 @@
       ]
     },
     {
-      "title": "docusealco/docuseal",
-      "url": "https://github.com/docusealco/docuseal",
-      "description": "Open source DocuSign alternative. Create, fill, and sign digital documents ✍️",
+      "title": "dependabot/dependabot-core",
+      "url": "https://github.com/dependabot/dependabot-core",
+      "description": "🤖 Dependabot's core logic for creating update PRs.",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "19,410",
-      "forks": "2,029",
-      "addStars": "287",
+      "stars": "5,925",
+      "forks": "1,653",
+      "addStars": "65",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/5418788?s=40&v=4",
-          "name": "omohokcoj",
-          "url": "https://github.com/omohokcoj"
+          "avatar": "https://avatars.githubusercontent.com/u/1144873?s=40&v=4",
+          "name": "greysteil",
+          "url": "https://github.com/greysteil"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/1176367?s=40&v=4",
-          "name": "AlexBTurchyn",
-          "url": "https://github.com/AlexBTurchyn"
+          "avatar": "https://avatars.githubusercontent.com/u/20165?s=40&v=4",
+          "name": "feelepxyz",
+          "url": "https://github.com/feelepxyz"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/1835561?s=40&v=4",
-          "name": "jbenguira",
-          "url": "https://github.com/jbenguira"
+          "avatar": "https://avatars.githubusercontent.com/u/1358764?s=40&v=4",
+          "name": "JamieMagee",
+          "url": "https://github.com/JamieMagee"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/3957147?s=40&v=4",
-          "name": "imchairmanm",
-          "url": "https://github.com/imchairmanm"
+          "avatar": "https://avatars.githubusercontent.com/u/749864?s=40&v=4",
+          "name": "jurre",
+          "url": "https://github.com/jurre"
+        }
+      ]
+    },
+    {
+      "title": "chatwoot/chatwoot",
+      "url": "https://github.com/chatwoot/chatwoot",
+      "description": "Open-source live-chat, email support, omni-channel desk. An alternative to Intercom, Zendesk, Salesforce Service Cloud etc. 🔥💬",
+      "language": "Ruby",
+      "languageColor": "#701516",
+      "stars": "41,950",
+      "forks": "10,248",
+      "addStars": "1,452",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/73185?s=40&v=4",
+          "name": "sojan-official",
+          "url": "https://github.com/sojan-official"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/2246121?s=40&v=4",
+          "name": "pranavrajs",
+          "url": "https://github.com/pranavrajs"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/64252451?s=40&v=4",
+          "name": "iamsivin",
+          "url": "https://github.com/iamsivin"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/12408980?s=40&v=4",
+          "name": "muhsin-k",
+          "url": "https://github.com/muhsin-k"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/18097732?s=40&v=4",
+          "name": "scmmishra",
+          "url": "https://github.com/scmmishra"
         }
       ]
     },
@@ -264,7 +301,7 @@
       "description": "🚀 The easiest way to automate building and releasing your iOS and Android apps",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "42,706",
+      "stars": "42,707",
       "forks": "6,090",
       "addStars": "219",
       "contributors": [
@@ -292,6 +329,65 @@
           "avatar": "https://avatars.githubusercontent.com/u/2587018?s=40&v=4",
           "name": "ohayon",
           "url": "https://github.com/ohayon"
+        }
+      ]
+    },
+    {
+      "title": "docusealco/docuseal",
+      "url": "https://github.com/docusealco/docuseal",
+      "description": "Open source DocuSign alternative. Create, fill, and sign digital documents ✍️",
+      "language": "Ruby",
+      "languageColor": "#701516",
+      "stars": "19,413",
+      "forks": "2,030",
+      "addStars": "287",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/5418788?s=40&v=4",
+          "name": "omohokcoj",
+          "url": "https://github.com/omohokcoj"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1176367?s=40&v=4",
+          "name": "AlexBTurchyn",
+          "url": "https://github.com/AlexBTurchyn"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1835561?s=40&v=4",
+          "name": "jbenguira",
+          "url": "https://github.com/jbenguira"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/3957147?s=40&v=4",
+          "name": "imchairmanm",
+          "url": "https://github.com/imchairmanm"
+        }
+      ]
+    },
+    {
+      "title": "mastodon/mastodon",
+      "url": "https://github.com/mastodon/mastodon",
+      "description": "Your self-hosted, globally interconnected microblogging community",
+      "language": "Ruby",
+      "languageColor": "#701516",
+      "stars": "50,910",
+      "forks": "7,587",
+      "addStars": "569",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/184731?s=40&v=4",
+          "name": "Gargron",
+          "url": "https://github.com/Gargron"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/384364?s=40&v=4",
+          "name": "ClearlyClaire",
+          "url": "https://github.com/ClearlyClaire"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/225?s=40&v=4",
+          "name": "mjankowski",
+          "url": "https://github.com/mjankowski"
         }
       ]
     },
@@ -365,61 +461,39 @@
       ]
     },
     {
-      "title": "mastodon/mastodon",
-      "url": "https://github.com/mastodon/mastodon",
-      "description": "Your self-hosted, globally interconnected microblogging community",
+      "title": "community/community",
+      "url": "https://github.com/community/community",
+      "description": "Public feedback discussions for: GitHub Mobile, GitHub Discussions, GitHub Codespaces, GitHub Sponsors, GitHub Issues and more!",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "50,901",
-      "forks": "7,585",
-      "addStars": "569",
+      "stars": "9,049",
+      "forks": "4,953",
+      "addStars": "100",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/184731?s=40&v=4",
-          "name": "Gargron",
-          "url": "https://github.com/Gargron"
+          "avatar": "https://avatars.githubusercontent.com/u/92824518?s=40&v=4",
+          "name": "queenofcorgis",
+          "url": "https://github.com/queenofcorgis"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/384364?s=40&v=4",
-          "name": "ClearlyClaire",
-          "url": "https://github.com/ClearlyClaire"
+          "avatar": "https://avatars.githubusercontent.com/u/17725?s=40&v=4",
+          "name": "mgriffin",
+          "url": "https://github.com/mgriffin"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/225?s=40&v=4",
-          "name": "mjankowski",
-          "url": "https://github.com/mjankowski"
-        }
-      ]
-    },
-    {
-      "title": "dependabot/dependabot-core",
-      "url": "https://github.com/dependabot/dependabot-core",
-      "description": "🤖 Dependabot's core logic for creating update PRs.",
-      "language": "Ruby",
-      "languageColor": "#701516",
-      "stars": "5,925",
-      "forks": "1,653",
-      "addStars": "65",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1144873?s=40&v=4",
-          "name": "greysteil",
-          "url": "https://github.com/greysteil"
+          "avatar": "https://avatars.githubusercontent.com/u/4041275?s=40&v=4",
+          "name": "samus-aran",
+          "url": "https://github.com/samus-aran"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/20165?s=40&v=4",
-          "name": "feelepxyz",
-          "url": "https://github.com/feelepxyz"
+          "avatar": "https://avatars.githubusercontent.com/u/98657639?s=40&v=4",
+          "name": "natalierjackson",
+          "url": "https://github.com/natalierjackson"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/1358764?s=40&v=4",
-          "name": "JamieMagee",
-          "url": "https://github.com/JamieMagee"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/749864?s=40&v=4",
-          "name": "jurre",
-          "url": "https://github.com/jurre"
+          "avatar": "https://avatars.githubusercontent.com/u/95834130?s=40&v=4",
+          "name": "Akash1134",
+          "url": "https://github.com/Akash1134"
         }
       ]
     },
@@ -429,7 +503,7 @@
       "description": "Ruby on Rails",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "59,231",
+      "stars": "59,244",
       "forks": "22,387",
       "addStars": "543",
       "contributors": [
@@ -457,33 +531,6 @@
           "avatar": "https://avatars.githubusercontent.com/u/44640?s=40&v=4",
           "name": "byroot",
           "url": "https://github.com/byroot"
-        }
-      ]
-    },
-    {
-      "title": "postalserver/postal",
-      "url": "https://github.com/postalserver/postal",
-      "description": "📮 A fully featured open source mail delivery platform for incoming & outgoing e-mail",
-      "language": "Ruby",
-      "languageColor": "#701516",
-      "stars": "17,043",
-      "forks": "1,353",
-      "addStars": "88",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/4765?s=40&v=4",
-          "name": "adamcooke",
-          "url": "https://github.com/adamcooke"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/9741?s=40&v=4",
-          "name": "catphish",
-          "url": "https://github.com/catphish"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1619102?s=40&v=4",
-          "name": "willpower232",
-          "url": "https://github.com/willpower232"
         }
       ]
     },
@@ -525,76 +572,29 @@
       ]
     },
     {
-      "title": "spree/spree",
-      "url": "https://github.com/spree/spree",
-      "description": "Open Source Platform for DTC, B2B Commerce, Marketplaces & Omnichannel. REST APIs, TypeScript SDKs, and production-ready Next.js storefront. Self-host it. Own your data. No vendor lock-in. Zero platform fees.",
+      "title": "postalserver/postal",
+      "url": "https://github.com/postalserver/postal",
+      "description": "📮 A fully featured open source mail delivery platform for incoming & outgoing e-mail",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "15,904",
-      "forks": "5,340",
-      "addStars": "76",
+      "stars": "17,043",
+      "forks": "1,354",
+      "addStars": "88",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/55154?s=40&v=4",
-          "name": "damianlegawiec",
-          "url": "https://github.com/damianlegawiec"
+          "avatar": "https://avatars.githubusercontent.com/u/4765?s=40&v=4",
+          "name": "adamcooke",
+          "url": "https://github.com/adamcooke"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/2687?s=40&v=4",
-          "name": "radar",
-          "url": "https://github.com/radar"
+          "avatar": "https://avatars.githubusercontent.com/u/9741?s=40&v=4",
+          "name": "catphish",
+          "url": "https://github.com/catphish"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/85518?s=40&v=4",
-          "name": "schof",
-          "url": "https://github.com/schof"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1240766?s=40&v=4",
-          "name": "MatthewKennedy",
-          "url": "https://github.com/MatthewKennedy"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
-        }
-      ]
-    },
-    {
-      "title": "community/community",
-      "url": "https://github.com/community/community",
-      "description": "Public feedback discussions for: GitHub Mobile, GitHub Discussions, GitHub Codespaces, GitHub Sponsors, GitHub Issues and more!",
-      "language": "Ruby",
-      "languageColor": "#701516",
-      "stars": "9,048",
-      "forks": "4,952",
-      "addStars": "100",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/92824518?s=40&v=4",
-          "name": "queenofcorgis",
-          "url": "https://github.com/queenofcorgis"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/17725?s=40&v=4",
-          "name": "mgriffin",
-          "url": "https://github.com/mgriffin"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/4041275?s=40&v=4",
-          "name": "samus-aran",
-          "url": "https://github.com/samus-aran"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/98657639?s=40&v=4",
-          "name": "natalierjackson",
-          "url": "https://github.com/natalierjackson"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/95834130?s=40&v=4",
-          "name": "Akash1134",
-          "url": "https://github.com/Akash1134"
+          "avatar": "https://avatars.githubusercontent.com/u/1619102?s=40&v=4",
+          "name": "willpower232",
+          "url": "https://github.com/willpower232"
         }
       ]
     },
@@ -636,44 +636,12 @@
       ]
     },
     {
-      "title": "huginn/huginn",
-      "url": "https://github.com/huginn/huginn",
-      "description": "Create agents that monitor and act on your behalf. Your agents are standing by!",
-      "language": "Ruby",
-      "languageColor": "#701516",
-      "stars": "50,910",
-      "forks": "4,402",
-      "addStars": "320",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/10236?s=40&v=4",
-          "name": "knu",
-          "url": "https://github.com/knu"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/83835?s=40&v=4",
-          "name": "cantino",
-          "url": "https://github.com/cantino"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/20943?s=40&v=4",
-          "name": "dsander",
-          "url": "https://github.com/dsander"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/382862?s=40&v=4",
-          "name": "albertsun",
-          "url": "https://github.com/albertsun"
-        }
-      ]
-    },
-    {
       "title": "otwcode/otwarchive",
       "url": "https://github.com/otwcode/otwarchive",
       "description": "The Organization for Transformative Works (OTW) - Archive Of Our Own (AO3) Project",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "2,494",
+      "stars": "2,495",
       "forks": "918",
       "addStars": "45",
       "contributors": [
@@ -710,8 +678,8 @@
       "description": "API Documentation Browser",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "39,755",
-      "forks": "2,670",
+      "stars": "39,756",
+      "forks": "2,673",
       "addStars": "130",
       "contributors": [
         {
@@ -737,12 +705,44 @@
       ]
     },
     {
+      "title": "openstreetmap/openstreetmap-website",
+      "url": "https://github.com/openstreetmap/openstreetmap-website",
+      "description": "The Rails application that powers OpenStreetMap",
+      "language": "Ruby",
+      "languageColor": "#701516",
+      "stars": "2,932",
+      "forks": "1,152",
+      "addStars": "41",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/147741?s=40&v=4",
+          "name": "tomhughes",
+          "url": "https://github.com/tomhughes"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/4158490?s=40&v=4",
+          "name": "AntonKhorev",
+          "url": "https://github.com/AntonKhorev"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/360803?s=40&v=4",
+          "name": "gravitystorm",
+          "url": "https://github.com/gravitystorm"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/24829418?s=40&v=4",
+          "name": "translatewiki",
+          "url": "https://github.com/translatewiki"
+        }
+      ]
+    },
+    {
       "title": "zammad/zammad",
       "url": "https://github.com/zammad/zammad",
       "description": "Zammad is a web based open source helpdesk/customer support system.",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "6,231",
+      "stars": "6,234",
       "forks": "1,139",
       "addStars": "99",
       "contributors": [
@@ -774,66 +774,66 @@
       ]
     },
     {
-      "title": "openstreetmap/openstreetmap-website",
-      "url": "https://github.com/openstreetmap/openstreetmap-website",
-      "description": "The Rails application that powers OpenStreetMap",
+      "title": "endoflife-date/endoflife.date",
+      "url": "https://github.com/endoflife-date/endoflife.date",
+      "description": "Informative site with EoL dates of everything",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "2,931",
-      "forks": "1,151",
-      "addStars": "41",
+      "stars": "3,492",
+      "forks": "1,393",
+      "addStars": "38",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/147741?s=40&v=4",
-          "name": "tomhughes",
-          "url": "https://github.com/tomhughes"
+          "avatar": "https://avatars.githubusercontent.com/u/2988912?s=40&v=4",
+          "name": "marcwrobel",
+          "url": "https://github.com/marcwrobel"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/4158490?s=40&v=4",
-          "name": "AntonKhorev",
-          "url": "https://github.com/AntonKhorev"
+          "avatar": "https://avatars.githubusercontent.com/u/112882?s=40&v=4",
+          "name": "usta",
+          "url": "https://github.com/usta"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/360803?s=40&v=4",
-          "name": "gravitystorm",
-          "url": "https://github.com/gravitystorm"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/24829418?s=40&v=4",
-          "name": "translatewiki",
-          "url": "https://github.com/translatewiki"
+          "avatar": "https://avatars.githubusercontent.com/u/13657422?s=40&v=4",
+          "name": "BiNZGi",
+          "url": "https://github.com/BiNZGi"
         }
       ]
     },
     {
-      "title": "Homebrew/brew",
-      "url": "https://github.com/Homebrew/brew",
-      "description": "🍺 The Package Manager for Everywhere",
+      "title": "rubocop/rubocop",
+      "url": "https://github.com/rubocop/rubocop",
+      "description": "A Ruby static code analyzer and formatter, based on the community Ruby style guide.",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "50,641",
-      "forks": "11,477",
-      "addStars": "326",
+      "stars": "12,935",
+      "forks": "3,189",
+      "addStars": "24",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/125011?s=40&v=4",
-          "name": "MikeMcQuaid",
-          "url": "https://github.com/MikeMcQuaid"
+          "avatar": "https://avatars.githubusercontent.com/u/13203?s=40&v=4",
+          "name": "koic",
+          "url": "https://github.com/koic"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/1589480?s=40&v=4",
-          "name": "BrewTestBot",
-          "url": "https://github.com/BrewTestBot"
+          "avatar": "https://avatars.githubusercontent.com/u/103882?s=40&v=4",
+          "name": "bbatsov",
+          "url": "https://github.com/bbatsov"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/1309829?s=40&v=4",
-          "name": "reitermarkus",
-          "url": "https://github.com/reitermarkus"
+          "avatar": "https://avatars.githubusercontent.com/u/336720?s=40&v=4",
+          "name": "jonas054",
+          "url": "https://github.com/jonas054"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/568243?s=40&v=4",
-          "name": "jacknagel",
-          "url": "https://github.com/jacknagel"
+          "avatar": "https://avatars.githubusercontent.com/u/57964?s=40&v=4",
+          "name": "dvandersluis",
+          "url": "https://github.com/dvandersluis"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/5259935?s=40&v=4",
+          "name": "Drenmi",
+          "url": "https://github.com/Drenmi"
         }
       ]
     }

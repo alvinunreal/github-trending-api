@@ -2,16 +2,48 @@
   "title": "GitHub Shell Languages Monthly Trending",
   "description": "Monthly Trending of Shell Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sat, 26 Dec 2026 07:09:34 GMT",
+  "pubDate": "Sat, 26 Dec 2026 13:06:00 GMT",
   "items": [
+    {
+      "title": "wondelai/skills",
+      "url": "https://github.com/wondelai/skills",
+      "description": "Solve business, design and code problems with the methods of well-known books. 67 agent skills, 14 of them guided projects, for Claude, ChatGPT, Codex, Gemini, Grok, Cursor, Copilot and other AI agents.",
+      "language": "Shell",
+      "languageColor": "#89e051",
+      "stars": "4,064",
+      "forks": "396",
+      "addStars": "1,155",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/8319586?s=40&v=4",
+          "name": "mjaskolski",
+          "url": "https://github.com/mjaskolski"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1169752?s=40&v=4",
+          "name": "igorcosta",
+          "url": "https://github.com/igorcosta"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/25005217?s=40&v=4",
+          "name": "maximebrmd",
+          "url": "https://github.com/maximebrmd"
+        }
+      ]
+    },
     {
       "title": "obra/superpowers",
       "url": "https://github.com/obra/superpowers",
       "description": "An agentic skills framework & software development methodology that works.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "343,809",
-      "forks": "30,444",
+      "stars": "343,944",
+      "forks": "30,460",
       "addStars": "19,570",
       "contributors": [
         {
@@ -47,7 +79,7 @@
       "description": "OSINT & recon toolkit // 100+ tools, one-command installer, SOCMINT, GEOINT, network recon, dark web, forensics & more.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "4,844",
+      "stars": "4,846",
       "forks": "793",
       "addStars": "810",
       "contributors": [
@@ -79,8 +111,8 @@
       "description": "A complete AI agency at your fingertips - From frontend wizards to Reddit community ninjas, from whimsy injectors to reality checkers. Each agent is a specialized expert with personality, processes, and proven deliverables.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "178,130",
-      "forks": "29,150",
+      "stars": "178,175",
+      "forks": "29,157",
       "addStars": "8,330",
       "contributors": [
         {
@@ -111,12 +143,44 @@
       ]
     },
     {
+      "title": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "language": "Shell",
+      "languageColor": "#89e051",
+      "stars": "357,806",
+      "forks": "30,282",
+      "addStars": "25,786",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/28293365?s=40&v=4",
+          "name": "mattpocock",
+          "url": "https://github.com/mattpocock"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/86834?s=40&v=4",
+          "name": "joelhooks",
+          "url": "https://github.com/joelhooks"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/39256258?s=40&v=4",
+          "name": "gabimoncha",
+          "url": "https://github.com/gabimoncha"
+        }
+      ]
+    },
+    {
       "title": "cloudflare/skills",
       "url": "https://github.com/cloudflare/skills",
       "description": "Skills for teaching agents how to build on Cloudflare.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "3,786",
+      "stars": "3,789",
       "forks": "403",
       "addStars": "342",
       "contributors": [
@@ -148,19 +212,24 @@
       ]
     },
     {
-      "title": "mattpocock/skills",
-      "url": "https://github.com/mattpocock/skills",
-      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "title": "VoltAgent/awesome-claude-code-subagents",
+      "url": "https://github.com/VoltAgent/awesome-claude-code-subagents",
+      "description": "A collection of 100+ specialized Claude Code subagents covering a wide range of development use cases",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "357,660",
-      "forks": "30,270",
-      "addStars": "25,786",
+      "stars": "27,530",
+      "forks": "3,162",
+      "addStars": "811",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/28293365?s=40&v=4",
-          "name": "mattpocock",
-          "url": "https://github.com/mattpocock"
+          "avatar": "https://avatars.githubusercontent.com/u/18739364?s=40&v=4",
+          "name": "necatiozmen",
+          "url": "https://github.com/necatiozmen"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/19314501?s=40&v=4",
+          "name": "laywill",
+          "url": "https://github.com/laywill"
         },
         {
           "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
@@ -168,14 +237,14 @@
           "url": "https://github.com/claude"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/86834?s=40&v=4",
-          "name": "joelhooks",
-          "url": "https://github.com/joelhooks"
+          "avatar": "https://avatars.githubusercontent.com/u/36271369?s=40&v=4",
+          "name": "neztach",
+          "url": "https://github.com/neztach"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/39256258?s=40&v=4",
-          "name": "gabimoncha",
-          "url": "https://github.com/gabimoncha"
+          "avatar": "https://avatars.githubusercontent.com/u/1138591?s=40&v=4",
+          "name": "rajgurung",
+          "url": "https://github.com/rajgurung"
         }
       ]
     },
@@ -212,7 +281,7 @@
       "description": "Planning with Files (PWF) is a Markdown planning skill for AI coding agents. Resume work after a context reset, keep parallel tasks separate and record what was tested. Works with Claude Code, Codex, Cursor, OpenCode, GitHub Copilot, Hermes Agent and Pi.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "28,802",
+      "stars": "28,806",
       "forks": "2,373",
       "addStars": "652",
       "contributors": [
@@ -244,39 +313,71 @@
       ]
     },
     {
-      "title": "VoltAgent/awesome-claude-code-subagents",
-      "url": "https://github.com/VoltAgent/awesome-claude-code-subagents",
-      "description": "A collection of 100+ specialized Claude Code subagents covering a wide range of development use cases",
+      "title": "termux/termux-packages",
+      "url": "https://github.com/termux/termux-packages",
+      "description": "A package build system for Termux.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "27,528",
-      "forks": "3,161",
-      "addStars": "811",
+      "stars": "17,679",
+      "forks": "4,666",
+      "addStars": "264",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/18739364?s=40&v=4",
-          "name": "necatiozmen",
-          "url": "https://github.com/necatiozmen"
+          "avatar": "https://avatars.githubusercontent.com/u/99250145?s=40&v=4",
+          "name": "termuxbot2",
+          "url": "https://github.com/termuxbot2"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/19314501?s=40&v=4",
-          "name": "laywill",
-          "url": "https://github.com/laywill"
+          "avatar": "https://avatars.githubusercontent.com/u/277251?s=40&v=4",
+          "name": "fornwall",
+          "url": "https://github.com/fornwall"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
+          "avatar": "https://avatars.githubusercontent.com/u/69125751?s=40&v=4",
+          "name": "xtkoba",
+          "url": "https://github.com/xtkoba"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/36271369?s=40&v=4",
-          "name": "neztach",
-          "url": "https://github.com/neztach"
+          "avatar": "https://avatars.githubusercontent.com/u/9674930?s=40&v=4",
+          "name": "twaik",
+          "url": "https://github.com/twaik"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/1138591?s=40&v=4",
-          "name": "rajgurung",
-          "url": "https://github.com/rajgurung"
+          "avatar": "https://avatars.githubusercontent.com/u/31443074?s=40&v=4",
+          "name": "Biswa96",
+          "url": "https://github.com/Biswa96"
+        }
+      ]
+    },
+    {
+      "title": "hq450/fancyss",
+      "url": "https://github.com/hq450/fancyss",
+      "description": "fancyss is a project providing tools to across the GFW on asuswrt/merlin based router.",
+      "language": "Shell",
+      "languageColor": "#89e051",
+      "stars": "13,911",
+      "forks": "3,238",
+      "addStars": "114",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/42712715?s=40&v=4",
+          "name": "hq450",
+          "url": "https://github.com/hq450"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/104514325?s=40&v=4",
+          "name": "piangere",
+          "url": "https://github.com/piangere"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/35466227?s=40&v=4",
+          "name": "sqliuchang",
+          "url": "https://github.com/sqliuchang"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/4454469?s=40&v=4",
+          "name": "Xiaoyang-Huang",
+          "url": "https://github.com/Xiaoyang-Huang"
         }
       ]
     },
@@ -286,7 +387,7 @@
       "description": "Agent Skills for optimizing web quality based on Lighthouse and Core Web Vitals.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "3,372",
+      "stars": "3,374",
       "forks": "286",
       "addStars": "248",
       "contributors": [
@@ -313,71 +414,12 @@
       ]
     },
     {
-      "title": "Dammyjay93/interface-design",
-      "url": "https://github.com/Dammyjay93/interface-design",
-      "description": "Design engineering for Claude Code. Craft, memory, and enforcement for consistent UI.",
-      "language": "Shell",
-      "languageColor": "#89e051",
-      "stars": "6,257",
-      "forks": "402",
-      "addStars": "234",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/86404480?s=40&v=4",
-          "name": "Dammyjay93",
-          "url": "https://github.com/Dammyjay93"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
-        }
-      ]
-    },
-    {
-      "title": "linuxkid473/gbos-x86",
-      "url": "https://github.com/linuxkid473/gbos-x86",
-      "description": "gbOS86: Googlebook OS on ordinary Intel laptops (6th gen+): CPU-instruction emulation, patched libs, boot-time hardware detection, live/installer USB.",
-      "language": "Shell",
-      "languageColor": "#89e051",
-      "stars": "399",
-      "forks": "95",
-      "addStars": "154",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/207131026?s=40&v=4",
-          "name": "linuxkid473",
-          "url": "https://github.com/linuxkid473"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/186974450?s=40&v=4",
-          "name": "RayTrunk",
-          "url": "https://github.com/RayTrunk"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/43621438?s=40&v=4",
-          "name": "vthonte",
-          "url": "https://github.com/vthonte"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1327988?s=40&v=4",
-          "name": "kesali",
-          "url": "https://github.com/kesali"
-        }
-      ]
-    },
-    {
       "title": "jqssun/android-titanium-browser",
       "url": "https://github.com/jqssun/android-titanium-browser",
       "description": "Secure open-source Android browser with support for extensions",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "3,544",
+      "stars": "3,546",
       "forks": "234",
       "addStars": "289",
       "contributors": [
@@ -404,39 +446,12 @@
       ]
     },
     {
-      "title": "a2aproject/A2A",
-      "url": "https://github.com/a2aproject/A2A",
-      "description": "Agent2Agent (A2A) is an open protocol enabling communication and interoperability between opaque agentic applications.",
-      "language": "Shell",
-      "languageColor": "#89e051",
-      "stars": "27,080",
-      "forks": "2,780",
-      "addStars": "425",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/13262395?s=40&v=4",
-          "name": "holtskinner",
-          "url": "https://github.com/holtskinner"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/203041561?s=40&v=4",
-          "name": "DJ-os",
-          "url": "https://github.com/DJ-os"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/203023368?s=40&v=4",
-          "name": "kthota-g",
-          "url": "https://github.com/kthota-g"
-        }
-      ]
-    },
-    {
       "title": "InfinityLoop1308/PipePipe",
       "url": "https://github.com/InfinityLoop1308/PipePipe",
       "description": "An open-source Android streaming client for YouTube, BiliBili, NicoNico and more, with powerful customization, content filtering and plugin support.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "7,562",
+      "stars": "7,563",
       "forks": "295",
       "addStars": "293",
       "contributors": [
@@ -468,76 +483,51 @@
       ]
     },
     {
-      "title": "open-saas-directory/awesome-native-macosx-apps",
-      "url": "https://github.com/open-saas-directory/awesome-native-macosx-apps",
-      "description": "Discover the best mac apps",
+      "title": "Dammyjay93/interface-design",
+      "url": "https://github.com/Dammyjay93/interface-design",
+      "description": "Design engineering for Claude Code. Craft, memory, and enforcement for consistent UI.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "2,972",
-      "forks": "383",
-      "addStars": "1,278",
+      "stars": "6,258",
+      "forks": "402",
+      "addStars": "234",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/1856478?s=40&v=4",
-          "name": "mohsenk",
-          "url": "https://github.com/mohsenk"
+          "avatar": "https://avatars.githubusercontent.com/u/86404480?s=40&v=4",
+          "name": "Dammyjay93",
+          "url": "https://github.com/Dammyjay93"
         },
         {
           "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
           "name": "claude",
           "url": "https://github.com/claude"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1445836?s=40&v=4",
-          "name": "missaq",
-          "url": "https://github.com/missaq"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/9362970?s=40&v=4",
-          "name": "LocNguyenHuu",
-          "url": "https://github.com/LocNguyenHuu"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/19961621?s=40&v=4",
-          "name": "MikeStavr",
-          "url": "https://github.com/MikeStavr"
         }
       ]
     },
     {
-      "title": "HQarroum/docker-android",
-      "url": "https://github.com/HQarroum/docker-android",
-      "description": "🤖 A minimal and customizable Docker image running the Android emulator as a service.",
+      "title": "a2aproject/A2A",
+      "url": "https://github.com/a2aproject/A2A",
+      "description": "Agent2Agent (A2A) is an open protocol enabling communication and interoperability between opaque agentic applications.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "8,033",
-      "forks": "642",
-      "addStars": "581",
+      "stars": "27,084",
+      "forks": "2,782",
+      "addStars": "425",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/1384633?s=40&v=4",
-          "name": "HQarroum",
-          "url": "https://github.com/HQarroum"
+          "avatar": "https://avatars.githubusercontent.com/u/13262395?s=40&v=4",
+          "name": "holtskinner",
+          "url": "https://github.com/holtskinner"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/207796?s=40&v=4",
-          "name": "twocolors",
-          "url": "https://github.com/twocolors"
+          "avatar": "https://avatars.githubusercontent.com/u/203041561?s=40&v=4",
+          "name": "DJ-os",
+          "url": "https://github.com/DJ-os"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/68617740?s=40&v=4",
-          "name": "ia74",
-          "url": "https://github.com/ia74"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/534840?s=40&v=4",
-          "name": "heralight",
-          "url": "https://github.com/heralight"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/2425577?s=40&v=4",
-          "name": "individual-it",
-          "url": "https://github.com/individual-it"
+          "avatar": "https://avatars.githubusercontent.com/u/203023368?s=40&v=4",
+          "name": "kthota-g",
+          "url": "https://github.com/kthota-g"
         }
       ]
     }
