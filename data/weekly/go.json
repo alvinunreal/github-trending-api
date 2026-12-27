@@ -2,7 +2,7 @@
   "title": "GitHub Go Languages Weekly Trending",
   "description": "Weekly Trending of Go Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sun, 27 Dec 2026 01:05:58 GMT",
+  "pubDate": "Sun, 27 Dec 2026 07:09:16 GMT",
   "items": [
     {
       "title": "HuskerMinion/techo5",
@@ -10,8 +10,8 @@
       "description": "Open firmware for Amazon Echo Shows, the Echo Spot and other smart displays: Alpine Linux instead of Fire OS, no Alexa. A local Home Assistant voice satellite with its own touch screen, on-device wake word and signed A/B updates.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "2,308",
-      "forks": "259",
+      "stars": "2,318",
+      "forks": "262",
       "addStars": "1,029",
       "contributors": [
         {
@@ -47,8 +47,8 @@
       "description": "Production-Grade Container Scheduling and Management",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "127,922",
-      "forks": "44,613",
+      "stars": "127,930",
+      "forks": "44,615",
       "addStars": "276",
       "contributors": [
         {
@@ -79,8 +79,8 @@
       "description": "The world’s fastest framework for building websites.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "91,072",
-      "forks": "8,496",
+      "stars": "91,077",
+      "forks": "8,495",
       "addStars": "308",
       "contributors": [
         {
@@ -106,13 +106,50 @@
       ]
     },
     {
+      "title": "margbug01/OpenBar",
+      "url": "https://github.com/margbug01/OpenBar",
+      "description": "OpenBar — The best open-source native TradingView alternative for Windows & macOS. Built with Go + MyGo (no Electron, login, or API key): crypto, CME futures, forex & stocks, Pine Script v5/v6, 41 layouts, price alerts & bar replay.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": "1,029",
+      "forks": "194",
+      "addStars": "497",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/243919927?s=40&v=4",
+          "name": "margbug01-cyber",
+          "url": "https://github.com/margbug01-cyber"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/19485237?s=40&v=4",
+          "name": "zhegeshijiehuiyouai",
+          "url": "https://github.com/zhegeshijiehuiyouai"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/130819525?s=40&v=4",
+          "name": "margbug01",
+          "url": "https://github.com/margbug01"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/90443993?s=40&v=4",
+          "name": "helloktity",
+          "url": "https://github.com/helloktity"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        }
+      ]
+    },
+    {
       "title": "skydive-project/skydive",
       "url": "https://github.com/skydive-project/skydive",
       "description": "An open source real-time network topology and protocols analyzer",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "3,342",
-      "forks": "500",
+      "stars": "3,348",
+      "forks": "501",
       "addStars": "218",
       "contributors": [
         {
@@ -180,8 +217,8 @@
       "description": "把腾讯WorkBuddy账号变成 OpenAI 兼容 API 的多账号网关，同时自动完成任务中心全部任务，附 Web 管理面板（账号池可视化 / 积分任务 / 配置热更新）。基于 Sliverkiss/workbuddy2api 的增强分支",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "2,401",
-      "forks": "577",
+      "stars": "2,409",
+      "forks": "581",
       "addStars": "347",
       "contributors": [
         {
@@ -212,7 +249,7 @@
       "description": "Distributed reliable key-value store for the most critical data of a distributed system",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "52,875",
+      "stars": "52,878",
       "forks": "10,710",
       "addStars": "121",
       "contributors": [
@@ -249,8 +286,8 @@
       "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "191,526",
-      "forks": "19,916",
+      "stars": "191,552",
+      "forks": "19,921",
       "addStars": "926",
       "contributors": [
         {
@@ -286,8 +323,8 @@
       "description": "The Cloud Native Application Proxy",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "66,197",
-      "forks": "6,433",
+      "stars": "66,200",
+      "forks": "6,434",
       "addStars": "181",
       "contributors": [
         {
@@ -323,7 +360,7 @@
       "description": "Terraform enables you to safely and predictably create, change, and improve infrastructure. It is a source-available tool that codifies APIs into declarative configuration files that can be shared amongst team members, treated as code, edited, reviewed, and versioned.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "50,640",
+      "stars": "50,642",
       "forks": "10,608",
       "addStars": "153",
       "contributors": [
@@ -360,7 +397,7 @@
       "description": "CockroachDB — the cloud native, distributed SQL database designed for high availability, effortless scale, and control over data placement.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "32,752",
+      "stars": "32,751",
       "forks": "4,210",
       "addStars": "74",
       "contributors": [
@@ -398,7 +435,7 @@
       "language": "Go",
       "languageColor": "#00ADD8",
       "stars": "38,642",
-      "forks": "8,527",
+      "forks": "8,529",
       "addStars": "46",
       "contributors": [
         {
@@ -435,7 +472,7 @@
       "language": "Go",
       "languageColor": "#00ADD8",
       "stars": "23,594",
-      "forks": "3,423",
+      "forks": "3,422",
       "addStars": "66",
       "contributors": [
         {
@@ -493,50 +530,13 @@
       ]
     },
     {
-      "title": "Christ9038/Ydisks-Xianyu-Helper",
-      "url": "https://github.com/Christ9038/Ydisks-Xianyu-Helper",
-      "description": "闲鱼多账号自动发货、消息回复系统——基于 Go 与 React 构建",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": "3,181",
-      "forks": "789",
-      "addStars": "439",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/3616298?s=40&v=4",
-          "name": "Christ9038",
-          "url": "https://github.com/Christ9038"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/36239496?s=40&v=4",
-          "name": "tianhuanyun",
-          "url": "https://github.com/tianhuanyun"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/240128?s=40&v=4",
-          "name": "v2camp",
-          "url": "https://github.com/v2camp"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/102885173?s=40&v=4",
-          "name": "Liu8Can",
-          "url": "https://github.com/Liu8Can"
-        }
-      ]
-    },
-    {
       "title": "rclone/rclone",
       "url": "https://github.com/rclone/rclone",
       "description": "\"rsync for cloud storage\" - Google Drive, S3, Dropbox, Backblaze B2, One Drive, Swift, Hubic, Wasabi, Google Cloud Storage, Azure Blob, Azure Files, Yandex Files",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "61,983",
-      "forks": "5,955",
+      "stars": "61,987",
+      "forks": "5,957",
       "addStars": "193",
       "contributors": [
         {
@@ -572,7 +572,7 @@
       "description": "An open and reliable container runtime",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "21,662",
+      "stars": "21,661",
       "forks": "4,313",
       "addStars": "63",
       "contributors": [
@@ -609,8 +609,8 @@
       "description": "Gin is a high-performance HTTP web framework written in Go. It provides a Martini-like API but with significantly better performance—up to 40 times faster—thanks to httprouter. Gin is designed for building REST APIs, web applications, and microservices.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "89,850",
-      "forks": "8,907",
+      "stars": "89,853",
+      "forks": "8,908",
       "addStars": "134",
       "contributors": [
         {
@@ -641,8 +641,8 @@
       "description": "Open Source Continuous File Synchronization",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "92,196",
-      "forks": "5,727",
+      "stars": "92,208",
+      "forks": "5,728",
       "addStars": "377",
       "contributors": [
         {
@@ -678,8 +678,8 @@
       "description": "The Go programming language",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "138,626",
-      "forks": "19,608",
+      "stars": "138,633",
+      "forks": "19,610",
       "addStars": "412",
       "contributors": [
         {
@@ -715,7 +715,7 @@
       "description": "GOWA - WhatsApp REST API with support for UI, Voice & Video Call, Webhooks, Multi Account, MCP, and Chatwoot. Built with Golang for efficient memory use.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "5,360",
+      "stars": "5,365",
       "forks": "1,311",
       "addStars": "90",
       "contributors": [
@@ -752,7 +752,7 @@
       "description": "Git with a cup of tea! Painless self-hosted all-in-one software development service, including Git hosting, code review, team collaboration, package registry and CI/CD",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "59,860",
+      "stars": "59,866",
       "forks": "7,587",
       "addStars": "169",
       "contributors": [

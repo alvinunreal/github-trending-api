@@ -2,7 +2,7 @@
   "title": "GitHub Rust Languages Weekly Trending",
   "description": "Weekly Trending of Rust Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sun, 27 Dec 2026 01:05:58 GMT",
+  "pubDate": "Sun, 27 Dec 2026 07:09:16 GMT",
   "items": [
     {
       "title": "fastrepl/anarlog",
@@ -10,8 +10,8 @@
       "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "14,669",
-      "forks": "1,077",
+      "stars": "14,726",
+      "forks": "1,079",
       "addStars": "3,827",
       "contributors": [
         {
@@ -42,8 +42,8 @@
       "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "38,706",
-      "forks": "1,257",
+      "stars": "39,051",
+      "forks": "1,266",
       "addStars": "11,333",
       "contributors": [
         {
@@ -79,8 +79,8 @@
       "description": "Rune: Native UI framework",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "14,852",
-      "forks": "694",
+      "stars": "14,912",
+      "forks": "700",
       "addStars": "2,262",
       "contributors": [
         {
@@ -111,8 +111,8 @@
       "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "24,145",
-      "forks": "2,818",
+      "stars": "24,157",
+      "forks": "2,821",
       "addStars": "1,500",
       "contributors": [
         {
@@ -143,7 +143,7 @@
       "description": "OP Studio (formerly OpenPencil) is an open-source AI-native editor for vector design, prototypes and editable 3D scenes. Built with Rust and Jian, with a built-in MCP server and GLB export.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "8,088",
+      "stars": "8,098",
       "forks": "699",
       "addStars": "426",
       "contributors": [
@@ -180,7 +180,7 @@
       "description": "Empowering everyone to build reliable and efficient software.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "122,208",
+      "stars": "122,227",
       "forks": "16,249",
       "addStars": "675",
       "contributors": [
@@ -217,7 +217,7 @@
       "description": "A fast, free and open-source GIS in pure Rust.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "3,714",
+      "stars": "3,718",
       "forks": "576",
       "addStars": "341",
       "contributors": [
@@ -254,8 +254,8 @@
       "description": "A secure Python sandbox, written in Rust, for code written by AI.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "10,391",
-      "forks": "621",
+      "stars": "10,408",
+      "forks": "625",
       "addStars": "1,027",
       "contributors": [
         {
@@ -291,8 +291,8 @@
       "description": "Incredibly fast JavaScript runtime, bundler, test runner, and package manager – all in one",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "97,571",
-      "forks": "5,300",
+      "stars": "97,576",
+      "forks": "5,301",
       "addStars": "343",
       "contributors": [
         {
@@ -323,8 +323,8 @@
       "description": "The open source coding agent.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "236,633",
-      "forks": "32,763",
+      "stars": "236,687",
+      "forks": "32,772",
       "addStars": "2,323",
       "contributors": [
         {
@@ -355,8 +355,8 @@
       "description": "Production-grade Rust-native trading engine with deterministic event-driven architecture",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "32,872",
-      "forks": "4,583",
+      "stars": "32,880",
+      "forks": "4,586",
       "addStars": "417",
       "contributors": [
         {
@@ -392,8 +392,8 @@
       "description": "π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "110,518",
-      "forks": "14,221",
+      "stars": "110,531",
+      "forks": "14,224",
       "addStars": "2,857",
       "contributors": [
         {
@@ -424,8 +424,8 @@
       "description": "Free, open-source Chromium browser with Arc's sidebar, Dia's polish, uBlock Origin, and a CLI for your own agents. Mac, Windows, Linux, iOS & Android.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "6,117",
-      "forks": "761",
+      "stars": "6,140",
+      "forks": "764",
       "addStars": "1,250",
       "contributors": [
         {
@@ -461,8 +461,8 @@
       "description": "A free, open-source Stardock Fences alternative for Windows 11 and 10. Glass fences, live folders, tabs, Peek. Rust, a few MB of RAM at rest, 11 languages, portable.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "2,117",
-      "forks": "136",
+      "stars": "2,130",
+      "forks": "138",
       "addStars": "634",
       "contributors": [
         {
@@ -493,13 +493,45 @@
       ]
     },
     {
+      "title": "fabio-rovai/open-ontologies",
+      "url": "https://github.com/fabio-rovai/open-ontologies",
+      "description": "Plan, apply and roll back changes to a production ontology, with a blast radius report and a proof an auditor can re-check.",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": "3,590",
+      "forks": "408",
+      "addStars": "324",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/146086869?s=40&v=4",
+          "name": "fabio-rovai",
+          "url": "https://github.com/fabio-rovai"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/47457359?s=40&v=4",
+          "name": "rudycelekli",
+          "url": "https://github.com/rudycelekli"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/237984?s=40&v=4",
+          "name": "MatthewYe",
+          "url": "https://github.com/MatthewYe"
+        }
+      ]
+    },
+    {
       "title": "grapedjuice/aeri",
       "url": "https://github.com/grapedjuice/aeri",
       "description": "Fast, native YouTube Music desktop app for Windows, macOS and Linux, built in Rust. No Electron, synced karaoke lyrics, 30 themes.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "6,666",
-      "forks": "593",
+      "stars": "6,693",
+      "forks": "595",
       "addStars": "1,421",
       "contributors": [
         {
