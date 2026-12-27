@@ -2,8 +2,45 @@
   "title": "GitHub Fortran Languages Weekly Trending",
   "description": "Weekly Trending of Fortran Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sun, 27 Dec 2026 07:09:16 GMT",
+  "pubDate": "Sun, 27 Dec 2026 13:05:58 GMT",
   "items": [
+    {
+      "title": "cp2k/cp2k",
+      "url": "https://github.com/cp2k/cp2k",
+      "description": "Quantum chemistry and solid state physics software package",
+      "language": "Fortran",
+      "languageColor": "#4d41b1",
+      "stars": "1,267",
+      "forks": "538",
+      "addStars": "4",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/4202567?s=40&v=4",
+          "name": "vondele",
+          "url": "https://github.com/vondele"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/10218869?s=40&v=4",
+          "name": "mkrack",
+          "url": "https://github.com/mkrack"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/241771?s=40&v=4",
+          "name": "oschuett",
+          "url": "https://github.com/oschuett"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/25837887?s=40&v=4",
+          "name": "tlaino",
+          "url": "https://github.com/tlaino"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/16081490?s=40&v=4",
+          "name": "juerghutter",
+          "url": "https://github.com/juerghutter"
+        }
+      ]
+    },
     {
       "title": "E3SM-Project/E3SM",
       "url": "https://github.com/E3SM-Project/E3SM",
@@ -38,43 +75,6 @@
           "avatar": "https://avatars.githubusercontent.com/u/9679059?s=40&v=4",
           "name": "whannah1",
           "url": "https://github.com/whannah1"
-        }
-      ]
-    },
-    {
-      "title": "cp2k/cp2k",
-      "url": "https://github.com/cp2k/cp2k",
-      "description": "Quantum chemistry and solid state physics software package",
-      "language": "Fortran",
-      "languageColor": "#4d41b1",
-      "stars": "1,266",
-      "forks": "538",
-      "addStars": "4",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/4202567?s=40&v=4",
-          "name": "vondele",
-          "url": "https://github.com/vondele"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/10218869?s=40&v=4",
-          "name": "mkrack",
-          "url": "https://github.com/mkrack"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/241771?s=40&v=4",
-          "name": "oschuett",
-          "url": "https://github.com/oschuett"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/25837887?s=40&v=4",
-          "name": "tlaino",
-          "url": "https://github.com/tlaino"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/16081490?s=40&v=4",
-          "name": "juerghutter",
-          "url": "https://github.com/juerghutter"
         }
       ]
     },
@@ -153,6 +153,38 @@
       ]
     },
     {
+      "title": "Dhondtguido/CalculiX",
+      "url": "https://github.com/Dhondtguido/CalculiX",
+      "description": "This repository contains the source files of CalculiX, a three-dimensional Finite Element Program (www.calculix.de).",
+      "language": "Fortran",
+      "languageColor": "#4d41b1",
+      "stars": "296",
+      "forks": "106",
+      "addStars": "29",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/68735580?s=40&v=4",
+          "name": "Dhondtguido",
+          "url": "https://github.com/Dhondtguido"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/182506271?s=40&v=4",
+          "name": "cwoelf",
+          "url": "https://github.com/cwoelf"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/18310164?s=40&v=4",
+          "name": "Durbul",
+          "url": "https://github.com/Durbul"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/58652596?s=40&v=4",
+          "name": "Kabbone",
+          "url": "https://github.com/Kabbone"
+        }
+      ]
+    },
+    {
       "title": "OpenFAST/openfast",
       "url": "https://github.com/OpenFAST/openfast",
       "description": "Main repository for the NLR-supported OpenFAST whole-turbine and FAST.Farm wind farm simulation codes.",
@@ -186,38 +218,6 @@
           "avatar": "https://avatars.githubusercontent.com/u/1318316?s=40&v=4",
           "name": "ebranlard",
           "url": "https://github.com/ebranlard"
-        }
-      ]
-    },
-    {
-      "title": "Dhondtguido/CalculiX",
-      "url": "https://github.com/Dhondtguido/CalculiX",
-      "description": "This repository contains the source files of CalculiX, a three-dimensional Finite Element Program (www.calculix.de).",
-      "language": "Fortran",
-      "languageColor": "#4d41b1",
-      "stars": "296",
-      "forks": "106",
-      "addStars": "29",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/68735580?s=40&v=4",
-          "name": "Dhondtguido",
-          "url": "https://github.com/Dhondtguido"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/182506271?s=40&v=4",
-          "name": "cwoelf",
-          "url": "https://github.com/cwoelf"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/18310164?s=40&v=4",
-          "name": "Durbul",
-          "url": "https://github.com/Durbul"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/58652596?s=40&v=4",
-          "name": "Kabbone",
-          "url": "https://github.com/Kabbone"
         }
       ]
     },
@@ -259,43 +259,6 @@
       ]
     },
     {
-      "title": "MCSclimate/MCT",
-      "url": "https://github.com/MCSclimate/MCT",
-      "description": "Model Coupling Tookit",
-      "language": "Fortran",
-      "languageColor": "#4d41b1",
-      "stars": "53",
-      "forks": "21",
-      "addStars": "0",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/947068?s=40&v=4",
-          "name": "rljacob",
-          "url": "https://github.com/rljacob"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1740206?s=40&v=4",
-          "name": "quantheory",
-          "url": "https://github.com/quantheory"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/6126104?s=40&v=4",
-          "name": "jedwards4b",
-          "url": "https://github.com/jedwards4b"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/5412?s=40&v=4",
-          "name": "steder",
-          "url": "https://github.com/steder"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/13952101?s=40&v=4",
-          "name": "Katetc",
-          "url": "https://github.com/Katetc"
-        }
-      ]
-    },
-    {
       "title": "ElmerCSC/elmerfem",
       "url": "https://github.com/ElmerCSC/elmerfem",
       "description": "Official git repository of Elmer FEM software",
@@ -333,39 +296,76 @@
       ]
     },
     {
-      "title": "NGEET/fates",
-      "url": "https://github.com/NGEET/fates",
-      "description": "repository for the Functionally Assembled Terrestrial Ecosystem Simulator (FATES)",
+      "title": "Reference-LAPACK/lapack",
+      "url": "https://github.com/Reference-LAPACK/lapack",
+      "description": "LAPACK development repository",
       "language": "Fortran",
       "languageColor": "#4d41b1",
-      "stars": "131",
-      "forks": "112",
+      "stars": "1,934",
+      "forks": "531",
+      "addStars": "1",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1789628?s=40&v=4",
+          "name": "langou",
+          "url": "https://github.com/langou"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/23096186?s=40&v=4",
+          "name": "ACSimon33",
+          "url": "https://github.com/ACSimon33"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/16517625?s=40&v=4",
+          "name": "weslleyspereira",
+          "url": "https://github.com/weslleyspereira"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1015908?s=40&v=4",
+          "name": "scr2016",
+          "url": "https://github.com/scr2016"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/16792376?s=40&v=4",
+          "name": "julielangou",
+          "url": "https://github.com/julielangou"
+        }
+      ]
+    },
+    {
+      "title": "MCSclimate/MCT",
+      "url": "https://github.com/MCSclimate/MCT",
+      "description": "Model Coupling Tookit",
+      "language": "Fortran",
+      "languageColor": "#4d41b1",
+      "stars": "53",
+      "forks": "21",
       "addStars": "0",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/5891980?s=40&v=4",
-          "name": "rgknox",
-          "url": "https://github.com/rgknox"
+          "avatar": "https://avatars.githubusercontent.com/u/947068?s=40&v=4",
+          "name": "rljacob",
+          "url": "https://github.com/rljacob"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/7565064?s=40&v=4",
-          "name": "glemieux",
-          "url": "https://github.com/glemieux"
+          "avatar": "https://avatars.githubusercontent.com/u/1740206?s=40&v=4",
+          "name": "quantheory",
+          "url": "https://github.com/quantheory"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/10852790?s=40&v=4",
-          "name": "ckoven",
-          "url": "https://github.com/ckoven"
+          "avatar": "https://avatars.githubusercontent.com/u/6126104?s=40&v=4",
+          "name": "jedwards4b",
+          "url": "https://github.com/jedwards4b"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/12954691?s=40&v=4",
-          "name": "rosiealice",
-          "url": "https://github.com/rosiealice"
+          "avatar": "https://avatars.githubusercontent.com/u/5412?s=40&v=4",
+          "name": "steder",
+          "url": "https://github.com/steder"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/8231111?s=40&v=4",
-          "name": "xuchongang",
-          "url": "https://github.com/xuchongang"
+          "avatar": "https://avatars.githubusercontent.com/u/13952101?s=40&v=4",
+          "name": "Katetc",
+          "url": "https://github.com/Katetc"
         }
       ]
     }

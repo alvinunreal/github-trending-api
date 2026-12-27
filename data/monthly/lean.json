@@ -2,7 +2,7 @@
   "title": "GitHub Lean Languages Monthly Trending",
   "description": "Monthly Trending of Lean Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sun, 27 Dec 2026 07:09:16 GMT",
+  "pubDate": "Sun, 27 Dec 2026 13:05:58 GMT",
   "items": [
     {
       "title": "anthropics/formal-math",
@@ -10,8 +10,8 @@
       "description": "",
       "language": "Lean",
       "languageColor": "#3d6ac9",
-      "stars": "2,603",
-      "forks": "309",
+      "stars": "2,605",
+      "forks": "310",
       "addStars": "1,543",
       "contributors": [
         {
@@ -47,8 +47,8 @@
       "description": "The math library of Lean 4",
       "language": "Lean",
       "languageColor": "#3d6ac9",
-      "stars": "4,932",
-      "forks": "2,140",
+      "stars": "4,934",
+      "forks": "2,141",
       "addStars": "266",
       "contributors": [
         {
@@ -121,8 +121,8 @@
       "description": "Lean 4 programming language and theorem prover",
       "language": "Lean",
       "languageColor": "#3d6ac9",
-      "stars": "11,225",
-      "forks": "1,244",
+      "stars": "11,230",
+      "forks": "1,245",
       "addStars": "806",
       "contributors": [
         {
@@ -338,43 +338,6 @@
       ]
     },
     {
-      "title": "leanprover-community/LeanSearchClient",
-      "url": "https://github.com/leanprover-community/LeanSearchClient",
-      "description": "Syntax for searching with natural language from Lean, using https://leansearch.net/ (may extend to other services)",
-      "language": "Lean",
-      "languageColor": "#3d6ac9",
-      "stars": "42",
-      "forks": "15",
-      "addStars": "2",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/3583396?s=40&v=4",
-          "name": "siddhartha-gadgil",
-          "url": "https://github.com/siddhartha-gadgil"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/11077553?s=40&v=4",
-          "name": "Garmelon",
-          "url": "https://github.com/Garmelon"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/477956?s=40&v=4",
-          "name": "kim-em",
-          "url": "https://github.com/kim-em"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/109126?s=40&v=4",
-          "name": "Kha",
-          "url": "https://github.com/Kha"
-        }
-      ]
-    },
-    {
       "title": "leanprover-community/plausible",
       "url": "https://github.com/leanprover-community/plausible",
       "description": "",
@@ -408,6 +371,43 @@
           "avatar": "https://avatars.githubusercontent.com/u/5636705?s=40&v=4",
           "name": "jcommelin",
           "url": "https://github.com/jcommelin"
+        }
+      ]
+    },
+    {
+      "title": "leanprover-community/LeanSearchClient",
+      "url": "https://github.com/leanprover-community/LeanSearchClient",
+      "description": "Syntax for searching with natural language from Lean, using https://leansearch.net/ (may extend to other services)",
+      "language": "Lean",
+      "languageColor": "#3d6ac9",
+      "stars": "42",
+      "forks": "15",
+      "addStars": "2",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/3583396?s=40&v=4",
+          "name": "siddhartha-gadgil",
+          "url": "https://github.com/siddhartha-gadgil"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/11077553?s=40&v=4",
+          "name": "Garmelon",
+          "url": "https://github.com/Garmelon"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/477956?s=40&v=4",
+          "name": "kim-em",
+          "url": "https://github.com/kim-em"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/109126?s=40&v=4",
+          "name": "Kha",
+          "url": "https://github.com/Kha"
         }
       ]
     },
@@ -597,49 +597,12 @@
       ]
     },
     {
-      "title": "ethereum/EthLib",
-      "url": "https://github.com/ethereum/EthLib",
-      "description": "Formally verified Ethereum primitives, written in Lean.",
-      "language": "Lean",
-      "languageColor": "#3d6ac9",
-      "stars": "150",
-      "forks": "62",
-      "addStars": "38",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/60488569?s=40&v=4",
-          "name": "tcoratger",
-          "url": "https://github.com/tcoratger"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/29233688?s=40&v=4",
-          "name": "Giulio2002",
-          "url": "https://github.com/Giulio2002"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/347331431?s=40&v=4",
-          "name": "fradamt-agent",
-          "url": "https://github.com/fradamt-agent"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/31305984?s=40&v=4",
-          "name": "casparschwa",
-          "url": "https://github.com/casparschwa"
-        }
-      ]
-    },
-    {
       "title": "cslib-community/cslib-frontier",
       "url": "https://github.com/cslib-community/cslib-frontier",
       "description": "A frontier formalization of all of theoretical computer science built atop CSLib.",
       "language": "Lean",
       "languageColor": "#3d6ac9",
-      "stars": "113",
+      "stars": "114",
       "forks": "92",
       "addStars": "43",
       "contributors": [
@@ -667,6 +630,43 @@
           "avatar": "https://avatars.githubusercontent.com/u/17099055?s=40&v=4",
           "name": "schoppmp",
           "url": "https://github.com/schoppmp"
+        }
+      ]
+    },
+    {
+      "title": "ethereum/EthLib",
+      "url": "https://github.com/ethereum/EthLib",
+      "description": "Formally verified Ethereum primitives, written in Lean.",
+      "language": "Lean",
+      "languageColor": "#3d6ac9",
+      "stars": "151",
+      "forks": "62",
+      "addStars": "38",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/60488569?s=40&v=4",
+          "name": "tcoratger",
+          "url": "https://github.com/tcoratger"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/29233688?s=40&v=4",
+          "name": "Giulio2002",
+          "url": "https://github.com/Giulio2002"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/347331431?s=40&v=4",
+          "name": "fradamt-agent",
+          "url": "https://github.com/fradamt-agent"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/31305984?s=40&v=4",
+          "name": "casparschwa",
+          "url": "https://github.com/casparschwa"
         }
       ]
     }

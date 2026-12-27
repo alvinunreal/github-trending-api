@@ -2,7 +2,7 @@
   "title": "GitHub Haskell Languages Monthly Trending",
   "description": "Monthly Trending of Haskell Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sun, 27 Dec 2026 07:09:16 GMT",
+  "pubDate": "Sun, 27 Dec 2026 13:05:58 GMT",
   "items": [
     {
       "title": "simplex-chat/simplex-chat",
@@ -10,7 +10,7 @@
       "description": "SimpleX - the first messaging network operating without user identifiers of any kind - 100% private by design! iOS, Android and desktop apps 📱!",
       "language": "Haskell",
       "languageColor": "#5e5086",
-      "stars": "19,962",
+      "stars": "19,965",
       "forks": "1,289",
       "addStars": "250",
       "contributors": [
@@ -42,12 +42,44 @@
       ]
     },
     {
+      "title": "hadolint/hadolint",
+      "url": "https://github.com/hadolint/hadolint",
+      "description": "Dockerfile linter, validate inline bash, written in Haskell",
+      "language": "Haskell",
+      "languageColor": "#5e5086",
+      "stars": "12,608",
+      "forks": "527",
+      "addStars": "73",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/37621?s=40&v=4",
+          "name": "lorenzo",
+          "url": "https://github.com/lorenzo"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/17141774?s=40&v=4",
+          "name": "m-ildefons",
+          "url": "https://github.com/m-ildefons"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1288339?s=40&v=4",
+          "name": "lukasmartinelli",
+          "url": "https://github.com/lukasmartinelli"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/18702153?s=40&v=4",
+          "name": "zemanlx",
+          "url": "https://github.com/zemanlx"
+        }
+      ]
+    },
+    {
       "title": "koalaman/shellcheck",
       "url": "https://github.com/koalaman/shellcheck",
       "description": "ShellCheck, a static analysis tool for shell scripts",
       "language": "Haskell",
       "languageColor": "#5e5086",
-      "stars": "40,599",
+      "stars": "40,603",
       "forks": "2,008",
       "addStars": "254",
       "contributors": [
@@ -75,38 +107,6 @@
           "avatar": "https://avatars.githubusercontent.com/u/52391318?s=40&v=4",
           "name": "ump45nose",
           "url": "https://github.com/ump45nose"
-        }
-      ]
-    },
-    {
-      "title": "hadolint/hadolint",
-      "url": "https://github.com/hadolint/hadolint",
-      "description": "Dockerfile linter, validate inline bash, written in Haskell",
-      "language": "Haskell",
-      "languageColor": "#5e5086",
-      "stars": "12,607",
-      "forks": "526",
-      "addStars": "73",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/37621?s=40&v=4",
-          "name": "lorenzo",
-          "url": "https://github.com/lorenzo"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/17141774?s=40&v=4",
-          "name": "m-ildefons",
-          "url": "https://github.com/m-ildefons"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1288339?s=40&v=4",
-          "name": "lukasmartinelli",
-          "url": "https://github.com/lukasmartinelli"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/18702153?s=40&v=4",
-          "name": "zemanlx",
-          "url": "https://github.com/zemanlx"
         }
       ]
     },
@@ -180,44 +180,12 @@
       ]
     },
     {
-      "title": "reanimate/reanimate",
-      "url": "https://github.com/reanimate/reanimate",
-      "description": "Haskell library for building declarative animations based on SVG graphics",
-      "language": "Haskell",
-      "languageColor": "#5e5086",
-      "stars": "1,545",
-      "forks": "106",
-      "addStars": "110",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1443107?s=40&v=4",
-          "name": "lemmih",
-          "url": "https://github.com/lemmih"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/2716069?s=40&v=4",
-          "name": "jhrcek",
-          "url": "https://github.com/jhrcek"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/14206448?s=40&v=4",
-          "name": "mpilgrem",
-          "url": "https://github.com/mpilgrem"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/17098235?s=40&v=4",
-          "name": "Krantz-XRF",
-          "url": "https://github.com/Krantz-XRF"
-        }
-      ]
-    },
-    {
       "title": "monoscope-tech/monoscope",
       "url": "https://github.com/monoscope-tech/monoscope",
       "description": "Monoscope lets you ingest and explore your logs, traces and metrics. We store these in S3 compatible buckets. Query in natural language via LLMs.",
       "language": "Haskell",
       "languageColor": "#5e5086",
-      "stars": "2,297",
+      "stars": "2,300",
       "forks": "97",
       "addStars": "159",
       "contributors": [
@@ -235,80 +203,6 @@
           "avatar": "https://avatars.githubusercontent.com/u/99889673?s=40&v=4",
           "name": "jesseamos",
           "url": "https://github.com/jesseamos"
-        }
-      ]
-    },
-    {
-      "title": "jgm/pandoc",
-      "url": "https://github.com/jgm/pandoc",
-      "description": "Universal markup converter",
-      "language": "Haskell",
-      "languageColor": "#5e5086",
-      "stars": "47,403",
-      "forks": "4,089",
-      "addStars": "496",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/3044?s=40&v=4",
-          "name": "jgm",
-          "url": "https://github.com/jgm"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/507994?s=40&v=4",
-          "name": "tarleb",
-          "url": "https://github.com/tarleb"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/835121?s=40&v=4",
-          "name": "jkr",
-          "url": "https://github.com/jkr"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1216657?s=40&v=4",
-          "name": "mpickering",
-          "url": "https://github.com/mpickering"
-        }
-      ]
-    },
-    {
-      "title": "mtolly/onyx",
-      "url": "https://github.com/mtolly/onyx",
-      "description": "Toolkit for converting and building songs for Rock Band, Guitar Hero, Clone Hero, and other similar rhythm games",
-      "language": "Haskell",
-      "languageColor": "#5e5086",
-      "stars": "321",
-      "forks": "26",
-      "addStars": "7",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1427698?s=40&v=4",
-          "name": "mtolly",
-          "url": "https://github.com/mtolly"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/56451149?s=40&v=4",
-          "name": "carlmylo",
-          "url": "https://github.com/carlmylo"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/269867667?s=40&v=4",
-          "name": "Toostadora",
-          "url": "https://github.com/Toostadora"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/74471839?s=40&v=4",
-          "name": "AddyMills",
-          "url": "https://github.com/AddyMills"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/154037463?s=40&v=4",
-          "name": "Rulas25",
-          "url": "https://github.com/Rulas25"
         }
       ]
     },
@@ -350,6 +244,112 @@
       ]
     },
     {
+      "title": "jgm/pandoc",
+      "url": "https://github.com/jgm/pandoc",
+      "description": "Universal markup converter",
+      "language": "Haskell",
+      "languageColor": "#5e5086",
+      "stars": "47,405",
+      "forks": "4,090",
+      "addStars": "496",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/3044?s=40&v=4",
+          "name": "jgm",
+          "url": "https://github.com/jgm"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/507994?s=40&v=4",
+          "name": "tarleb",
+          "url": "https://github.com/tarleb"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/835121?s=40&v=4",
+          "name": "jkr",
+          "url": "https://github.com/jkr"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1216657?s=40&v=4",
+          "name": "mpickering",
+          "url": "https://github.com/mpickering"
+        }
+      ]
+    },
+    {
+      "title": "reanimate/reanimate",
+      "url": "https://github.com/reanimate/reanimate",
+      "description": "Haskell library for building declarative animations based on SVG graphics",
+      "language": "Haskell",
+      "languageColor": "#5e5086",
+      "stars": "1,545",
+      "forks": "106",
+      "addStars": "110",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1443107?s=40&v=4",
+          "name": "lemmih",
+          "url": "https://github.com/lemmih"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/2716069?s=40&v=4",
+          "name": "jhrcek",
+          "url": "https://github.com/jhrcek"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/14206448?s=40&v=4",
+          "name": "mpilgrem",
+          "url": "https://github.com/mpilgrem"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/17098235?s=40&v=4",
+          "name": "Krantz-XRF",
+          "url": "https://github.com/Krantz-XRF"
+        }
+      ]
+    },
+    {
+      "title": "mtolly/onyx",
+      "url": "https://github.com/mtolly/onyx",
+      "description": "Toolkit for converting and building songs for Rock Band, Guitar Hero, Clone Hero, and other similar rhythm games",
+      "language": "Haskell",
+      "languageColor": "#5e5086",
+      "stars": "321",
+      "forks": "26",
+      "addStars": "7",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1427698?s=40&v=4",
+          "name": "mtolly",
+          "url": "https://github.com/mtolly"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/56451149?s=40&v=4",
+          "name": "carlmylo",
+          "url": "https://github.com/carlmylo"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/269867667?s=40&v=4",
+          "name": "Toostadora",
+          "url": "https://github.com/Toostadora"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/74471839?s=40&v=4",
+          "name": "AddyMills",
+          "url": "https://github.com/AddyMills"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/154037463?s=40&v=4",
+          "name": "Rulas25",
+          "url": "https://github.com/Rulas25"
+        }
+      ]
+    },
+    {
       "title": "unisonweb/unison",
       "url": "https://github.com/unisonweb/unison",
       "description": "A friendly programming language from the future",
@@ -383,6 +383,43 @@
           "avatar": "https://avatars.githubusercontent.com/u/750648?s=40&v=4",
           "name": "dolio",
           "url": "https://github.com/dolio"
+        }
+      ]
+    },
+    {
+      "title": "purescript/purescript",
+      "url": "https://github.com/purescript/purescript",
+      "description": "A strongly-typed language that compiles to JavaScript",
+      "language": "Haskell",
+      "languageColor": "#5e5086",
+      "stars": "8,943",
+      "forks": "577",
+      "addStars": "17",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/630306?s=40&v=4",
+          "name": "paf31",
+          "url": "https://github.com/paf31"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/693642?s=40&v=4",
+          "name": "garyb",
+          "url": "https://github.com/garyb"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1270186?s=40&v=4",
+          "name": "hdgarrood",
+          "url": "https://github.com/hdgarrood"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1570964?s=40&v=4",
+          "name": "rhendric",
+          "url": "https://github.com/rhendric"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/6189397?s=40&v=4",
+          "name": "kritzcreek",
+          "url": "https://github.com/kritzcreek"
         }
       ]
     }

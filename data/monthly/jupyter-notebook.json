@@ -2,7 +2,7 @@
   "title": "GitHub Jupyter-notebook Languages Monthly Trending",
   "description": "Monthly Trending of Jupyter-notebook Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sun, 27 Dec 2026 07:09:16 GMT",
+  "pubDate": "Sun, 27 Dec 2026 13:05:58 GMT",
   "items": [
     {
       "title": "microsoft/ai-agents-for-beginners",
@@ -10,8 +10,8 @@
       "description": "18 Lessons to Get Started Building AI Agents",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "84,179",
-      "forks": "27,574",
+      "stars": "84,192",
+      "forks": "27,585",
       "addStars": "3,313",
       "contributors": [
         {
@@ -42,7 +42,7 @@
       "description": "Anthropic's educational courses",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "23,919",
+      "stars": "23,922",
       "forks": "2,831",
       "addStars": "754",
       "contributors": [
@@ -79,7 +79,7 @@
       "description": "Developer Asset Hub for NVIDIA Nemotron — A one-stop resource for training recipes, usage cookbooks, datasets, and full end-to-end reference examples to build with Nemotron models",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "2,801",
+      "stars": "2,808",
       "forks": "590",
       "addStars": "411",
       "contributors": [
@@ -111,8 +111,8 @@
       "description": "Anthropic's Interactive Prompt Engineering Tutorial",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "40,999",
-      "forks": "4,615",
+      "stars": "41,007",
+      "forks": "4,616",
       "addStars": "1,232",
       "contributors": [
         {
@@ -133,8 +133,8 @@
       "description": "A collection of notebooks/recipes showcasing some fun and effective ways of using Claude.",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "56,861",
-      "forks": "6,999",
+      "stars": "56,875",
+      "forks": "7,002",
       "addStars": "1,668",
       "contributors": [
         {
@@ -165,50 +165,13 @@
       ]
     },
     {
-      "title": "google-gemini/cookbook",
-      "url": "https://github.com/google-gemini/cookbook",
-      "description": "Examples and guides for using the Gemini API",
-      "language": "Jupyter Notebook",
-      "languageColor": "#DA5B0B",
-      "stars": "18,335",
-      "forks": "2,877",
-      "addStars": "357",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/3638972?s=40&v=4",
-          "name": "Giom-V",
-          "url": "https://github.com/Giom-V"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/109308?s=40&v=4",
-          "name": "markmcd",
-          "url": "https://github.com/markmcd"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1414837?s=40&v=4",
-          "name": "MarkDaoust",
-          "url": "https://github.com/MarkDaoust"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/242451587?s=40&v=4",
-          "name": "sumit-2007-git",
-          "url": "https://github.com/sumit-2007-git"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/19695904?s=40&v=4",
-          "name": "random-forests",
-          "url": "https://github.com/random-forests"
-        }
-      ]
-    },
-    {
       "title": "ed-donner/llm_engineering",
       "url": "https://github.com/ed-donner/llm_engineering",
       "description": "Repo to accompany my mastering LLM engineering course",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
       "stars": "8,369",
-      "forks": "8,028",
+      "forks": "8,031",
       "addStars": "306",
       "contributors": [
         {
@@ -239,7 +202,7 @@
       "description": "Implement a reasoning LLM in PyTorch from scratch, step by step",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "6,292",
+      "stars": "6,296",
       "forks": "1,062",
       "addStars": "398",
       "contributors": [
@@ -267,6 +230,43 @@
           "avatar": "https://avatars.githubusercontent.com/u/1538687?s=40&v=4",
           "name": "vubui",
           "url": "https://github.com/vubui"
+        }
+      ]
+    },
+    {
+      "title": "google-gemini/cookbook",
+      "url": "https://github.com/google-gemini/cookbook",
+      "description": "Examples and guides for using the Gemini API",
+      "language": "Jupyter Notebook",
+      "languageColor": "#DA5B0B",
+      "stars": "18,338",
+      "forks": "2,878",
+      "addStars": "357",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/3638972?s=40&v=4",
+          "name": "Giom-V",
+          "url": "https://github.com/Giom-V"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/109308?s=40&v=4",
+          "name": "markmcd",
+          "url": "https://github.com/markmcd"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1414837?s=40&v=4",
+          "name": "MarkDaoust",
+          "url": "https://github.com/MarkDaoust"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/242451587?s=40&v=4",
+          "name": "sumit-2007-git",
+          "url": "https://github.com/sumit-2007-git"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/19695904?s=40&v=4",
+          "name": "random-forests",
+          "url": "https://github.com/random-forests"
         }
       ]
     },
@@ -313,8 +313,8 @@
       "description": "Sample code and notebooks for Generative AI on Google Cloud, with Gemini platform",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "18,180",
-      "forks": "4,570",
+      "stars": "18,181",
+      "forks": "4,571",
       "addStars": "199",
       "contributors": [
         {
@@ -345,8 +345,8 @@
       "description": "LLM Zoomcamp - a free online course about real-life applications of LLMs. In 10 weeks you will learn how to build an AI system that answers questions about your knowledge base. Register here 👇🏼",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "8,004",
-      "forks": "1,484",
+      "stars": "8,003",
+      "forks": "1,485",
       "addStars": "246",
       "contributors": [
         {
@@ -382,7 +382,7 @@
       "description": "The repository provides code for running inference with the SegmentAnything Model (SAM), links for downloading the trained model checkpoints, and example notebooks that show how to use the model.",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "55,331",
+      "stars": "55,332",
       "forks": "6,435",
       "addStars": "241",
       "contributors": [
@@ -419,7 +419,7 @@
       "description": "[WIP] Resources for AI engineers. Also contains supporting materials for the book AI Engineering (Chip Huyen, 2025)",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "18,813",
+      "stars": "18,814",
       "forks": "2,765",
       "addStars": "412",
       "contributors": [
@@ -456,7 +456,7 @@
       "description": "Optimize prompts, code, and more with AI-powered Reflective Optimization",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "8,015",
+      "stars": "8,018",
       "forks": "684",
       "addStars": "423",
       "contributors": [
@@ -515,76 +515,39 @@
       ]
     },
     {
-      "title": "microsoft/AI-For-Beginners",
-      "url": "https://github.com/microsoft/AI-For-Beginners",
-      "description": "12 Weeks, 24 Lessons, AI for All!",
+      "title": "DataExpert-io/data-engineer-handbook",
+      "url": "https://github.com/DataExpert-io/data-engineer-handbook",
+      "description": "This is a repo with links to everything you'd ever want to learn about data engineering",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "72,234",
-      "forks": "14,175",
-      "addStars": "1,105",
+      "stars": "45,644",
+      "forks": "9,525",
+      "addStars": "416",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/2511341?s=40&v=4",
-          "name": "leestott",
-          "url": "https://github.com/leestott"
+          "avatar": "https://avatars.githubusercontent.com/u/4583288?s=40&v=4",
+          "name": "EcZachly",
+          "url": "https://github.com/EcZachly"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/99078115?s=40&v=4",
-          "name": "skytin1004",
-          "url": "https://github.com/skytin1004"
+          "avatar": "https://avatars.githubusercontent.com/u/72290009?s=40&v=4",
+          "name": "ry-v1",
+          "url": "https://github.com/ry-v1"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/1450004?s=40&v=4",
-          "name": "jlooper",
-          "url": "https://github.com/jlooper"
+          "avatar": "https://avatars.githubusercontent.com/u/188408630?s=40&v=4",
+          "name": "isangwanrahul",
+          "url": "https://github.com/isangwanrahul"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/2892110?s=40&v=4",
-          "name": "shwars",
-          "url": "https://github.com/shwars"
+          "avatar": "https://avatars.githubusercontent.com/u/57084343?s=40&v=4",
+          "name": "evil-in",
+          "url": "https://github.com/evil-in"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/44121227?s=40&v=4",
-          "name": "BethanyJep",
-          "url": "https://github.com/BethanyJep"
-        }
-      ]
-    },
-    {
-      "title": "rasbt/LLMs-from-scratch",
-      "url": "https://github.com/rasbt/LLMs-from-scratch",
-      "description": "Implement a ChatGPT-like LLM in PyTorch from scratch, step by step",
-      "language": "Jupyter Notebook",
-      "languageColor": "#DA5B0B",
-      "stars": "110,564",
-      "forks": "17,106",
-      "addStars": "1,673",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/5618407?s=40&v=4",
-          "name": "rasbt",
-          "url": "https://github.com/rasbt"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/53251018?s=40&v=4",
-          "name": "d-kleine",
-          "url": "https://github.com/d-kleine"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/47400729?s=40&v=4",
-          "name": "casinca",
-          "url": "https://github.com/casinca"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/155522535?s=40&v=4",
-          "name": "Intelligence-Manifesto",
-          "url": "https://github.com/Intelligence-Manifesto"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/4649183?s=40&v=4",
-          "name": "rayed-therap",
-          "url": "https://github.com/rayed-therap"
+          "avatar": "https://avatars.githubusercontent.com/u/6037277?s=40&v=4",
+          "name": "damaradiprabowo",
+          "url": "https://github.com/damaradiprabowo"
         }
       ]
     },
@@ -626,39 +589,76 @@
       ]
     },
     {
-      "title": "DataExpert-io/data-engineer-handbook",
-      "url": "https://github.com/DataExpert-io/data-engineer-handbook",
-      "description": "This is a repo with links to everything you'd ever want to learn about data engineering",
+      "title": "microsoft/AI-For-Beginners",
+      "url": "https://github.com/microsoft/AI-For-Beginners",
+      "description": "12 Weeks, 24 Lessons, AI for All!",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "45,644",
-      "forks": "9,526",
-      "addStars": "416",
+      "stars": "72,244",
+      "forks": "14,177",
+      "addStars": "1,105",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/4583288?s=40&v=4",
-          "name": "EcZachly",
-          "url": "https://github.com/EcZachly"
+          "avatar": "https://avatars.githubusercontent.com/u/2511341?s=40&v=4",
+          "name": "leestott",
+          "url": "https://github.com/leestott"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/72290009?s=40&v=4",
-          "name": "ry-v1",
-          "url": "https://github.com/ry-v1"
+          "avatar": "https://avatars.githubusercontent.com/u/99078115?s=40&v=4",
+          "name": "skytin1004",
+          "url": "https://github.com/skytin1004"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/188408630?s=40&v=4",
-          "name": "isangwanrahul",
-          "url": "https://github.com/isangwanrahul"
+          "avatar": "https://avatars.githubusercontent.com/u/1450004?s=40&v=4",
+          "name": "jlooper",
+          "url": "https://github.com/jlooper"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/57084343?s=40&v=4",
-          "name": "evil-in",
-          "url": "https://github.com/evil-in"
+          "avatar": "https://avatars.githubusercontent.com/u/2892110?s=40&v=4",
+          "name": "shwars",
+          "url": "https://github.com/shwars"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/6037277?s=40&v=4",
-          "name": "damaradiprabowo",
-          "url": "https://github.com/damaradiprabowo"
+          "avatar": "https://avatars.githubusercontent.com/u/44121227?s=40&v=4",
+          "name": "BethanyJep",
+          "url": "https://github.com/BethanyJep"
+        }
+      ]
+    },
+    {
+      "title": "rasbt/LLMs-from-scratch",
+      "url": "https://github.com/rasbt/LLMs-from-scratch",
+      "description": "Implement a ChatGPT-like LLM in PyTorch from scratch, step by step",
+      "language": "Jupyter Notebook",
+      "languageColor": "#DA5B0B",
+      "stars": "110,576",
+      "forks": "17,107",
+      "addStars": "1,673",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/5618407?s=40&v=4",
+          "name": "rasbt",
+          "url": "https://github.com/rasbt"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/53251018?s=40&v=4",
+          "name": "d-kleine",
+          "url": "https://github.com/d-kleine"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/47400729?s=40&v=4",
+          "name": "casinca",
+          "url": "https://github.com/casinca"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/155522535?s=40&v=4",
+          "name": "Intelligence-Manifesto",
+          "url": "https://github.com/Intelligence-Manifesto"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/4649183?s=40&v=4",
+          "name": "rayed-therap",
+          "url": "https://github.com/rayed-therap"
         }
       ]
     },
@@ -668,7 +668,7 @@
       "description": "Data Engineering Zoomcamp is a free 12-week course on building production-ready data pipelines. Join the course here 👇🏼",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "47,623",
+      "stars": "47,624",
       "forks": "9,178",
       "addStars": "617",
       "contributors": [
@@ -700,39 +700,29 @@
       ]
     },
     {
-      "title": "evidentlyai/evidently",
-      "url": "https://github.com/evidentlyai/evidently",
-      "description": "Evidently is ​​an open-source ML and LLM observability framework. Evaluate, test, and monitor any AI-powered system or data pipeline. From tabular data to Gen AI. 100+ metrics.",
+      "title": "The-Art-of-Hacking/h4cker",
+      "url": "https://github.com/The-Art-of-Hacking/h4cker",
+      "description": "This repository is maintained by Omar Santos (@santosomar) and includes thousands of resources related to ethical hacking, bug bounties, digital forensics and incident response (DFIR), AI security, vulnerability research, exploit development, reverse engineering, and more. 🔥 Also check: https://hackertraining.org",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "8,177",
-      "forks": "1,015",
-      "addStars": "100",
+      "stars": "30,817",
+      "forks": "5,527",
+      "addStars": "456",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/67064421?s=40&v=4",
-          "name": "elenasamuylova",
-          "url": "https://github.com/elenasamuylova"
+          "avatar": "https://avatars.githubusercontent.com/u/1690898?s=40&v=4",
+          "name": "santosomar",
+          "url": "https://github.com/santosomar"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/22995068?s=40&v=4",
-          "name": "emeli-dral",
-          "url": "https://github.com/emeli-dral"
+          "avatar": "https://avatars.githubusercontent.com/u/160459796?s=40&v=4",
+          "name": "bad-antics",
+          "url": "https://github.com/bad-antics"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/1472182?s=40&v=4",
-          "name": "Liraim",
-          "url": "https://github.com/Liraim"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/5938179?s=40&v=4",
-          "name": "mike0sv",
-          "url": "https://github.com/mike0sv"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/32310771?s=40&v=4",
-          "name": "DimaAmega",
-          "url": "https://github.com/DimaAmega"
+          "avatar": "https://avatars.githubusercontent.com/u/3711627?s=40&v=4",
+          "name": "ogarrett",
+          "url": "https://github.com/ogarrett"
         }
       ]
     }

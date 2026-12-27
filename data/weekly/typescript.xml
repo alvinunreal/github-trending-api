@@ -3,7 +3,40 @@
     <title>GitHub Typescript Languages Weekly Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Weekly Trending of Typescript Languages in GitHub</description>
-    <pubDate>Sun, 27 Dec 2026 07:09:16 GMT</pubDate>
+    <pubDate>Sun, 27 Dec 2026 13:05:58 GMT</pubDate>
+    <item>
+      <title>openhackai/OpenHack</title>
+      <link>https://github.com/openhackai/OpenHack</link>
+      <description>The #1 Open Source Pentest Harness</description>
+      <guid>https://github.com/openhackai/OpenHack</guid>
+      <language>TypeScript</language>
+      <languageColor>#3178c6</languageColor>
+      <stars>6,085</stars>
+      <forks>926</forks>
+      <addStars>3,738</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/5569219?s=40&amp;v=4</avatar>
+          <name>ananay</name>
+          <url>https://github.com/ananay</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/88406357?s=40&amp;v=4</avatar>
+          <name>kartikk-k</name>
+          <url>https://github.com/kartikk-k</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
+          <name>claude</name>
+          <url>https://github.com/claude</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/354512949?s=40&amp;v=4</avatar>
+          <name>silk-compute</name>
+          <url>https://github.com/silk-compute</url>
+        </contributor>
+      </contributors>
+    </item>
     <item>
       <title>Leonxlnx/cinetic</title>
       <link>https://github.com/Leonxlnx/cinetic</link>
@@ -11,8 +44,8 @@
       <guid>https://github.com/Leonxlnx/cinetic</guid>
       <language>TypeScript</language>
       <languageColor>#3178c6</languageColor>
-      <stars>13,889</stars>
-      <forks>875</forks>
+      <stars>14,064</stars>
+      <forks>883</forks>
       <addStars>8,807</addStars>
       <contributors>
         <contributor>
@@ -44,8 +77,8 @@
       <guid>https://github.com/immich-app/immich</guid>
       <language>TypeScript</language>
       <languageColor>#3178c6</languageColor>
-      <stars>124,348</stars>
-      <forks>8,112</forks>
+      <stars>124,399</stars>
+      <forks>8,115</forks>
       <addStars>2,331</addStars>
       <contributors>
         <contributor>
@@ -77,8 +110,8 @@
       <guid>https://github.com/anthropics/sandbox-runtime</guid>
       <language>TypeScript</language>
       <languageColor>#3178c6</languageColor>
-      <stars>8,628</stars>
-      <forks>770</forks>
+      <stars>8,633</stars>
+      <forks>772</forks>
       <addStars>1,032</addStars>
       <contributors>
         <contributor>
@@ -115,8 +148,8 @@
       <guid>https://github.com/vitejs/vite</guid>
       <language>TypeScript</language>
       <languageColor>#3178c6</languageColor>
-      <stars>85,074</stars>
-      <forks>9,349</forks>
+      <stars>85,078</stars>
+      <forks>9,350</forks>
       <addStars>597</addStars>
       <contributors>
         <contributor>
@@ -142,52 +175,14 @@
       </contributors>
     </item>
     <item>
-      <title>stablyai/orca</title>
-      <link>https://github.com/stablyai/orca</link>
-      <description>Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.</description>
-      <guid>https://github.com/stablyai/orca</guid>
-      <language>TypeScript</language>
-      <languageColor>#3178c6</languageColor>
-      <stars>215,750</stars>
-      <forks>14,083</forks>
-      <addStars>19,236</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/4138956?s=40&amp;v=4</avatar>
-          <name>nwparker</name>
-          <url>https://github.com/nwparker</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/79079362?s=40&amp;v=4</avatar>
-          <name>brennanb2025</name>
-          <url>https://github.com/brennanb2025</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/6427696?s=40&amp;v=4</avatar>
-          <name>AmethystLiang</name>
-          <url>https://github.com/AmethystLiang</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/73622457?s=40&amp;v=4</avatar>
-          <name>Jinwoo-H</name>
-          <url>https://github.com/Jinwoo-H</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/293788423?s=40&amp;v=4</avatar>
-          <name>OrcaWin</name>
-          <url>https://github.com/OrcaWin</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
       <title>earendil-works/pi</title>
       <link>https://github.com/earendil-works/pi</link>
       <description>AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI</description>
       <guid>https://github.com/earendil-works/pi</guid>
       <language>TypeScript</language>
       <languageColor>#3178c6</languageColor>
-      <stars>129,878</stars>
-      <forks>16,906</forks>
+      <stars>129,926</stars>
+      <forks>16,918</forks>
       <addStars>2,179</addStars>
       <contributors>
         <contributor>
@@ -218,14 +213,90 @@
       </contributors>
     </item>
     <item>
+      <title>vercel-labs/zerolang</title>
+      <link>https://github.com/vercel-labs/zerolang</link>
+      <description>The toolchain for agent-written machine code</description>
+      <guid>https://github.com/vercel-labs/zerolang</guid>
+      <language>TypeScript</language>
+      <languageColor>#3178c6</languageColor>
+      <stars>6,100</stars>
+      <forks>383</forks>
+      <addStars>276</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/366502?s=40&amp;v=4</avatar>
+          <name>ctate</name>
+          <url>https://github.com/ctate</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/2068787?s=40&amp;v=4</avatar>
+          <name>monstercameron</name>
+          <url>https://github.com/monstercameron</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/7121943?s=40&amp;v=4</avatar>
+          <name>kvnloo</name>
+          <url>https://github.com/kvnloo</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/67254078?s=40&amp;v=4</avatar>
+          <name>saieshshirodkar</name>
+          <url>https://github.com/saieshshirodkar</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/25068?s=40&amp;v=4</avatar>
+          <name>vincentkoc</name>
+          <url>https://github.com/vincentkoc</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>pixijs/pixijs</title>
+      <link>https://github.com/pixijs/pixijs</link>
+      <description>The HTML5 Creation Engine: Create beautiful games, apps and interactive digital content with the fastest WebGPU/WebGL engine.</description>
+      <guid>https://github.com/pixijs/pixijs</guid>
+      <language>TypeScript</language>
+      <languageColor>#3178c6</languageColor>
+      <stars>49,357</stars>
+      <forks>5,287</forks>
+      <addStars>174</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/3112434?s=40&amp;v=4</avatar>
+          <name>GoodBoyDigital</name>
+          <url>https://github.com/GoodBoyDigital</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/24736175?s=40&amp;v=4</avatar>
+          <name>Zyie</name>
+          <url>https://github.com/Zyie</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/944497?s=40&amp;v=4</avatar>
+          <name>englercj</name>
+          <url>https://github.com/englercj</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/864393?s=40&amp;v=4</avatar>
+          <name>bigtimebuddy</name>
+          <url>https://github.com/bigtimebuddy</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/695831?s=40&amp;v=4</avatar>
+          <name>ivanpopelyshev</name>
+          <url>https://github.com/ivanpopelyshev</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
       <title>Ikaleio/dubias</title>
       <link>https://github.com/Ikaleio/dubias</link>
       <description>Model fingerprint detection with a shared Web and Bun CLI reference bank</description>
       <guid>https://github.com/Ikaleio/dubias</guid>
       <language>TypeScript</language>
       <languageColor>#3178c6</languageColor>
-      <stars>7,913</stars>
-      <forks>225</forks>
+      <stars>7,993</stars>
+      <forks>226</forks>
       <addStars>2,842</addStars>
       <contributors>
         <contributor>
@@ -256,14 +327,146 @@
       </contributors>
     </item>
     <item>
+      <title>ant-design/ant-design</title>
+      <link>https://github.com/ant-design/ant-design</link>
+      <description>An enterprise-class UI design language and React UI library</description>
+      <guid>https://github.com/ant-design/ant-design</guid>
+      <language>TypeScript</language>
+      <languageColor>#3178c6</languageColor>
+      <stars>100,797</stars>
+      <forks>54,640</forks>
+      <addStars>140</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/507615?s=40&amp;v=4</avatar>
+          <name>afc163</name>
+          <url>https://github.com/afc163</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/5378891?s=40&amp;v=4</avatar>
+          <name>zombieJ</name>
+          <url>https://github.com/zombieJ</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/49217418?s=40&amp;v=4</avatar>
+          <name>li-jia-nan</name>
+          <url>https://github.com/li-jia-nan</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/27722486?s=40&amp;v=4</avatar>
+          <name>MadCcc</name>
+          <url>https://github.com/MadCcc</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/3580607?s=40&amp;v=4</avatar>
+          <name>benjycui</name>
+          <url>https://github.com/benjycui</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>jitsi/jitsi-meet</title>
+      <link>https://github.com/jitsi/jitsi-meet</link>
+      <description>Jitsi Meet - Secure, Simple and Scalable Video Conferences that you use as a standalone app or embed in your web application.</description>
+      <guid>https://github.com/jitsi/jitsi-meet</guid>
+      <language>TypeScript</language>
+      <languageColor>#3178c6</languageColor>
+      <stars>30,513</stars>
+      <forks>8,249</forks>
+      <addStars>70</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/317464?s=40&amp;v=4</avatar>
+          <name>saghul</name>
+          <url>https://github.com/saghul</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/3263098?s=40&amp;v=4</avatar>
+          <name>damencho</name>
+          <url>https://github.com/damencho</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/1729265?s=40&amp;v=4</avatar>
+          <name>hristoterezov</name>
+          <url>https://github.com/hristoterezov</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/2965063?s=40&amp;v=4</avatar>
+          <name>paweldomas</name>
+          <url>https://github.com/paweldomas</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/3251887?s=40&amp;v=4</avatar>
+          <name>lyubomir</name>
+          <url>https://github.com/lyubomir</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>trpc/trpc</title>
+      <link>https://github.com/trpc/trpc</link>
+      <description>🧙‍♀️ Move Fast and Break Nothing. End-to-end typesafe APIs made easy.</description>
+      <guid>https://github.com/trpc/trpc</guid>
+      <language>TypeScript</language>
+      <languageColor>#3178c6</languageColor>
+      <stars>41,126</stars>
+      <forks>1,836</forks>
+      <addStars>162</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/459267?s=40&amp;v=4</avatar>
+          <name>KATT</name>
+          <url>https://github.com/KATT</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/51714798?s=40&amp;v=4</avatar>
+          <name>juliusmarminge</name>
+          <url>https://github.com/juliusmarminge</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>solidjs/solid</title>
+      <link>https://github.com/solidjs/solid</link>
+      <description>A declarative, efficient, and flexible JavaScript library for building user interfaces.</description>
+      <guid>https://github.com/solidjs/solid</guid>
+      <language>TypeScript</language>
+      <languageColor>#3178c6</languageColor>
+      <stars>37,300</stars>
+      <forks>1,272</forks>
+      <addStars>171</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/2768267?s=40&amp;v=4</avatar>
+          <name>ryansolid</name>
+          <url>https://github.com/ryansolid</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/199161495?s=40&amp;v=4</avatar>
+          <name>cursoragent</name>
+          <url>https://github.com/cursoragent</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
+          <name>claude</name>
+          <url>https://github.com/claude</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/184235?s=40&amp;v=4</avatar>
+          <name>brenelz</name>
+          <url>https://github.com/brenelz</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
       <title>pascalorg/editor</title>
       <link>https://github.com/pascalorg/editor</link>
       <description>Open-source 3D architecture software for AECO, scan-to-BIM. Agent-friendly, browser-first, MCP, CLI.</description>
       <guid>https://github.com/pascalorg/editor</guid>
       <language>TypeScript</language>
       <languageColor>#3178c6</languageColor>
-      <stars>26,937</stars>
-      <forks>3,379</forks>
+      <stars>26,948</stars>
+      <forks>3,380</forks>
       <addStars>541</addStars>
       <contributors>
         <contributor>
@@ -300,8 +503,8 @@
       <guid>https://github.com/awslabs/aidlc-workflows</guid>
       <language>TypeScript</language>
       <languageColor>#3178c6</languageColor>
-      <stars>7,508</stars>
-      <forks>1,307</forks>
+      <stars>7,510</stars>
+      <forks>1,309</forks>
       <addStars>862</addStars>
       <contributors>
         <contributor>
@@ -332,150 +535,13 @@
       </contributors>
     </item>
     <item>
-      <title>ant-design/ant-design</title>
-      <link>https://github.com/ant-design/ant-design</link>
-      <description>An enterprise-class UI design language and React UI library</description>
-      <guid>https://github.com/ant-design/ant-design</guid>
-      <language>TypeScript</language>
-      <languageColor>#3178c6</languageColor>
-      <stars>100,791</stars>
-      <forks>54,636</forks>
-      <addStars>140</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/507615?s=40&amp;v=4</avatar>
-          <name>afc163</name>
-          <url>https://github.com/afc163</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/5378891?s=40&amp;v=4</avatar>
-          <name>zombieJ</name>
-          <url>https://github.com/zombieJ</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/49217418?s=40&amp;v=4</avatar>
-          <name>li-jia-nan</name>
-          <url>https://github.com/li-jia-nan</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/27722486?s=40&amp;v=4</avatar>
-          <name>MadCcc</name>
-          <url>https://github.com/MadCcc</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/3580607?s=40&amp;v=4</avatar>
-          <name>benjycui</name>
-          <url>https://github.com/benjycui</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
-      <title>pixijs/pixijs</title>
-      <link>https://github.com/pixijs/pixijs</link>
-      <description>The HTML5 Creation Engine: Create beautiful games, apps and interactive digital content with the fastest WebGPU/WebGL engine.</description>
-      <guid>https://github.com/pixijs/pixijs</guid>
-      <language>TypeScript</language>
-      <languageColor>#3178c6</languageColor>
-      <stars>49,356</stars>
-      <forks>5,285</forks>
-      <addStars>174</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/3112434?s=40&amp;v=4</avatar>
-          <name>GoodBoyDigital</name>
-          <url>https://github.com/GoodBoyDigital</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/24736175?s=40&amp;v=4</avatar>
-          <name>Zyie</name>
-          <url>https://github.com/Zyie</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/944497?s=40&amp;v=4</avatar>
-          <name>englercj</name>
-          <url>https://github.com/englercj</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/864393?s=40&amp;v=4</avatar>
-          <name>bigtimebuddy</name>
-          <url>https://github.com/bigtimebuddy</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/695831?s=40&amp;v=4</avatar>
-          <name>ivanpopelyshev</name>
-          <url>https://github.com/ivanpopelyshev</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
-      <title>trpc/trpc</title>
-      <link>https://github.com/trpc/trpc</link>
-      <description>🧙‍♀️ Move Fast and Break Nothing. End-to-end typesafe APIs made easy.</description>
-      <guid>https://github.com/trpc/trpc</guid>
-      <language>TypeScript</language>
-      <languageColor>#3178c6</languageColor>
-      <stars>41,120</stars>
-      <forks>1,836</forks>
-      <addStars>162</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/459267?s=40&amp;v=4</avatar>
-          <name>KATT</name>
-          <url>https://github.com/KATT</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/51714798?s=40&amp;v=4</avatar>
-          <name>juliusmarminge</name>
-          <url>https://github.com/juliusmarminge</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
-      <title>jitsi/jitsi-meet</title>
-      <link>https://github.com/jitsi/jitsi-meet</link>
-      <description>Jitsi Meet - Secure, Simple and Scalable Video Conferences that you use as a standalone app or embed in your web application.</description>
-      <guid>https://github.com/jitsi/jitsi-meet</guid>
-      <language>TypeScript</language>
-      <languageColor>#3178c6</languageColor>
-      <stars>30,513</stars>
-      <forks>8,250</forks>
-      <addStars>70</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/317464?s=40&amp;v=4</avatar>
-          <name>saghul</name>
-          <url>https://github.com/saghul</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/3263098?s=40&amp;v=4</avatar>
-          <name>damencho</name>
-          <url>https://github.com/damencho</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/1729265?s=40&amp;v=4</avatar>
-          <name>hristoterezov</name>
-          <url>https://github.com/hristoterezov</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/2965063?s=40&amp;v=4</avatar>
-          <name>paweldomas</name>
-          <url>https://github.com/paweldomas</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/3251887?s=40&amp;v=4</avatar>
-          <name>lyubomir</name>
-          <url>https://github.com/lyubomir</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
       <title>honojs/hono</title>
       <link>https://github.com/honojs/hono</link>
       <description>Web framework built on Web Standards</description>
       <guid>https://github.com/honojs/hono</guid>
       <language>TypeScript</language>
       <languageColor>#3178c6</languageColor>
-      <stars>33,674</stars>
+      <stars>33,680</stars>
       <forks>1,670</forks>
       <addStars>212</addStars>
       <contributors>
@@ -502,96 +568,40 @@
       </contributors>
     </item>
     <item>
-      <title>solidjs/solid</title>
-      <link>https://github.com/solidjs/solid</link>
-      <description>A declarative, efficient, and flexible JavaScript library for building user interfaces.</description>
-      <guid>https://github.com/solidjs/solid</guid>
+      <title>stablyai/orca</title>
+      <link>https://github.com/stablyai/orca</link>
+      <description>Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.</description>
+      <guid>https://github.com/stablyai/orca</guid>
       <language>TypeScript</language>
       <languageColor>#3178c6</languageColor>
-      <stars>37,300</stars>
-      <forks>1,273</forks>
-      <addStars>171</addStars>
+      <stars>216,299</stars>
+      <forks>14,119</forks>
+      <addStars>19,236</addStars>
       <contributors>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/2768267?s=40&amp;v=4</avatar>
-          <name>ryansolid</name>
-          <url>https://github.com/ryansolid</url>
+          <avatar>https://avatars.githubusercontent.com/u/4138956?s=40&amp;v=4</avatar>
+          <name>nwparker</name>
+          <url>https://github.com/nwparker</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/199161495?s=40&amp;v=4</avatar>
-          <name>cursoragent</name>
-          <url>https://github.com/cursoragent</url>
+          <avatar>https://avatars.githubusercontent.com/u/79079362?s=40&amp;v=4</avatar>
+          <name>brennanb2025</name>
+          <url>https://github.com/brennanb2025</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
-          <name>claude</name>
-          <url>https://github.com/claude</url>
+          <avatar>https://avatars.githubusercontent.com/u/6427696?s=40&amp;v=4</avatar>
+          <name>AmethystLiang</name>
+          <url>https://github.com/AmethystLiang</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/184235?s=40&amp;v=4</avatar>
-          <name>brenelz</name>
-          <url>https://github.com/brenelz</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
-      <title>medusajs/medusa</title>
-      <link>https://github.com/medusajs/medusa</link>
-      <description>The world's most flexible commerce platform for agents and developers</description>
-      <guid>https://github.com/medusajs/medusa</guid>
-      <language>TypeScript</language>
-      <languageColor>#3178c6</languageColor>
-      <stars>37,923</stars>
-      <forks>5,684</forks>
-      <addStars>151</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/27354907?s=40&amp;v=4</avatar>
-          <name>shahednasser</name>
-          <url>https://github.com/shahednasser</url>
+          <avatar>https://avatars.githubusercontent.com/u/73622457?s=40&amp;v=4</avatar>
+          <name>Jinwoo-H</name>
+          <url>https://github.com/Jinwoo-H</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/59018053?s=40&amp;v=4</avatar>
-          <name>olivermrbl</name>
-          <url>https://github.com/olivermrbl</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/7554214?s=40&amp;v=4</avatar>
-          <name>srindom</name>
-          <url>https://github.com/srindom</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/25098370?s=40&amp;v=4</avatar>
-          <name>adrien2p</name>
-          <url>https://github.com/adrien2p</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
-      <title>nestjs/nest</title>
-      <link>https://github.com/nestjs/nest</link>
-      <description>A progressive TypeScript framework for Node.js backends: from a small API in one file to efficient, scalable, enterprise-grade systems 🚀</description>
-      <guid>https://github.com/nestjs/nest</guid>
-      <language>TypeScript</language>
-      <languageColor>#3178c6</languageColor>
-      <stars>77,500</stars>
-      <forks>8,611</forks>
-      <addStars>200</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/23244943?s=40&amp;v=4</avatar>
-          <name>kamilmysliwiec</name>
-          <url>https://github.com/kamilmysliwiec</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/25180681?s=40&amp;v=4</avatar>
-          <name>renovate-bot</name>
-          <url>https://github.com/renovate-bot</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/13461315?s=40&amp;v=4</avatar>
-          <name>micalevisk</name>
-          <url>https://github.com/micalevisk</url>
+          <avatar>https://avatars.githubusercontent.com/u/293788423?s=40&amp;v=4</avatar>
+          <name>OrcaWin</name>
+          <url>https://github.com/OrcaWin</url>
         </contributor>
       </contributors>
     </item>
@@ -602,8 +612,8 @@
       <guid>https://github.com/socketio/socket.io</guid>
       <language>TypeScript</language>
       <languageColor>#3178c6</languageColor>
-      <stars>63,320</stars>
-      <forks>10,198</forks>
+      <stars>63,319</stars>
+      <forks>10,199</forks>
       <addStars>46</addStars>
       <contributors>
         <contributor>
@@ -634,14 +644,90 @@
       </contributors>
     </item>
     <item>
+      <title>anthropics/claude-code-action</title>
+      <link>https://github.com/anthropics/claude-code-action</link>
+      <description/>
+      <guid>https://github.com/anthropics/claude-code-action</guid>
+      <language>TypeScript</language>
+      <languageColor>#3178c6</languageColor>
+      <stars>11,149</stars>
+      <forks>2,431</forks>
+      <addStars>768</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/65916846?s=40&amp;v=4</avatar>
+          <name>actions-user</name>
+          <url>https://github.com/actions-user</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
+          <name>claude</name>
+          <url>https://github.com/claude</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/178951676?s=40&amp;v=4</avatar>
+          <name>ashwin-ant</name>
+          <url>https://github.com/ashwin-ant</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/8000722?s=40&amp;v=4</avatar>
+          <name>mhegazy</name>
+          <url>https://github.com/mhegazy</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/11431944?s=40&amp;v=4</avatar>
+          <name>ltawfik</name>
+          <url>https://github.com/ltawfik</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>EKKOLearnAI/ekko-studio</title>
+      <link>https://github.com/EKKOLearnAI/ekko-studio</link>
+      <description>Ekko Studio is a local-first AI workspace for multi-agent chat, coding, and visual workflows, available on desktop and the web.</description>
+      <guid>https://github.com/EKKOLearnAI/ekko-studio</guid>
+      <language>TypeScript</language>
+      <languageColor>#3178c6</languageColor>
+      <stars>12,150</stars>
+      <forks>1,506</forks>
+      <addStars>143</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/152005280?s=40&amp;v=4</avatar>
+          <name>EKKOLearnAI</name>
+          <url>https://github.com/EKKOLearnAI</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
+          <name>claude</name>
+          <url>https://github.com/claude</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/48237066?s=40&amp;v=4</avatar>
+          <name>wtj-0527</name>
+          <url>https://github.com/wtj-0527</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/43314240?s=40&amp;v=4</avatar>
+          <name>hanzckernel</name>
+          <url>https://github.com/hanzckernel</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/267193182?s=40&amp;v=4</avatar>
+          <name>codex</name>
+          <url>https://github.com/codex</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
       <title>FxEmbed/FxEmbed</title>
       <link>https://github.com/FxEmbed/FxEmbed</link>
       <description>Fix X/Twitter and Bluesky embeds! Use multiple images, videos, polls, translations and more on Discord, Telegram and others</description>
       <guid>https://github.com/FxEmbed/FxEmbed</guid>
       <language>TypeScript</language>
       <languageColor>#3178c6</languageColor>
-      <stars>6,752</stars>
-      <forks>378</forks>
+      <stars>6,757</stars>
+      <forks>380</forks>
       <addStars>570</addStars>
       <contributors>
         <contributor>
@@ -658,44 +744,6 @@
           <avatar>https://avatars.githubusercontent.com/u/6253896?s=40&amp;v=4</avatar>
           <name>Wazbat</name>
           <url>https://github.com/Wazbat</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
-      <title>RocketChat/Rocket.Chat</title>
-      <link>https://github.com/RocketChat/Rocket.Chat</link>
-      <description>Open-source, secure collaboration for defense and government.</description>
-      <guid>https://github.com/RocketChat/Rocket.Chat</guid>
-      <language>TypeScript</language>
-      <languageColor>#3178c6</languageColor>
-      <stars>46,892</stars>
-      <forks>14,383</forks>
-      <addStars>198</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/8591547?s=40&amp;v=4</avatar>
-          <name>sampaiodiego</name>
-          <url>https://github.com/sampaiodiego</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/1000217?s=40&amp;v=4</avatar>
-          <name>engelgabriel</name>
-          <url>https://github.com/engelgabriel</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/5263975?s=40&amp;v=4</avatar>
-          <name>ggazzo</name>
-          <url>https://github.com/ggazzo</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/234261?s=40&amp;v=4</avatar>
-          <name>rodrigok</name>
-          <url>https://github.com/rodrigok</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/20868078?s=40&amp;v=4</avatar>
-          <name>MartinSchoeler</name>
-          <url>https://github.com/MartinSchoeler</url>
         </contributor>
       </contributors>
     </item>

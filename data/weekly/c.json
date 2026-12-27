@@ -2,7 +2,7 @@
   "title": "GitHub C Languages Weekly Trending",
   "description": "Weekly Trending of C Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sun, 27 Dec 2026 07:09:16 GMT",
+  "pubDate": "Sun, 27 Dec 2026 13:05:58 GMT",
   "items": [
     {
       "title": "Gamer92000/echo-dot-assist",
@@ -10,8 +10,8 @@
       "description": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "4,100",
-      "forks": "364",
+      "stars": "4,143",
+      "forks": "367",
       "addStars": "1,405",
       "contributors": [
         {
@@ -42,50 +42,13 @@
       ]
     },
     {
-      "title": "antirez/ds4",
-      "url": "https://github.com/antirez/ds4",
-      "description": "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
-      "language": "C",
-      "languageColor": "#555555",
-      "stars": "25,317",
-      "forks": "2,484",
-      "addStars": "538",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/65632?s=40&v=4",
-          "name": "antirez",
-          "url": "https://github.com/antirez"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/260404?s=40&v=4",
-          "name": "kernelpool",
-          "url": "https://github.com/kernelpool"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/6874658?s=40&v=4",
-          "name": "kyuz0",
-          "url": "https://github.com/kyuz0"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1069210?s=40&v=4",
-          "name": "ivanfioravanti",
-          "url": "https://github.com/ivanfioravanti"
-        }
-      ]
-    },
-    {
       "title": "ESPARGOS/esp-sdr",
       "url": "https://github.com/ESPARGOS/esp-sdr",
       "description": "ESP-SDR uses the undocumented raw I/Q capture functionality of ESP32 family chips to turn them into (low-duty-cycle) Software Defined Radios",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "2,113",
-      "forks": "315",
+      "stars": "2,123",
+      "forks": "318",
       "addStars": "471",
       "contributors": [
         {
@@ -116,8 +79,8 @@
       "description": "darktable is an open source photography workflow application and raw developer",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "13,848",
-      "forks": "1,572",
+      "stars": "13,849",
+      "forks": "1,573",
       "addStars": "190",
       "contributors": [
         {
@@ -148,13 +111,50 @@
       ]
     },
     {
+      "title": "antirez/ds4",
+      "url": "https://github.com/antirez/ds4",
+      "description": "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
+      "language": "C",
+      "languageColor": "#555555",
+      "stars": "25,332",
+      "forks": "2,485",
+      "addStars": "538",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/65632?s=40&v=4",
+          "name": "antirez",
+          "url": "https://github.com/antirez"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/260404?s=40&v=4",
+          "name": "kernelpool",
+          "url": "https://github.com/kernelpool"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/6874658?s=40&v=4",
+          "name": "kyuz0",
+          "url": "https://github.com/kyuz0"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1069210?s=40&v=4",
+          "name": "ivanfioravanti",
+          "url": "https://github.com/ivanfioravanti"
+        }
+      ]
+    },
+    {
       "title": "tr4m0ryp/tr4mpass",
       "url": "https://github.com/tr4m0ryp/tr4mpass",
       "description": "Free, open-source iCloud activation lock bypass tool. Remove iCloud lock from iPhone 5s through iPhone 15 Pro (iOS 12-26.1). Fully offline -- no servers, no payments. Supports checkm8 (A5-A11) and session activation (A12+).",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "2,004",
-      "forks": "502",
+      "stars": "2,009",
+      "forks": "505",
       "addStars": "241",
       "contributors": [
         {
@@ -175,12 +175,160 @@
       ]
     },
     {
+      "title": "valkey-io/valkey",
+      "url": "https://github.com/valkey-io/valkey",
+      "description": "A flexible distributed key-value database that is optimized for caching and other realtime workloads.",
+      "language": "C",
+      "languageColor": "#555555",
+      "stars": "28,176",
+      "forks": "1,634",
+      "addStars": "91",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/65632?s=40&v=4",
+          "name": "antirez",
+          "url": "https://github.com/antirez"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/22811481?s=40&v=4",
+          "name": "enjoy-binbin",
+          "url": "https://github.com/enjoy-binbin"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/7045099?s=40&v=4",
+          "name": "oranagra",
+          "url": "https://github.com/oranagra"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/9845?s=40&v=4",
+          "name": "pietern",
+          "url": "https://github.com/pietern"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/34459052?s=40&v=4",
+          "name": "madolson",
+          "url": "https://github.com/madolson"
+        }
+      ]
+    },
+    {
+      "title": "openwrt/openwrt",
+      "url": "https://github.com/openwrt/openwrt",
+      "description": "This repository is a mirror of https://git.openwrt.org/openwrt/openwrt.git It is for reference only and is not active for check-ins. We will continue to accept Pull Requests here. They will be merged via staging trees then into openwrt.git.",
+      "language": "C",
+      "languageColor": "#555555",
+      "stars": "29,917",
+      "forks": "13,809",
+      "addStars": "200",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/19352056?s=40&v=4",
+          "name": "juhosg",
+          "url": "https://github.com/juhosg"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/2529314?s=40&v=4",
+          "name": "nbd168",
+          "url": "https://github.com/nbd168"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1110044?s=40&v=4",
+          "name": "ffainelli",
+          "url": "https://github.com/ffainelli"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/78494?s=40&v=4",
+          "name": "hauke",
+          "url": "https://github.com/hauke"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/2528802?s=40&v=4",
+          "name": "jow-",
+          "url": "https://github.com/jow-"
+        }
+      ]
+    },
+    {
+      "title": "tmux/tmux",
+      "url": "https://github.com/tmux/tmux",
+      "description": "tmux source code",
+      "language": "C",
+      "languageColor": "#555555",
+      "stars": "51,034",
+      "forks": "3,135",
+      "addStars": "189",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/304243?s=40&v=4",
+          "name": "nicm",
+          "url": "https://github.com/nicm"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/101281?s=40&v=4",
+          "name": "ThomasAdam",
+          "url": "https://github.com/ThomasAdam"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/772823?s=40&v=4",
+          "name": "tcunha",
+          "url": "https://github.com/tcunha"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/65916846?s=40&v=4",
+          "name": "actions-user",
+          "url": "https://github.com/actions-user"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/4175366?s=40&v=4",
+          "name": "mgrant0",
+          "url": "https://github.com/mgrant0"
+        }
+      ]
+    },
+    {
+      "title": "microsoft/PowerToys",
+      "url": "https://github.com/microsoft/PowerToys",
+      "description": "Microsoft PowerToys is a collection of utilities that supercharge productivity and customization on Windows",
+      "language": "C",
+      "languageColor": "#555555",
+      "stars": "143,081",
+      "forks": "8,804",
+      "addStars": "579",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1462282?s=40&v=4",
+          "name": "crutkas",
+          "url": "https://github.com/crutkas"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1169912?s=40&v=4",
+          "name": "bao-qian",
+          "url": "https://github.com/bao-qian"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/9866362?s=40&v=4",
+          "name": "niels9001",
+          "url": "https://github.com/niels9001"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1725475?s=40&v=4",
+          "name": "qianlifeng",
+          "url": "https://github.com/qianlifeng"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/26118718?s=40&v=4",
+          "name": "jaimecbernardo",
+          "url": "https://github.com/jaimecbernardo"
+        }
+      ]
+    },
+    {
       "title": "PureDarwin/PureDarwin",
       "url": "https://github.com/PureDarwin/PureDarwin",
       "description": "Darwin is the Open Source core of macOS, and PureDarwin is a community project to extend Darwin into a complete, usable operating system.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "3,592",
+      "stars": "3,594",
       "forks": "313",
       "addStars": "180",
       "contributors": [
@@ -212,224 +360,113 @@
       ]
     },
     {
-      "title": "openwrt/openwrt",
-      "url": "https://github.com/openwrt/openwrt",
-      "description": "This repository is a mirror of https://git.openwrt.org/openwrt/openwrt.git It is for reference only and is not active for check-ins. We will continue to accept Pull Requests here. They will be merged via staging trees then into openwrt.git.",
+      "title": "betaflight/betaflight",
+      "url": "https://github.com/betaflight/betaflight",
+      "description": "Open Source Flight Controller Firmware",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "29,913",
-      "forks": "13,803",
-      "addStars": "200",
+      "stars": "11,976",
+      "forks": "4,250",
+      "addStars": "53",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/19352056?s=40&v=4",
-          "name": "juhosg",
-          "url": "https://github.com/juhosg"
+          "avatar": "https://avatars.githubusercontent.com/u/4742747?s=40&v=4",
+          "name": "mikeller",
+          "url": "https://github.com/mikeller"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/2529314?s=40&v=4",
-          "name": "nbd168",
-          "url": "https://github.com/nbd168"
+          "avatar": "https://avatars.githubusercontent.com/u/57075?s=40&v=4",
+          "name": "hydra",
+          "url": "https://github.com/hydra"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/1110044?s=40&v=4",
-          "name": "ffainelli",
-          "url": "https://github.com/ffainelli"
+          "avatar": "https://avatars.githubusercontent.com/u/6168871?s=40&v=4",
+          "name": "blckmn",
+          "url": "https://github.com/blckmn"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/78494?s=40&v=4",
-          "name": "hauke",
-          "url": "https://github.com/hauke"
+          "avatar": "https://avatars.githubusercontent.com/u/194586?s=40&v=4",
+          "name": "martinbudden",
+          "url": "https://github.com/martinbudden"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/2528802?s=40&v=4",
-          "name": "jow-",
-          "url": "https://github.com/jow-"
+          "avatar": "https://avatars.githubusercontent.com/u/10757508?s=40&v=4",
+          "name": "borisbstyle",
+          "url": "https://github.com/borisbstyle"
         }
       ]
     },
     {
-      "title": "php/php-src",
-      "url": "https://github.com/php/php-src",
-      "description": "The PHP Interpreter",
+      "title": "libuv/libuv",
+      "url": "https://github.com/libuv/libuv",
+      "description": "Cross-platform asynchronous I/O",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "42,069",
-      "forks": "8,590",
-      "addStars": "56",
+      "stars": "27,414",
+      "forks": "4,060",
+      "addStars": "26",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/2510034?s=40&v=4",
-          "name": "dstogov",
-          "url": "https://github.com/dstogov"
+          "avatar": "https://avatars.githubusercontent.com/u/275871?s=40&v=4",
+          "name": "bnoordhuis",
+          "url": "https://github.com/bnoordhuis"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/216080?s=40&v=4",
-          "name": "nikic",
-          "url": "https://github.com/nikic"
+          "avatar": "https://avatars.githubusercontent.com/u/218257?s=40&v=4",
+          "name": "piscisaureus",
+          "url": "https://github.com/piscisaureus"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/22016?s=40&v=4",
-          "name": "weltling",
-          "url": "https://github.com/weltling"
+          "avatar": "https://avatars.githubusercontent.com/u/317464?s=40&v=4",
+          "name": "saghul",
+          "url": "https://github.com/saghul"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/2306138?s=40&v=4",
-          "name": "cmb69",
-          "url": "https://github.com/cmb69"
+          "avatar": "https://avatars.githubusercontent.com/u/80?s=40&v=4",
+          "name": "ry",
+          "url": "https://github.com/ry"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/158724?s=40&v=4",
-          "name": "iliaal",
-          "url": "https://github.com/iliaal"
+          "avatar": "https://avatars.githubusercontent.com/u/2512748?s=40&v=4",
+          "name": "cjihrig",
+          "url": "https://github.com/cjihrig"
         }
       ]
     },
     {
-      "title": "henrypp/memreduct",
-      "url": "https://github.com/henrypp/memreduct",
-      "description": "Lightweight real-time memory management application to monitor and clean system memory on your computer.",
+      "title": "veracrypt/VeraCrypt",
+      "url": "https://github.com/veracrypt/VeraCrypt",
+      "description": "Disk encryption with strong security based on TrueCrypt",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "11,936",
-      "forks": "673",
-      "addStars": "172",
+      "stars": "12,487",
+      "forks": "1,448",
+      "addStars": "114",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/3902025?s=40&v=4",
-          "name": "henrypp",
-          "url": "https://github.com/henrypp"
+          "avatar": "https://avatars.githubusercontent.com/u/4698669?s=40&v=4",
+          "name": "idrassi",
+          "url": "https://github.com/idrassi"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/9822340?s=40&v=4",
-          "name": "tony8077616",
-          "url": "https://github.com/tony8077616"
+          "avatar": "https://avatars.githubusercontent.com/u/6118832?s=40&v=4",
+          "name": "sandakersmann",
+          "url": "https://github.com/sandakersmann"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/38822500?s=40&v=4",
-          "name": "KOZ39",
-          "url": "https://github.com/KOZ39"
+          "avatar": "https://avatars.githubusercontent.com/u/3577122?s=40&v=4",
+          "name": "Matthaiks",
+          "url": "https://github.com/Matthaiks"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/10962709?s=40&v=4",
-          "name": "StoyanDimitrov",
-          "url": "https://github.com/StoyanDimitrov"
+          "avatar": "https://avatars.githubusercontent.com/u/28263033?s=40&v=4",
+          "name": "Jertzukka",
+          "url": "https://github.com/Jertzukka"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/28815455?s=40&v=4",
-          "name": "Marian-SK",
-          "url": "https://github.com/Marian-SK"
-        }
-      ]
-    },
-    {
-      "title": "valkey-io/valkey",
-      "url": "https://github.com/valkey-io/valkey",
-      "description": "A flexible distributed key-value database that is optimized for caching and other realtime workloads.",
-      "language": "C",
-      "languageColor": "#555555",
-      "stars": "28,175",
-      "forks": "1,631",
-      "addStars": "91",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/65632?s=40&v=4",
-          "name": "antirez",
-          "url": "https://github.com/antirez"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/22811481?s=40&v=4",
-          "name": "enjoy-binbin",
-          "url": "https://github.com/enjoy-binbin"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/7045099?s=40&v=4",
-          "name": "oranagra",
-          "url": "https://github.com/oranagra"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/9845?s=40&v=4",
-          "name": "pietern",
-          "url": "https://github.com/pietern"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/34459052?s=40&v=4",
-          "name": "madolson",
-          "url": "https://github.com/madolson"
-        }
-      ]
-    },
-    {
-      "title": "tmux/tmux",
-      "url": "https://github.com/tmux/tmux",
-      "description": "tmux source code",
-      "language": "C",
-      "languageColor": "#555555",
-      "stars": "51,029",
-      "forks": "3,134",
-      "addStars": "189",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/304243?s=40&v=4",
-          "name": "nicm",
-          "url": "https://github.com/nicm"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/101281?s=40&v=4",
-          "name": "ThomasAdam",
-          "url": "https://github.com/ThomasAdam"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/772823?s=40&v=4",
-          "name": "tcunha",
-          "url": "https://github.com/tcunha"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/65916846?s=40&v=4",
-          "name": "actions-user",
-          "url": "https://github.com/actions-user"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/4175366?s=40&v=4",
-          "name": "mgrant0",
-          "url": "https://github.com/mgrant0"
-        }
-      ]
-    },
-    {
-      "title": "obsproject/obs-studio",
-      "url": "https://github.com/obsproject/obs-studio",
-      "description": "OBS Studio - Free and open source software for live streaming and screen recording",
-      "language": "C",
-      "languageColor": "#555555",
-      "stars": "81,792",
-      "forks": "11,736",
-      "addStars": "541",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/2084112?s=40&v=4",
-          "name": "jp9000",
-          "url": "https://github.com/jp9000"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/10396506?s=40&v=4",
-          "name": "jpark37",
-          "url": "https://github.com/jpark37"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/9436503?s=40&v=4",
-          "name": "PatTheMav",
-          "url": "https://github.com/PatTheMav"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/3123295?s=40&v=4",
-          "name": "derrod",
-          "url": "https://github.com/derrod"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/624931?s=40&v=4",
-          "name": "RytoEX",
-          "url": "https://github.com/RytoEX"
+          "avatar": "https://avatars.githubusercontent.com/u/22452654?s=40&v=4",
+          "name": "Patriccollu",
+          "url": "https://github.com/Patriccollu"
         }
       ]
     },
@@ -439,8 +476,8 @@
       "description": "HandBrake's development repository",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "25,586",
-      "forks": "1,807",
+      "stars": "25,592",
+      "forks": "1,808",
       "addStars": "148",
       "contributors": [
         {
@@ -471,49 +508,12 @@
       ]
     },
     {
-      "title": "apache/nuttx",
-      "url": "https://github.com/apache/nuttx",
-      "description": "Apache NuttX is a mature, real-time embedded operating system (RTOS)",
-      "language": "C",
-      "languageColor": "#555555",
-      "stars": "4,185",
-      "forks": "1,850",
-      "addStars": "11",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/7749654?s=40&v=4",
-          "name": "gregory-nutt",
-          "url": "https://github.com/gregory-nutt"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/18066964?s=40&v=4",
-          "name": "xiaoxiang781216",
-          "url": "https://github.com/xiaoxiang781216"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/6563055?s=40&v=4",
-          "name": "raiden00pl",
-          "url": "https://github.com/raiden00pl"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/758493?s=40&v=4",
-          "name": "anchao",
-          "url": "https://github.com/anchao"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/3879784?s=40&v=4",
-          "name": "casaroli",
-          "url": "https://github.com/casaroli"
-        }
-      ]
-    },
-    {
       "title": "containers/bubblewrap",
       "url": "https://github.com/containers/bubblewrap",
       "description": "Low-level unprivileged sandboxing tool used by Flatpak and similar projects",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "10,119",
+      "stars": "10,120",
       "forks": "444",
       "addStars": "165",
       "contributors": [
@@ -545,61 +545,39 @@
       ]
     },
     {
-      "title": "aircrack-ng/aircrack-ng",
-      "url": "https://github.com/aircrack-ng/aircrack-ng",
-      "description": "WiFi security auditing tools suite",
+      "title": "php/php-src",
+      "url": "https://github.com/php/php-src",
+      "description": "The PHP Interpreter",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "8,124",
-      "forks": "1,443",
-      "addStars": "44",
+      "stars": "42,069",
+      "forks": "8,591",
+      "addStars": "56",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/3520734?s=40&v=4",
-          "name": "Mister-X-",
-          "url": "https://github.com/Mister-X-"
+          "avatar": "https://avatars.githubusercontent.com/u/2510034?s=40&v=4",
+          "name": "dstogov",
+          "url": "https://github.com/dstogov"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/73767?s=40&v=4",
-          "name": "jbenden",
-          "url": "https://github.com/jbenden"
+          "avatar": "https://avatars.githubusercontent.com/u/216080?s=40&v=4",
+          "name": "nikic",
+          "url": "https://github.com/nikic"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/59890178?s=40&v=4",
-          "name": "gemesa",
-          "url": "https://github.com/gemesa"
+          "avatar": "https://avatars.githubusercontent.com/u/22016?s=40&v=4",
+          "name": "weltling",
+          "url": "https://github.com/weltling"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/1670905?s=40&v=4",
-          "name": "ZeroChaos-",
-          "url": "https://github.com/ZeroChaos-"
+          "avatar": "https://avatars.githubusercontent.com/u/2306138?s=40&v=4",
+          "name": "cmb69",
+          "url": "https://github.com/cmb69"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/5159728?s=40&v=4",
-          "name": "jmberg",
-          "url": "https://github.com/jmberg"
-        }
-      ]
-    },
-    {
-      "title": "Dr-TSNG/ZygiskNext",
-      "url": "https://github.com/Dr-TSNG/ZygiskNext",
-      "description": "Standalone implementation of Zygisk",
-      "language": "C",
-      "languageColor": "#555555",
-      "stars": "11,818",
-      "forks": "654",
-      "addStars": "244",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/56485584?s=40&v=4",
-          "name": "5ec1cff",
-          "url": "https://github.com/5ec1cff"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/52071314?s=40&v=4",
-          "name": "Dr-TSNG",
-          "url": "https://github.com/Dr-TSNG"
+          "avatar": "https://avatars.githubusercontent.com/u/158724?s=40&v=4",
+          "name": "iliaal",
+          "url": "https://github.com/iliaal"
         }
       ]
     }

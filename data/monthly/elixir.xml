@@ -3,7 +3,7 @@
     <title>GitHub Elixir Languages Monthly Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Monthly Trending of Elixir Languages in GitHub</description>
-    <pubDate>Sun, 27 Dec 2026 07:09:16 GMT</pubDate>
+    <pubDate>Sun, 27 Dec 2026 13:05:58 GMT</pubDate>
     <item>
       <title>plausible/analytics</title>
       <link>https://github.com/plausible/analytics</link>
@@ -11,7 +11,7 @@
       <guid>https://github.com/plausible/analytics</guid>
       <language>Elixir</language>
       <languageColor>#8847B9</languageColor>
-      <stars>30,244</stars>
+      <stars>30,246</stars>
       <forks>1,991</forks>
       <addStars>374</addStars>
       <contributors>
@@ -44,7 +44,7 @@
       <guid>https://github.com/elixir-lang/elixir</guid>
       <language>Elixir</language>
       <languageColor>#8847B9</languageColor>
-      <stars>26,837</stars>
+      <stars>26,839</stars>
       <forks>3,573</forks>
       <addStars>251</addStars>
       <contributors>
@@ -82,7 +82,7 @@
       <guid>https://github.com/teslamate-org/teslamate</guid>
       <language>Elixir</language>
       <languageColor>#8847B9</languageColor>
-      <stars>9,454</stars>
+      <stars>9,455</stars>
       <forks>1,061</forks>
       <addStars>153</addStars>
       <contributors>
@@ -115,7 +115,7 @@
       <guid>https://github.com/livebook-dev/livebook</guid>
       <language>Elixir</language>
       <languageColor>#8847B9</languageColor>
-      <stars>6,116</stars>
+      <stars>6,120</stars>
       <forks>550</forks>
       <addStars>147</addStars>
       <contributors>
@@ -154,7 +154,7 @@
       <language>Elixir</language>
       <languageColor>#8847B9</languageColor>
       <stars>4,802</stars>
-      <forks>3,251</forks>
+      <forks>3,252</forks>
       <addStars>31</addStars>
       <contributors>
         <contributor>
@@ -256,44 +256,6 @@
       </contributors>
     </item>
     <item>
-      <title>elixir-lsp/elixir-ls</title>
-      <link>https://github.com/elixir-lsp/elixir-ls</link>
-      <description>A frontend-independent IDE "smartness" server for Elixir. Implements the "Language Server Protocol" standard and provides debugger support via the "Debug Adapter Protocol"</description>
-      <guid>https://github.com/elixir-lsp/elixir-ls</guid>
-      <language>Elixir</language>
-      <languageColor>#8847B9</languageColor>
-      <stars>1,792</stars>
-      <forks>234</forks>
-      <addStars>9</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/1078186?s=40&amp;v=4</avatar>
-          <name>lukaszsamson</name>
-          <url>https://github.com/lukaszsamson</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/9973?s=40&amp;v=4</avatar>
-          <name>axelson</name>
-          <url>https://github.com/axelson</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/547940?s=40&amp;v=4</avatar>
-          <name>JakeBecker</name>
-          <url>https://github.com/JakeBecker</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
-          <name>claude</name>
-          <url>https://github.com/claude</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/55809?s=40&amp;v=4</avatar>
-          <name>scohen</name>
-          <url>https://github.com/scohen</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
       <title>phoenixframework/phoenix_live_view</title>
       <link>https://github.com/phoenixframework/phoenix_live_view</link>
       <description>Rich, real-time user experiences with server-rendered HTML</description>
@@ -328,6 +290,44 @@
           <avatar>https://avatars.githubusercontent.com/u/7374640?s=40&amp;v=4</avatar>
           <name>snewcomer</name>
           <url>https://github.com/snewcomer</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>elixir-lsp/elixir-ls</title>
+      <link>https://github.com/elixir-lsp/elixir-ls</link>
+      <description>A frontend-independent IDE "smartness" server for Elixir. Implements the "Language Server Protocol" standard and provides debugger support via the "Debug Adapter Protocol"</description>
+      <guid>https://github.com/elixir-lsp/elixir-ls</guid>
+      <language>Elixir</language>
+      <languageColor>#8847B9</languageColor>
+      <stars>1,792</stars>
+      <forks>234</forks>
+      <addStars>9</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/1078186?s=40&amp;v=4</avatar>
+          <name>lukaszsamson</name>
+          <url>https://github.com/lukaszsamson</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/9973?s=40&amp;v=4</avatar>
+          <name>axelson</name>
+          <url>https://github.com/axelson</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/547940?s=40&amp;v=4</avatar>
+          <name>JakeBecker</name>
+          <url>https://github.com/JakeBecker</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
+          <name>claude</name>
+          <url>https://github.com/claude</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/55809?s=40&amp;v=4</avatar>
+          <name>scohen</name>
+          <url>https://github.com/scohen</url>
         </contributor>
       </contributors>
     </item>
@@ -376,7 +376,7 @@
       <guid>https://github.com/kieraneglin/pinchflat</guid>
       <language>Elixir</language>
       <languageColor>#8847B9</languageColor>
-      <stars>5,521</stars>
+      <stars>5,520</stars>
       <forks>185</forks>
       <addStars>59</addStars>
       <contributors>
@@ -404,39 +404,6 @@
           <avatar>https://avatars.githubusercontent.com/u/271673?s=40&amp;v=4</avatar>
           <name>ddacunha</name>
           <url>https://github.com/ddacunha</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
-      <title>ash-project/ash</title>
-      <link>https://github.com/ash-project/ash</link>
-      <description>A declarative, extensible framework for building Elixir applications.</description>
-      <guid>https://github.com/ash-project/ash</guid>
-      <language>Elixir</language>
-      <languageColor>#8847B9</languageColor>
-      <stars>2,583</stars>
-      <forks>482</forks>
-      <addStars>13</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/5722339?s=40&amp;v=4</avatar>
-          <name>zachdaniel</name>
-          <url>https://github.com/zachdaniel</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/11669837?s=40&amp;v=4</avatar>
-          <name>barnabasJ</name>
-          <url>https://github.com/barnabasJ</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/59449?s=40&amp;v=4</avatar>
-          <name>jimsynz</name>
-          <url>https://github.com/jimsynz</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/543859?s=40&amp;v=4</avatar>
-          <name>sevenseacat</name>
-          <url>https://github.com/sevenseacat</url>
         </contributor>
       </contributors>
     </item>
@@ -475,6 +442,39 @@
           <avatar>https://avatars.githubusercontent.com/u/76071?s=40&amp;v=4</avatar>
           <name>wojtekmach</name>
           <url>https://github.com/wojtekmach</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>ash-project/ash</title>
+      <link>https://github.com/ash-project/ash</link>
+      <description>A declarative, extensible framework for building Elixir applications.</description>
+      <guid>https://github.com/ash-project/ash</guid>
+      <language>Elixir</language>
+      <languageColor>#8847B9</languageColor>
+      <stars>2,584</stars>
+      <forks>482</forks>
+      <addStars>13</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/5722339?s=40&amp;v=4</avatar>
+          <name>zachdaniel</name>
+          <url>https://github.com/zachdaniel</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/11669837?s=40&amp;v=4</avatar>
+          <name>barnabasJ</name>
+          <url>https://github.com/barnabasJ</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/59449?s=40&amp;v=4</avatar>
+          <name>jimsynz</name>
+          <url>https://github.com/jimsynz</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/543859?s=40&amp;v=4</avatar>
+          <name>sevenseacat</name>
+          <url>https://github.com/sevenseacat</url>
         </contributor>
       </contributors>
     </item>

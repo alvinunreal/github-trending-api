@@ -3,7 +3,7 @@
     <title>GitHub Scala Languages Monthly Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Monthly Trending of Scala Languages in GitHub</description>
-    <pubDate>Sun, 27 Dec 2026 07:09:16 GMT</pubDate>
+    <pubDate>Sun, 27 Dec 2026 13:05:58 GMT</pubDate>
     <item>
       <title>apache/spark</title>
       <link>https://github.com/apache/spark</link>
@@ -49,8 +49,8 @@
       <guid>https://github.com/lichess-org/lila</guid>
       <language>Scala</language>
       <languageColor>#c22d40</languageColor>
-      <stars>19,207</stars>
-      <forks>2,882</forks>
+      <stars>19,208</stars>
+      <forks>2,883</forks>
       <addStars>198</addStars>
       <contributors>
         <contributor>
@@ -119,44 +119,6 @@
       </contributors>
     </item>
     <item>
-      <title>JohnSnowLabs/spark-nlp</title>
-      <link>https://github.com/JohnSnowLabs/spark-nlp</link>
-      <description>State of the Art Natural Language Processing</description>
-      <guid>https://github.com/JohnSnowLabs/spark-nlp</guid>
-      <language>Scala</language>
-      <languageColor>#c22d40</languageColor>
-      <stars>4,166</stars>
-      <forks>739</forks>
-      <addStars>10</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/5762953?s=40&amp;v=4</avatar>
-          <name>maziyarpanahi</name>
-          <url>https://github.com/maziyarpanahi</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/69839085?s=40&amp;v=4</avatar>
-          <name>murat-gunay</name>
-          <url>https://github.com/murat-gunay</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/69344247?s=40&amp;v=4</avatar>
-          <name>gadde5300</name>
-          <url>https://github.com/gadde5300</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/27952699?s=40&amp;v=4</avatar>
-          <name>saif-ellafi</name>
-          <url>https://github.com/saif-ellafi</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/37355249?s=40&amp;v=4</avatar>
-          <name>danilojsl</name>
-          <url>https://github.com/danilojsl</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
       <title>apache/gluten</title>
       <link>https://github.com/apache/gluten</link>
       <description>Gluten is a middle layer responsible for offloading JVM-based SQL engines' execution to native engines.</description>
@@ -191,6 +153,44 @@
           <avatar>https://avatars.githubusercontent.com/u/52736607?s=40&amp;v=4</avatar>
           <name>marin-ma</name>
           <url>https://github.com/marin-ma</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>JohnSnowLabs/spark-nlp</title>
+      <link>https://github.com/JohnSnowLabs/spark-nlp</link>
+      <description>State of the Art Natural Language Processing</description>
+      <guid>https://github.com/JohnSnowLabs/spark-nlp</guid>
+      <language>Scala</language>
+      <languageColor>#c22d40</languageColor>
+      <stars>4,166</stars>
+      <forks>739</forks>
+      <addStars>10</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/5762953?s=40&amp;v=4</avatar>
+          <name>maziyarpanahi</name>
+          <url>https://github.com/maziyarpanahi</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/69839085?s=40&amp;v=4</avatar>
+          <name>murat-gunay</name>
+          <url>https://github.com/murat-gunay</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/69344247?s=40&amp;v=4</avatar>
+          <name>gadde5300</name>
+          <url>https://github.com/gadde5300</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/27952699?s=40&amp;v=4</avatar>
+          <name>saif-ellafi</name>
+          <url>https://github.com/saif-ellafi</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/37355249?s=40&amp;v=4</avatar>
+          <name>danilojsl</name>
+          <url>https://github.com/danilojsl</url>
         </contributor>
       </contributors>
     </item>
@@ -309,6 +309,82 @@
       </contributors>
     </item>
     <item>
+      <title>joernio/joern</title>
+      <link>https://github.com/joernio/joern</link>
+      <description>Open-source code analysis platform for C/C++/Java/Binary/Javascript/Python/Kotlin based on code property graphs. Discord https://discord.gg/vv4MH284Hc</description>
+      <guid>https://github.com/joernio/joern</guid>
+      <language>Scala</language>
+      <languageColor>#c22d40</languageColor>
+      <stars>3,736</stars>
+      <forks>486</forks>
+      <addStars>70</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/1417198?s=40&amp;v=4</avatar>
+          <name>max-leuthaeuser</name>
+          <url>https://github.com/max-leuthaeuser</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/1379115?s=40&amp;v=4</avatar>
+          <name>fabsx00</name>
+          <url>https://github.com/fabsx00</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/3519109?s=40&amp;v=4</avatar>
+          <name>xavierpinho</name>
+          <url>https://github.com/xavierpinho</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/497951?s=40&amp;v=4</avatar>
+          <name>ursachec</name>
+          <url>https://github.com/ursachec</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/506752?s=40&amp;v=4</avatar>
+          <name>mpollmeier</name>
+          <url>https://github.com/mpollmeier</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>apache/kyuubi</title>
+      <link>https://github.com/apache/kyuubi</link>
+      <description>Apache Kyuubi is a distributed and multi-tenant gateway to provide serverless SQL on data warehouses and lakehouses.</description>
+      <guid>https://github.com/apache/kyuubi</guid>
+      <language>Scala</language>
+      <languageColor>#c22d40</languageColor>
+      <stars>2,387</stars>
+      <forks>1,061</forks>
+      <addStars>7</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/26535726?s=40&amp;v=4</avatar>
+          <name>pan3793</name>
+          <url>https://github.com/pan3793</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/8326978?s=40&amp;v=4</avatar>
+          <name>yaooqinn</name>
+          <url>https://github.com/yaooqinn</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/6757692?s=40&amp;v=4</avatar>
+          <name>turboFei</name>
+          <url>https://github.com/turboFei</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/1935105?s=40&amp;v=4</avatar>
+          <name>bowenliang123</name>
+          <url>https://github.com/bowenliang123</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/12025282?s=40&amp;v=4</avatar>
+          <name>ulysses-you</name>
+          <url>https://github.com/ulysses-you</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
       <title>zio/zio</title>
       <link>https://github.com/zio/zio</link>
       <description>ZIO — A type-safe, composable library for async and concurrent programming in Scala</description>
@@ -338,6 +414,34 @@
           <avatar>https://avatars.githubusercontent.com/u/67301607?s=40&amp;v=4</avatar>
           <name>kyri-petrou</name>
           <url>https://github.com/kyri-petrou</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>twitter/the-algorithm</title>
+      <link>https://github.com/twitter/the-algorithm</link>
+      <description>Source code for the X Recommendation Algorithm</description>
+      <guid>https://github.com/twitter/the-algorithm</guid>
+      <language>Scala</language>
+      <languageColor>#c22d40</languageColor>
+      <stars>74,161</stars>
+      <forks>13,194</forks>
+      <addStars>140</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/25687?s=40&amp;v=4</avatar>
+          <name>dzhao</name>
+          <url>https://github.com/dzhao</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/20663776?s=40&amp;v=4</avatar>
+          <name>pouriya</name>
+          <url>https://github.com/pouriya</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/35087590?s=40&amp;v=4</avatar>
+          <name>anqueue</name>
+          <url>https://github.com/anqueue</url>
         </contributor>
       </contributors>
     </item>
@@ -376,110 +480,6 @@
           <avatar>https://avatars.githubusercontent.com/u/1000778?s=40&amp;v=4</avatar>
           <name>zsxwing</name>
           <url>https://github.com/zsxwing</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
-      <title>twitter/the-algorithm</title>
-      <link>https://github.com/twitter/the-algorithm</link>
-      <description>Source code for the X Recommendation Algorithm</description>
-      <guid>https://github.com/twitter/the-algorithm</guid>
-      <language>Scala</language>
-      <languageColor>#c22d40</languageColor>
-      <stars>74,159</stars>
-      <forks>13,194</forks>
-      <addStars>140</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/25687?s=40&amp;v=4</avatar>
-          <name>dzhao</name>
-          <url>https://github.com/dzhao</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/20663776?s=40&amp;v=4</avatar>
-          <name>pouriya</name>
-          <url>https://github.com/pouriya</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/35087590?s=40&amp;v=4</avatar>
-          <name>anqueue</name>
-          <url>https://github.com/anqueue</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
-      <title>apache/kyuubi</title>
-      <link>https://github.com/apache/kyuubi</link>
-      <description>Apache Kyuubi is a distributed and multi-tenant gateway to provide serverless SQL on data warehouses and lakehouses.</description>
-      <guid>https://github.com/apache/kyuubi</guid>
-      <language>Scala</language>
-      <languageColor>#c22d40</languageColor>
-      <stars>2,387</stars>
-      <forks>1,059</forks>
-      <addStars>7</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/26535726?s=40&amp;v=4</avatar>
-          <name>pan3793</name>
-          <url>https://github.com/pan3793</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/8326978?s=40&amp;v=4</avatar>
-          <name>yaooqinn</name>
-          <url>https://github.com/yaooqinn</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/6757692?s=40&amp;v=4</avatar>
-          <name>turboFei</name>
-          <url>https://github.com/turboFei</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/1935105?s=40&amp;v=4</avatar>
-          <name>bowenliang123</name>
-          <url>https://github.com/bowenliang123</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/12025282?s=40&amp;v=4</avatar>
-          <name>ulysses-you</name>
-          <url>https://github.com/ulysses-you</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
-      <title>joernio/joern</title>
-      <link>https://github.com/joernio/joern</link>
-      <description>Open-source code analysis platform for C/C++/Java/Binary/Javascript/Python/Kotlin based on code property graphs. Discord https://discord.gg/vv4MH284Hc</description>
-      <guid>https://github.com/joernio/joern</guid>
-      <language>Scala</language>
-      <languageColor>#c22d40</languageColor>
-      <stars>3,736</stars>
-      <forks>486</forks>
-      <addStars>70</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/1417198?s=40&amp;v=4</avatar>
-          <name>max-leuthaeuser</name>
-          <url>https://github.com/max-leuthaeuser</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/1379115?s=40&amp;v=4</avatar>
-          <name>fabsx00</name>
-          <url>https://github.com/fabsx00</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/3519109?s=40&amp;v=4</avatar>
-          <name>xavierpinho</name>
-          <url>https://github.com/xavierpinho</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/497951?s=40&amp;v=4</avatar>
-          <name>ursachec</name>
-          <url>https://github.com/ursachec</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/506752?s=40&amp;v=4</avatar>
-          <name>mpollmeier</name>
-          <url>https://github.com/mpollmeier</url>
         </contributor>
       </contributors>
     </item>
@@ -528,7 +528,7 @@
       <guid>https://github.com/ucb-bar/gemmini</guid>
       <language>Scala</language>
       <languageColor>#c22d40</languageColor>
-      <stars>1,659</stars>
+      <stars>1,660</stars>
       <forks>320</forks>
       <addStars>64</addStars>
       <contributors>
@@ -600,7 +600,7 @@
       <language>Scala</language>
       <languageColor>#c22d40</languageColor>
       <stars>4,864</stars>
-      <forks>672</forks>
+      <forks>673</forks>
       <addStars>23</addStars>
       <contributors>
         <contributor>
@@ -654,40 +654,154 @@
       </contributors>
     </item>
     <item>
-      <title>ucb-bar/chipyard</title>
-      <link>https://github.com/ucb-bar/chipyard</link>
-      <description>An Agile RISC-V SoC Design Framework with in-order cores, out-of-order cores, accelerators, and more</description>
-      <guid>https://github.com/ucb-bar/chipyard</guid>
+      <title>apache/openwhisk</title>
+      <link>https://github.com/apache/openwhisk</link>
+      <description>Apache OpenWhisk is an open source serverless cloud platform</description>
+      <guid>https://github.com/apache/openwhisk</guid>
       <language>Scala</language>
       <languageColor>#c22d40</languageColor>
-      <stars>2,518</stars>
-      <forks>964</forks>
-      <addStars>51</addStars>
+      <stars>6,808</stars>
+      <forks>1,180</forks>
+      <addStars>7</addStars>
       <contributors>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/14086183?s=40&amp;v=4</avatar>
-          <name>jerryz123</name>
-          <url>https://github.com/jerryz123</url>
+          <avatar>https://avatars.githubusercontent.com/u/4959922?s=40&amp;v=4</avatar>
+          <name>rabbah</name>
+          <url>https://github.com/rabbah</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/8823803?s=40&amp;v=4</avatar>
-          <name>abejgonzalez</name>
-          <url>https://github.com/abejgonzalez</url>
+          <avatar>https://avatars.githubusercontent.com/u/1289147?s=40&amp;v=4</avatar>
+          <name>markusthoemmes</name>
+          <url>https://github.com/markusthoemmes</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/5404010?s=40&amp;v=4</avatar>
-          <name>hansungk</name>
-          <url>https://github.com/hansungk</url>
+          <avatar>https://avatars.githubusercontent.com/u/11520887?s=40&amp;v=4</avatar>
+          <name>dubee</name>
+          <url>https://github.com/dubee</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/6775168?s=40&amp;v=4</avatar>
-          <name>davidbiancolin</name>
-          <url>https://github.com/davidbiancolin</url>
+          <avatar>https://avatars.githubusercontent.com/u/664531?s=40&amp;v=4</avatar>
+          <name>chetanmeh</name>
+          <url>https://github.com/chetanmeh</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/21228757?s=40&amp;v=4</avatar>
-          <name>alonamid</name>
-          <url>https://github.com/alonamid</url>
+          <avatar>https://avatars.githubusercontent.com/u/13397688?s=40&amp;v=4</avatar>
+          <name>cbickel</name>
+          <url>https://github.com/cbickel</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>NVIDIA/cudf-spark</title>
+      <link>https://github.com/NVIDIA/cudf-spark</link>
+      <description>NVIDIA cuDF for Apache Spark plugin - accelerate Apache Spark with GPUs</description>
+      <guid>https://github.com/NVIDIA/cudf-spark</guid>
+      <language>Scala</language>
+      <languageColor>#c22d40</languageColor>
+      <stars>1,026</stars>
+      <forks>334</forks>
+      <addStars>6</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/70000568?s=40&amp;v=4</avatar>
+          <name>nvauto</name>
+          <url>https://github.com/nvauto</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/1360766?s=40&amp;v=4</avatar>
+          <name>jlowe</name>
+          <url>https://github.com/jlowe</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/3441321?s=40&amp;v=4</avatar>
+          <name>revans2</name>
+          <url>https://github.com/revans2</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/934084?s=40&amp;v=4</avatar>
+          <name>andygrove</name>
+          <url>https://github.com/andygrove</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/4563792?s=40&amp;v=4</avatar>
+          <name>tgravescs</name>
+          <url>https://github.com/tgravescs</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>orbeon/orbeon-forms</title>
+      <link>https://github.com/orbeon/orbeon-forms</link>
+      <description>Orbeon Forms - Build, run, and manage web forms on-premises or in the cloud.</description>
+      <guid>https://github.com/orbeon/orbeon-forms</guid>
+      <language>Scala</language>
+      <languageColor>#c22d40</languageColor>
+      <stars>543</stars>
+      <forks>213</forks>
+      <addStars>1</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/105769?s=40&amp;v=4</avatar>
+          <name>ebruchez</name>
+          <url>https://github.com/ebruchez</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/106961?s=40&amp;v=4</avatar>
+          <name>avernet</name>
+          <url>https://github.com/avernet</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/1003397?s=40&amp;v=4</avatar>
+          <name>obruchez</name>
+          <url>https://github.com/obruchez</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/105775?s=40&amp;v=4</avatar>
+          <name>orbeon</name>
+          <url>https://github.com/orbeon</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/109022?s=40&amp;v=4</avatar>
+          <name>evlist</name>
+          <url>https://github.com/evlist</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>apache/texera</title>
+      <link>https://github.com/apache/texera</link>
+      <description>Human-AI Collaborative Data Science Using Visual Workflows</description>
+      <guid>https://github.com/apache/texera</guid>
+      <language>Scala</language>
+      <languageColor>#c22d40</languageColor>
+      <stars>345</stars>
+      <forks>205</forks>
+      <addStars>3</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/12578068?s=40&amp;v=4</avatar>
+          <name>zuozhiw</name>
+          <url>https://github.com/zuozhiw</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/11544314?s=40&amp;v=4</avatar>
+          <name>aglinxinyuan</name>
+          <url>https://github.com/aglinxinyuan</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/17627829?s=40&amp;v=4</avatar>
+          <name>Yicong-Huang</name>
+          <url>https://github.com/Yicong-Huang</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
+          <name>claude</name>
+          <url>https://github.com/claude</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/125719918?s=40&amp;v=4</avatar>
+          <name>mengw15</name>
+          <url>https://github.com/mengw15</url>
         </contributor>
       </contributors>
     </item>
