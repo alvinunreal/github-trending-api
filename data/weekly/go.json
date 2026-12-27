@@ -2,7 +2,7 @@
   "title": "GitHub Go Languages Weekly Trending",
   "description": "Weekly Trending of Go Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sat, 26 Dec 2026 19:07:04 GMT",
+  "pubDate": "Sun, 27 Dec 2026 01:05:58 GMT",
   "items": [
     {
       "title": "HuskerMinion/techo5",
@@ -10,14 +10,19 @@
       "description": "Open firmware for Amazon Echo Shows, the Echo Spot and other smart displays: Alpine Linux instead of Fire OS, no Alexa. A local Home Assistant voice satellite with its own touch screen, on-device wake word and signed A/B updates.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "2,291",
-      "forks": "258",
-      "addStars": "996",
+      "stars": "2,308",
+      "forks": "259",
+      "addStars": "1,029",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/28571744?s=40&v=4",
           "name": "HuskerMinion",
           "url": "https://github.com/HuskerMinion"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/121130758?s=40&v=4",
+          "name": "jegoforth",
+          "url": "https://github.com/jegoforth"
         },
         {
           "avatar": "https://avatars.githubusercontent.com/u/11352538?s=40&v=4",
@@ -33,11 +38,6 @@
           "avatar": "https://avatars.githubusercontent.com/u/259990?s=40&v=4",
           "name": "tioan",
           "url": "https://github.com/tioan"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/467704?s=40&v=4",
-          "name": "samphonic",
-          "url": "https://github.com/samphonic"
         }
       ]
     },
@@ -47,9 +47,9 @@
       "description": "Production-Grade Container Scheduling and Management",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "127,904",
-      "forks": "44,611",
-      "addStars": "259",
+      "stars": "127,922",
+      "forks": "44,613",
+      "addStars": "276",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/20407524?s=40&v=4",
@@ -79,9 +79,9 @@
       "description": "The world’s fastest framework for building websites.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "91,063",
-      "forks": "8,495",
-      "addStars": "316",
+      "stars": "91,072",
+      "forks": "8,496",
+      "addStars": "308",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/394382?s=40&v=4",
@@ -111,9 +111,9 @@
       "description": "An open source real-time network topology and protocols analyzer",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "3,335",
+      "stars": "3,342",
       "forks": "500",
-      "addStars": "237",
+      "addStars": "218",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/2663912?s=40&v=4",
@@ -148,9 +148,9 @@
       "description": "Podman: A tool for managing OCI containers and pods.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "33,615",
-      "forks": "3,547",
-      "addStars": "85",
+      "stars": "33,623",
+      "forks": "3,549",
+      "addStars": "84",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/30189218?s=40&v=4",
@@ -180,9 +180,9 @@
       "description": "把腾讯WorkBuddy账号变成 OpenAI 兼容 API 的多账号网关，同时自动完成任务中心全部任务，附 Web 管理面板（账号池可视化 / 积分任务 / 配置热更新）。基于 Sliverkiss/workbuddy2api 的增强分支",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "2,397",
-      "forks": "576",
-      "addStars": "348",
+      "stars": "2,401",
+      "forks": "577",
+      "addStars": "347",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/168344685?s=40&v=4",
@@ -212,9 +212,9 @@
       "description": "Distributed reliable key-value store for the most critical data of a distributed system",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "52,873",
-      "forks": "10,711",
-      "addStars": "116",
+      "stars": "52,875",
+      "forks": "10,710",
+      "addStars": "121",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/6799218?s=40&v=4",
@@ -249,9 +249,9 @@
       "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "191,504",
-      "forks": "19,909",
-      "addStars": "910",
+      "stars": "191,526",
+      "forks": "19,916",
+      "addStars": "926",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/2372640?s=40&v=4",
@@ -286,9 +286,9 @@
       "description": "The Cloud Native Application Proxy",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "66,195",
+      "stars": "66,197",
       "forks": "6,433",
-      "addStars": "186",
+      "addStars": "181",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/5674651?s=40&v=4",
@@ -323,9 +323,9 @@
       "description": "Terraform enables you to safely and predictably create, change, and improve infrastructure. It is a source-available tool that codifies APIs into declarative configuration files that can be shared amongst team members, treated as code, edited, reviewed, and versioned.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "50,633",
-      "forks": "10,605",
-      "addStars": "144",
+      "stars": "50,640",
+      "forks": "10,608",
+      "addStars": "153",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/35067?s=40&v=4",
@@ -360,9 +360,9 @@
       "description": "CockroachDB — the cloud native, distributed SQL database designed for high availability, effortless scale, and control over data placement.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "32,751",
-      "forks": "4,208",
-      "addStars": "81",
+      "stars": "32,752",
+      "forks": "4,210",
+      "addStars": "74",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/5076964?s=40&v=4",
@@ -397,9 +397,9 @@
       "description": "Connect, secure, control, and observe services.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "38,641",
-      "forks": "8,526",
-      "addStars": "48",
+      "stars": "38,642",
+      "forks": "8,527",
+      "addStars": "46",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/25311884?s=40&v=4",
@@ -434,9 +434,9 @@
       "description": "CNCF Jaeger, a Distributed Tracing Platform",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "23,592",
-      "forks": "3,420",
-      "addStars": "64",
+      "stars": "23,594",
+      "forks": "3,423",
+      "addStars": "66",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/3523016?s=40&v=4",
@@ -466,9 +466,9 @@
       "description": "Pulumi - Infrastructure as Code in any programming language 🚀",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "26,057",
+      "stars": "26,060",
       "forks": "1,557",
-      "addStars": "50",
+      "addStars": "49",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/1398274?s=40&v=4",
@@ -498,9 +498,9 @@
       "description": "闲鱼多账号自动发货、消息回复系统——基于 Go 与 React 构建",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "3,177",
+      "stars": "3,181",
       "forks": "789",
-      "addStars": "434",
+      "addStars": "439",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/3616298?s=40&v=4",
@@ -535,9 +535,9 @@
       "description": "\"rsync for cloud storage\" - Google Drive, S3, Dropbox, Backblaze B2, One Drive, Swift, Hubic, Wasabi, Google Cloud Storage, Azure Blob, Azure Files, Yandex Files",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "61,977",
-      "forks": "5,949",
-      "addStars": "195",
+      "stars": "61,983",
+      "forks": "5,955",
+      "addStars": "193",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/536803?s=40&v=4",
@@ -572,8 +572,8 @@
       "description": "An open and reliable container runtime",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "21,661",
-      "forks": "4,312",
+      "stars": "21,662",
+      "forks": "4,313",
       "addStars": "63",
       "contributors": [
         {
@@ -609,9 +609,9 @@
       "description": "Gin is a high-performance HTTP web framework written in Go. It provides a Martini-like API but with significantly better performance—up to 40 times faster—thanks to httprouter. Gin is designed for building REST APIs, web applications, and microservices.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "89,848",
-      "forks": "8,902",
-      "addStars": "141",
+      "stars": "89,850",
+      "forks": "8,907",
+      "addStars": "134",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/127379?s=40&v=4",
@@ -641,9 +641,9 @@
       "description": "Open Source Continuous File Synchronization",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "92,186",
-      "forks": "5,726",
-      "addStars": "373",
+      "stars": "92,196",
+      "forks": "5,727",
+      "addStars": "377",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/125426?s=40&v=4",
@@ -678,8 +678,8 @@
       "description": "The Go programming language",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "138,600",
-      "forks": "19,605",
+      "stars": "138,626",
+      "forks": "19,608",
       "addStars": "412",
       "contributors": [
         {
@@ -715,9 +715,9 @@
       "description": "GOWA - WhatsApp REST API with support for UI, Voice & Video Call, Webhooks, Multi Account, MCP, and Chatwoot. Built with Golang for efficient memory use.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "5,359",
+      "stars": "5,360",
       "forks": "1,311",
-      "addStars": "125",
+      "addStars": "90",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/14232125?s=40&v=4",
@@ -752,9 +752,9 @@
       "description": "Git with a cup of tea! Painless self-hosted all-in-one software development service, including Git hosting, code review, team collaboration, package registry and CI/CD",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "59,856",
-      "forks": "7,583",
-      "addStars": "175",
+      "stars": "59,860",
+      "forks": "7,587",
+      "addStars": "169",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/81045?s=40&v=4",
