@@ -2,7 +2,7 @@
   "title": "GitHub Cmake Languages Monthly Trending",
   "description": "Monthly Trending of Cmake Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Mon, 28 Dec 2026 07:12:37 GMT",
+  "pubDate": "Mon, 28 Dec 2026 13:08:09 GMT",
   "items": [
     {
       "title": "microsoft/vcpkg",
@@ -10,7 +10,7 @@
       "description": "C++ Library Manager for Windows, Linux, and MacOS",
       "language": "CMake",
       "languageColor": "#DA3434",
-      "stars": "27,690",
+      "stars": "27,692",
       "forks": "7,878",
       "addStars": "71",
       "contributors": [
@@ -79,6 +79,33 @@
       ]
     },
     {
+      "title": "steinbergmedia/vst3sdk",
+      "url": "https://github.com/steinbergmedia/vst3sdk",
+      "description": "VST 3 Plug-In SDK",
+      "language": "CMake",
+      "languageColor": "#DA3434",
+      "stars": "2,434",
+      "forks": "241",
+      "addStars": "24",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/16340258?s=40&v=4",
+          "name": "ygrabit",
+          "url": "https://github.com/ygrabit"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/5485512?s=40&v=4",
+          "name": "scheffle",
+          "url": "https://github.com/scheffle"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/22274925?s=40&v=4",
+          "name": "Msixty7",
+          "url": "https://github.com/Msixty7"
+        }
+      ]
+    },
+    {
       "title": "corrosion-rs/corrosion",
       "url": "https://github.com/corrosion-rs/corrosion",
       "description": "Marrying Rust and CMake - Easy Rust and C/C++ Integration!",
@@ -116,29 +143,39 @@
       ]
     },
     {
-      "title": "steinbergmedia/vst3sdk",
-      "url": "https://github.com/steinbergmedia/vst3sdk",
-      "description": "VST 3 Plug-In SDK",
+      "title": "KiCad/kicad-footprints",
+      "url": "https://github.com/KiCad/kicad-footprints",
+      "description": "Official KiCad Footprint Libraries for Kicad version 5",
       "language": "CMake",
       "languageColor": "#DA3434",
-      "stars": "2,432",
-      "forks": "241",
-      "addStars": "24",
+      "stars": "696",
+      "forks": "704",
+      "addStars": "2",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/16340258?s=40&v=4",
-          "name": "ygrabit",
-          "url": "https://github.com/ygrabit"
+          "avatar": "https://avatars.githubusercontent.com/u/18327350?s=40&v=4",
+          "name": "poeschlr",
+          "url": "https://github.com/poeschlr"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/5485512?s=40&v=4",
-          "name": "scheffle",
-          "url": "https://github.com/scheffle"
+          "avatar": "https://avatars.githubusercontent.com/u/1936989?s=40&v=4",
+          "name": "evanshultz",
+          "url": "https://github.com/evanshultz"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/22274925?s=40&v=4",
-          "name": "Msixty7",
-          "url": "https://github.com/Msixty7"
+          "avatar": "https://avatars.githubusercontent.com/u/10080325?s=40&v=4",
+          "name": "SchrodingersGat",
+          "url": "https://github.com/SchrodingersGat"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/11967523?s=40&v=4",
+          "name": "jkriege2",
+          "url": "https://github.com/jkriege2"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/25547797?s=40&v=4",
+          "name": "Misca1234",
+          "url": "https://github.com/Misca1234"
         }
       ]
     },
@@ -171,43 +208,6 @@
           "avatar": "https://avatars.githubusercontent.com/u/42083774?s=40&v=4",
           "name": "0xCatPKG",
           "url": "https://github.com/0xCatPKG"
-        }
-      ]
-    },
-    {
-      "title": "KiCad/kicad-footprints",
-      "url": "https://github.com/KiCad/kicad-footprints",
-      "description": "Official KiCad Footprint Libraries for Kicad version 5",
-      "language": "CMake",
-      "languageColor": "#DA3434",
-      "stars": "695",
-      "forks": "704",
-      "addStars": "2",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/18327350?s=40&v=4",
-          "name": "poeschlr",
-          "url": "https://github.com/poeschlr"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1936989?s=40&v=4",
-          "name": "evanshultz",
-          "url": "https://github.com/evanshultz"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/10080325?s=40&v=4",
-          "name": "SchrodingersGat",
-          "url": "https://github.com/SchrodingersGat"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/11967523?s=40&v=4",
-          "name": "jkriege2",
-          "url": "https://github.com/jkriege2"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/25547797?s=40&v=4",
-          "name": "Misca1234",
-          "url": "https://github.com/Misca1234"
         }
       ]
     }

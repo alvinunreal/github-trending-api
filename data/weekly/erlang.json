@@ -2,7 +2,7 @@
   "title": "GitHub Erlang Languages Weekly Trending",
   "description": "Weekly Trending of Erlang Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Mon, 28 Dec 2026 07:12:37 GMT",
+  "pubDate": "Mon, 28 Dec 2026 13:08:09 GMT",
   "items": [
     {
       "title": "emqx/emqx",
@@ -11,7 +11,7 @@
       "language": "Erlang",
       "languageColor": "#B83998",
       "stars": "17,033",
-      "forks": "2,607",
+      "forks": "2,608",
       "addStars": "19",
       "contributors": [
         {
@@ -38,43 +38,6 @@
           "avatar": "https://avatars.githubusercontent.com/u/13825269?s=40&v=4",
           "name": "hjianbo",
           "url": "https://github.com/hjianbo"
-        }
-      ]
-    },
-    {
-      "title": "apache/couchdb",
-      "url": "https://github.com/apache/couchdb",
-      "description": "Seamless multi-primary syncing database with an intuitive HTTP/JSON API, designed for reliability",
-      "language": "Erlang",
-      "languageColor": "#B83998",
-      "stars": "7,033",
-      "forks": "1,100",
-      "addStars": "7",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/47223?s=40&v=4",
-          "name": "rnewson",
-          "url": "https://github.com/rnewson"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/11321?s=40&v=4",
-          "name": "janl",
-          "url": "https://github.com/janl"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/16679?s=40&v=4",
-          "name": "kocolosk",
-          "url": "https://github.com/kocolosk"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/19929?s=40&v=4",
-          "name": "davisp",
-          "url": "https://github.com/davisp"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/211822?s=40&v=4",
-          "name": "nickva",
-          "url": "https://github.com/nickva"
         }
       ]
     },
@@ -116,43 +79,6 @@
       ]
     },
     {
-      "title": "vernemq/vernemq",
-      "url": "https://github.com/vernemq/vernemq",
-      "description": "A distributed MQTT message broker based on Erlang/OTP. Built for high quality & Industrial use cases. The VerneMQ mission is active & the project maintained. Thank you for your support!",
-      "language": "Erlang",
-      "languageColor": "#B83998",
-      "stars": "3,671",
-      "forks": "442",
-      "addStars": "1",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/155396?s=40&v=4",
-          "name": "dergraf",
-          "url": "https://github.com/dergraf"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/679187?s=40&v=4",
-          "name": "larshesel",
-          "url": "https://github.com/larshesel"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/282359?s=40&v=4",
-          "name": "ioolkos",
-          "url": "https://github.com/ioolkos"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/168440?s=40&v=4",
-          "name": "codeadict",
-          "url": "https://github.com/codeadict"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/68608970?s=40&v=4",
-          "name": "mths1",
-          "url": "https://github.com/mths1"
-        }
-      ]
-    },
-    {
       "title": "processone/ejabberd",
       "url": "https://github.com/processone/ejabberd",
       "description": "Robust, Ubiquitous and Massively Scalable Messaging Platform (XMPP, MQTT, SIP Server)",
@@ -190,39 +116,76 @@
       ]
     },
     {
-      "title": "erlang/rebar3",
-      "url": "https://github.com/erlang/rebar3",
-      "description": "Erlang build tool that makes it easy to compile and test Erlang applications and releases.",
+      "title": "vernemq/vernemq",
+      "url": "https://github.com/vernemq/vernemq",
+      "description": "A distributed MQTT message broker based on Erlang/OTP. Built for high quality & Industrial use cases. The VerneMQ mission is active & the project maintained. Thank you for your support!",
       "language": "Erlang",
       "languageColor": "#B83998",
-      "stars": "1,823",
-      "forks": "535",
-      "addStars": "0",
+      "stars": "3,671",
+      "forks": "442",
+      "addStars": "1",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/111141?s=40&v=4",
-          "name": "ferd",
-          "url": "https://github.com/ferd"
+          "avatar": "https://avatars.githubusercontent.com/u/155396?s=40&v=4",
+          "name": "dergraf",
+          "url": "https://github.com/dergraf"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/36227?s=40&v=4",
-          "name": "tsloughter",
-          "url": "https://github.com/tsloughter"
+          "avatar": "https://avatars.githubusercontent.com/u/679187?s=40&v=4",
+          "name": "larshesel",
+          "url": "https://github.com/larshesel"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/20146?s=40&v=4",
-          "name": "dizzyd",
-          "url": "https://github.com/dizzyd"
+          "avatar": "https://avatars.githubusercontent.com/u/282359?s=40&v=4",
+          "name": "ioolkos",
+          "url": "https://github.com/ioolkos"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/7303768?s=40&v=4",
-          "name": "paulo-ferraz-oliveira",
-          "url": "https://github.com/paulo-ferraz-oliveira"
+          "avatar": "https://avatars.githubusercontent.com/u/168440?s=40&v=4",
+          "name": "codeadict",
+          "url": "https://github.com/codeadict"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/718326?s=40&v=4",
-          "name": "jaredmorrow",
-          "url": "https://github.com/jaredmorrow"
+          "avatar": "https://avatars.githubusercontent.com/u/68608970?s=40&v=4",
+          "name": "mths1",
+          "url": "https://github.com/mths1"
+        }
+      ]
+    },
+    {
+      "title": "apache/couchdb",
+      "url": "https://github.com/apache/couchdb",
+      "description": "Seamless multi-primary syncing database with an intuitive HTTP/JSON API, designed for reliability",
+      "language": "Erlang",
+      "languageColor": "#B83998",
+      "stars": "7,032",
+      "forks": "1,100",
+      "addStars": "7",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/47223?s=40&v=4",
+          "name": "rnewson",
+          "url": "https://github.com/rnewson"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/11321?s=40&v=4",
+          "name": "janl",
+          "url": "https://github.com/janl"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/16679?s=40&v=4",
+          "name": "kocolosk",
+          "url": "https://github.com/kocolosk"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/19929?s=40&v=4",
+          "name": "davisp",
+          "url": "https://github.com/davisp"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/211822?s=40&v=4",
+          "name": "nickva",
+          "url": "https://github.com/nickva"
         }
       ]
     }

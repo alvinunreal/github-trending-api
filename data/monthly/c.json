@@ -2,7 +2,7 @@
   "title": "GitHub C Languages Monthly Trending",
   "description": "Monthly Trending of C Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Mon, 28 Dec 2026 07:12:37 GMT",
+  "pubDate": "Mon, 28 Dec 2026 13:08:09 GMT",
   "items": [
     {
       "title": "Genymobile/scrcpy",
@@ -10,8 +10,8 @@
       "description": "Display and control your Android device",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "159,397",
-      "forks": "14,575",
+      "stars": "159,440",
+      "forks": "14,580",
       "addStars": "3,716",
       "contributors": [
         {
@@ -47,8 +47,8 @@
       "description": "Microsoft PowerToys is a collection of utilities that supercharge productivity and customization on Windows",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "143,127",
-      "forks": "8,808",
+      "stars": "143,150",
+      "forks": "8,811",
       "addStars": "2,006",
       "contributors": [
         {
@@ -84,8 +84,8 @@
       "description": "Simple DirectMedia Layer",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "17,300",
-      "forks": "3,275",
+      "stars": "17,302",
+      "forks": "3,274",
       "addStars": "266",
       "contributors": [
         {
@@ -121,8 +121,8 @@
       "description": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "4,254",
-      "forks": "387",
+      "stars": "4,285",
+      "forks": "390",
       "addStars": "2,643",
       "contributors": [
         {
@@ -153,13 +153,50 @@
       ]
     },
     {
+      "title": "madler/zlib",
+      "url": "https://github.com/madler/zlib",
+      "description": "A massively spiffy yet delicately unobtrusive compression library.",
+      "language": "C",
+      "languageColor": "#555555",
+      "stars": "7,467",
+      "forks": "2,969",
+      "addStars": "216",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/240717?s=40&v=4",
+          "name": "madler",
+          "url": "https://github.com/madler"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1364432?s=40&v=4",
+          "name": "nmoinvaz",
+          "url": "https://github.com/nmoinvaz"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/58823072?s=40&v=4",
+          "name": "reytchison",
+          "url": "https://github.com/reytchison"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/69324626?s=40&v=4",
+          "name": "Chi-Iroh",
+          "url": "https://github.com/Chi-Iroh"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/3234522?s=40&v=4",
+          "name": "DimitriPapadopoulos",
+          "url": "https://github.com/DimitriPapadopoulos"
+        }
+      ]
+    },
+    {
       "title": "VirtualBox/virtualbox",
       "url": "https://github.com/VirtualBox/virtualbox",
       "description": "Source code for Oracle VirtualBox",
       "language": "C",
       "languageColor": "#555555",
       "stars": "1,776",
-      "forks": "440",
+      "forks": "442",
       "addStars": "267",
       "contributors": [
         {
@@ -195,8 +232,8 @@
       "description": "A flexible distributed key-value database that is optimized for caching and other realtime workloads.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "28,179",
-      "forks": "1,632",
+      "stars": "28,183",
+      "forks": "1,633",
       "addStars": "413",
       "contributors": [
         {
@@ -232,8 +269,8 @@
       "description": "Git Source Code Mirror - This is a publish-only repository but pull requests can be turned into patches to the mailing list via GitGitGadget (https://gitgitgadget.github.io/). Please follow Documentation/SubmittingPatches procedure for any of your improvements.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "64,994",
-      "forks": "28,791",
+      "stars": "64,997",
+      "forks": "28,792",
       "addStars": "661",
       "contributors": [
         {
@@ -269,8 +306,8 @@
       "description": "Better CarPlay for MHI2Q! Wireless, Cluster Map, HUD Projection, Spatial Audio and more",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "809",
-      "forks": "116",
+      "stars": "818",
+      "forks": "117",
       "addStars": "269",
       "contributors": [
         {
@@ -301,13 +338,87 @@
       ]
     },
     {
+      "title": "ESPARGOS/esp-sdr",
+      "url": "https://github.com/ESPARGOS/esp-sdr",
+      "description": "ESP-SDR uses the undocumented raw I/Q capture functionality of ESP32 family chips to turn them into (low-duty-cycle) Software Defined Radios",
+      "language": "C",
+      "languageColor": "#555555",
+      "stars": "2,155",
+      "forks": "330",
+      "addStars": "758",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1311964?s=40&v=4",
+          "name": "Jeija",
+          "url": "https://github.com/Jeija"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/12879385?s=40&v=4",
+          "name": "14sea",
+          "url": "https://github.com/14sea"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/16337823?s=40&v=4",
+          "name": "zodoczi",
+          "url": "https://github.com/zodoczi"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/52002510?s=40&v=4",
+          "name": "LakerNetman",
+          "url": "https://github.com/LakerNetman"
+        }
+      ]
+    },
+    {
+      "title": "antirez/ds4",
+      "url": "https://github.com/antirez/ds4",
+      "description": "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
+      "language": "C",
+      "languageColor": "#555555",
+      "stars": "25,349",
+      "forks": "2,487",
+      "addStars": "959",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/65632?s=40&v=4",
+          "name": "antirez",
+          "url": "https://github.com/antirez"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/260404?s=40&v=4",
+          "name": "kernelpool",
+          "url": "https://github.com/kernelpool"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/111227665?s=40&v=4",
+          "name": "GiorgioOppo",
+          "url": "https://github.com/GiorgioOppo"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/6874658?s=40&v=4",
+          "name": "kyuz0",
+          "url": "https://github.com/kyuz0"
+        }
+      ]
+    },
+    {
       "title": "openwrt/openwrt",
       "url": "https://github.com/openwrt/openwrt",
       "description": "This repository is a mirror of https://git.openwrt.org/openwrt/openwrt.git It is for reference only and is not active for check-ins. We will continue to accept Pull Requests here. They will be merged via staging trees then into openwrt.git.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "29,935",
-      "forks": "13,824",
+      "stars": "29,938",
+      "forks": "13,831",
       "addStars": "607",
       "contributors": [
         {
@@ -343,7 +454,7 @@
       "description": "Standalone implementation of Zygisk",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "11,841",
+      "stars": "11,852",
       "forks": "653",
       "addStars": "688",
       "contributors": [
@@ -360,86 +471,12 @@
       ]
     },
     {
-      "title": "madler/zlib",
-      "url": "https://github.com/madler/zlib",
-      "description": "A massively spiffy yet delicately unobtrusive compression library.",
-      "language": "C",
-      "languageColor": "#555555",
-      "stars": "7,468",
-      "forks": "2,969",
-      "addStars": "216",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/240717?s=40&v=4",
-          "name": "madler",
-          "url": "https://github.com/madler"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1364432?s=40&v=4",
-          "name": "nmoinvaz",
-          "url": "https://github.com/nmoinvaz"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/58823072?s=40&v=4",
-          "name": "reytchison",
-          "url": "https://github.com/reytchison"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/69324626?s=40&v=4",
-          "name": "Chi-Iroh",
-          "url": "https://github.com/Chi-Iroh"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/3234522?s=40&v=4",
-          "name": "DimitriPapadopoulos",
-          "url": "https://github.com/DimitriPapadopoulos"
-        }
-      ]
-    },
-    {
-      "title": "ESPARGOS/esp-sdr",
-      "url": "https://github.com/ESPARGOS/esp-sdr",
-      "description": "ESP-SDR uses the undocumented raw I/Q capture functionality of ESP32 family chips to turn them into (low-duty-cycle) Software Defined Radios",
-      "language": "C",
-      "languageColor": "#555555",
-      "stars": "2,145",
-      "forks": "327",
-      "addStars": "758",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1311964?s=40&v=4",
-          "name": "Jeija",
-          "url": "https://github.com/Jeija"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/12879385?s=40&v=4",
-          "name": "14sea",
-          "url": "https://github.com/14sea"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/16337823?s=40&v=4",
-          "name": "zodoczi",
-          "url": "https://github.com/zodoczi"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/52002510?s=40&v=4",
-          "name": "LakerNetman",
-          "url": "https://github.com/LakerNetman"
-        }
-      ]
-    },
-    {
       "title": "HandBrake/HandBrake",
       "url": "https://github.com/HandBrake/HandBrake",
       "description": "HandBrake's development repository",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "25,610",
+      "stars": "25,614",
       "forks": "1,812",
       "addStars": "505",
       "contributors": [
@@ -471,76 +508,39 @@
       ]
     },
     {
-      "title": "libuv/libuv",
-      "url": "https://github.com/libuv/libuv",
-      "description": "Cross-platform asynchronous I/O",
+      "title": "henrypp/memreduct",
+      "url": "https://github.com/henrypp/memreduct",
+      "description": "Lightweight real-time memory management application to monitor and clean system memory on your computer.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "27,417",
-      "forks": "4,064",
-      "addStars": "77",
+      "stars": "11,960",
+      "forks": "674",
+      "addStars": "613",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/275871?s=40&v=4",
-          "name": "bnoordhuis",
-          "url": "https://github.com/bnoordhuis"
+          "avatar": "https://avatars.githubusercontent.com/u/3902025?s=40&v=4",
+          "name": "henrypp",
+          "url": "https://github.com/henrypp"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/218257?s=40&v=4",
-          "name": "piscisaureus",
-          "url": "https://github.com/piscisaureus"
+          "avatar": "https://avatars.githubusercontent.com/u/9822340?s=40&v=4",
+          "name": "tony8077616",
+          "url": "https://github.com/tony8077616"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/317464?s=40&v=4",
-          "name": "saghul",
-          "url": "https://github.com/saghul"
+          "avatar": "https://avatars.githubusercontent.com/u/38822500?s=40&v=4",
+          "name": "KOZ39",
+          "url": "https://github.com/KOZ39"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/80?s=40&v=4",
-          "name": "ry",
-          "url": "https://github.com/ry"
+          "avatar": "https://avatars.githubusercontent.com/u/10962709?s=40&v=4",
+          "name": "StoyanDimitrov",
+          "url": "https://github.com/StoyanDimitrov"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/2512748?s=40&v=4",
-          "name": "cjihrig",
-          "url": "https://github.com/cjihrig"
-        }
-      ]
-    },
-    {
-      "title": "KernelSU-Next/KernelSU-Next",
-      "url": "https://github.com/KernelSU-Next/KernelSU-Next",
-      "description": "An advanced Kernel based root solution for Android",
-      "language": "C",
-      "languageColor": "#555555",
-      "stars": "5,362",
-      "forks": "1,401",
-      "addStars": "390",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/4233744?s=40&v=4",
-          "name": "tiann",
-          "url": "https://github.com/tiann"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/33044977?s=40&v=4",
-          "name": "rifsxd",
-          "url": "https://github.com/rifsxd"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/271129047?s=40&v=4",
-          "name": "inforcqb-self",
-          "url": "https://github.com/inforcqb-self"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/30978685?s=40&v=4",
-          "name": "Ylarod",
-          "url": "https://github.com/Ylarod"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/56485584?s=40&v=4",
-          "name": "5ec1cff",
-          "url": "https://github.com/5ec1cff"
+          "avatar": "https://avatars.githubusercontent.com/u/28815455?s=40&v=4",
+          "name": "Marian-SK",
+          "url": "https://github.com/Marian-SK"
         }
       ]
     }

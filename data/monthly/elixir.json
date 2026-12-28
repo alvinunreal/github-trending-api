@@ -2,7 +2,7 @@
   "title": "GitHub Elixir Languages Monthly Trending",
   "description": "Monthly Trending of Elixir Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Mon, 28 Dec 2026 07:12:37 GMT",
+  "pubDate": "Mon, 28 Dec 2026 13:08:09 GMT",
   "items": [
     {
       "title": "plausible/analytics",
@@ -10,8 +10,8 @@
       "description": "Open source, privacy-first web analytics. Lightweight, cookie-free Google Analytics alternative. Self-hosted or cloud.",
       "language": "Elixir",
       "languageColor": "#8847B9",
-      "stars": "30,249",
-      "forks": "1,991",
+      "stars": "30,250",
+      "forks": "1,992",
       "addStars": "370",
       "contributors": [
         {
@@ -79,8 +79,8 @@
       "description": "A self-hosted data logger for your Tesla 🚘 [main maintainer=@JakobLichterfeld]",
       "language": "Elixir",
       "languageColor": "#8847B9",
-      "stars": "9,458",
-      "forks": "1,064",
+      "stars": "9,459",
+      "forks": "1,065",
       "addStars": "150",
       "contributors": [
         {
@@ -106,12 +106,49 @@
       ]
     },
     {
+      "title": "tuist/tuist",
+      "url": "https://github.com/tuist/tuist",
+      "description": "Tuist builds infrastructure for faster, more reliable build and test workflows across developers, CI, and coding agents. Shared cache, tests, and insights that sit alongside your existing CI.",
+      "language": "Elixir",
+      "languageColor": "#8847B9",
+      "stars": "5,897",
+      "forks": "792",
+      "addStars": "40",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/9371695?s=40&v=4",
+          "name": "fortmarek",
+          "url": "https://github.com/fortmarek"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/289058786?s=40&v=4",
+          "name": "ampagent",
+          "url": "https://github.com/ampagent"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/663605?s=40&v=4",
+          "name": "pepicrft",
+          "url": "https://github.com/pepicrft"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/961874?s=40&v=4",
+          "name": "esnunes",
+          "url": "https://github.com/esnunes"
+        }
+      ]
+    },
+    {
       "title": "livebook-dev/livebook",
       "url": "https://github.com/livebook-dev/livebook",
       "description": "Automate code & data workflows with interactive Elixir notebooks",
       "language": "Elixir",
       "languageColor": "#8847B9",
-      "stars": "6,123",
+      "stars": "6,125",
       "forks": "551",
       "addStars": "154",
       "contributors": [
@@ -149,7 +186,7 @@
       "language": "Elixir",
       "languageColor": "#8847B9",
       "stars": "4,802",
-      "forks": "3,253",
+      "forks": "3,251",
       "addStars": "31",
       "contributors": [
         {
@@ -175,50 +212,13 @@
       ]
     },
     {
-      "title": "tuist/tuist",
-      "url": "https://github.com/tuist/tuist",
-      "description": "Tuist builds infrastructure for faster, more reliable build and test workflows across developers, CI, and coding agents. Shared cache, tests, and insights that sit alongside your existing CI.",
-      "language": "Elixir",
-      "languageColor": "#8847B9",
-      "stars": "5,896",
-      "forks": "792",
-      "addStars": "40",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/9371695?s=40&v=4",
-          "name": "fortmarek",
-          "url": "https://github.com/fortmarek"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/289058786?s=40&v=4",
-          "name": "ampagent",
-          "url": "https://github.com/ampagent"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/663605?s=40&v=4",
-          "name": "pepicrft",
-          "url": "https://github.com/pepicrft"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/961874?s=40&v=4",
-          "name": "esnunes",
-          "url": "https://github.com/esnunes"
-        }
-      ]
-    },
-    {
       "title": "supabase/realtime",
       "url": "https://github.com/supabase/realtime",
       "description": "Broadcast, Presence, and Postgres Changes via WebSockets",
       "language": "Elixir",
       "languageColor": "#8847B9",
       "stars": "7,713",
-      "forks": "503",
+      "forks": "504",
       "addStars": "26",
       "contributors": [
         {
@@ -245,43 +245,6 @@
           "avatar": "https://avatars.githubusercontent.com/u/1019814?s=40&v=4",
           "name": "chasers",
           "url": "https://github.com/chasers"
-        }
-      ]
-    },
-    {
-      "title": "phoenixframework/phoenix_live_view",
-      "url": "https://github.com/phoenixframework/phoenix_live_view",
-      "description": "Rich, real-time user experiences with server-rendered HTML",
-      "language": "Elixir",
-      "languageColor": "#8847B9",
-      "stars": "6,844",
-      "forks": "1,080",
-      "addStars": "14",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/576796?s=40&v=4",
-          "name": "chrismccord",
-          "url": "https://github.com/chrismccord"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/9582?s=40&v=4",
-          "name": "josevalim",
-          "url": "https://github.com/josevalim"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/4116351?s=40&v=4",
-          "name": "SteffenDE",
-          "url": "https://github.com/SteffenDE"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/168677?s=40&v=4",
-          "name": "mcrumm",
-          "url": "https://github.com/mcrumm"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/7374640?s=40&v=4",
-          "name": "snewcomer",
-          "url": "https://github.com/snewcomer"
         }
       ]
     },
@@ -323,80 +286,6 @@
       ]
     },
     {
-      "title": "elixir-lsp/elixir_sense",
-      "url": "https://github.com/elixir-lsp/elixir_sense",
-      "description": "Provides context-aware information for code completion, documentation, go/jump to definition, signature info and more",
-      "language": "Elixir",
-      "languageColor": "#8847B9",
-      "stars": "348",
-      "forks": "47",
-      "addStars": "4",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1078186?s=40&v=4",
-          "name": "lukaszsamson",
-          "url": "https://github.com/lukaszsamson"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/457237?s=40&v=4",
-          "name": "msaraiva",
-          "url": "https://github.com/msaraiva"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/128147?s=40&v=4",
-          "name": "rodrigues",
-          "url": "https://github.com/rodrigues"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/9973?s=40&v=4",
-          "name": "axelson",
-          "url": "https://github.com/axelson"
-        }
-      ]
-    },
-    {
-      "title": "kieraneglin/pinchflat",
-      "url": "https://github.com/kieraneglin/pinchflat",
-      "description": "Your next YouTube media manager",
-      "language": "Elixir",
-      "languageColor": "#8847B9",
-      "stars": "5,522",
-      "forks": "186",
-      "addStars": "59",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/569917?s=40&v=4",
-          "name": "kieraneglin",
-          "url": "https://github.com/kieraneglin"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/64379246?s=40&v=4",
-          "name": "robertkleinschuster",
-          "url": "https://github.com/robertkleinschuster"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/213795?s=40&v=4",
-          "name": "onedr0p",
-          "url": "https://github.com/onedr0p"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/33544?s=40&v=4",
-          "name": "philips",
-          "url": "https://github.com/philips"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/271673?s=40&v=4",
-          "name": "ddacunha",
-          "url": "https://github.com/ddacunha"
-        }
-      ]
-    },
-    {
       "title": "elixir-ecto/ecto",
       "url": "https://github.com/elixir-ecto/ecto",
       "description": "A toolkit for data mapping and language integrated query.",
@@ -434,6 +323,43 @@
       ]
     },
     {
+      "title": "elixir-lsp/elixir_sense",
+      "url": "https://github.com/elixir-lsp/elixir_sense",
+      "description": "Provides context-aware information for code completion, documentation, go/jump to definition, signature info and more",
+      "language": "Elixir",
+      "languageColor": "#8847B9",
+      "stars": "348",
+      "forks": "47",
+      "addStars": "4",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1078186?s=40&v=4",
+          "name": "lukaszsamson",
+          "url": "https://github.com/lukaszsamson"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/457237?s=40&v=4",
+          "name": "msaraiva",
+          "url": "https://github.com/msaraiva"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/128147?s=40&v=4",
+          "name": "rodrigues",
+          "url": "https://github.com/rodrigues"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/9973?s=40&v=4",
+          "name": "axelson",
+          "url": "https://github.com/axelson"
+        }
+      ]
+    },
+    {
       "title": "ash-project/ash",
       "url": "https://github.com/ash-project/ash",
       "description": "A declarative, extensible framework for building Elixir applications.",
@@ -462,6 +388,107 @@
           "avatar": "https://avatars.githubusercontent.com/u/543859?s=40&v=4",
           "name": "sevenseacat",
           "url": "https://github.com/sevenseacat"
+        }
+      ]
+    },
+    {
+      "title": "kieraneglin/pinchflat",
+      "url": "https://github.com/kieraneglin/pinchflat",
+      "description": "Your next YouTube media manager",
+      "language": "Elixir",
+      "languageColor": "#8847B9",
+      "stars": "5,521",
+      "forks": "186",
+      "addStars": "59",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/569917?s=40&v=4",
+          "name": "kieraneglin",
+          "url": "https://github.com/kieraneglin"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/64379246?s=40&v=4",
+          "name": "robertkleinschuster",
+          "url": "https://github.com/robertkleinschuster"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/213795?s=40&v=4",
+          "name": "onedr0p",
+          "url": "https://github.com/onedr0p"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/33544?s=40&v=4",
+          "name": "philips",
+          "url": "https://github.com/philips"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/271673?s=40&v=4",
+          "name": "ddacunha",
+          "url": "https://github.com/ddacunha"
+        }
+      ]
+    },
+    {
+      "title": "hexpm/hex",
+      "url": "https://github.com/hexpm/hex",
+      "description": "Package manager for the Erlang ecosystem.",
+      "language": "Elixir",
+      "languageColor": "#8847B9",
+      "stars": "1,089",
+      "forks": "216",
+      "addStars": "5",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/316890?s=40&v=4",
+          "name": "ericmj",
+          "url": "https://github.com/ericmj"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/76071?s=40&v=4",
+          "name": "wojtekmach",
+          "url": "https://github.com/wojtekmach"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/773380?s=40&v=4",
+          "name": "supersimple",
+          "url": "https://github.com/supersimple"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/248290?s=40&v=4",
+          "name": "lexmag",
+          "url": "https://github.com/lexmag"
+        }
+      ]
+    },
+    {
+      "title": "firezone/firezone",
+      "url": "https://github.com/firezone/firezone",
+      "description": "Blazing-fast remote access",
+      "language": "Elixir",
+      "languageColor": "#8847B9",
+      "stars": "9,232",
+      "forks": "473",
+      "addStars": "46",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/167144?s=40&v=4",
+          "name": "jamilbk",
+          "url": "https://github.com/jamilbk"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/5486389?s=40&v=4",
+          "name": "thomaseizinger",
+          "url": "https://github.com/thomaseizinger"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1877644?s=40&v=4",
+          "name": "AndrewDryga",
+          "url": "https://github.com/AndrewDryga"
         }
       ]
     }

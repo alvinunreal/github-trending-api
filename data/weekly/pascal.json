@@ -2,7 +2,7 @@
   "title": "GitHub Pascal Languages Weekly Trending",
   "description": "Weekly Trending of Pascal Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Mon, 28 Dec 2026 07:12:37 GMT",
+  "pubDate": "Mon, 28 Dec 2026 13:08:09 GMT",
   "items": [
     {
       "title": "doublecmd/doublecmd",
@@ -10,8 +10,8 @@
       "description": "Double Commander is a free cross platform open source file manager with two panels side by side.",
       "language": "Pascal",
       "languageColor": "#E3F171",
-      "stars": "4,986",
-      "forks": "429",
+      "stars": "4,989",
+      "forks": "428",
       "addStars": "36",
       "contributors": [
         {
@@ -47,7 +47,7 @@
       "description": "Free Zip / Unzip software and Rar file extractor. Cross-platform file and archive manager. Features volume spanning, compression, authenticated encryption. Supports 7Z, 7-Zip sfx, ACE, ARJ, Brotli, BZ2, CAB, CHM, CPIO, DEB, GZ, ISO, JAR, LHA/LZH, NSIS, OOo, PAQ/LPAQ, PEA, QUAD, RAR, RPM, split, TAR, Z, ZIP, ZIPX, Zstandard.",
       "language": "Pascal",
       "languageColor": "#E3F171",
-      "stars": "8,366",
+      "stars": "8,372",
       "forks": "439",
       "addStars": "52",
       "contributors": [
@@ -85,7 +85,7 @@
       "language": "Pascal",
       "languageColor": "#E3F171",
       "stars": "557",
-      "forks": "158",
+      "forks": "159",
       "addStars": "2",
       "contributors": [
         {
@@ -112,6 +112,33 @@
           "avatar": "https://avatars.githubusercontent.com/u/7018967?s=40&v=4",
           "name": "keyman-server",
           "url": "https://github.com/keyman-server"
+        }
+      ]
+    },
+    {
+      "title": "frostney/GocciaScript",
+      "url": "https://github.com/frostney/GocciaScript",
+      "description": "An ECMAScript engine for embedding, with sensible defaults that are easy to customize: host-set capabilities and limits, a Vitest-compatible test runner, test262 on every pull request.",
+      "language": "Pascal",
+      "languageColor": "#E3F171",
+      "stars": "25",
+      "forks": "6",
+      "addStars": "2",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/554648?s=40&v=4",
+          "name": "frostney",
+          "url": "https://github.com/frostney"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/199161495?s=40&v=4",
+          "name": "cursoragent",
+          "url": "https://github.com/cursoragent"
         }
       ]
     },
@@ -153,39 +180,12 @@
       ]
     },
     {
-      "title": "frostney/GocciaScript",
-      "url": "https://github.com/frostney/GocciaScript",
-      "description": "An ECMAScript engine for embedding, with sensible defaults that are easy to customize: host-set capabilities and limits, a Vitest-compatible test runner, test262 on every pull request.",
-      "language": "Pascal",
-      "languageColor": "#E3F171",
-      "stars": "25",
-      "forks": "6",
-      "addStars": "2",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/554648?s=40&v=4",
-          "name": "frostney",
-          "url": "https://github.com/frostney"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/199161495?s=40&v=4",
-          "name": "cursoragent",
-          "url": "https://github.com/cursoragent"
-        }
-      ]
-    },
-    {
       "title": "benjamimgois/goverlay",
       "url": "https://github.com/benjamimgois/goverlay",
       "description": "Goverlay is an easy graphical interface to configure linux gaming applications",
       "language": "Pascal",
       "languageColor": "#E3F171",
-      "stars": "1,690",
+      "stars": "1,691",
       "forks": "78",
       "addStars": "20",
       "contributors": [
@@ -213,28 +213,6 @@
           "avatar": "https://avatars.githubusercontent.com/u/119701717?s=40&v=4",
           "name": "Twig6943",
           "url": "https://github.com/Twig6943"
-        }
-      ]
-    },
-    {
-      "title": "FMXExpress/PasClaw",
-      "url": "https://github.com/FMXExpress/PasClaw",
-      "description": "Ultra-lightweight native AI agent framework written entirely in Object Pascal for Delphi and Free Pascal, designed for performance, portability, and extensibility.",
-      "language": "Pascal",
-      "languageColor": "#E3F171",
-      "stars": "75",
-      "forks": "19",
-      "addStars": "1",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/7482023?s=40&v=4",
-          "name": "FMXExpress",
-          "url": "https://github.com/FMXExpress"
         }
       ]
     },
@@ -272,6 +250,65 @@
           "avatar": "https://avatars.githubusercontent.com/u/2236426?s=40&v=4",
           "name": "Hugues92",
           "url": "https://github.com/Hugues92"
+        }
+      ]
+    },
+    {
+      "title": "HeidiSQL/HeidiSQL",
+      "url": "https://github.com/HeidiSQL/HeidiSQL",
+      "description": "A lightweight client for managing MariaDB, MySQL, SQL Server, PostgreSQL, SQLite, Interbase and Firebird, written in Delphi and Lazarus/FreePascal",
+      "language": "Pascal",
+      "languageColor": "#E3F171",
+      "stars": "6,366",
+      "forks": "612",
+      "addStars": "7",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/7986591?s=40&v=4",
+          "name": "ansgarbecker",
+          "url": "https://github.com/ansgarbecker"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1563399?s=40&v=4",
+          "name": "franciscoernestoteixeira",
+          "url": "https://github.com/franciscoernestoteixeira"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/220374863?s=40&v=4",
+          "name": "mistral-vibe",
+          "url": "https://github.com/mistral-vibe"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/668576?s=40&v=4",
+          "name": "rayphi",
+          "url": "https://github.com/rayphi"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/145854?s=40&v=4",
+          "name": "igitur",
+          "url": "https://github.com/igitur"
+        }
+      ]
+    },
+    {
+      "title": "FMXExpress/PasClaw",
+      "url": "https://github.com/FMXExpress/PasClaw",
+      "description": "Ultra-lightweight native AI agent framework written entirely in Object Pascal for Delphi and Free Pascal, designed for performance, portability, and extensibility.",
+      "language": "Pascal",
+      "languageColor": "#E3F171",
+      "stars": "75",
+      "forks": "19",
+      "addStars": "1",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/7482023?s=40&v=4",
+          "name": "FMXExpress",
+          "url": "https://github.com/FMXExpress"
         }
       ]
     },

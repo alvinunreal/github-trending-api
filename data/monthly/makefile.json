@@ -2,7 +2,7 @@
   "title": "GitHub Makefile Languages Monthly Trending",
   "description": "Monthly Trending of Makefile Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Mon, 28 Dec 2026 07:12:37 GMT",
+  "pubDate": "Mon, 28 Dec 2026 13:08:09 GMT",
   "items": [
     {
       "title": "openwrt/packages",
@@ -11,7 +11,7 @@
       "language": "Makefile",
       "languageColor": "#427819",
       "stars": "4,699",
-      "forks": "4,089",
+      "forks": "4,090",
       "addStars": "22",
       "contributors": [
         {
@@ -84,7 +84,7 @@
       "description": "FreeBSD ports tree (read-only mirror)",
       "language": "Makefile",
       "languageColor": "#427819",
-      "stars": "1,247",
+      "stars": "1,248",
       "forks": "921",
       "addStars": "16",
       "contributors": [
@@ -159,7 +159,7 @@
       "language": "Makefile",
       "languageColor": "#427819",
       "stars": "9,939",
-      "forks": "1,612",
+      "forks": "1,613",
       "addStars": "89",
       "contributors": [
         {
@@ -217,6 +217,43 @@
       ]
     },
     {
+      "title": "adriannovegil/awesome-observability",
+      "url": "https://github.com/adriannovegil/awesome-observability",
+      "description": "Awesome observability page",
+      "language": "Makefile",
+      "languageColor": "#427819",
+      "stars": "757",
+      "forks": "323",
+      "addStars": "4",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/2421793?s=40&v=4",
+          "name": "adriannovegil",
+          "url": "https://github.com/adriannovegil"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/170318752?s=40&v=4",
+          "name": "anovegil-steeldevelop",
+          "url": "https://github.com/anovegil-steeldevelop"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/70347936?s=40&v=4",
+          "name": "lbarrosby",
+          "url": "https://github.com/lbarrosby"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/73443663?s=40&v=4",
+          "name": "talwgx",
+          "url": "https://github.com/talwgx"
+        }
+      ]
+    },
+    {
       "title": "dbt-labs/dbt-utils",
       "url": "https://github.com/dbt-labs/dbt-utils",
       "description": "Utility functions for dbt projects.",
@@ -254,50 +291,13 @@
       ]
     },
     {
-      "title": "adriannovegil/awesome-observability",
-      "url": "https://github.com/adriannovegil/awesome-observability",
-      "description": "Awesome observability page",
-      "language": "Makefile",
-      "languageColor": "#427819",
-      "stars": "757",
-      "forks": "321",
-      "addStars": "4",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/2421793?s=40&v=4",
-          "name": "adriannovegil",
-          "url": "https://github.com/adriannovegil"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/170318752?s=40&v=4",
-          "name": "anovegil-steeldevelop",
-          "url": "https://github.com/anovegil-steeldevelop"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/70347936?s=40&v=4",
-          "name": "lbarrosby",
-          "url": "https://github.com/lbarrosby"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/73443663?s=40&v=4",
-          "name": "talwgx",
-          "url": "https://github.com/talwgx"
-        }
-      ]
-    },
-    {
       "title": "awesome-selfhosted/awesome-selfhosted-data",
       "url": "https://github.com/awesome-selfhosted/awesome-selfhosted-data",
       "description": "machine-readable data for https://awesome-selfhosted.net",
       "language": "Makefile",
       "languageColor": "#427819",
       "stars": "1,296",
-      "forks": "1,628",
+      "forks": "1,630",
       "addStars": "48",
       "contributors": [
         {
@@ -319,80 +319,6 @@
           "avatar": "https://avatars.githubusercontent.com/u/70863536?s=40&v=4",
           "name": "kokomo123",
           "url": "https://github.com/kokomo123"
-        }
-      ]
-    },
-    {
-      "title": "SynoCommunity/spksrc",
-      "url": "https://github.com/SynoCommunity/spksrc",
-      "description": "Cross compilation framework to create native packages for the Synology's NAS",
-      "language": "Makefile",
-      "languageColor": "#427819",
-      "stars": "3,242",
-      "forks": "1,300",
-      "addStars": "20",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/12009964?s=40&v=4",
-          "name": "hgy59",
-          "url": "https://github.com/hgy59"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1538260?s=40&v=4",
-          "name": "Dr-Bean",
-          "url": "https://github.com/Dr-Bean"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/17141866?s=40&v=4",
-          "name": "th0ma7",
-          "url": "https://github.com/th0ma7"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/943378?s=40&v=4",
-          "name": "mreid-tt",
-          "url": "https://github.com/mreid-tt"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1071643?s=40&v=4",
-          "name": "moneytoo",
-          "url": "https://github.com/moneytoo"
-        }
-      ]
-    },
-    {
-      "title": "ROCKNIX/distribution",
-      "url": "https://github.com/ROCKNIX/distribution",
-      "description": "",
-      "language": "Makefile",
-      "languageColor": "#427819",
-      "stars": "1,718",
-      "forks": "451",
-      "addStars": "46",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/306166?s=40&v=4",
-          "name": "sraue",
-          "url": "https://github.com/sraue"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/6086324?s=40&v=4",
-          "name": "heitbaum",
-          "url": "https://github.com/heitbaum"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/805038?s=40&v=4",
-          "name": "MilhouseVH",
-          "url": "https://github.com/MilhouseVH"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1355173?s=40&v=4",
-          "name": "CvH",
-          "url": "https://github.com/CvH"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/758738?s=40&v=4",
-          "name": "stefansaraev",
-          "url": "https://github.com/stefansaraev"
         }
       ]
     },
@@ -430,6 +356,43 @@
           "avatar": "https://avatars.githubusercontent.com/u/1485263?s=40&v=4",
           "name": "ffontaine",
           "url": "https://github.com/ffontaine"
+        }
+      ]
+    },
+    {
+      "title": "ROCKNIX/distribution",
+      "url": "https://github.com/ROCKNIX/distribution",
+      "description": "",
+      "language": "Makefile",
+      "languageColor": "#427819",
+      "stars": "1,718",
+      "forks": "451",
+      "addStars": "46",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/306166?s=40&v=4",
+          "name": "sraue",
+          "url": "https://github.com/sraue"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/6086324?s=40&v=4",
+          "name": "heitbaum",
+          "url": "https://github.com/heitbaum"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/805038?s=40&v=4",
+          "name": "MilhouseVH",
+          "url": "https://github.com/MilhouseVH"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1355173?s=40&v=4",
+          "name": "CvH",
+          "url": "https://github.com/CvH"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/758738?s=40&v=4",
+          "name": "stefansaraev",
+          "url": "https://github.com/stefansaraev"
         }
       ]
     },
@@ -504,6 +467,43 @@
           "avatar": "https://avatars.githubusercontent.com/u/130028816?s=40&v=4",
           "name": "CYPHER8848",
           "url": "https://github.com/CYPHER8848"
+        }
+      ]
+    },
+    {
+      "title": "SynoCommunity/spksrc",
+      "url": "https://github.com/SynoCommunity/spksrc",
+      "description": "Cross compilation framework to create native packages for the Synology's NAS",
+      "language": "Makefile",
+      "languageColor": "#427819",
+      "stars": "3,242",
+      "forks": "1,300",
+      "addStars": "20",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/12009964?s=40&v=4",
+          "name": "hgy59",
+          "url": "https://github.com/hgy59"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1538260?s=40&v=4",
+          "name": "Dr-Bean",
+          "url": "https://github.com/Dr-Bean"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/17141866?s=40&v=4",
+          "name": "th0ma7",
+          "url": "https://github.com/th0ma7"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/943378?s=40&v=4",
+          "name": "mreid-tt",
+          "url": "https://github.com/mreid-tt"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1071643?s=40&v=4",
+          "name": "moneytoo",
+          "url": "https://github.com/moneytoo"
         }
       ]
     },
@@ -661,7 +661,7 @@
       "description": "A Minecraft: Java Edition Launcher for iOS based on PojavLauncher",
       "language": "Makefile",
       "languageColor": "#427819",
-      "stars": "21",
+      "stars": "22",
       "forks": "32",
       "addStars": "6",
       "contributors": [

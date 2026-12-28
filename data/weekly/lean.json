@@ -2,7 +2,7 @@
   "title": "GitHub Lean Languages Weekly Trending",
   "description": "Weekly Trending of Lean Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Mon, 28 Dec 2026 07:12:37 GMT",
+  "pubDate": "Mon, 28 Dec 2026 13:08:09 GMT",
   "items": [
     {
       "title": "leanprover-community/mathlib4",
@@ -153,7 +153,7 @@
       "description": "",
       "language": "Lean",
       "languageColor": "#3d6ac9",
-      "stars": "158",
+      "stars": "160",
       "forks": "14",
       "addStars": "14",
       "contributors": [
@@ -185,19 +185,24 @@
       ]
     },
     {
-      "title": "leanprover/lean-kernel-arena",
-      "url": "https://github.com/leanprover/lean-kernel-arena",
-      "description": "",
+      "title": "the-omega-institute/trureturing",
+      "url": "https://github.com/the-omega-institute/trureturing",
+      "description": "A library for discovering truth: questions, computation, reusable proofs, and an open frontier.",
       "language": "Lean",
       "languageColor": "#3d6ac9",
-      "stars": "77",
-      "forks": "76",
-      "addStars": "3",
+      "stars": "28",
+      "forks": "12",
+      "addStars": "5",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/148037?s=40&v=4",
-          "name": "nomeata",
-          "url": "https://github.com/nomeata"
+          "avatar": "https://avatars.githubusercontent.com/u/50111876?s=40&v=4",
+          "name": "AlyciaBHZ",
+          "url": "https://github.com/AlyciaBHZ"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1593871?s=40&v=4",
+          "name": "loning",
+          "url": "https://github.com/loning"
         },
         {
           "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
@@ -205,19 +210,9 @@
           "url": "https://github.com/claude"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/939644?s=40&v=4",
-          "name": "jasisz",
-          "url": "https://github.com/jasisz"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/148660026?s=40&v=4",
-          "name": "intgrah",
-          "url": "https://github.com/intgrah"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/329822?s=40&v=4",
-          "name": "Julian",
-          "url": "https://github.com/Julian"
+          "avatar": "https://avatars.githubusercontent.com/u/293525633?s=40&v=4",
+          "name": "ElonSG",
+          "url": "https://github.com/ElonSG"
         }
       ]
     },
@@ -259,39 +254,39 @@
       ]
     },
     {
-      "title": "leanprover/lean4",
-      "url": "https://github.com/leanprover/lean4",
-      "description": "Lean 4 programming language and theorem prover",
+      "title": "leanprover/lean-kernel-arena",
+      "url": "https://github.com/leanprover/lean-kernel-arena",
+      "description": "",
       "language": "Lean",
       "languageColor": "#3d6ac9",
-      "stars": "11,248",
-      "forks": "1,248",
-      "addStars": "136",
+      "stars": "77",
+      "forks": "76",
+      "addStars": "3",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/2778936?s=40&v=4",
-          "name": "leodemoura",
-          "url": "https://github.com/leodemoura"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/109126?s=40&v=4",
-          "name": "Kha",
-          "url": "https://github.com/Kha"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/477956?s=40&v=4",
-          "name": "kim-em",
-          "url": "https://github.com/kim-em"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/9020483?s=40&v=4",
-          "name": "tydeu",
-          "url": "https://github.com/tydeu"
+          "avatar": "https://avatars.githubusercontent.com/u/148037?s=40&v=4",
+          "name": "nomeata",
+          "url": "https://github.com/nomeata"
         },
         {
           "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
           "name": "claude",
           "url": "https://github.com/claude"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/939644?s=40&v=4",
+          "name": "jasisz",
+          "url": "https://github.com/jasisz"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/148660026?s=40&v=4",
+          "name": "intgrah",
+          "url": "https://github.com/intgrah"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/329822?s=40&v=4",
+          "name": "Julian",
+          "url": "https://github.com/Julian"
         }
       ]
     },
@@ -301,7 +296,7 @@
       "description": "assembly-level instruction-set semantics in Lean",
       "language": "Lean",
       "languageColor": "#3d6ac9",
-      "stars": "217",
+      "stars": "216",
       "forks": "39",
       "addStars": "50",
       "contributors": [
@@ -333,34 +328,76 @@
       ]
     },
     {
-      "title": "the-omega-institute/trureturing",
-      "url": "https://github.com/the-omega-institute/trureturing",
-      "description": "A library for discovering truth: questions, computation, reusable proofs, and an open frontier.",
+      "title": "leanprover/lean4",
+      "url": "https://github.com/leanprover/lean4",
+      "description": "Lean 4 programming language and theorem prover",
       "language": "Lean",
       "languageColor": "#3d6ac9",
-      "stars": "28",
-      "forks": "12",
-      "addStars": "5",
+      "stars": "11,261",
+      "forks": "1,248",
+      "addStars": "136",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/50111876?s=40&v=4",
-          "name": "AlyciaBHZ",
-          "url": "https://github.com/AlyciaBHZ"
+          "avatar": "https://avatars.githubusercontent.com/u/2778936?s=40&v=4",
+          "name": "leodemoura",
+          "url": "https://github.com/leodemoura"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/1593871?s=40&v=4",
-          "name": "loning",
-          "url": "https://github.com/loning"
+          "avatar": "https://avatars.githubusercontent.com/u/109126?s=40&v=4",
+          "name": "Kha",
+          "url": "https://github.com/Kha"
         },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/477956?s=40&v=4",
+          "name": "kim-em",
+          "url": "https://github.com/kim-em"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/9020483?s=40&v=4",
+          "name": "tydeu",
+          "url": "https://github.com/tydeu"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        }
+      ]
+    },
+    {
+      "title": "ethereum/EthLib",
+      "url": "https://github.com/ethereum/EthLib",
+      "description": "Formally verified Ethereum primitives, written in Lean.",
+      "language": "Lean",
+      "languageColor": "#3d6ac9",
+      "stars": "151",
+      "forks": "63",
+      "addStars": "3",
+      "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
           "name": "claude",
           "url": "https://github.com/claude"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/293525633?s=40&v=4",
-          "name": "ElonSG",
-          "url": "https://github.com/ElonSG"
+          "avatar": "https://avatars.githubusercontent.com/u/60488569?s=40&v=4",
+          "name": "tcoratger",
+          "url": "https://github.com/tcoratger"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/29233688?s=40&v=4",
+          "name": "Giulio2002",
+          "url": "https://github.com/Giulio2002"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/347331431?s=40&v=4",
+          "name": "fradamt-agent",
+          "url": "https://github.com/fradamt-agent"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/31305984?s=40&v=4",
+          "name": "casparschwa",
+          "url": "https://github.com/casparschwa"
         }
       ]
     },
@@ -370,7 +407,7 @@
       "description": "Minimal zkVM for Ethereum.",
       "language": "Lean",
       "languageColor": "#3d6ac9",
-      "stars": "242",
+      "stars": "243",
       "forks": "133",
       "addStars": "5",
       "contributors": [
@@ -398,6 +435,43 @@
           "avatar": "https://avatars.githubusercontent.com/u/34778974?s=40&v=4",
           "name": "scaraven",
           "url": "https://github.com/scaraven"
+        }
+      ]
+    },
+    {
+      "title": "mit-pdos/perennial",
+      "url": "https://github.com/mit-pdos/perennial",
+      "description": "Verifying concurrent storage and distributed systems",
+      "language": "Lean",
+      "languageColor": "#3d6ac9",
+      "stars": "290",
+      "forks": "60",
+      "addStars": "2",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/10575923?s=40&v=4",
+          "name": "upamanyus",
+          "url": "https://github.com/upamanyus"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/828308?s=40&v=4",
+          "name": "zeldovich",
+          "url": "https://github.com/zeldovich"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1111495?s=40&v=4",
+          "name": "kaashoek",
+          "url": "https://github.com/kaashoek"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/329801667?s=40&v=4",
+          "name": "upamanyus-agent",
+          "url": "https://github.com/upamanyus-agent"
         }
       ]
     }
