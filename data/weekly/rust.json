@@ -2,7 +2,7 @@
   "title": "GitHub Rust Languages Weekly Trending",
   "description": "Weekly Trending of Rust Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Mon, 28 Dec 2026 13:08:09 GMT",
+  "pubDate": "Mon, 28 Dec 2026 19:08:12 GMT",
   "items": [
     {
       "title": "fastrepl/anarlog",
@@ -10,8 +10,8 @@
       "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "15,056",
-      "forks": "1,103",
+      "stars": "15,118",
+      "forks": "1,106",
       "addStars": "3,474",
       "contributors": [
         {
@@ -42,8 +42,8 @@
       "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "41,149",
-      "forks": "1,332",
+      "stars": "41,593",
+      "forks": "1,344",
       "addStars": "11,111",
       "contributors": [
         {
@@ -79,7 +79,7 @@
       "description": "A secure Python sandbox, written in Rust, for code written by AI.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "10,482",
+      "stars": "10,488",
       "forks": "631",
       "addStars": "1,082",
       "contributors": [
@@ -116,8 +116,8 @@
       "description": "OP Studio (formerly OpenPencil) is an open-source AI-native editor for vector design, prototypes and editable 3D scenes. Built with Rust and Jian, with a built-in MCP server and GLB export.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "8,116",
-      "forks": "700",
+      "stars": "8,122",
+      "forks": "701",
       "addStars": "342",
       "contributors": [
         {
@@ -153,8 +153,8 @@
       "description": "Empowering everyone to build reliable and efficient software.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "122,350",
-      "forks": "16,263",
+      "stars": "122,380",
+      "forks": "16,267",
       "addStars": "708",
       "contributors": [
         {
@@ -190,8 +190,8 @@
       "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "24,199",
-      "forks": "2,825",
+      "stars": "24,210",
+      "forks": "2,826",
       "addStars": "1,350",
       "contributors": [
         {
@@ -222,8 +222,8 @@
       "description": "Incredibly fast JavaScript runtime, bundler, test runner, and package manager – all in one",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "97,613",
-      "forks": "5,305",
+      "stars": "97,621",
+      "forks": "5,306",
       "addStars": "316",
       "contributors": [
         {
@@ -254,7 +254,7 @@
       "description": "Production-grade Rust-native trading engine with deterministic event-driven architecture",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "32,927",
+      "stars": "32,937",
       "forks": "4,597",
       "addStars": "425",
       "contributors": [
@@ -286,12 +286,44 @@
       ]
     },
     {
+      "title": "anomalyco/rune",
+      "url": "https://github.com/anomalyco/rune",
+      "description": "Rune: Native UI framework",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": "15,191",
+      "forks": "712",
+      "addStars": "1,740",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/10430890?s=40&v=4",
+          "name": "Hona",
+          "url": "https://github.com/Hona"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/7587245?s=40&v=4",
+          "name": "kitlangton",
+          "url": "https://github.com/kitlangton"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/826656?s=40&v=4",
+          "name": "thdxr",
+          "url": "https://github.com/thdxr"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/335157?s=40&v=4",
+          "name": "kommander",
+          "url": "https://github.com/kommander"
+        }
+      ]
+    },
+    {
       "title": "fabio-rovai/open-ontologies",
       "url": "https://github.com/fabio-rovai/open-ontologies",
       "description": "Plan, apply and roll back changes to a production ontology, with a blast radius report and a proof an auditor can re-check.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "3,606",
+      "stars": "3,610",
       "forks": "411",
       "addStars": "233",
       "contributors": [
@@ -323,8 +355,8 @@
       "description": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "2,948",
-      "forks": "1,373",
+      "stars": "3,353",
+      "forks": "1,537",
       "addStars": "1,581",
       "contributors": [
         {
@@ -355,8 +387,8 @@
       "description": "π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "110,667",
-      "forks": "14,242",
+      "stars": "110,695",
+      "forks": "14,252",
       "addStars": "2,856",
       "contributors": [
         {
@@ -387,7 +419,7 @@
       "description": "A fast, free and open-source GIS in pure Rust.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "3,751",
+      "stars": "3,760",
       "forks": "580",
       "addStars": "349",
       "contributors": [
@@ -424,7 +456,7 @@
       "description": "Fast, disk space efficient package manager",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "37,391",
+      "stars": "37,396",
       "forks": "2,072",
       "addStars": "102",
       "contributors": [
