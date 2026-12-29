@@ -2,52 +2,15 @@
   "title": "GitHub Makefile Languages Monthly Trending",
   "description": "Monthly Trending of Makefile Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Tue, 29 Dec 2026 07:10:39 GMT",
+  "pubDate": "Tue, 29 Dec 2026 13:07:35 GMT",
   "items": [
-    {
-      "title": "openwrt/packages",
-      "url": "https://github.com/openwrt/packages",
-      "description": "Community maintained packages for OpenWrt. Documentation for submitting pull requests is in CONTRIBUTING.md",
-      "language": "Makefile",
-      "languageColor": "#427819",
-      "stars": "4,699",
-      "forks": "4,089",
-      "addStars": "20",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/2918873?s=40&v=4",
-          "name": "neheb",
-          "url": "https://github.com/neheb"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/7926856?s=40&v=4",
-          "name": "hnyman",
-          "url": "https://github.com/hnyman"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/2766732?s=40&v=4",
-          "name": "commodo",
-          "url": "https://github.com/commodo"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/9948313?s=40&v=4",
-          "name": "dangowrt",
-          "url": "https://github.com/dangowrt"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/4096468?s=40&v=4",
-          "name": "BKPepe",
-          "url": "https://github.com/BKPepe"
-        }
-      ]
-    },
     {
       "title": "LibreELEC/LibreELEC.tv",
       "url": "https://github.com/LibreELEC/LibreELEC.tv",
       "description": "Just enough OS for KODI",
       "language": "Makefile",
       "languageColor": "#427819",
-      "stars": "2,917",
+      "stars": "2,918",
       "forks": "1,238",
       "addStars": "50",
       "contributors": [
@@ -75,6 +38,43 @@
           "avatar": "https://avatars.githubusercontent.com/u/251794?s=40&v=4",
           "name": "chewitt",
           "url": "https://github.com/chewitt"
+        }
+      ]
+    },
+    {
+      "title": "openwrt/packages",
+      "url": "https://github.com/openwrt/packages",
+      "description": "Community maintained packages for OpenWrt. Documentation for submitting pull requests is in CONTRIBUTING.md",
+      "language": "Makefile",
+      "languageColor": "#427819",
+      "stars": "4,700",
+      "forks": "4,091",
+      "addStars": "20",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/2918873?s=40&v=4",
+          "name": "neheb",
+          "url": "https://github.com/neheb"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/7926856?s=40&v=4",
+          "name": "hnyman",
+          "url": "https://github.com/hnyman"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/2766732?s=40&v=4",
+          "name": "commodo",
+          "url": "https://github.com/commodo"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/9948313?s=40&v=4",
+          "name": "dangowrt",
+          "url": "https://github.com/dangowrt"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/4096468?s=40&v=4",
+          "name": "BKPepe",
+          "url": "https://github.com/BKPepe"
         }
       ]
     },
@@ -158,8 +158,8 @@
       "description": "A collection of android security related resources",
       "language": "Makefile",
       "languageColor": "#427819",
-      "stars": "9,945",
-      "forks": "1,613",
+      "stars": "9,947",
+      "forks": "1,614",
       "addStars": "91",
       "contributors": [
         {
@@ -222,7 +222,7 @@
       "description": "Awesome observability page",
       "language": "Makefile",
       "languageColor": "#427819",
-      "stars": "757",
+      "stars": "758",
       "forks": "329",
       "addStars": "4",
       "contributors": [
@@ -323,43 +323,6 @@
       ]
     },
     {
-      "title": "motioneye-project/motioneyeos",
-      "url": "https://github.com/motioneye-project/motioneyeos",
-      "description": "A Video Surveillance OS For Single-board Computers",
-      "language": "Makefile",
-      "languageColor": "#427819",
-      "stars": "8,213",
-      "forks": "911",
-      "addStars": "7",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/6599?s=40&v=4",
-          "name": "jacmet",
-          "url": "https://github.com/jacmet"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/378297?s=40&v=4",
-          "name": "gustavoz",
-          "url": "https://github.com/gustavoz"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1089203?s=40&v=4",
-          "name": "tpetazzoni",
-          "url": "https://github.com/tpetazzoni"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/6279926?s=40&v=4",
-          "name": "bkuhls",
-          "url": "https://github.com/bkuhls"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1485263?s=40&v=4",
-          "name": "ffontaine",
-          "url": "https://github.com/ffontaine"
-        }
-      ]
-    },
-    {
       "title": "ROCKNIX/distribution",
       "url": "https://github.com/ROCKNIX/distribution",
       "description": "",
@@ -397,76 +360,39 @@
       ]
     },
     {
-      "title": "duhow/xiaoai-patch",
-      "url": "https://github.com/duhow/xiaoai-patch",
-      "description": "Patching for XiaoAi Speakers (小爱音箱), add custom binaries and open source software. Tested on LX06, LX01, LX05, L09A",
+      "title": "motioneye-project/motioneyeos",
+      "url": "https://github.com/motioneye-project/motioneyeos",
+      "description": "A Video Surveillance OS For Single-board Computers",
       "language": "Makefile",
       "languageColor": "#427819",
-      "stars": "822",
-      "forks": "89",
-      "addStars": "24",
+      "stars": "8,213",
+      "forks": "911",
+      "addStars": "7",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/1145001?s=40&v=4",
-          "name": "duhow",
-          "url": "https://github.com/duhow"
+          "avatar": "https://avatars.githubusercontent.com/u/6599?s=40&v=4",
+          "name": "jacmet",
+          "url": "https://github.com/jacmet"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/36566093?s=40&v=4",
-          "name": "danielk117",
-          "url": "https://github.com/danielk117"
+          "avatar": "https://avatars.githubusercontent.com/u/378297?s=40&v=4",
+          "name": "gustavoz",
+          "url": "https://github.com/gustavoz"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/70802618?s=40&v=4",
-          "name": "firedevel",
-          "url": "https://github.com/firedevel"
+          "avatar": "https://avatars.githubusercontent.com/u/1089203?s=40&v=4",
+          "name": "tpetazzoni",
+          "url": "https://github.com/tpetazzoni"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/1482797?s=40&v=4",
-          "name": "radu4u",
-          "url": "https://github.com/radu4u"
+          "avatar": "https://avatars.githubusercontent.com/u/6279926?s=40&v=4",
+          "name": "bkuhls",
+          "url": "https://github.com/bkuhls"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/1797645?s=40&v=4",
-          "name": "abramovtv",
-          "url": "https://github.com/abramovtv"
-        }
-      ]
-    },
-    {
-      "title": "shaaravraghu/ClipWallet",
-      "url": "https://github.com/shaaravraghu/ClipWallet",
-      "description": "Clipboard for devs, by devs! Your clipboard just got an upgrade; shortcuts now directly accessible on your keyboard! No more worries on losing your last copy!",
-      "language": "Makefile",
-      "languageColor": "#427819",
-      "stars": "286",
-      "forks": "26",
-      "addStars": "81",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/195157135?s=40&v=4",
-          "name": "shaaravraghu",
-          "url": "https://github.com/shaaravraghu"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/48431463?s=40&v=4",
-          "name": "Jay-Jay-Tee",
-          "url": "https://github.com/Jay-Jay-Tee"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/129141365?s=40&v=4",
-          "name": "xthxr",
-          "url": "https://github.com/xthxr"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/228184960?s=40&v=4",
-          "name": "riddhima25bet10005-a11y",
-          "url": "https://github.com/riddhima25bet10005-a11y"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/130028816?s=40&v=4",
-          "name": "CYPHER8848",
-          "url": "https://github.com/CYPHER8848"
+          "avatar": "https://avatars.githubusercontent.com/u/1485263?s=40&v=4",
+          "name": "ffontaine",
+          "url": "https://github.com/ffontaine"
         }
       ]
     },
@@ -508,6 +434,80 @@
       ]
     },
     {
+      "title": "shaaravraghu/ClipWallet",
+      "url": "https://github.com/shaaravraghu/ClipWallet",
+      "description": "Clipboard for devs, by devs! Your clipboard just got an upgrade; shortcuts now directly accessible on your keyboard! No more worries on losing your last copy!",
+      "language": "Makefile",
+      "languageColor": "#427819",
+      "stars": "287",
+      "forks": "26",
+      "addStars": "81",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/195157135?s=40&v=4",
+          "name": "shaaravraghu",
+          "url": "https://github.com/shaaravraghu"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/48431463?s=40&v=4",
+          "name": "Jay-Jay-Tee",
+          "url": "https://github.com/Jay-Jay-Tee"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/129141365?s=40&v=4",
+          "name": "xthxr",
+          "url": "https://github.com/xthxr"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/228184960?s=40&v=4",
+          "name": "riddhima25bet10005-a11y",
+          "url": "https://github.com/riddhima25bet10005-a11y"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/130028816?s=40&v=4",
+          "name": "CYPHER8848",
+          "url": "https://github.com/CYPHER8848"
+        }
+      ]
+    },
+    {
+      "title": "duhow/xiaoai-patch",
+      "url": "https://github.com/duhow/xiaoai-patch",
+      "description": "Patching for XiaoAi Speakers (小爱音箱), add custom binaries and open source software. Tested on LX06, LX01, LX05, L09A",
+      "language": "Makefile",
+      "languageColor": "#427819",
+      "stars": "822",
+      "forks": "89",
+      "addStars": "24",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1145001?s=40&v=4",
+          "name": "duhow",
+          "url": "https://github.com/duhow"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/36566093?s=40&v=4",
+          "name": "danielk117",
+          "url": "https://github.com/danielk117"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/70802618?s=40&v=4",
+          "name": "firedevel",
+          "url": "https://github.com/firedevel"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1482797?s=40&v=4",
+          "name": "radu4u",
+          "url": "https://github.com/radu4u"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1797645?s=40&v=4",
+          "name": "abramovtv",
+          "url": "https://github.com/abramovtv"
+        }
+      ]
+    },
+    {
       "title": "cncf/people",
       "url": "https://github.com/cncf/people",
       "description": "Stores the data that will populate the various people listings on cncf.io",
@@ -541,80 +541,6 @@
           "avatar": "https://avatars.githubusercontent.com/u/6500863?s=40&v=4",
           "name": "mrbobbytables",
           "url": "https://github.com/mrbobbytables"
-        }
-      ]
-    },
-    {
-      "title": "reportportal/reportportal",
-      "url": "https://github.com/reportportal/reportportal",
-      "description": "Main Repository. ReportPortal starts here - see readme below.",
-      "language": "Makefile",
-      "languageColor": "#427819",
-      "stars": "2,048",
-      "forks": "505",
-      "addStars": "10",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/13565058?s=40&v=4",
-          "name": "raikbitters",
-          "url": "https://github.com/raikbitters"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/50049166?s=40&v=4",
-          "name": "hlebkanonik",
-          "url": "https://github.com/hlebkanonik"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1565439?s=40&v=4",
-          "name": "avarabyeu",
-          "url": "https://github.com/avarabyeu"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/8058828?s=40&v=4",
-          "name": "pbortnik",
-          "url": "https://github.com/pbortnik"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/4364466?s=40&v=4",
-          "name": "HardNorth",
-          "url": "https://github.com/HardNorth"
-        }
-      ]
-    },
-    {
-      "title": "Ysurac/openmptcprouter",
-      "url": "https://github.com/Ysurac/openmptcprouter",
-      "description": "OpenMPTCProuter is an open source solution to aggregate multiple internet connections using Multipath TCP (MPTCP) on OpenWrt",
-      "language": "Makefile",
-      "languageColor": "#427819",
-      "stars": "2,604",
-      "forks": "362",
-      "addStars": "48",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/6342954?s=40&v=4",
-          "name": "Ysurac",
-          "url": "https://github.com/Ysurac"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/19888555?s=40&v=4",
-          "name": "WelterRocks",
-          "url": "https://github.com/WelterRocks"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/196162?s=40&v=4",
-          "name": "pylaterreur",
-          "url": "https://github.com/pylaterreur"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/25760697?s=40&v=4",
-          "name": "user747",
-          "url": "https://github.com/user747"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/36709460?s=40&v=4",
-          "name": "KaWiSo",
-          "url": "https://github.com/KaWiSo"
         }
       ]
     },
@@ -656,13 +582,50 @@
       ]
     },
     {
+      "title": "reportportal/reportportal",
+      "url": "https://github.com/reportportal/reportportal",
+      "description": "Main Repository. ReportPortal starts here - see readme below.",
+      "language": "Makefile",
+      "languageColor": "#427819",
+      "stars": "2,048",
+      "forks": "505",
+      "addStars": "10",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/13565058?s=40&v=4",
+          "name": "raikbitters",
+          "url": "https://github.com/raikbitters"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/50049166?s=40&v=4",
+          "name": "hlebkanonik",
+          "url": "https://github.com/hlebkanonik"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1565439?s=40&v=4",
+          "name": "avarabyeu",
+          "url": "https://github.com/avarabyeu"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/8058828?s=40&v=4",
+          "name": "pbortnik",
+          "url": "https://github.com/pbortnik"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/4364466?s=40&v=4",
+          "name": "HardNorth",
+          "url": "https://github.com/HardNorth"
+        }
+      ]
+    },
+    {
       "title": "thenullastris/Zenith-Launcher",
       "url": "https://github.com/thenullastris/Zenith-Launcher",
       "description": "A Minecraft: Java Edition Launcher for iOS based on PojavLauncher",
       "language": "Makefile",
       "languageColor": "#427819",
       "stars": "22",
-      "forks": "32",
+      "forks": "33",
       "addStars": "7",
       "contributors": [
         {
@@ -689,28 +652,6 @@
           "avatar": "https://avatars.githubusercontent.com/u/39605206?s=40&v=4",
           "name": "HongyiMC",
           "url": "https://github.com/HongyiMC"
-        }
-      ]
-    },
-    {
-      "title": "liberationfonts/liberation-fonts",
-      "url": "https://github.com/liberationfonts/liberation-fonts",
-      "description": "The Liberation(tm) Fonts is a font family which aims at metric compatibility with Arial, Times New Roman, and Courier New.",
-      "language": "Makefile",
-      "languageColor": "#427819",
-      "stars": "621",
-      "forks": "34",
-      "addStars": "14",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/6260009?s=40&v=4",
-          "name": "pubudu91",
-          "url": "https://github.com/pubudu91"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/20382324?s=40&v=4",
-          "name": "vishalvvr",
-          "url": "https://github.com/vishalvvr"
         }
       ]
     }

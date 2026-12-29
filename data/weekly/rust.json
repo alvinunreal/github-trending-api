@@ -2,7 +2,7 @@
   "title": "GitHub Rust Languages Weekly Trending",
   "description": "Weekly Trending of Rust Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Tue, 29 Dec 2026 07:10:39 GMT",
+  "pubDate": "Tue, 29 Dec 2026 13:07:35 GMT",
   "items": [
     {
       "title": "fastrepl/anarlog",
@@ -10,7 +10,7 @@
       "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "15,225",
+      "stars": "15,275",
       "forks": "1,108",
       "addStars": "2,923",
       "contributors": [
@@ -37,50 +37,13 @@
       ]
     },
     {
-      "title": "Ray-lea/Argus",
-      "url": "https://github.com/Ray-lea/Argus",
-      "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
-      "language": "Rust",
-      "languageColor": "#dea584",
-      "stars": "42,476",
-      "forks": "1,366",
-      "addStars": "10,904",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/101520596?s=40&v=4",
-          "name": "Ray-lea",
-          "url": "https://github.com/Ray-lea"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/264752859?s=40&v=4",
-          "name": "bronyaicu",
-          "url": "https://github.com/bronyaicu"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/133905554?s=40&v=4",
-          "name": "hayxe1",
-          "url": "https://github.com/hayxe1"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/225719517?s=40&v=4",
-          "name": "digital-bombyx",
-          "url": "https://github.com/digital-bombyx"
-        }
-      ]
-    },
-    {
       "title": "pydantic/monty",
       "url": "https://github.com/pydantic/monty",
       "description": "A secure Python sandbox, written in Rust, for code written by AI.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "10,495",
-      "forks": "631",
+      "stars": "10,501",
+      "forks": "632",
       "addStars": "1,132",
       "contributors": [
         {
@@ -111,39 +74,39 @@
       ]
     },
     {
-      "title": "ZSeven-W/op-studio",
-      "url": "https://github.com/ZSeven-W/op-studio",
-      "description": "OP Studio (formerly OpenPencil) is an open-source AI-native editor for vector design, prototypes and editable 3D scenes. Built with Rust and Jian, with a built-in MCP server and GLB export.",
+      "title": "Ray-lea/Argus",
+      "url": "https://github.com/Ray-lea/Argus",
+      "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "8,140",
-      "forks": "701",
-      "addStars": "335",
+      "stars": "43,025",
+      "forks": "1,379",
+      "addStars": "10,904",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/162498?s=40&v=4",
-          "name": "finiking",
-          "url": "https://github.com/finiking"
+          "avatar": "https://avatars.githubusercontent.com/u/101520596?s=40&v=4",
+          "name": "Ray-lea",
+          "url": "https://github.com/Ray-lea"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/30104542?s=40&v=4",
-          "name": "Kayshen-X",
-          "url": "https://github.com/Kayshen-X"
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/20532645?s=40&v=4",
-          "name": "ArvinChen9539",
-          "url": "https://github.com/ArvinChen9539"
+          "avatar": "https://avatars.githubusercontent.com/u/264752859?s=40&v=4",
+          "name": "bronyaicu",
+          "url": "https://github.com/bronyaicu"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/60176594?s=40&v=4",
-          "name": "leinaldo",
-          "url": "https://github.com/leinaldo"
+          "avatar": "https://avatars.githubusercontent.com/u/133905554?s=40&v=4",
+          "name": "hayxe1",
+          "url": "https://github.com/hayxe1"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/37521405?s=40&v=4",
-          "name": "wilderchavezl",
-          "url": "https://github.com/wilderchavezl"
+          "avatar": "https://avatars.githubusercontent.com/u/225719517?s=40&v=4",
+          "name": "digital-bombyx",
+          "url": "https://github.com/digital-bombyx"
         }
       ]
     },
@@ -153,8 +116,8 @@
       "description": "Empowering everyone to build reliable and efficient software.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "122,418",
-      "forks": "16,274",
+      "stars": "122,436",
+      "forks": "16,276",
       "addStars": "717",
       "contributors": [
         {
@@ -185,77 +148,13 @@
       ]
     },
     {
-      "title": "1jehuang/jcode",
-      "url": "https://github.com/1jehuang/jcode",
-      "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
-      "language": "Rust",
-      "languageColor": "#dea584",
-      "stars": "24,236",
-      "forks": "2,834",
-      "addStars": "935",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/94247773?s=40&v=4",
-          "name": "1jehuang",
-          "url": "https://github.com/1jehuang"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/98006245?s=40&v=4",
-          "name": "SiavZ",
-          "url": "https://github.com/SiavZ"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/276261816?s=40&v=4",
-          "name": "gdamprint-cmyk",
-          "url": "https://github.com/gdamprint-cmyk"
-        }
-      ]
-    },
-    {
-      "title": "oven-sh/bun",
-      "url": "https://github.com/oven-sh/bun",
-      "description": "Incredibly fast JavaScript runtime, bundler, test runner, and package manager – all in one",
-      "language": "Rust",
-      "languageColor": "#dea584",
-      "stars": "97,639",
-      "forks": "5,307",
-      "addStars": "289",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/709451?s=40&v=4",
-          "name": "Jarred-Sumner",
-          "url": "https://github.com/Jarred-Sumner"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/117481402?s=40&v=4",
-          "name": "robobun",
-          "url": "https://github.com/robobun"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/35280289?s=40&v=4",
-          "name": "dylan-conway",
-          "url": "https://github.com/dylan-conway"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
-        }
-      ]
-    },
-    {
       "title": "nautechsystems/nautilus_trader",
       "url": "https://github.com/nautechsystems/nautilus_trader",
       "description": "Production-grade Rust-native trading engine with deterministic event-driven architecture",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "32,950",
-      "forks": "4,599",
+      "stars": "32,958",
+      "forks": "4,600",
       "addStars": "426",
       "contributors": [
         {
@@ -286,77 +185,13 @@
       ]
     },
     {
-      "title": "anomalyco/rune",
-      "url": "https://github.com/anomalyco/rune",
-      "description": "Rune: Native UI framework",
-      "language": "Rust",
-      "languageColor": "#dea584",
-      "stars": "15,261",
-      "forks": "720",
-      "addStars": "1,708",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/10430890?s=40&v=4",
-          "name": "Hona",
-          "url": "https://github.com/Hona"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/7587245?s=40&v=4",
-          "name": "kitlangton",
-          "url": "https://github.com/kitlangton"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/826656?s=40&v=4",
-          "name": "thdxr",
-          "url": "https://github.com/thdxr"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/335157?s=40&v=4",
-          "name": "kommander",
-          "url": "https://github.com/kommander"
-        }
-      ]
-    },
-    {
-      "title": "fabio-rovai/open-ontologies",
-      "url": "https://github.com/fabio-rovai/open-ontologies",
-      "description": "Plan, apply and roll back changes to a production ontology, with a blast radius report and a proof an auditor can re-check.",
-      "language": "Rust",
-      "languageColor": "#dea584",
-      "stars": "3,614",
-      "forks": "411",
-      "addStars": "205",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/146086869?s=40&v=4",
-          "name": "fabio-rovai",
-          "url": "https://github.com/fabio-rovai"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/47457359?s=40&v=4",
-          "name": "rudycelekli",
-          "url": "https://github.com/rudycelekli"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/237984?s=40&v=4",
-          "name": "MatthewYe",
-          "url": "https://github.com/MatthewYe"
-        }
-      ]
-    },
-    {
       "title": "thisnick/agent-wechat",
       "url": "https://github.com/thisnick/agent-wechat",
       "description": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "4,335",
-      "forks": "1,861",
+      "stars": "4,820",
+      "forks": "2,027",
       "addStars": "2,478",
       "contributors": [
         {
@@ -382,34 +217,76 @@
       ]
     },
     {
-      "title": "ruvnet/RuView",
-      "url": "https://github.com/ruvnet/RuView",
-      "description": "π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.",
+      "title": "qarmin/czkawka",
+      "url": "https://github.com/qarmin/czkawka",
+      "description": "Multi functional app to find duplicates, empty folders, similar images etc.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "110,746",
-      "forks": "14,253",
-      "addStars": "2,819",
+      "stars": "36,807",
+      "forks": "1,343",
+      "addStars": "367",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/2934394?s=40&v=4",
-          "name": "ruvnet",
-          "url": "https://github.com/ruvnet"
+          "avatar": "https://avatars.githubusercontent.com/u/41945903?s=40&v=4",
+          "name": "qarmin",
+          "url": "https://github.com/qarmin"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
+          "avatar": "https://avatars.githubusercontent.com/u/2071331?s=40&v=4",
+          "name": "alexisLefebvre",
+          "url": "https://github.com/alexisLefebvre"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/214853444?s=40&v=4",
-          "name": "proffesor-for-testing",
-          "url": "https://github.com/proffesor-for-testing"
+          "avatar": "https://avatars.githubusercontent.com/u/2028476?s=40&v=4",
+          "name": "blob79",
+          "url": "https://github.com/blob79"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/124563?s=40&v=4",
-          "name": "aepod",
-          "url": "https://github.com/aepod"
+          "avatar": "https://avatars.githubusercontent.com/u/1791123?s=40&v=4",
+          "name": "jlesage",
+          "url": "https://github.com/jlesage"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/3356767?s=40&v=4",
+          "name": "pczarn",
+          "url": "https://github.com/pczarn"
+        }
+      ]
+    },
+    {
+      "title": "NVIDIA/cuda-rust",
+      "url": "https://github.com/NVIDIA/cuda-rust",
+      "description": "NVIDIA's CUDA platform for Rust. Host runtime crates plus Tile (cutile-rs) and SIMT (cuda-oxide) kernel programming models in idiomatic Rust.",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": "4,493",
+      "forks": "435",
+      "addStars": "152",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/20253082?s=40&v=4",
+          "name": "nihalpasham",
+          "url": "https://github.com/nihalpasham"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1884921?s=40&v=4",
+          "name": "elibol",
+          "url": "https://github.com/elibol"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/115854244?s=40&v=4",
+          "name": "vyncint",
+          "url": "https://github.com/vyncint"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/2509572?s=40&v=4",
+          "name": "uurl",
+          "url": "https://github.com/uurl"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/22123928?s=40&v=4",
+          "name": "honeyspoon",
+          "url": "https://github.com/honeyspoon"
         }
       ]
     },
@@ -419,7 +296,7 @@
       "description": "A fast, free and open-source GIS in pure Rust.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "3,774",
+      "stars": "3,783",
       "forks": "580",
       "addStars": "371",
       "contributors": [
@@ -456,8 +333,8 @@
       "description": "Fast, disk space efficient package manager",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "37,400",
-      "forks": "2,072",
+      "stars": "37,401",
+      "forks": "2,074",
       "addStars": "109",
       "contributors": [
         {
@@ -484,6 +361,166 @@
           "avatar": "https://avatars.githubusercontent.com/u/25180681?s=40&v=4",
           "name": "renovate-bot",
           "url": "https://github.com/renovate-bot"
+        }
+      ]
+    },
+    {
+      "title": "anomalyco/rune",
+      "url": "https://github.com/anomalyco/rune",
+      "description": "Rune: Native UI framework",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": "15,285",
+      "forks": "723",
+      "addStars": "1,708",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/10430890?s=40&v=4",
+          "name": "Hona",
+          "url": "https://github.com/Hona"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/7587245?s=40&v=4",
+          "name": "kitlangton",
+          "url": "https://github.com/kitlangton"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/826656?s=40&v=4",
+          "name": "thdxr",
+          "url": "https://github.com/thdxr"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/335157?s=40&v=4",
+          "name": "kommander",
+          "url": "https://github.com/kommander"
+        }
+      ]
+    },
+    {
+      "title": "ruvnet/RuView",
+      "url": "https://github.com/ruvnet/RuView",
+      "description": "π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": "110,772",
+      "forks": "14,257",
+      "addStars": "2,819",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/2934394?s=40&v=4",
+          "name": "ruvnet",
+          "url": "https://github.com/ruvnet"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/214853444?s=40&v=4",
+          "name": "proffesor-for-testing",
+          "url": "https://github.com/proffesor-for-testing"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/124563?s=40&v=4",
+          "name": "aepod",
+          "url": "https://github.com/aepod"
+        }
+      ]
+    },
+    {
+      "title": "oven-sh/bun",
+      "url": "https://github.com/oven-sh/bun",
+      "description": "Incredibly fast JavaScript runtime, bundler, test runner, and package manager – all in one",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": "97,645",
+      "forks": "5,307",
+      "addStars": "289",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/709451?s=40&v=4",
+          "name": "Jarred-Sumner",
+          "url": "https://github.com/Jarred-Sumner"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/117481402?s=40&v=4",
+          "name": "robobun",
+          "url": "https://github.com/robobun"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/35280289?s=40&v=4",
+          "name": "dylan-conway",
+          "url": "https://github.com/dylan-conway"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        }
+      ]
+    },
+    {
+      "title": "influxdata/influxdb",
+      "url": "https://github.com/influxdata/influxdb",
+      "description": "Scalable datastore for metrics, events, and real-time analytics",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": "31,925",
+      "forks": "3,783",
+      "addStars": "38",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/2433762?s=40&v=4",
+          "name": "alexpaxton",
+          "url": "https://github.com/alexpaxton"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/7582765?s=40&v=4",
+          "name": "121watts",
+          "url": "https://github.com/121watts"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/193874?s=40&v=4",
+          "name": "carols10cents",
+          "url": "https://github.com/carols10cents"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/536312?s=40&v=4",
+          "name": "otoolep",
+          "url": "https://github.com/otoolep"
+        }
+      ]
+    },
+    {
+      "title": "servo/servo",
+      "url": "https://github.com/servo/servo",
+      "description": "Servo aims to empower developers with a lightweight, high-performance alternative for embedding web technologies in applications.",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": "39,254",
+      "forks": "4,021",
+      "addStars": "192",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1323194?s=40&v=4",
+          "name": "emilio",
+          "url": "https://github.com/emilio"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/111161?s=40&v=4",
+          "name": "Ms2ger",
+          "url": "https://github.com/Ms2ger"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/27658?s=40&v=4",
+          "name": "jdm",
+          "url": "https://github.com/jdm"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/13536?s=40&v=4",
+          "name": "mrobinson",
+          "url": "https://github.com/mrobinson"
         }
       ]
     }

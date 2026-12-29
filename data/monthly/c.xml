@@ -3,7 +3,7 @@
     <title>GitHub C Languages Monthly Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Monthly Trending of C Languages in GitHub</description>
-    <pubDate>Tue, 29 Dec 2026 07:10:39 GMT</pubDate>
+    <pubDate>Tue, 29 Dec 2026 13:07:35 GMT</pubDate>
     <item>
       <title>Genymobile/scrcpy</title>
       <link>https://github.com/Genymobile/scrcpy</link>
@@ -11,8 +11,8 @@
       <guid>https://github.com/Genymobile/scrcpy</guid>
       <language>C</language>
       <languageColor>#555555</languageColor>
-      <stars>159,507</stars>
-      <forks>14,584</forks>
+      <stars>159,539</stars>
+      <forks>14,587</forks>
       <addStars>3,747</addStars>
       <contributors>
         <contributor>
@@ -49,8 +49,8 @@
       <guid>https://github.com/microsoft/PowerToys</guid>
       <language>C</language>
       <languageColor>#555555</languageColor>
-      <stars>143,196</stars>
-      <forks>8,811</forks>
+      <stars>143,215</stars>
+      <forks>8,812</forks>
       <addStars>2,048</addStars>
       <contributors>
         <contributor>
@@ -81,52 +81,14 @@
       </contributors>
     </item>
     <item>
-      <title>libsdl-org/SDL</title>
-      <link>https://github.com/libsdl-org/SDL</link>
-      <description>Simple DirectMedia Layer</description>
-      <guid>https://github.com/libsdl-org/SDL</guid>
-      <language>C</language>
-      <languageColor>#555555</languageColor>
-      <stars>17,308</stars>
-      <forks>3,277</forks>
-      <addStars>263</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/2100061?s=40&amp;v=4</avatar>
-          <name>slouken</name>
-          <url>https://github.com/slouken</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/673562?s=40&amp;v=4</avatar>
-          <name>icculus</name>
-          <url>https://github.com/icculus</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/4138939?s=40&amp;v=4</avatar>
-          <name>madebr</name>
-          <url>https://github.com/madebr</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/4222725?s=40&amp;v=4</avatar>
-          <name>sezero</name>
-          <url>https://github.com/sezero</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/79332339?s=40&amp;v=4</avatar>
-          <name>SDLWikiBot</name>
-          <url>https://github.com/SDLWikiBot</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
       <title>Gamer92000/echo-dot-assist</title>
       <link>https://github.com/Gamer92000/echo-dot-assist</link>
       <description>Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.</description>
       <guid>https://github.com/Gamer92000/echo-dot-assist</guid>
       <language>C</language>
       <languageColor>#555555</languageColor>
-      <stars>4,429</stars>
-      <forks>396</forks>
+      <stars>4,477</stars>
+      <forks>401</forks>
       <addStars>2,784</addStars>
       <contributors>
         <contributor>
@@ -157,14 +119,90 @@
       </contributors>
     </item>
     <item>
+      <title>antirez/ds4</title>
+      <link>https://github.com/antirez/ds4</link>
+      <description>DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm</description>
+      <guid>https://github.com/antirez/ds4</guid>
+      <language>C</language>
+      <languageColor>#555555</languageColor>
+      <stars>25,363</stars>
+      <forks>2,484</forks>
+      <addStars>955</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/65632?s=40&amp;v=4</avatar>
+          <name>antirez</name>
+          <url>https://github.com/antirez</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/260404?s=40&amp;v=4</avatar>
+          <name>kernelpool</name>
+          <url>https://github.com/kernelpool</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
+          <name>claude</name>
+          <url>https://github.com/claude</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/111227665?s=40&amp;v=4</avatar>
+          <name>GiorgioOppo</name>
+          <url>https://github.com/GiorgioOppo</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/6874658?s=40&amp;v=4</avatar>
+          <name>kyuz0</name>
+          <url>https://github.com/kyuz0</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>valkey-io/valkey</title>
+      <link>https://github.com/valkey-io/valkey</link>
+      <description>A flexible distributed key-value database that is optimized for caching and other realtime workloads.</description>
+      <guid>https://github.com/valkey-io/valkey</guid>
+      <language>C</language>
+      <languageColor>#555555</languageColor>
+      <stars>28,196</stars>
+      <forks>1,639</forks>
+      <addStars>404</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/65632?s=40&amp;v=4</avatar>
+          <name>antirez</name>
+          <url>https://github.com/antirez</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/22811481?s=40&amp;v=4</avatar>
+          <name>enjoy-binbin</name>
+          <url>https://github.com/enjoy-binbin</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/7045099?s=40&amp;v=4</avatar>
+          <name>oranagra</name>
+          <url>https://github.com/oranagra</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/9845?s=40&amp;v=4</avatar>
+          <name>pietern</name>
+          <url>https://github.com/pietern</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/34459052?s=40&amp;v=4</avatar>
+          <name>madolson</name>
+          <url>https://github.com/madolson</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
       <title>madler/zlib</title>
       <link>https://github.com/madler/zlib</link>
       <description>A massively spiffy yet delicately unobtrusive compression library.</description>
       <guid>https://github.com/madler/zlib</guid>
       <language>C</language>
       <languageColor>#555555</languageColor>
-      <stars>7,469</stars>
-      <forks>2,970</forks>
+      <stars>7,470</stars>
+      <forks>2,971</forks>
       <addStars>210</addStars>
       <contributors>
         <contributor>
@@ -202,7 +240,7 @@
       <language>C</language>
       <languageColor>#555555</languageColor>
       <stars>1,781</stars>
-      <forks>442</forks>
+      <forks>443</forks>
       <addStars>269</addStars>
       <contributors>
         <contributor>
@@ -233,40 +271,40 @@
       </contributors>
     </item>
     <item>
-      <title>valkey-io/valkey</title>
-      <link>https://github.com/valkey-io/valkey</link>
-      <description>A flexible distributed key-value database that is optimized for caching and other realtime workloads.</description>
-      <guid>https://github.com/valkey-io/valkey</guid>
+      <title>ESPARGOS/esp-sdr</title>
+      <link>https://github.com/ESPARGOS/esp-sdr</link>
+      <description>ESP-SDR uses the undocumented raw I/Q capture functionality of ESP32 family chips to turn them into (low-duty-cycle) Software Defined Radios</description>
+      <guid>https://github.com/ESPARGOS/esp-sdr</guid>
       <language>C</language>
       <languageColor>#555555</languageColor>
-      <stars>28,186</stars>
-      <forks>1,639</forks>
-      <addStars>404</addStars>
+      <stars>2,215</stars>
+      <forks>340</forks>
+      <addStars>795</addStars>
       <contributors>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/65632?s=40&amp;v=4</avatar>
-          <name>antirez</name>
-          <url>https://github.com/antirez</url>
+          <avatar>https://avatars.githubusercontent.com/u/1311964?s=40&amp;v=4</avatar>
+          <name>Jeija</name>
+          <url>https://github.com/Jeija</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/22811481?s=40&amp;v=4</avatar>
-          <name>enjoy-binbin</name>
-          <url>https://github.com/enjoy-binbin</url>
+          <avatar>https://avatars.githubusercontent.com/u/12879385?s=40&amp;v=4</avatar>
+          <name>14sea</name>
+          <url>https://github.com/14sea</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/7045099?s=40&amp;v=4</avatar>
-          <name>oranagra</name>
-          <url>https://github.com/oranagra</url>
+          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
+          <name>claude</name>
+          <url>https://github.com/claude</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/9845?s=40&amp;v=4</avatar>
-          <name>pietern</name>
-          <url>https://github.com/pietern</url>
+          <avatar>https://avatars.githubusercontent.com/u/16337823?s=40&amp;v=4</avatar>
+          <name>zodoczi</name>
+          <url>https://github.com/zodoczi</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/34459052?s=40&amp;v=4</avatar>
-          <name>madolson</name>
-          <url>https://github.com/madolson</url>
+          <avatar>https://avatars.githubusercontent.com/u/5267490?s=40&amp;v=4</avatar>
+          <name>iamzoumao</name>
+          <url>https://github.com/iamzoumao</url>
         </contributor>
       </contributors>
     </item>
@@ -277,8 +315,8 @@
       <guid>https://github.com/git/git</guid>
       <language>C</language>
       <languageColor>#555555</languageColor>
-      <stars>65,009</stars>
-      <forks>28,795</forks>
+      <stars>65,024</stars>
+      <forks>28,797</forks>
       <addStars>664</addStars>
       <contributors>
         <contributor>
@@ -315,7 +353,7 @@
       <guid>https://github.com/luka-dev/mib2q-carplay-rgi</guid>
       <language>C</language>
       <languageColor>#555555</languageColor>
-      <stars>843</stars>
+      <stars>848</stars>
       <forks>119</forks>
       <addStars>293</addStars>
       <contributors>
@@ -347,90 +385,14 @@
       </contributors>
     </item>
     <item>
-      <title>ESPARGOS/esp-sdr</title>
-      <link>https://github.com/ESPARGOS/esp-sdr</link>
-      <description>ESP-SDR uses the undocumented raw I/Q capture functionality of ESP32 family chips to turn them into (low-duty-cycle) Software Defined Radios</description>
-      <guid>https://github.com/ESPARGOS/esp-sdr</guid>
-      <language>C</language>
-      <languageColor>#555555</languageColor>
-      <stars>2,203</stars>
-      <forks>339</forks>
-      <addStars>795</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/1311964?s=40&amp;v=4</avatar>
-          <name>Jeija</name>
-          <url>https://github.com/Jeija</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/12879385?s=40&amp;v=4</avatar>
-          <name>14sea</name>
-          <url>https://github.com/14sea</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
-          <name>claude</name>
-          <url>https://github.com/claude</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/16337823?s=40&amp;v=4</avatar>
-          <name>zodoczi</name>
-          <url>https://github.com/zodoczi</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/5267490?s=40&amp;v=4</avatar>
-          <name>iamzoumao</name>
-          <url>https://github.com/iamzoumao</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
-      <title>antirez/ds4</title>
-      <link>https://github.com/antirez/ds4</link>
-      <description>DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm</description>
-      <guid>https://github.com/antirez/ds4</guid>
-      <language>C</language>
-      <languageColor>#555555</languageColor>
-      <stars>25,358</stars>
-      <forks>2,485</forks>
-      <addStars>955</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/65632?s=40&amp;v=4</avatar>
-          <name>antirez</name>
-          <url>https://github.com/antirez</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/260404?s=40&amp;v=4</avatar>
-          <name>kernelpool</name>
-          <url>https://github.com/kernelpool</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
-          <name>claude</name>
-          <url>https://github.com/claude</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/111227665?s=40&amp;v=4</avatar>
-          <name>GiorgioOppo</name>
-          <url>https://github.com/GiorgioOppo</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/6874658?s=40&amp;v=4</avatar>
-          <name>kyuz0</name>
-          <url>https://github.com/kyuz0</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
       <title>openwrt/openwrt</title>
       <link>https://github.com/openwrt/openwrt</link>
       <description>This repository is a mirror of https://git.openwrt.org/openwrt/openwrt.git It is for reference only and is not active for check-ins. We will continue to accept Pull Requests here. They will be merged via staging trees then into openwrt.git.</description>
       <guid>https://github.com/openwrt/openwrt</guid>
       <language>C</language>
       <languageColor>#555555</languageColor>
-      <stars>29,947</stars>
-      <forks>13,844</forks>
+      <stars>29,955</stars>
+      <forks>13,851</forks>
       <addStars>616</addStars>
       <contributors>
         <contributor>
@@ -467,7 +429,7 @@
       <guid>https://github.com/Dr-TSNG/ZygiskNext</guid>
       <language>C</language>
       <languageColor>#555555</languageColor>
-      <stars>11,865</stars>
+      <stars>11,882</stars>
       <forks>653</forks>
       <addStars>706</addStars>
       <contributors>
@@ -484,35 +446,40 @@
       </contributors>
     </item>
     <item>
-      <title>HNGSeries/mfilm-canon-film-simulation</title>
-      <link>https://github.com/HNGSeries/mfilm-canon-film-simulation</link>
-      <description>M-Film: film simulation for Canon EOS cameras with Magic Lantern. 79 film stocks (Portra, Velvia, Tri-X, CineStill…), a film-camera interface and an in-camera darkroom that develops your RAWs. 5D Mark III, 6D, 600D, 650D, 700D, EOS M and more.</description>
-      <guid>https://github.com/HNGSeries/mfilm-canon-film-simulation</guid>
+      <title>libuv/libuv</title>
+      <link>https://github.com/libuv/libuv</link>
+      <description>Cross-platform asynchronous I/O</description>
+      <guid>https://github.com/libuv/libuv</guid>
       <language>C</language>
       <languageColor>#555555</languageColor>
-      <stars>832</stars>
-      <forks>72</forks>
-      <addStars>425</addStars>
+      <stars>27,423</stars>
+      <forks>4,067</forks>
+      <addStars>81</addStars>
       <contributors>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
-          <name>claude</name>
-          <url>https://github.com/claude</url>
+          <avatar>https://avatars.githubusercontent.com/u/275871?s=40&amp;v=4</avatar>
+          <name>bnoordhuis</name>
+          <url>https://github.com/bnoordhuis</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/139279100?s=40&amp;v=4</avatar>
-          <name>HNGSeries</name>
-          <url>https://github.com/HNGSeries</url>
+          <avatar>https://avatars.githubusercontent.com/u/218257?s=40&amp;v=4</avatar>
+          <name>piscisaureus</name>
+          <url>https://github.com/piscisaureus</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/32923629?s=40&amp;v=4</avatar>
-          <name>cedric-r</name>
-          <url>https://github.com/cedric-r</url>
+          <avatar>https://avatars.githubusercontent.com/u/317464?s=40&amp;v=4</avatar>
+          <name>saghul</name>
+          <url>https://github.com/saghul</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/365493235?s=40&amp;v=4</avatar>
-          <name>f1z4n-tech</name>
-          <url>https://github.com/f1z4n-tech</url>
+          <avatar>https://avatars.githubusercontent.com/u/80?s=40&amp;v=4</avatar>
+          <name>ry</name>
+          <url>https://github.com/ry</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/2512748?s=40&amp;v=4</avatar>
+          <name>cjihrig</name>
+          <url>https://github.com/cjihrig</url>
         </contributor>
       </contributors>
     </item>
@@ -523,7 +490,7 @@
       <guid>https://github.com/HandBrake/HandBrake</guid>
       <language>C</language>
       <languageColor>#555555</languageColor>
-      <stars>25,632</stars>
+      <stars>25,639</stars>
       <forks>1,813</forks>
       <addStars>522</addStars>
       <contributors>
@@ -555,14 +522,47 @@
       </contributors>
     </item>
     <item>
+      <title>HNGSeries/mfilm-canon-film-simulation</title>
+      <link>https://github.com/HNGSeries/mfilm-canon-film-simulation</link>
+      <description>M-Film: film simulation for Canon EOS cameras with Magic Lantern. 79 film stocks (Portra, Velvia, Tri-X, CineStill…), a film-camera interface and an in-camera darkroom that develops your RAWs. 5D Mark III, 6D, 600D, 650D, 700D, EOS M and more.</description>
+      <guid>https://github.com/HNGSeries/mfilm-canon-film-simulation</guid>
+      <language>C</language>
+      <languageColor>#555555</languageColor>
+      <stars>834</stars>
+      <forks>72</forks>
+      <addStars>425</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
+          <name>claude</name>
+          <url>https://github.com/claude</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/139279100?s=40&amp;v=4</avatar>
+          <name>HNGSeries</name>
+          <url>https://github.com/HNGSeries</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/32923629?s=40&amp;v=4</avatar>
+          <name>cedric-r</name>
+          <url>https://github.com/cedric-r</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/365493235?s=40&amp;v=4</avatar>
+          <name>f1z4n-tech</name>
+          <url>https://github.com/f1z4n-tech</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
       <title>henrypp/memreduct</title>
       <link>https://github.com/henrypp/memreduct</link>
       <description>Lightweight real-time memory management application to monitor and clean system memory on your computer.</description>
       <guid>https://github.com/henrypp/memreduct</guid>
       <language>C</language>
       <languageColor>#555555</languageColor>
-      <stars>11,973</stars>
-      <forks>674</forks>
+      <stars>11,981</stars>
+      <forks>675</forks>
       <addStars>620</addStars>
       <contributors>
         <contributor>

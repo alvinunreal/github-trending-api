@@ -3,7 +3,7 @@
     <title>GitHub Emacs-lisp Languages Monthly Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Monthly Trending of Emacs-lisp Languages in GitHub</description>
-    <pubDate>Tue, 29 Dec 2026 07:10:39 GMT</pubDate>
+    <pubDate>Tue, 29 Dec 2026 13:07:35 GMT</pubDate>
     <item>
       <title>emacs-lsp/lsp-mode</title>
       <link>https://github.com/emacs-lsp/lsp-mode</link>
@@ -39,6 +39,44 @@
           <avatar>https://avatars.githubusercontent.com/u/33116358?s=40&amp;v=4</avatar>
           <name>traviscibot</name>
           <url>https://github.com/traviscibot</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>emacs-mirror/emacs</title>
+      <link>https://github.com/emacs-mirror/emacs</link>
+      <description>Mirror of GNU Emacs</description>
+      <guid>https://github.com/emacs-mirror/emacs</guid>
+      <language>Emacs Lisp</language>
+      <languageColor>#c065db</languageColor>
+      <stars>5,284</stars>
+      <forks>1,438</forks>
+      <addStars>34</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/20908835?s=40&amp;v=4</avatar>
+          <name>Eli-Zaretskii</name>
+          <url>https://github.com/Eli-Zaretskii</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/4054496?s=40&amp;v=4</avatar>
+          <name>rgmorris</name>
+          <url>https://github.com/rgmorris</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/3629383?s=40&amp;v=4</avatar>
+          <name>monnier</name>
+          <url>https://github.com/monnier</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/572024?s=40&amp;v=4</avatar>
+          <name>eggert</name>
+          <url>https://github.com/eggert</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/553982?s=40&amp;v=4</avatar>
+          <name>larsmagne</name>
+          <url>https://github.com/larsmagne</url>
         </contributor>
       </contributors>
     </item>
@@ -119,46 +157,13 @@
       </contributors>
     </item>
     <item>
-      <title>google/styleguide</title>
-      <link>https://github.com/google/styleguide</link>
-      <description>Style guides for Google-originated open-source projects</description>
-      <guid>https://github.com/google/styleguide</guid>
-      <language>Emacs Lisp</language>
-      <languageColor>#c065db</languageColor>
-      <stars>39,999</stars>
-      <forks>12,896</forks>
-      <addStars>155</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/176950?s=40&amp;v=4</avatar>
-          <name>vapier</name>
-          <url>https://github.com/vapier</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/1343864?s=40&amp;v=4</avatar>
-          <name>tonyruscoe</name>
-          <url>https://github.com/tonyruscoe</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/12462303?s=40&amp;v=4</avatar>
-          <name>tituswinters</name>
-          <url>https://github.com/tituswinters</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/68491?s=40&amp;v=4</avatar>
-          <name>gpshead</name>
-          <url>https://github.com/gpshead</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
       <title>doomemacs/core</title>
       <link>https://github.com/doomemacs/core</link>
       <description>An Emacs framework for the stubborn martian hacker</description>
       <guid>https://github.com/doomemacs/core</guid>
       <language>Emacs Lisp</language>
       <languageColor>#c065db</languageColor>
-      <stars>22,887</stars>
+      <stars>22,889</stars>
       <forks>3,132</forks>
       <addStars>70</addStars>
       <contributors>
@@ -186,6 +191,77 @@
           <avatar>https://avatars.githubusercontent.com/u/2872862?s=40&amp;v=4</avatar>
           <name>elken</name>
           <url>https://github.com/elken</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>google/styleguide</title>
+      <link>https://github.com/google/styleguide</link>
+      <description>Style guides for Google-originated open-source projects</description>
+      <guid>https://github.com/google/styleguide</guid>
+      <language>Emacs Lisp</language>
+      <languageColor>#c065db</languageColor>
+      <stars>40,000</stars>
+      <forks>12,896</forks>
+      <addStars>155</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/176950?s=40&amp;v=4</avatar>
+          <name>vapier</name>
+          <url>https://github.com/vapier</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/1343864?s=40&amp;v=4</avatar>
+          <name>tonyruscoe</name>
+          <url>https://github.com/tonyruscoe</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/12462303?s=40&amp;v=4</avatar>
+          <name>tituswinters</name>
+          <url>https://github.com/tituswinters</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/68491?s=40&amp;v=4</avatar>
+          <name>gpshead</name>
+          <url>https://github.com/gpshead</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>clojure-emacs/cider</title>
+      <link>https://github.com/clojure-emacs/cider</link>
+      <description>The Clojure Interactive Development Environment that Rocks for Emacs</description>
+      <guid>https://github.com/clojure-emacs/cider</guid>
+      <language>Emacs Lisp</language>
+      <languageColor>#c065db</languageColor>
+      <stars>3,684</stars>
+      <forks>648</forks>
+      <addStars>7</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/103882?s=40&amp;v=4</avatar>
+          <name>bbatsov</name>
+          <url>https://github.com/bbatsov</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/453029?s=40&amp;v=4</avatar>
+          <name>Malabarba</name>
+          <url>https://github.com/Malabarba</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/414909?s=40&amp;v=4</avatar>
+          <name>kingtim</name>
+          <url>https://github.com/kingtim</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/1162994?s=40&amp;v=4</avatar>
+          <name>vemv</name>
+          <url>https://github.com/vemv</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/1363467?s=40&amp;v=4</avatar>
+          <name>vspinu</name>
+          <url>https://github.com/vspinu</url>
         </contributor>
       </contributors>
     </item>
@@ -234,7 +310,7 @@
       <guid>https://github.com/xenodium/agent-shell</guid>
       <language>Emacs Lisp</language>
       <languageColor>#c065db</languageColor>
-      <stars>2,201</stars>
+      <stars>2,205</stars>
       <forks>285</forks>
       <addStars>93</addStars>
       <contributors>
@@ -262,82 +338,6 @@
           <avatar>https://avatars.githubusercontent.com/u/255802?s=40&amp;v=4</avatar>
           <name>liaowang11</name>
           <url>https://github.com/liaowang11</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
-      <title>clojure-emacs/cider</title>
-      <link>https://github.com/clojure-emacs/cider</link>
-      <description>The Clojure Interactive Development Environment that Rocks for Emacs</description>
-      <guid>https://github.com/clojure-emacs/cider</guid>
-      <language>Emacs Lisp</language>
-      <languageColor>#c065db</languageColor>
-      <stars>3,684</stars>
-      <forks>648</forks>
-      <addStars>7</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/103882?s=40&amp;v=4</avatar>
-          <name>bbatsov</name>
-          <url>https://github.com/bbatsov</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/453029?s=40&amp;v=4</avatar>
-          <name>Malabarba</name>
-          <url>https://github.com/Malabarba</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/414909?s=40&amp;v=4</avatar>
-          <name>kingtim</name>
-          <url>https://github.com/kingtim</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/1162994?s=40&amp;v=4</avatar>
-          <name>vemv</name>
-          <url>https://github.com/vemv</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/1363467?s=40&amp;v=4</avatar>
-          <name>vspinu</name>
-          <url>https://github.com/vspinu</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
-      <title>emacs-mirror/emacs</title>
-      <link>https://github.com/emacs-mirror/emacs</link>
-      <description>Mirror of GNU Emacs</description>
-      <guid>https://github.com/emacs-mirror/emacs</guid>
-      <language>Emacs Lisp</language>
-      <languageColor>#c065db</languageColor>
-      <stars>5,284</stars>
-      <forks>1,437</forks>
-      <addStars>34</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/20908835?s=40&amp;v=4</avatar>
-          <name>Eli-Zaretskii</name>
-          <url>https://github.com/Eli-Zaretskii</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/4054496?s=40&amp;v=4</avatar>
-          <name>rgmorris</name>
-          <url>https://github.com/rgmorris</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/3629383?s=40&amp;v=4</avatar>
-          <name>monnier</name>
-          <url>https://github.com/monnier</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/572024?s=40&amp;v=4</avatar>
-          <name>eggert</name>
-          <url>https://github.com/eggert</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/553982?s=40&amp;v=4</avatar>
-          <name>larsmagne</name>
-          <url>https://github.com/larsmagne</url>
         </contributor>
       </contributors>
     </item>

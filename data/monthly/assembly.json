@@ -2,7 +2,7 @@
   "title": "GitHub Assembly Languages Monthly Trending",
   "description": "Monthly Trending of Assembly Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Tue, 29 Dec 2026 07:10:39 GMT",
+  "pubDate": "Tue, 29 Dec 2026 13:07:35 GMT",
   "items": [
     {
       "title": "aws/aws-lc",
@@ -42,77 +42,13 @@
       ]
     },
     {
-      "title": "ThirteenAG/GTAIV.EFLC.FusionFix",
-      "url": "https://github.com/ThirteenAG/GTAIV.EFLC.FusionFix",
-      "description": "This project aims to fix or address some issues in Grand Theft Auto IV: The Complete Edition",
-      "language": "Assembly",
-      "languageColor": "#6E4C13",
-      "stars": "3,888",
-      "forks": "143",
-      "addStars": "199",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/4904157?s=40&v=4",
-          "name": "ThirteenAG",
-          "url": "https://github.com/ThirteenAG"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/133570309?s=40&v=4",
-          "name": "1heart2",
-          "url": "https://github.com/1heart2"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/26576858?s=40&v=4",
-          "name": "MagicAl6244225",
-          "url": "https://github.com/MagicAl6244225"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/133058741?s=40&v=4",
-          "name": "Parallellines0451",
-          "url": "https://github.com/Parallellines0451"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/41953894?s=40&v=4",
-          "name": "sTc2201",
-          "url": "https://github.com/sTc2201"
-        }
-      ]
-    },
-    {
-      "title": "ROCm/rocm-libraries",
-      "url": "https://github.com/ROCm/rocm-libraries",
-      "description": "super repo for rocm libraries",
-      "language": "Assembly",
-      "languageColor": "#6E4C13",
-      "stars": "503",
-      "forks": "527",
-      "addStars": "24",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/31079890?s=40&v=4",
-          "name": "ntrost57",
-          "url": "https://github.com/ntrost57"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/63608002?s=40&v=4",
-          "name": "cgmillette",
-          "url": "https://github.com/cgmillette"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/2676255?s=40&v=4",
-          "name": "KKyang",
-          "url": "https://github.com/KKyang"
-        }
-      ]
-    },
-    {
       "title": "apache/arrow-go",
       "url": "https://github.com/apache/arrow-go",
       "description": "Official Go implementation of Apache Arrow",
       "language": "Assembly",
       "languageColor": "#6E4C13",
       "stars": "435",
-      "forks": "227",
+      "forks": "228",
       "addStars": "13",
       "contributors": [
         {
@@ -143,8 +79,8 @@
       "description": "The CORE-V CVA6 is a highly configurable, 6-stage RISC-V core for both application and embedded applications. Application class configurations are capable of booting Linux.",
       "language": "Assembly",
       "languageColor": "#6E4C13",
-      "stars": "3,269",
-      "forks": "1,095",
+      "stars": "3,270",
+      "forks": "1,096",
       "addStars": "59",
       "contributors": [
         {
@@ -171,6 +107,33 @@
           "avatar": "https://avatars.githubusercontent.com/u/75431602?s=40&v=4",
           "name": "silabs-robin",
           "url": "https://github.com/silabs-robin"
+        }
+      ]
+    },
+    {
+      "title": "ROCm/rocm-libraries",
+      "url": "https://github.com/ROCm/rocm-libraries",
+      "description": "super repo for rocm libraries",
+      "language": "Assembly",
+      "languageColor": "#6E4C13",
+      "stars": "503",
+      "forks": "527",
+      "addStars": "24",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/31079890?s=40&v=4",
+          "name": "ntrost57",
+          "url": "https://github.com/ntrost57"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/63608002?s=40&v=4",
+          "name": "cgmillette",
+          "url": "https://github.com/cgmillette"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/2676255?s=40&v=4",
+          "name": "KKyang",
+          "url": "https://github.com/KKyang"
         }
       ]
     },
@@ -217,7 +180,7 @@
       "description": "the official Rust and C implementations of the BLAKE3 cryptographic hash function",
       "language": "Assembly",
       "languageColor": "#6E4C13",
-      "stars": "6,596",
+      "stars": "6,598",
       "forks": "510",
       "addStars": "66",
       "contributors": [
@@ -249,12 +212,49 @@
       ]
     },
     {
+      "title": "ThirteenAG/GTAIV.EFLC.FusionFix",
+      "url": "https://github.com/ThirteenAG/GTAIV.EFLC.FusionFix",
+      "description": "This project aims to fix or address some issues in Grand Theft Auto IV: The Complete Edition",
+      "language": "Assembly",
+      "languageColor": "#6E4C13",
+      "stars": "3,887",
+      "forks": "145",
+      "addStars": "199",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/4904157?s=40&v=4",
+          "name": "ThirteenAG",
+          "url": "https://github.com/ThirteenAG"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/133570309?s=40&v=4",
+          "name": "1heart2",
+          "url": "https://github.com/1heart2"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/26576858?s=40&v=4",
+          "name": "MagicAl6244225",
+          "url": "https://github.com/MagicAl6244225"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/133058741?s=40&v=4",
+          "name": "Parallellines0451",
+          "url": "https://github.com/Parallellines0451"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/41953894?s=40&v=4",
+          "name": "sTc2201",
+          "url": "https://github.com/sTc2201"
+        }
+      ]
+    },
+    {
       "title": "ebitengine/purego",
       "url": "https://github.com/ebitengine/purego",
       "description": "A library for calling C functions from Go without Cgo",
       "language": "Assembly",
       "languageColor": "#6E4C13",
-      "stars": "4,221",
+      "stars": "4,222",
       "forks": "151",
       "addStars": "87",
       "contributors": [
@@ -286,45 +286,13 @@
       ]
     },
     {
-      "title": "RibShark/OmniDrive",
-      "url": "https://github.com/RibShark/OmniDrive",
-      "description": "",
-      "language": "Assembly",
-      "languageColor": "#6E4C13",
-      "stars": "1,349",
-      "forks": "67",
-      "addStars": "80",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1957489?s=40&v=4",
-          "name": "RibShark",
-          "url": "https://github.com/RibShark"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/84397998?s=40&v=4",
-          "name": "SlimDread",
-          "url": "https://github.com/SlimDread"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/6449237?s=40&v=4",
-          "name": "fabiangreffrath",
-          "url": "https://github.com/fabiangreffrath"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/138427222?s=40&v=4",
-          "name": "Deterous",
-          "url": "https://github.com/Deterous"
-        }
-      ]
-    },
-    {
       "title": "fdemusso/OpenCarin",
       "url": "https://github.com/fdemusso/OpenCarin",
       "description": "Open-source reverse-engineering and map compilation toolkit for Philips/VDO CARiN navigation databases (BMW MK3/MK4, Renault, VDO Dayton)",
       "language": "Assembly",
       "languageColor": "#6E4C13",
       "stars": "20",
-      "forks": "4",
+      "forks": "5",
       "addStars": "8",
       "contributors": [
         {
@@ -434,7 +402,7 @@
       "description": "",
       "language": "Assembly",
       "languageColor": "#6E4C13",
-      "stars": "1,282",
+      "stars": "1,283",
       "forks": "576",
       "addStars": "16",
       "contributors": [
@@ -462,43 +430,6 @@
           "avatar": "https://avatars.githubusercontent.com/u/1383006?s=40&v=4",
           "name": "palmer-dabbelt",
           "url": "https://github.com/palmer-dabbelt"
-        }
-      ]
-    },
-    {
-      "title": "hiteshchoudhary/open-source-contribution",
-      "url": "https://github.com/hiteshchoudhary/open-source-contribution",
-      "description": "A repo to contribute in open source via README only. A dream repo for open source beginner",
-      "language": "Assembly",
-      "languageColor": "#6E4C13",
-      "stars": "551",
-      "forks": "1,775",
-      "addStars": "5",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/11613311?s=40&v=4",
-          "name": "hiteshchoudhary",
-          "url": "https://github.com/hiteshchoudhary"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/96916559?s=40&v=4",
-          "name": "devHksingh",
-          "url": "https://github.com/devHksingh"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/110806514?s=40&v=4",
-          "name": "insshubh",
-          "url": "https://github.com/insshubh"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/67459148?s=40&v=4",
-          "name": "lav1shkumar",
-          "url": "https://github.com/lav1shkumar"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/84187671?s=40&v=4",
-          "name": "You218",
-          "url": "https://github.com/You218"
         }
       ]
     },
@@ -540,29 +471,108 @@
       ]
     },
     {
-      "title": "ShadowOne333/A-Link-to-the-Past-Redux",
-      "url": "https://github.com/ShadowOne333/A-Link-to-the-Past-Redux",
-      "description": "Source code recreation of A Link to the Past Redux",
+      "title": "hiteshchoudhary/open-source-contribution",
+      "url": "https://github.com/hiteshchoudhary/open-source-contribution",
+      "description": "A repo to contribute in open source via README only. A dream repo for open source beginner",
       "language": "Assembly",
       "languageColor": "#6E4C13",
-      "stars": "182",
-      "forks": "7",
+      "stars": "552",
+      "forks": "1,776",
       "addStars": "5",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/13888698?s=40&v=4",
-          "name": "ShadowOne333",
-          "url": "https://github.com/ShadowOne333"
+          "avatar": "https://avatars.githubusercontent.com/u/11613311?s=40&v=4",
+          "name": "hiteshchoudhary",
+          "url": "https://github.com/hiteshchoudhary"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/47835468?s=40&v=4",
-          "name": "jeffkontak",
-          "url": "https://github.com/jeffkontak"
+          "avatar": "https://avatars.githubusercontent.com/u/96916559?s=40&v=4",
+          "name": "devHksingh",
+          "url": "https://github.com/devHksingh"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
+          "avatar": "https://avatars.githubusercontent.com/u/110806514?s=40&v=4",
+          "name": "insshubh",
+          "url": "https://github.com/insshubh"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/67459148?s=40&v=4",
+          "name": "lav1shkumar",
+          "url": "https://github.com/lav1shkumar"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/84187671?s=40&v=4",
+          "name": "You218",
+          "url": "https://github.com/You218"
+        }
+      ]
+    },
+    {
+      "title": "vxunderground/MalwareSourceCode",
+      "url": "https://github.com/vxunderground/MalwareSourceCode",
+      "description": "Collection of malware source code for a variety of platforms in an array of different programming languages.",
+      "language": "Assembly",
+      "languageColor": "#6E4C13",
+      "stars": "19,029",
+      "forks": "2,104",
+      "addStars": "84",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/57078196?s=40&v=4",
+          "name": "vxunderground",
+          "url": "https://github.com/vxunderground"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/25308360?s=40&v=4",
+          "name": "TheDuchy",
+          "url": "https://github.com/TheDuchy"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/7806106?s=40&v=4",
+          "name": "f0wl",
+          "url": "https://github.com/f0wl"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/26669887?s=40&v=4",
+          "name": "luca364",
+          "url": "https://github.com/luca364"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/32627482?s=40&v=4",
+          "name": "EduApps-CDG",
+          "url": "https://github.com/EduApps-CDG"
+        }
+      ]
+    },
+    {
+      "title": "RibShark/OmniDrive",
+      "url": "https://github.com/RibShark/OmniDrive",
+      "description": "",
+      "language": "Assembly",
+      "languageColor": "#6E4C13",
+      "stars": "1,349",
+      "forks": "67",
+      "addStars": "80",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1957489?s=40&v=4",
+          "name": "RibShark",
+          "url": "https://github.com/RibShark"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/84397998?s=40&v=4",
+          "name": "SlimDread",
+          "url": "https://github.com/SlimDread"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/6449237?s=40&v=4",
+          "name": "fabiangreffrath",
+          "url": "https://github.com/fabiangreffrath"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/138427222?s=40&v=4",
+          "name": "Deterous",
+          "url": "https://github.com/Deterous"
         }
       ]
     }

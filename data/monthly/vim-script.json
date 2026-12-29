@@ -2,7 +2,7 @@
   "title": "GitHub Vim-script Languages Monthly Trending",
   "description": "Monthly Trending of Vim-script Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Tue, 29 Dec 2026 07:10:39 GMT",
+  "pubDate": "Tue, 29 Dec 2026 13:07:35 GMT",
   "items": [
     {
       "title": "neovim/neovim",
@@ -10,8 +10,8 @@
       "description": "Vim-fork focused on extensibility and usability",
       "language": "Vim Script",
       "languageColor": "#199f4b",
-      "stars": "104,641",
-      "forks": "7,419",
+      "stars": "104,644",
+      "forks": "7,418",
       "addStars": "1,504",
       "contributors": [
         {
@@ -47,7 +47,7 @@
       "description": "The official Vim repository",
       "language": "Vim Script",
       "languageColor": "#199f4b",
-      "stars": "41,640",
+      "stars": "41,642",
       "forks": "6,273",
       "addStars": "526",
       "contributors": [
@@ -153,13 +153,50 @@
       ]
     },
     {
+      "title": "mbbill/undotree",
+      "url": "https://github.com/mbbill/undotree",
+      "description": "The undo history visualizer for VIM",
+      "language": "Vim Script",
+      "languageColor": "#199f4b",
+      "stars": "4,560",
+      "forks": "122",
+      "addStars": "8",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/841602?s=40&v=4",
+          "name": "mbbill",
+          "url": "https://github.com/mbbill"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/13660997?s=40&v=4",
+          "name": "AshishBhattarai",
+          "url": "https://github.com/AshishBhattarai"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/181261?s=40&v=4",
+          "name": "inkarkat",
+          "url": "https://github.com/inkarkat"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/5598066?s=40&v=4",
+          "name": "PhilRunninger",
+          "url": "https://github.com/PhilRunninger"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/45028928?s=40&v=4",
+          "name": "tmillr",
+          "url": "https://github.com/tmillr"
+        }
+      ]
+    },
+    {
       "title": "tpope/vim-fugitive",
       "url": "https://github.com/tpope/vim-fugitive",
       "description": "fugitive.vim: A Git wrapper so awesome, it should be illegal",
       "language": "Vim Script",
       "languageColor": "#199f4b",
-      "stars": "21,825",
-      "forks": "1,090",
+      "stars": "21,827",
+      "forks": "1,091",
       "addStars": "17",
       "contributors": [
         {
@@ -186,33 +223,6 @@
           "avatar": "https://avatars.githubusercontent.com/u/2235277?s=40&v=4",
           "name": "qstrahl",
           "url": "https://github.com/qstrahl"
-        }
-      ]
-    },
-    {
-      "title": "vim-test/vim-test",
-      "url": "https://github.com/vim-test/vim-test",
-      "description": "Run your tests at the speed of thought",
-      "language": "Vim Script",
-      "languageColor": "#199f4b",
-      "stars": "3,168",
-      "forks": "413",
-      "addStars": "2",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/795488?s=40&v=4",
-          "name": "janko",
-          "url": "https://github.com/janko"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/2069958?s=40&v=4",
-          "name": "codeinabox",
-          "url": "https://github.com/codeinabox"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/5612942?s=40&v=4",
-          "name": "trisys3",
-          "url": "https://github.com/trisys3"
         }
       ]
     },
@@ -254,6 +264,33 @@
       ]
     },
     {
+      "title": "vim-test/vim-test",
+      "url": "https://github.com/vim-test/vim-test",
+      "description": "Run your tests at the speed of thought",
+      "language": "Vim Script",
+      "languageColor": "#199f4b",
+      "stars": "3,168",
+      "forks": "413",
+      "addStars": "2",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/795488?s=40&v=4",
+          "name": "janko",
+          "url": "https://github.com/janko"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/2069958?s=40&v=4",
+          "name": "codeinabox",
+          "url": "https://github.com/codeinabox"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/5612942?s=40&v=4",
+          "name": "trisys3",
+          "url": "https://github.com/trisys3"
+        }
+      ]
+    },
+    {
       "title": "dense-analysis/ale",
       "url": "https://github.com/dense-analysis/ale",
       "description": "Check syntax in Vim/Neovim asynchronously and fix files, with Language Server Protocol (LSP) support",
@@ -287,43 +324,6 @@
           "avatar": "https://avatars.githubusercontent.com/u/1049222?s=40&v=4",
           "name": "neersighted",
           "url": "https://github.com/neersighted"
-        }
-      ]
-    },
-    {
-      "title": "mbbill/undotree",
-      "url": "https://github.com/mbbill/undotree",
-      "description": "The undo history visualizer for VIM",
-      "language": "Vim Script",
-      "languageColor": "#199f4b",
-      "stars": "4,560",
-      "forks": "122",
-      "addStars": "8",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/841602?s=40&v=4",
-          "name": "mbbill",
-          "url": "https://github.com/mbbill"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/13660997?s=40&v=4",
-          "name": "AshishBhattarai",
-          "url": "https://github.com/AshishBhattarai"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/181261?s=40&v=4",
-          "name": "inkarkat",
-          "url": "https://github.com/inkarkat"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/5598066?s=40&v=4",
-          "name": "PhilRunninger",
-          "url": "https://github.com/PhilRunninger"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/45028928?s=40&v=4",
-          "name": "tmillr",
-          "url": "https://github.com/tmillr"
         }
       ]
     },
@@ -365,43 +365,6 @@
       ]
     },
     {
-      "title": "tpope/vim-surround",
-      "url": "https://github.com/tpope/vim-surround",
-      "description": "surround.vim: Delete/change/add parentheses/quotes/XML-tags/much more with ease",
-      "language": "Vim Script",
-      "languageColor": "#199f4b",
-      "stars": "14,107",
-      "forks": "452",
-      "addStars": "18",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/378?s=40&v=4",
-          "name": "tpope",
-          "url": "https://github.com/tpope"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/717924?s=40&v=4",
-          "name": "apcomplete",
-          "url": "https://github.com/apcomplete"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/44155?s=40&v=4",
-          "name": "jwhitley",
-          "url": "https://github.com/jwhitley"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/107071?s=40&v=4",
-          "name": "ChrisJohnsen",
-          "url": "https://github.com/ChrisJohnsen"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/9863?s=40&v=4",
-          "name": "sunaku",
-          "url": "https://github.com/sunaku"
-        }
-      ]
-    },
-    {
       "title": "tpope/vim-repeat",
       "url": "https://github.com/tpope/vim-repeat",
       "description": "repeat.vim: enable repeating supported plugin maps with \".\"",
@@ -435,6 +398,80 @@
           "avatar": "https://avatars.githubusercontent.com/u/474504?s=40&v=4",
           "name": "wellle",
           "url": "https://github.com/wellle"
+        }
+      ]
+    },
+    {
+      "title": "preservim/nerdtree",
+      "url": "https://github.com/preservim/nerdtree",
+      "description": "A tree explorer plugin for vim.",
+      "language": "Vim Script",
+      "languageColor": "#199f4b",
+      "stars": "20,091",
+      "forks": "1,433",
+      "addStars": "17",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1671?s=40&v=4",
+          "name": "scrooloose",
+          "url": "https://github.com/scrooloose"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/5598066?s=40&v=4",
+          "name": "PhilRunninger",
+          "url": "https://github.com/PhilRunninger"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/15251574?s=40&v=4",
+          "name": "lifecrisis",
+          "url": "https://github.com/lifecrisis"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/3788964?s=40&v=4",
+          "name": "rzvxa",
+          "url": "https://github.com/rzvxa"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/173595?s=40&v=4",
+          "name": "alerque",
+          "url": "https://github.com/alerque"
+        }
+      ]
+    },
+    {
+      "title": "tpope/vim-surround",
+      "url": "https://github.com/tpope/vim-surround",
+      "description": "surround.vim: Delete/change/add parentheses/quotes/XML-tags/much more with ease",
+      "language": "Vim Script",
+      "languageColor": "#199f4b",
+      "stars": "14,107",
+      "forks": "452",
+      "addStars": "18",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/378?s=40&v=4",
+          "name": "tpope",
+          "url": "https://github.com/tpope"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/717924?s=40&v=4",
+          "name": "apcomplete",
+          "url": "https://github.com/apcomplete"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/44155?s=40&v=4",
+          "name": "jwhitley",
+          "url": "https://github.com/jwhitley"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/107071?s=40&v=4",
+          "name": "ChrisJohnsen",
+          "url": "https://github.com/ChrisJohnsen"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/9863?s=40&v=4",
+          "name": "sunaku",
+          "url": "https://github.com/sunaku"
         }
       ]
     },
@@ -498,49 +535,12 @@
       ]
     },
     {
-      "title": "preservim/nerdtree",
-      "url": "https://github.com/preservim/nerdtree",
-      "description": "A tree explorer plugin for vim.",
-      "language": "Vim Script",
-      "languageColor": "#199f4b",
-      "stars": "20,091",
-      "forks": "1,433",
-      "addStars": "17",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1671?s=40&v=4",
-          "name": "scrooloose",
-          "url": "https://github.com/scrooloose"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/5598066?s=40&v=4",
-          "name": "PhilRunninger",
-          "url": "https://github.com/PhilRunninger"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/15251574?s=40&v=4",
-          "name": "lifecrisis",
-          "url": "https://github.com/lifecrisis"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/3788964?s=40&v=4",
-          "name": "rzvxa",
-          "url": "https://github.com/rzvxa"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/173595?s=40&v=4",
-          "name": "alerque",
-          "url": "https://github.com/alerque"
-        }
-      ]
-    },
-    {
       "title": "morhetz/gruvbox",
       "url": "https://github.com/morhetz/gruvbox",
       "description": "Retro groove color scheme for Vim",
       "language": "Vim Script",
       "languageColor": "#199f4b",
-      "stars": "15,880",
+      "stars": "15,882",
       "forks": "1,118",
       "addStars": "63",
       "contributors": [
@@ -614,7 +614,7 @@
       "description": "📝 Today I Learned",
       "language": "Vim Script",
       "languageColor": "#199f4b",
-      "stars": "14,183",
+      "stars": "14,182",
       "forks": "746",
       "addStars": "26",
       "contributors": [
@@ -637,38 +637,6 @@
           "avatar": "https://avatars.githubusercontent.com/u/378917?s=40&v=4",
           "name": "mcrapet",
           "url": "https://github.com/mcrapet"
-        }
-      ]
-    },
-    {
-      "title": "kristijanhusak/vim-dadbod-completion",
-      "url": "https://github.com/kristijanhusak/vim-dadbod-completion",
-      "description": "Database autocompletion powered by https://github.com/tpope/vim-dadbod",
-      "language": "Vim Script",
-      "languageColor": "#199f4b",
-      "stars": "801",
-      "forks": "43",
-      "addStars": "2",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1782860?s=40&v=4",
-          "name": "kristijanhusak",
-          "url": "https://github.com/kristijanhusak"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/717088?s=40&v=4",
-          "name": "tkopets",
-          "url": "https://github.com/tkopets"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/36409591?s=40&v=4",
-          "name": "Iron-E",
-          "url": "https://github.com/Iron-E"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/94425204?s=40&v=4",
-          "name": "joncrangle",
-          "url": "https://github.com/joncrangle"
         }
       ]
     },

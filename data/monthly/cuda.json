@@ -2,53 +2,16 @@
   "title": "GitHub Cuda Languages Monthly Trending",
   "description": "Monthly Trending of Cuda Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Tue, 29 Dec 2026 07:10:39 GMT",
+  "pubDate": "Tue, 29 Dec 2026 13:07:35 GMT",
   "items": [
-    {
-      "title": "flashinfer-ai/flashinfer",
-      "url": "https://github.com/flashinfer-ai/flashinfer",
-      "description": "FlashInfer: Kernel Library for LLM Serving",
-      "language": "Cuda",
-      "languageColor": "#3A4E3A",
-      "stars": "7,192",
-      "forks": "2,060",
-      "addStars": "171",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/52445717?s=40&v=4",
-          "name": "yyihuang",
-          "url": "https://github.com/yyihuang"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/219764253?s=40&v=4",
-          "name": "averyhNV",
-          "url": "https://github.com/averyhNV"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/11773619?s=40&v=4",
-          "name": "yzh119",
-          "url": "https://github.com/yzh119"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/43616432?s=40&v=4",
-          "name": "bkryu",
-          "url": "https://github.com/bkryu"
-        }
-      ]
-    },
     {
       "title": "karpathy/llm.c",
       "url": "https://github.com/karpathy/llm.c",
       "description": "LLM training in simple, raw C/CUDA",
       "language": "Cuda",
       "languageColor": "#3A4E3A",
-      "stars": "31,809",
-      "forks": "3,875",
+      "stars": "31,811",
+      "forks": "3,876",
       "addStars": "264",
       "contributors": [
         {
@@ -79,39 +42,39 @@
       ]
     },
     {
-      "title": "HenryNdubuaku/intelligent-systems-compendium",
-      "url": "https://github.com/HenryNdubuaku/intelligent-systems-compendium",
-      "description": "Textbook for Members of Technical staff in AI research.",
+      "title": "flashinfer-ai/flashinfer",
+      "url": "https://github.com/flashinfer-ai/flashinfer",
+      "description": "FlashInfer: Kernel Library for LLM Serving",
       "language": "Cuda",
       "languageColor": "#3A4E3A",
-      "stars": "7,892",
-      "forks": "986",
-      "addStars": "156",
+      "stars": "7,192",
+      "forks": "2,064",
+      "addStars": "171",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/26547576?s=40&v=4",
-          "name": "HenryNdubuaku",
-          "url": "https://github.com/HenryNdubuaku"
+          "avatar": "https://avatars.githubusercontent.com/u/52445717?s=40&v=4",
+          "name": "yyihuang",
+          "url": "https://github.com/yyihuang"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/68513852?s=40&v=4",
-          "name": "KDachev4",
-          "url": "https://github.com/KDachev4"
+          "avatar": "https://avatars.githubusercontent.com/u/219764253?s=40&v=4",
+          "name": "averyhNV",
+          "url": "https://github.com/averyhNV"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/18315?s=40&v=4",
-          "name": "hemanth",
-          "url": "https://github.com/hemanth"
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/45575806?s=40&v=4",
-          "name": "ivenyarovoy",
-          "url": "https://github.com/ivenyarovoy"
+          "avatar": "https://avatars.githubusercontent.com/u/11773619?s=40&v=4",
+          "name": "yzh119",
+          "url": "https://github.com/yzh119"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/76952202?s=40&v=4",
-          "name": "shmWorks",
-          "url": "https://github.com/shmWorks"
+          "avatar": "https://avatars.githubusercontent.com/u/43616432?s=40&v=4",
+          "name": "bkryu",
+          "url": "https://github.com/bkryu"
         }
       ]
     },
@@ -195,8 +158,8 @@
       "description": "DeepEP: an efficient expert-parallel communication library",
       "language": "Cuda",
       "languageColor": "#3A4E3A",
-      "stars": "10,559",
-      "forks": "1,599",
+      "stars": "10,560",
+      "forks": "1,601",
       "addStars": "88",
       "contributors": [
         {
@@ -233,7 +196,7 @@
       "language": "Cuda",
       "languageColor": "#3A4E3A",
       "stars": "9,306",
-      "forks": "1,631",
+      "forks": "1,633",
       "addStars": "85",
       "contributors": [
         {
@@ -260,6 +223,43 @@
           "avatar": "https://avatars.githubusercontent.com/u/16716991?s=40&v=4",
           "name": "ko3n1g",
           "url": "https://github.com/ko3n1g"
+        }
+      ]
+    },
+    {
+      "title": "thu-ml/SageAttention",
+      "url": "https://github.com/thu-ml/SageAttention",
+      "description": "[ICLR2025, ICML2025, NeurIPS2025 Spotlight] Quantized Attention achieves speedup of 2-5x compared to FlashAttention, without losing end-to-end metrics across language, image, and video models.",
+      "language": "Cuda",
+      "languageColor": "#3A4E3A",
+      "stars": "4,059",
+      "forks": "592",
+      "addStars": "35",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/59364182?s=40&v=4",
+          "name": "jt-zhang",
+          "url": "https://github.com/jt-zhang"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/110245937?s=40&v=4",
+          "name": "jason-huang03",
+          "url": "https://github.com/jason-huang03"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/38180676?s=40&v=4",
+          "name": "whx1003",
+          "url": "https://github.com/whx1003"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/37583905?s=40&v=4",
+          "name": "XiaomingXu1995",
+          "url": "https://github.com/XiaomingXu1995"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/2712115?s=40&v=4",
+          "name": "guilhermeleobas",
+          "url": "https://github.com/guilhermeleobas"
         }
       ]
     },
@@ -334,6 +334,43 @@
           "avatar": "https://avatars.githubusercontent.com/u/24669680?s=40&v=4",
           "name": "Bonjourz",
           "url": "https://github.com/Bonjourz"
+        }
+      ]
+    },
+    {
+      "title": "HenryNdubuaku/intelligent-systems-compendium",
+      "url": "https://github.com/HenryNdubuaku/intelligent-systems-compendium",
+      "description": "Textbook for Members of Technical staff in AI research.",
+      "language": "Cuda",
+      "languageColor": "#3A4E3A",
+      "stars": "7,892",
+      "forks": "986",
+      "addStars": "156",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/26547576?s=40&v=4",
+          "name": "HenryNdubuaku",
+          "url": "https://github.com/HenryNdubuaku"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/68513852?s=40&v=4",
+          "name": "KDachev4",
+          "url": "https://github.com/KDachev4"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/18315?s=40&v=4",
+          "name": "hemanth",
+          "url": "https://github.com/hemanth"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/45575806?s=40&v=4",
+          "name": "ivenyarovoy",
+          "url": "https://github.com/ivenyarovoy"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/76952202?s=40&v=4",
+          "name": "shmWorks",
+          "url": "https://github.com/shmWorks"
         }
       ]
     }
