@@ -2,7 +2,7 @@
   "title": "GitHub Lua Languages Monthly Trending",
   "description": "Monthly Trending of Lua Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Wed, 30 Dec 2026 07:10:10 GMT",
+  "pubDate": "Wed, 30 Dec 2026 13:07:17 GMT",
   "items": [
     {
       "title": "Flowseal/zapret-discord-youtube",
@@ -10,8 +10,8 @@
       "description": "",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": "38,480",
-      "forks": "2,819",
+      "stars": "38,491",
+      "forks": "2,821",
       "addStars": "1,994",
       "contributors": [
         {
@@ -47,8 +47,8 @@
       "description": "An ebook reader application supporting PDF, DjVu, EPUB, FB2 and many more formats, running on Cervantes, Kindle, Kobo, PocketBook and Android devices",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": "32,166",
-      "forks": "2,151",
+      "stars": "32,171",
+      "forks": "2,152",
       "addStars": "773",
       "contributors": [
         {
@@ -84,8 +84,8 @@
       "description": "Rime 配置：雾凇拼音 | 长期维护的简体词库",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": "20,998",
-      "forks": "1,232",
+      "stars": "21,000",
+      "forks": "1,233",
       "addStars": "648",
       "contributors": [
         {
@@ -116,7 +116,7 @@
       "description": "",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": "2,477",
+      "stars": "2,478",
       "forks": "724",
       "addStars": "527",
       "contributors": [
@@ -153,7 +153,7 @@
       "description": "💤 A modern plugin manager for Neovim",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": "21,940",
+      "stars": "21,942",
       "forks": "683",
       "addStars": "285",
       "contributors": [
@@ -207,71 +207,12 @@
       ]
     },
     {
-      "title": "neovim/nvim-lspconfig",
-      "url": "https://github.com/neovim/nvim-lspconfig",
-      "description": "Quickstart configs for Nvim LSP",
-      "language": "Lua",
-      "languageColor": "#000080",
-      "stars": "14,045",
-      "forks": "2,529",
-      "addStars": "61",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/13316262?s=40&v=4",
-          "name": "mjlbach",
-          "url": "https://github.com/mjlbach"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1359421?s=40&v=4",
-          "name": "justinmk",
-          "url": "https://github.com/justinmk"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/4556097?s=40&v=4",
-          "name": "h-michael",
-          "url": "https://github.com/h-michael"
-        }
-      ]
-    },
-    {
-      "title": "folke/snacks.nvim",
-      "url": "https://github.com/folke/snacks.nvim",
-      "description": "🍿 A collection of QoL plugins for Neovim",
-      "language": "Lua",
-      "languageColor": "#000080",
-      "stars": "8,290",
-      "forks": "549",
-      "addStars": "68",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/292349?s=40&v=4",
-          "name": "folke",
-          "url": "https://github.com/folke"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/12776461?s=40&v=4",
-          "name": "dpetka2001",
-          "url": "https://github.com/dpetka2001"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/73286100?s=40&v=4",
-          "name": "chrisgrieser",
-          "url": "https://github.com/chrisgrieser"
-        }
-      ]
-    },
-    {
       "title": "nvim-treesitter/nvim-treesitter",
       "url": "https://github.com/nvim-treesitter/nvim-treesitter",
       "description": "Nvim Treesitter configurations and abstraction layer",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": "14,733",
+      "stars": "14,731",
       "forks": "1,460",
       "addStars": "231",
       "contributors": [
@@ -298,12 +239,135 @@
       ]
     },
     {
+      "title": "neovim/nvim-lspconfig",
+      "url": "https://github.com/neovim/nvim-lspconfig",
+      "description": "Quickstart configs for Nvim LSP",
+      "language": "Lua",
+      "languageColor": "#000080",
+      "stars": "14,043",
+      "forks": "2,529",
+      "addStars": "61",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/13316262?s=40&v=4",
+          "name": "mjlbach",
+          "url": "https://github.com/mjlbach"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1359421?s=40&v=4",
+          "name": "justinmk",
+          "url": "https://github.com/justinmk"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/4556097?s=40&v=4",
+          "name": "h-michael",
+          "url": "https://github.com/h-michael"
+        }
+      ]
+    },
+    {
+      "title": "folke/snacks.nvim",
+      "url": "https://github.com/folke/snacks.nvim",
+      "description": "🍿 A collection of QoL plugins for Neovim",
+      "language": "Lua",
+      "languageColor": "#000080",
+      "stars": "8,291",
+      "forks": "549",
+      "addStars": "68",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/292349?s=40&v=4",
+          "name": "folke",
+          "url": "https://github.com/folke"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/12776461?s=40&v=4",
+          "name": "dpetka2001",
+          "url": "https://github.com/dpetka2001"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/73286100?s=40&v=4",
+          "name": "chrisgrieser",
+          "url": "https://github.com/chrisgrieser"
+        }
+      ]
+    },
+    {
+      "title": "LazyVim/LazyVim",
+      "url": "https://github.com/LazyVim/LazyVim",
+      "description": "Neovim config for the lazy",
+      "language": "Lua",
+      "languageColor": "#000080",
+      "stars": "28,115",
+      "forks": "1,839",
+      "addStars": "235",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/292349?s=40&v=4",
+          "name": "folke",
+          "url": "https://github.com/folke"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/12776461?s=40&v=4",
+          "name": "dpetka2001",
+          "url": "https://github.com/dpetka2001"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/29718261?s=40&v=4",
+          "name": "amaanq",
+          "url": "https://github.com/amaanq"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/8222059?s=40&v=4",
+          "name": "rubiin",
+          "url": "https://github.com/rubiin"
+        }
+      ]
+    },
+    {
+      "title": "stevearc/conform.nvim",
+      "url": "https://github.com/stevearc/conform.nvim",
+      "description": "Lightweight yet powerful formatter plugin for Neovim",
+      "language": "Lua",
+      "languageColor": "#000080",
+      "stars": "5,519",
+      "forks": "342",
+      "addStars": "164",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/506791?s=40&v=4",
+          "name": "stevearc",
+          "url": "https://github.com/stevearc"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/56034786?s=40&v=4",
+          "name": "hougesen",
+          "url": "https://github.com/hougesen"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/73286100?s=40&v=4",
+          "name": "chrisgrieser",
+          "url": "https://github.com/chrisgrieser"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/4702260?s=40&v=4",
+          "name": "WhoIsSethDaniel",
+          "url": "https://github.com/WhoIsSethDaniel"
+        }
+      ]
+    },
+    {
       "title": "lewis6991/gitsigns.nvim",
       "url": "https://github.com/lewis6991/gitsigns.nvim",
       "description": "Git integration for buffers",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": "7,335",
+      "stars": "7,334",
       "forks": "319",
       "addStars": "185",
       "contributors": [
@@ -335,7 +399,7 @@
       "description": "Neovim file explorer: edit your filesystem like a buffer",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": "7,117",
+      "stars": "7,118",
       "forks": "284",
       "addStars": "171",
       "contributors": [
@@ -362,44 +426,12 @@
       ]
     },
     {
-      "title": "LazyVim/LazyVim",
-      "url": "https://github.com/LazyVim/LazyVim",
-      "description": "Neovim config for the lazy",
-      "language": "Lua",
-      "languageColor": "#000080",
-      "stars": "28,111",
-      "forks": "1,839",
-      "addStars": "235",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/292349?s=40&v=4",
-          "name": "folke",
-          "url": "https://github.com/folke"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/12776461?s=40&v=4",
-          "name": "dpetka2001",
-          "url": "https://github.com/dpetka2001"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/29718261?s=40&v=4",
-          "name": "amaanq",
-          "url": "https://github.com/amaanq"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/8222059?s=40&v=4",
-          "name": "rubiin",
-          "url": "https://github.com/rubiin"
-        }
-      ]
-    },
-    {
       "title": "id577/FS25_AdvancedDamageSystem",
       "url": "https://github.com/id577/FS25_AdvancedDamageSystem",
       "description": "Advanced Damage System mod for Farming Simulator 25",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": "392",
+      "stars": "393",
       "forks": "40",
       "addStars": "57",
       "contributors": [
@@ -436,7 +468,7 @@
       "description": "「万象拼音」：把算法留在幕后，把纯粹还给指尖，用更优质的数据，接管你的候选。",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": "5,512",
+      "stars": "5,514",
       "forks": "191",
       "addStars": "317",
       "contributors": [
@@ -463,13 +495,50 @@
       ]
     },
     {
+      "title": "rittermod/FS25_RealisticLivestockRM",
+      "url": "https://github.com/rittermod/FS25_RealisticLivestockRM",
+      "description": "FS25_RealisticLivestock - Ritter version",
+      "language": "Lua",
+      "languageColor": "#000080",
+      "stars": "255",
+      "forks": "25",
+      "addStars": "48",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/221589917?s=40&v=4",
+          "name": "rittermod",
+          "url": "https://github.com/rittermod"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/43640134?s=40&v=4",
+          "name": "borondy",
+          "url": "https://github.com/borondy"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/5255927?s=40&v=4",
+          "name": "foketina",
+          "url": "https://github.com/foketina"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/19578658?s=40&v=4",
+          "name": "killemth",
+          "url": "https://github.com/killemth"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/15960970?s=40&v=4",
+          "name": "Kynuska",
+          "url": "https://github.com/Kynuska"
+        }
+      ]
+    },
+    {
       "title": "apache/apisix",
       "url": "https://github.com/apache/apisix",
       "description": "The Cloud-Native API Gateway and AI Gateway",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": "17,492",
-      "forks": "3,057",
+      "stars": "17,496",
+      "forks": "3,058",
       "addStars": "128",
       "contributors": [
         {
@@ -532,86 +601,12 @@
       ]
     },
     {
-      "title": "rittermod/FS25_RealisticLivestockRM",
-      "url": "https://github.com/rittermod/FS25_RealisticLivestockRM",
-      "description": "FS25_RealisticLivestock - Ritter version",
-      "language": "Lua",
-      "languageColor": "#000080",
-      "stars": "255",
-      "forks": "25",
-      "addStars": "48",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/221589917?s=40&v=4",
-          "name": "rittermod",
-          "url": "https://github.com/rittermod"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/43640134?s=40&v=4",
-          "name": "borondy",
-          "url": "https://github.com/borondy"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/5255927?s=40&v=4",
-          "name": "foketina",
-          "url": "https://github.com/foketina"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/19578658?s=40&v=4",
-          "name": "killemth",
-          "url": "https://github.com/killemth"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/15960970?s=40&v=4",
-          "name": "Kynuska",
-          "url": "https://github.com/Kynuska"
-        }
-      ]
-    },
-    {
-      "title": "nvim-telescope/telescope.nvim",
-      "url": "https://github.com/nvim-telescope/telescope.nvim",
-      "description": "Find, Filter, Preview, Pick. All lua, all the time.",
-      "language": "Lua",
-      "languageColor": "#000080",
-      "stars": "20,022",
-      "forks": "986",
-      "addStars": "236",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/15233006?s=40&v=4",
-          "name": "Conni2461",
-          "url": "https://github.com/Conni2461"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/4466899?s=40&v=4",
-          "name": "tjdevries",
-          "url": "https://github.com/tjdevries"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/66286082?s=40&v=4",
-          "name": "jamestrew",
-          "url": "https://github.com/jamestrew"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/15027?s=40&v=4",
-          "name": "rockerBOO",
-          "url": "https://github.com/rockerBOO"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/39233597?s=40&v=4",
-          "name": "fdschmidt93",
-          "url": "https://github.com/fdschmidt93"
-        }
-      ]
-    },
-    {
       "title": "Kong/kong",
       "url": "https://github.com/Kong/kong",
       "description": "🦍 The API and AI Gateway",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": "44,579",
+      "stars": "44,584",
       "forks": "5,264",
       "addStars": "186",
       "contributors": [
@@ -643,39 +638,39 @@
       ]
     },
     {
-      "title": "mason-org/mason.nvim",
-      "url": "https://github.com/mason-org/mason.nvim",
-      "description": "Portable package manager for Neovim that runs everywhere Neovim runs. Easily install and manage LSP servers, DAP servers, linters, and formatters.",
+      "title": "nvim-lua/kickstart.nvim",
+      "url": "https://github.com/nvim-lua/kickstart.nvim",
+      "description": "A launch point for your personal nvim configuration",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": "10,628",
-      "forks": "357",
-      "addStars": "150",
+      "stars": "31,794",
+      "forks": "45,958",
+      "addStars": "135",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/6705160?s=40&v=4",
-          "name": "williamboman",
-          "url": "https://github.com/williamboman"
+          "avatar": "https://avatars.githubusercontent.com/u/330070?s=40&v=4",
+          "name": "feoh",
+          "url": "https://github.com/feoh"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/107473453?s=40&v=4",
-          "name": "williambotman",
-          "url": "https://github.com/williambotman"
+          "avatar": "https://avatars.githubusercontent.com/u/48057913?s=40&v=4",
+          "name": "oriori1703",
+          "url": "https://github.com/oriori1703"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/4702260?s=40&v=4",
-          "name": "WhoIsSethDaniel",
-          "url": "https://github.com/WhoIsSethDaniel"
+          "avatar": "https://avatars.githubusercontent.com/u/148590335?s=40&v=4",
+          "name": "dam9000",
+          "url": "https://github.com/dam9000"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/36803168?s=40&v=4",
-          "name": "jay-babu",
-          "url": "https://github.com/jay-babu"
+          "avatar": "https://avatars.githubusercontent.com/u/4466899?s=40&v=4",
+          "name": "tjdevries",
+          "url": "https://github.com/tjdevries"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/31539177?s=40&v=4",
-          "name": "thanhvule0310",
-          "url": "https://github.com/thanhvule0310"
+          "avatar": "https://avatars.githubusercontent.com/u/52157081?s=40&v=4",
+          "name": "VlaDexa",
+          "url": "https://github.com/VlaDexa"
         }
       ]
     },
@@ -685,7 +680,7 @@
       "description": "Improve viewing Markdown in Neovim",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": "5,367",
+      "stars": "5,369",
       "forks": "166",
       "addStars": "86",
       "contributors": [
@@ -717,66 +712,39 @@
       ]
     },
     {
-      "title": "folke/trouble.nvim",
-      "url": "https://github.com/folke/trouble.nvim",
-      "description": "🚦 A pretty diagnostics, references, telescope results, quickfix and location list to help you solve all the trouble your code is causing.",
+      "title": "nvim-telescope/telescope.nvim",
+      "url": "https://github.com/nvim-telescope/telescope.nvim",
+      "description": "Find, Filter, Preview, Pick. All lua, all the time.",
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": "7,007",
-      "forks": "223",
-      "addStars": "144",
+      "stars": "20,021",
+      "forks": "986",
+      "addStars": "236",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/292349?s=40&v=4",
-          "name": "folke",
-          "url": "https://github.com/folke"
+          "avatar": "https://avatars.githubusercontent.com/u/15233006?s=40&v=4",
+          "name": "Conni2461",
+          "url": "https://github.com/Conni2461"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/24854248?s=40&v=4",
-          "name": "echasnovski",
-          "url": "https://github.com/echasnovski"
+          "avatar": "https://avatars.githubusercontent.com/u/4466899?s=40&v=4",
+          "name": "tjdevries",
+          "url": "https://github.com/tjdevries"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/62502207?s=40&v=4",
-          "name": "MariaSolOs",
-          "url": "https://github.com/MariaSolOs"
+          "avatar": "https://avatars.githubusercontent.com/u/66286082?s=40&v=4",
+          "name": "jamestrew",
+          "url": "https://github.com/jamestrew"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/134025?s=40&v=4",
-          "name": "bellini666",
-          "url": "https://github.com/bellini666"
-        }
-      ]
-    },
-    {
-      "title": "stevearc/conform.nvim",
-      "url": "https://github.com/stevearc/conform.nvim",
-      "description": "Lightweight yet powerful formatter plugin for Neovim",
-      "language": "Lua",
-      "languageColor": "#000080",
-      "stars": "5,519",
-      "forks": "342",
-      "addStars": "164",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/506791?s=40&v=4",
-          "name": "stevearc",
-          "url": "https://github.com/stevearc"
+          "avatar": "https://avatars.githubusercontent.com/u/15027?s=40&v=4",
+          "name": "rockerBOO",
+          "url": "https://github.com/rockerBOO"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/56034786?s=40&v=4",
-          "name": "hougesen",
-          "url": "https://github.com/hougesen"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/73286100?s=40&v=4",
-          "name": "chrisgrieser",
-          "url": "https://github.com/chrisgrieser"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/4702260?s=40&v=4",
-          "name": "WhoIsSethDaniel",
-          "url": "https://github.com/WhoIsSethDaniel"
+          "avatar": "https://avatars.githubusercontent.com/u/39233597?s=40&v=4",
+          "name": "fdschmidt93",
+          "url": "https://github.com/fdschmidt93"
         }
       ]
     }

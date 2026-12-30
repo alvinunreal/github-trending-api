@@ -2,7 +2,7 @@
   "title": "GitHub Scala Languages Monthly Trending",
   "description": "Monthly Trending of Scala Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Wed, 30 Dec 2026 07:10:10 GMT",
+  "pubDate": "Wed, 30 Dec 2026 13:07:17 GMT",
   "items": [
     {
       "title": "apache/spark",
@@ -10,7 +10,7 @@
       "description": "Apache Spark - A unified analytics engine for large-scale data processing",
       "language": "Scala",
       "languageColor": "#c22d40",
-      "stars": "44,874",
+      "stars": "44,873",
       "forks": "29,589",
       "addStars": "315",
       "contributors": [
@@ -47,7 +47,7 @@
       "description": "♞ lichess.org: the forever free, adless and open source chess server ♞",
       "language": "Scala",
       "languageColor": "#c22d40",
-      "stars": "19,229",
+      "stars": "19,234",
       "forks": "2,887",
       "addStars": "208",
       "contributors": [
@@ -85,7 +85,7 @@
       "language": "Scala",
       "languageColor": "#c22d40",
       "stars": "7,502",
-      "forks": "1,022",
+      "forks": "1,024",
       "addStars": "67",
       "contributors": [
         {
@@ -301,6 +301,43 @@
       ]
     },
     {
+      "title": "delta-io/delta",
+      "url": "https://github.com/delta-io/delta",
+      "description": "An open-source storage framework that enables building a Lakehouse architecture with compute engines including Spark, PrestoDB, Flink, Trino, and Hive and APIs",
+      "language": "Scala",
+      "languageColor": "#c22d40",
+      "stars": "9,116",
+      "forks": "2,254",
+      "addStars": "38",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/59617782?s=40&v=4",
+          "name": "scottsand-db",
+          "url": "https://github.com/scottsand-db"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/89107911?s=40&v=4",
+          "name": "allisonport-db",
+          "url": "https://github.com/allisonport-db"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1719945?s=40&v=4",
+          "name": "vkorukanti",
+          "url": "https://github.com/vkorukanti"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/2551496?s=40&v=4",
+          "name": "prakharjain09",
+          "url": "https://github.com/prakharjain09"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1000778?s=40&v=4",
+          "name": "zsxwing",
+          "url": "https://github.com/zsxwing"
+        }
+      ]
+    },
+    {
       "title": "apache/kyuubi",
       "url": "https://github.com/apache/kyuubi",
       "description": "Apache Kyuubi is a distributed and multi-tenant gateway to provide serverless SQL on data warehouses and lakehouses.",
@@ -338,39 +375,34 @@
       ]
     },
     {
-      "title": "apache/carbondata",
-      "url": "https://github.com/apache/carbondata",
-      "description": "High performance data store solution",
+      "title": "zio/zio",
+      "url": "https://github.com/zio/zio",
+      "description": "ZIO — A type-safe, composable library for async and concurrent programming in Scala",
       "language": "Scala",
       "languageColor": "#c22d40",
-      "stars": "1,452",
-      "forks": "695",
-      "addStars": "3",
+      "stars": "4,451",
+      "forks": "1,608",
+      "addStars": "14",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/8134086?s=40&v=4",
-          "name": "ravipesala",
-          "url": "https://github.com/ravipesala"
+          "avatar": "https://avatars.githubusercontent.com/u/20825463?s=40&v=4",
+          "name": "adamgfraser",
+          "url": "https://github.com/adamgfraser"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/8075709?s=40&v=4",
-          "name": "chenliang613",
-          "url": "https://github.com/chenliang613"
+          "avatar": "https://avatars.githubusercontent.com/u/156745?s=40&v=4",
+          "name": "jdegoes",
+          "url": "https://github.com/jdegoes"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/15495227?s=40&v=4",
-          "name": "QiangCai",
-          "url": "https://github.com/QiangCai"
+          "avatar": "https://avatars.githubusercontent.com/u/235974?s=40&v=4",
+          "name": "khajavi",
+          "url": "https://github.com/khajavi"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/13032998?s=40&v=4",
-          "name": "kumarvishal09",
-          "url": "https://github.com/kumarvishal09"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/8135701?s=40&v=4",
-          "name": "gvramana",
-          "url": "https://github.com/gvramana"
+          "avatar": "https://avatars.githubusercontent.com/u/67301607?s=40&v=4",
+          "name": "kyri-petrou",
+          "url": "https://github.com/kyri-petrou"
         }
       ]
     },
@@ -412,98 +444,76 @@
       ]
     },
     {
-      "title": "delta-io/delta",
-      "url": "https://github.com/delta-io/delta",
-      "description": "An open-source storage framework that enables building a Lakehouse architecture with compute engines including Spark, PrestoDB, Flink, Trino, and Hive and APIs",
+      "title": "apache/carbondata",
+      "url": "https://github.com/apache/carbondata",
+      "description": "High performance data store solution",
       "language": "Scala",
       "languageColor": "#c22d40",
-      "stars": "9,116",
-      "forks": "2,254",
-      "addStars": "38",
+      "stars": "1,452",
+      "forks": "695",
+      "addStars": "3",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/59617782?s=40&v=4",
-          "name": "scottsand-db",
-          "url": "https://github.com/scottsand-db"
+          "avatar": "https://avatars.githubusercontent.com/u/8134086?s=40&v=4",
+          "name": "ravipesala",
+          "url": "https://github.com/ravipesala"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/89107911?s=40&v=4",
-          "name": "allisonport-db",
-          "url": "https://github.com/allisonport-db"
+          "avatar": "https://avatars.githubusercontent.com/u/8075709?s=40&v=4",
+          "name": "chenliang613",
+          "url": "https://github.com/chenliang613"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/1719945?s=40&v=4",
-          "name": "vkorukanti",
-          "url": "https://github.com/vkorukanti"
+          "avatar": "https://avatars.githubusercontent.com/u/15495227?s=40&v=4",
+          "name": "QiangCai",
+          "url": "https://github.com/QiangCai"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/2551496?s=40&v=4",
-          "name": "prakharjain09",
-          "url": "https://github.com/prakharjain09"
+          "avatar": "https://avatars.githubusercontent.com/u/13032998?s=40&v=4",
+          "name": "kumarvishal09",
+          "url": "https://github.com/kumarvishal09"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/1000778?s=40&v=4",
-          "name": "zsxwing",
-          "url": "https://github.com/zsxwing"
+          "avatar": "https://avatars.githubusercontent.com/u/8135701?s=40&v=4",
+          "name": "gvramana",
+          "url": "https://github.com/gvramana"
         }
       ]
     },
     {
-      "title": "twitter/the-algorithm",
-      "url": "https://github.com/twitter/the-algorithm",
-      "description": "Source code for the X Recommendation Algorithm",
+      "title": "lampepfl/atc",
+      "url": "https://github.com/lampepfl/atc",
+      "description": "A Safe Agent With Tracked Capabilities",
       "language": "Scala",
       "languageColor": "#c22d40",
-      "stars": "74,163",
-      "forks": "13,194",
-      "addStars": "140",
+      "stars": "68",
+      "forks": "11",
+      "addStars": "26",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/25687?s=40&v=4",
-          "name": "dzhao",
-          "url": "https://github.com/dzhao"
+          "avatar": "https://avatars.githubusercontent.com/u/8036790?s=40&v=4",
+          "name": "noti0na1",
+          "url": "https://github.com/noti0na1"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/20663776?s=40&v=4",
-          "name": "pouriya",
-          "url": "https://github.com/pouriya"
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/35087590?s=40&v=4",
-          "name": "anqueue",
-          "url": "https://github.com/anqueue"
-        }
-      ]
-    },
-    {
-      "title": "zio/zio",
-      "url": "https://github.com/zio/zio",
-      "description": "ZIO — A type-safe, composable library for async and concurrent programming in Scala",
-      "language": "Scala",
-      "languageColor": "#c22d40",
-      "stars": "4,451",
-      "forks": "1,607",
-      "addStars": "14",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/20825463?s=40&v=4",
-          "name": "adamgfraser",
-          "url": "https://github.com/adamgfraser"
+          "avatar": "https://avatars.githubusercontent.com/u/9061737?s=40&v=4",
+          "name": "natsukagami",
+          "url": "https://github.com/natsukagami"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/156745?s=40&v=4",
-          "name": "jdegoes",
-          "url": "https://github.com/jdegoes"
+          "avatar": "https://avatars.githubusercontent.com/u/1140496?s=40&v=4",
+          "name": "bracevac",
+          "url": "https://github.com/bracevac"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/235974?s=40&v=4",
-          "name": "khajavi",
-          "url": "https://github.com/khajavi"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/67301607?s=40&v=4",
-          "name": "kyri-petrou",
-          "url": "https://github.com/kyri-petrou"
+          "avatar": "https://avatars.githubusercontent.com/u/11204124?s=40&v=4",
+          "name": "Linyxus",
+          "url": "https://github.com/Linyxus"
         }
       ]
     },
@@ -582,6 +592,33 @@
       ]
     },
     {
+      "title": "twitter/the-algorithm",
+      "url": "https://github.com/twitter/the-algorithm",
+      "description": "Source code for the X Recommendation Algorithm",
+      "language": "Scala",
+      "languageColor": "#c22d40",
+      "stars": "74,162",
+      "forks": "13,193",
+      "addStars": "140",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/25687?s=40&v=4",
+          "name": "dzhao",
+          "url": "https://github.com/dzhao"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/20663776?s=40&v=4",
+          "name": "pouriya",
+          "url": "https://github.com/pouriya"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/35087590?s=40&v=4",
+          "name": "anqueue",
+          "url": "https://github.com/anqueue"
+        }
+      ]
+    },
+    {
       "title": "NVIDIA/cudf-spark",
       "url": "https://github.com/NVIDIA/cudf-spark",
       "description": "NVIDIA cuDF for Apache Spark plugin - accelerate Apache Spark with GPUs",
@@ -625,7 +662,7 @@
       "language": "Scala",
       "languageColor": "#c22d40",
       "stars": "1,663",
-      "forks": "320",
+      "forks": "321",
       "addStars": "64",
       "contributors": [
         {
@@ -656,45 +693,13 @@
       ]
     },
     {
-      "title": "scala-js/scala-js",
-      "url": "https://github.com/scala-js/scala-js",
-      "description": "Scala.js, the Scala to JavaScript compiler",
-      "language": "Scala",
-      "languageColor": "#c22d40",
-      "stars": "4,714",
-      "forks": "405",
-      "addStars": "6",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/535934?s=40&v=4",
-          "name": "sjrd",
-          "url": "https://github.com/sjrd"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1140323?s=40&v=4",
-          "name": "gzm0",
-          "url": "https://github.com/gzm0"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/3648029?s=40&v=4",
-          "name": "nicolasstucki",
-          "url": "https://github.com/nicolasstucki"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/64685?s=40&v=4",
-          "name": "er1c",
-          "url": "https://github.com/er1c"
-        }
-      ]
-    },
-    {
       "title": "chipsalliance/chisel",
       "url": "https://github.com/chipsalliance/chisel",
       "description": "Chisel: A Modern Hardware Design Language",
       "language": "Scala",
       "languageColor": "#c22d40",
       "stars": "4,866",
-      "forks": "673",
+      "forks": "674",
       "addStars": "25",
       "contributors": [
         {
@@ -720,7 +725,7 @@
       "description": "Modern Load Testing as Code",
       "language": "Scala",
       "languageColor": "#c22d40",
-      "stars": "6,981",
+      "stars": "6,980",
       "forks": "1,209",
       "addStars": "16",
       "contributors": [
@@ -827,7 +832,7 @@
       "language": "Scala",
       "languageColor": "#c22d40",
       "stars": "2,520",
-      "forks": "964",
+      "forks": "965",
       "addStars": "52",
       "contributors": [
         {

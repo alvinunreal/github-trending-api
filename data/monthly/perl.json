@@ -2,7 +2,7 @@
   "title": "GitHub Perl Languages Monthly Trending",
   "description": "Monthly Trending of Perl Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Wed, 30 Dec 2026 07:10:10 GMT",
+  "pubDate": "Wed, 30 Dec 2026 13:07:17 GMT",
   "items": [
     {
       "title": "exiftool/exiftool",
@@ -10,7 +10,7 @@
       "description": "ExifTool meta information reader/writer",
       "language": "Perl",
       "languageColor": "#0298c3",
-      "stars": "5,500",
+      "stars": "5,502",
       "forks": "527",
       "addStars": "181",
       "contributors": [
@@ -32,8 +32,8 @@
       "description": "A terminal for iOS, with multiple windows",
       "language": "Perl",
       "languageColor": "#0298c3",
-      "stars": "4,120",
-      "forks": "252",
+      "stars": "4,118",
+      "forks": "253",
       "addStars": "72",
       "contributors": [
         {
@@ -143,7 +143,7 @@
       "description": "Server for Squeezebox and compatible players. This server is also called Lyrion Music Server.",
       "language": "Perl",
       "languageColor": "#0298c3",
-      "stars": "1,851",
+      "stars": "1,852",
       "forks": "403",
       "addStars": "17",
       "contributors": [
@@ -175,76 +175,39 @@
       ]
     },
     {
-      "title": "AlDanial/cloc",
-      "url": "https://github.com/AlDanial/cloc",
-      "description": "cloc counts blank lines, comment lines, and physical lines of source code in many programming languages.",
+      "title": "brendangregg/FlameGraph",
+      "url": "https://github.com/brendangregg/FlameGraph",
+      "description": "Stack trace visualizer",
       "language": "Perl",
       "languageColor": "#0298c3",
-      "stars": "23,747",
-      "forks": "1,138",
-      "addStars": "77",
+      "stars": "19,895",
+      "forks": "2,110",
+      "addStars": "55",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/1459933?s=40&v=4",
-          "name": "AlDanial",
-          "url": "https://github.com/AlDanial"
+          "avatar": "https://avatars.githubusercontent.com/u/1101211?s=40&v=4",
+          "name": "brendangregg",
+          "url": "https://github.com/brendangregg"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/7748385?s=40&v=4",
-          "name": "stsnel",
-          "url": "https://github.com/stsnel"
+          "avatar": "https://avatars.githubusercontent.com/u/4646630?s=40&v=4",
+          "name": "versable",
+          "url": "https://github.com/versable"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/1958551?s=40&v=4",
-          "name": "wonderbird",
-          "url": "https://github.com/wonderbird"
+          "avatar": "https://avatars.githubusercontent.com/u/62403?s=40&v=4",
+          "name": "timbunce",
+          "url": "https://github.com/timbunce"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/3129230?s=40&v=4",
-          "name": "jolkdarr",
-          "url": "https://github.com/jolkdarr"
+          "avatar": "https://avatars.githubusercontent.com/u/994100?s=40&v=4",
+          "name": "shawn-sterling",
+          "url": "https://github.com/shawn-sterling"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/31558169?s=40&v=4",
-          "name": "DecimalTurn",
-          "url": "https://github.com/DecimalTurn"
-        }
-      ]
-    },
-    {
-      "title": "xcat2/xcat-core",
-      "url": "https://github.com/xcat2/xcat-core",
-      "description": "Code repo for xCAT core packages",
-      "language": "Perl",
-      "languageColor": "#0298c3",
-      "stars": "403",
-      "forks": "184",
-      "addStars": "1",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/392820?s=40&v=4",
-          "name": "dhilst",
-          "url": "https://github.com/dhilst"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/2031761?s=40&v=4",
-          "name": "viniciusferrao",
-          "url": "https://github.com/viniciusferrao"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/16106630?s=40&v=4",
-          "name": "gurevichmark",
-          "url": "https://github.com/gurevichmark"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/10049070?s=40&v=4",
-          "name": "whowutwut",
-          "url": "https://github.com/whowutwut"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/5668922?s=40&v=4",
-          "name": "immarvin",
-          "url": "https://github.com/immarvin"
+          "avatar": "https://avatars.githubusercontent.com/u/2149217?s=40&v=4",
+          "name": "knittl",
+          "url": "https://github.com/knittl"
         }
       ]
     },
@@ -286,6 +249,80 @@
       ]
     },
     {
+      "title": "xcat2/xcat-core",
+      "url": "https://github.com/xcat2/xcat-core",
+      "description": "Code repo for xCAT core packages",
+      "language": "Perl",
+      "languageColor": "#0298c3",
+      "stars": "403",
+      "forks": "184",
+      "addStars": "1",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/392820?s=40&v=4",
+          "name": "dhilst",
+          "url": "https://github.com/dhilst"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/2031761?s=40&v=4",
+          "name": "viniciusferrao",
+          "url": "https://github.com/viniciusferrao"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/16106630?s=40&v=4",
+          "name": "gurevichmark",
+          "url": "https://github.com/gurevichmark"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/10049070?s=40&v=4",
+          "name": "whowutwut",
+          "url": "https://github.com/whowutwut"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/5668922?s=40&v=4",
+          "name": "immarvin",
+          "url": "https://github.com/immarvin"
+        }
+      ]
+    },
+    {
+      "title": "AlDanial/cloc",
+      "url": "https://github.com/AlDanial/cloc",
+      "description": "cloc counts blank lines, comment lines, and physical lines of source code in many programming languages.",
+      "language": "Perl",
+      "languageColor": "#0298c3",
+      "stars": "23,746",
+      "forks": "1,139",
+      "addStars": "77",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1459933?s=40&v=4",
+          "name": "AlDanial",
+          "url": "https://github.com/AlDanial"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/7748385?s=40&v=4",
+          "name": "stsnel",
+          "url": "https://github.com/stsnel"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1958551?s=40&v=4",
+          "name": "wonderbird",
+          "url": "https://github.com/wonderbird"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/3129230?s=40&v=4",
+          "name": "jolkdarr",
+          "url": "https://github.com/jolkdarr"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/31558169?s=40&v=4",
+          "name": "DecimalTurn",
+          "url": "https://github.com/DecimalTurn"
+        }
+      ]
+    },
+    {
       "title": "OpenKore/openkore",
       "url": "https://github.com/OpenKore/openkore",
       "description": "A free/open source client and automation tool for Ragnarok Online",
@@ -319,43 +356,6 @@
           "avatar": "https://avatars.githubusercontent.com/u/23263315?s=40&v=4",
           "name": "sctnightcore",
           "url": "https://github.com/sctnightcore"
-        }
-      ]
-    },
-    {
-      "title": "brendangregg/FlameGraph",
-      "url": "https://github.com/brendangregg/FlameGraph",
-      "description": "Stack trace visualizer",
-      "language": "Perl",
-      "languageColor": "#0298c3",
-      "stars": "19,896",
-      "forks": "2,110",
-      "addStars": "55",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1101211?s=40&v=4",
-          "name": "brendangregg",
-          "url": "https://github.com/brendangregg"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/4646630?s=40&v=4",
-          "name": "versable",
-          "url": "https://github.com/versable"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/62403?s=40&v=4",
-          "name": "timbunce",
-          "url": "https://github.com/timbunce"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/994100?s=40&v=4",
-          "name": "shawn-sterling",
-          "url": "https://github.com/shawn-sterling"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/2149217?s=40&v=4",
-          "name": "knittl",
-          "url": "https://github.com/knittl"
         }
       ]
     },
@@ -402,8 +402,8 @@
       "description": "Comprehensive, language independent Test Suite for YAML",
       "language": "Perl",
       "languageColor": "#0298c3",
-      "stars": "281",
-      "forks": "112",
+      "stars": "280",
+      "forks": "110",
       "addStars": "5",
       "contributors": [
         {

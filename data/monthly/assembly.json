@@ -2,7 +2,7 @@
   "title": "GitHub Assembly Languages Monthly Trending",
   "description": "Monthly Trending of Assembly Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Wed, 30 Dec 2026 07:10:10 GMT",
+  "pubDate": "Wed, 30 Dec 2026 13:07:17 GMT",
   "items": [
     {
       "title": "aws/aws-lc",
@@ -10,7 +10,7 @@
       "description": "AWS-LC is a general-purpose cryptographic library maintained by the AWS Cryptography team for AWS and their customers. It іs based on code from the Google BoringSSL project and the OpenSSL project.",
       "language": "Assembly",
       "languageColor": "#6E4C13",
-      "stars": "913",
+      "stars": "914",
       "forks": "268",
       "addStars": "44",
       "contributors": [
@@ -48,7 +48,7 @@
       "language": "Assembly",
       "languageColor": "#6E4C13",
       "stars": "434",
-      "forks": "228",
+      "forks": "229",
       "addStars": "13",
       "contributors": [
         {
@@ -80,7 +80,7 @@
       "language": "Assembly",
       "languageColor": "#6E4C13",
       "stars": "3,271",
-      "forks": "1,095",
+      "forks": "1,096",
       "addStars": "58",
       "contributors": [
         {
@@ -107,33 +107,6 @@
           "avatar": "https://avatars.githubusercontent.com/u/75431602?s=40&v=4",
           "name": "silabs-robin",
           "url": "https://github.com/silabs-robin"
-        }
-      ]
-    },
-    {
-      "title": "ROCm/rocm-libraries",
-      "url": "https://github.com/ROCm/rocm-libraries",
-      "description": "super repo for rocm libraries",
-      "language": "Assembly",
-      "languageColor": "#6E4C13",
-      "stars": "503",
-      "forks": "527",
-      "addStars": "23",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/31079890?s=40&v=4",
-          "name": "ntrost57",
-          "url": "https://github.com/ntrost57"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/63608002?s=40&v=4",
-          "name": "cgmillette",
-          "url": "https://github.com/cgmillette"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/2676255?s=40&v=4",
-          "name": "KKyang",
-          "url": "https://github.com/KKyang"
         }
       ]
     },
@@ -175,6 +148,33 @@
       ]
     },
     {
+      "title": "ROCm/rocm-libraries",
+      "url": "https://github.com/ROCm/rocm-libraries",
+      "description": "super repo for rocm libraries",
+      "language": "Assembly",
+      "languageColor": "#6E4C13",
+      "stars": "504",
+      "forks": "527",
+      "addStars": "23",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/31079890?s=40&v=4",
+          "name": "ntrost57",
+          "url": "https://github.com/ntrost57"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/63608002?s=40&v=4",
+          "name": "cgmillette",
+          "url": "https://github.com/cgmillette"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/2676255?s=40&v=4",
+          "name": "KKyang",
+          "url": "https://github.com/KKyang"
+        }
+      ]
+    },
+    {
       "title": "BLAKE3-team/BLAKE3",
       "url": "https://github.com/BLAKE3-team/BLAKE3",
       "description": "the official Rust and C implementations of the BLAKE3 cryptographic hash function",
@@ -212,86 +212,12 @@
       ]
     },
     {
-      "title": "ThirteenAG/GTAIV.EFLC.FusionFix",
-      "url": "https://github.com/ThirteenAG/GTAIV.EFLC.FusionFix",
-      "description": "This project aims to fix or address some issues in Grand Theft Auto IV: The Complete Edition",
-      "language": "Assembly",
-      "languageColor": "#6E4C13",
-      "stars": "3,887",
-      "forks": "145",
-      "addStars": "195",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/4904157?s=40&v=4",
-          "name": "ThirteenAG",
-          "url": "https://github.com/ThirteenAG"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/133570309?s=40&v=4",
-          "name": "1heart2",
-          "url": "https://github.com/1heart2"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/26576858?s=40&v=4",
-          "name": "MagicAl6244225",
-          "url": "https://github.com/MagicAl6244225"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/133058741?s=40&v=4",
-          "name": "Parallellines0451",
-          "url": "https://github.com/Parallellines0451"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/41953894?s=40&v=4",
-          "name": "sTc2201",
-          "url": "https://github.com/sTc2201"
-        }
-      ]
-    },
-    {
-      "title": "ebitengine/purego",
-      "url": "https://github.com/ebitengine/purego",
-      "description": "A library for calling C functions from Go without Cgo",
-      "language": "Assembly",
-      "languageColor": "#6E4C13",
-      "stars": "4,223",
-      "forks": "151",
-      "addStars": "87",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/10792661?s=40&v=4",
-          "name": "TotallyGamerJet",
-          "url": "https://github.com/TotallyGamerJet"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/16950?s=40&v=4",
-          "name": "hajimehoshi",
-          "url": "https://github.com/hajimehoshi"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/3747816?s=40&v=4",
-          "name": "qmuntal",
-          "url": "https://github.com/qmuntal"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/20224954?s=40&v=4",
-          "name": "gdams",
-          "url": "https://github.com/gdams"
-        }
-      ]
-    },
-    {
       "title": "fdemusso/OpenCarin",
       "url": "https://github.com/fdemusso/OpenCarin",
       "description": "Open-source reverse-engineering and map compilation toolkit for Philips/VDO CARiN navigation databases (BMW MK3/MK4, Renault, VDO Dayton)",
       "language": "Assembly",
       "languageColor": "#6E4C13",
-      "stars": "20",
+      "stars": "21",
       "forks": "5",
       "addStars": "8",
       "contributors": [
@@ -319,6 +245,43 @@
           "avatar": "https://avatars.githubusercontent.com/u/3715013?s=40&v=4",
           "name": "dmcallejo",
           "url": "https://github.com/dmcallejo"
+        }
+      ]
+    },
+    {
+      "title": "ebitengine/purego",
+      "url": "https://github.com/ebitengine/purego",
+      "description": "A library for calling C functions from Go without Cgo",
+      "language": "Assembly",
+      "languageColor": "#6E4C13",
+      "stars": "4,224",
+      "forks": "151",
+      "addStars": "87",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/10792661?s=40&v=4",
+          "name": "TotallyGamerJet",
+          "url": "https://github.com/TotallyGamerJet"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/16950?s=40&v=4",
+          "name": "hajimehoshi",
+          "url": "https://github.com/hajimehoshi"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/3747816?s=40&v=4",
+          "name": "qmuntal",
+          "url": "https://github.com/qmuntal"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/20224954?s=40&v=4",
+          "name": "gdams",
+          "url": "https://github.com/gdams"
         }
       ]
     },
@@ -393,6 +356,43 @@
           "avatar": "https://avatars.githubusercontent.com/u/1895773?s=40&v=4",
           "name": "PikalaxALT",
           "url": "https://github.com/PikalaxALT"
+        }
+      ]
+    },
+    {
+      "title": "ThirteenAG/GTAIV.EFLC.FusionFix",
+      "url": "https://github.com/ThirteenAG/GTAIV.EFLC.FusionFix",
+      "description": "This project aims to fix or address some issues in Grand Theft Auto IV: The Complete Edition",
+      "language": "Assembly",
+      "languageColor": "#6E4C13",
+      "stars": "3,886",
+      "forks": "145",
+      "addStars": "195",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/4904157?s=40&v=4",
+          "name": "ThirteenAG",
+          "url": "https://github.com/ThirteenAG"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/133570309?s=40&v=4",
+          "name": "1heart2",
+          "url": "https://github.com/1heart2"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/26576858?s=40&v=4",
+          "name": "MagicAl6244225",
+          "url": "https://github.com/MagicAl6244225"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/133058741?s=40&v=4",
+          "name": "Parallellines0451",
+          "url": "https://github.com/Parallellines0451"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/41953894?s=40&v=4",
+          "name": "sTc2201",
+          "url": "https://github.com/sTc2201"
         }
       ]
     },
@@ -513,8 +513,8 @@
       "description": "Collection of malware source code for a variety of platforms in an array of different programming languages.",
       "language": "Assembly",
       "languageColor": "#6E4C13",
-      "stars": "19,028",
-      "forks": "2,103",
+      "stars": "19,029",
+      "forks": "2,104",
       "addStars": "86",
       "contributors": [
         {

@@ -2,7 +2,7 @@
   "title": "GitHub Rust Languages Monthly Trending",
   "description": "Monthly Trending of Rust Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Wed, 30 Dec 2026 07:10:10 GMT",
+  "pubDate": "Wed, 30 Dec 2026 13:07:17 GMT",
   "items": [
     {
       "title": "rustdesk/rustdesk",
@@ -10,8 +10,8 @@
       "description": "An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "138,518",
-      "forks": "22,908",
+      "stars": "138,595",
+      "forks": "22,914",
       "addStars": "6,753",
       "contributors": [
         {
@@ -47,8 +47,8 @@
       "description": "Rune: Native UI framework",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "15,397",
-      "forks": "734",
+      "stars": "15,431",
+      "forks": "736",
       "addStars": "6,659",
       "contributors": [
         {
@@ -79,8 +79,8 @@
       "description": "π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "110,840",
-      "forks": "14,261",
+      "stars": "110,863",
+      "forks": "14,265",
       "addStars": "5,671",
       "contributors": [
         {
@@ -106,40 +106,13 @@
       ]
     },
     {
-      "title": "kajisho5/ffmpeg-skill",
-      "url": "https://github.com/kajisho5/ffmpeg-skill",
-      "description": "Video editing for AI agents: say what should change, one call makes it with FFmpeg on your machine and checks the file. Captions, vertical, pauses out, loudness. For Claude Code, Cursor and Codex. No cloud, no API keys.",
-      "language": "Rust",
-      "languageColor": "#dea584",
-      "stars": "19,200",
-      "forks": "1,499",
-      "addStars": "6,650",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/20648875?s=40&v=4",
-          "name": "kajisho5",
-          "url": "https://github.com/kajisho5"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/128294874?s=40&v=4",
-          "name": "Ethereal49",
-          "url": "https://github.com/Ethereal49"
-        }
-      ]
-    },
-    {
       "title": "ardia-browser/ardia",
       "url": "https://github.com/ardia-browser/ardia",
       "description": "Free, open-source Chromium browser with a vertical sidebar, uBlock Origin, and a CLI for your own agents. Mac, Windows, Linux, iOS & Android.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "6,337",
-      "forks": "814",
+      "stars": "6,350",
+      "forks": "817",
       "addStars": "3,045",
       "contributors": [
         {
@@ -170,13 +143,40 @@
       ]
     },
     {
+      "title": "kajisho5/ffmpeg-skill",
+      "url": "https://github.com/kajisho5/ffmpeg-skill",
+      "description": "Video editing for AI agents: say what should change, one call makes it with FFmpeg on your machine and checks the file. Captions, vertical, pauses out, loudness. For Claude Code, Cursor and Codex. No cloud, no API keys.",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": "19,256",
+      "forks": "1,506",
+      "addStars": "6,650",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/20648875?s=40&v=4",
+          "name": "kajisho5",
+          "url": "https://github.com/kajisho5"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/128294874?s=40&v=4",
+          "name": "Ethereal49",
+          "url": "https://github.com/Ethereal49"
+        }
+      ]
+    },
+    {
       "title": "longbridge/nsh",
       "url": "https://github.com/longbridge/nsh",
       "description": "Native Shell is a native UI framework for iOS, Android, macOS, Windows, Linux and the web, built in Rust.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "5,992",
-      "forks": "524",
+      "stars": "6,027",
+      "forks": "528",
       "addStars": "2,287",
       "contributors": [
         {
@@ -207,13 +207,82 @@
       ]
     },
     {
+      "title": "1jehuang/jcode",
+      "url": "https://github.com/1jehuang/jcode",
+      "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": "24,283",
+      "forks": "2,847",
+      "addStars": "2,259",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/94247773?s=40&v=4",
+          "name": "1jehuang",
+          "url": "https://github.com/1jehuang"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/98006245?s=40&v=4",
+          "name": "SiavZ",
+          "url": "https://github.com/SiavZ"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/276261816?s=40&v=4",
+          "name": "gdamprint-cmyk",
+          "url": "https://github.com/gdamprint-cmyk"
+        }
+      ]
+    },
+    {
+      "title": "cube-js/cube",
+      "url": "https://github.com/cube-js/cube",
+      "description": "📊 Cube Core is open-source semantic layer for AI, BI and embedded analytics",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": "21,837",
+      "forks": "2,282",
+      "addStars": "547",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/323320?s=40&v=4",
+          "name": "paveltiunov",
+          "url": "https://github.com/paveltiunov"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/572096?s=40&v=4",
+          "name": "ovr",
+          "url": "https://github.com/ovr"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/3852894?s=40&v=4",
+          "name": "igorlukanin",
+          "url": "https://github.com/igorlukanin"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/4973437?s=40&v=4",
+          "name": "vasilev-alex",
+          "url": "https://github.com/vasilev-alex"
+        }
+      ]
+    },
+    {
       "title": "Ray-lea/Argus",
       "url": "https://github.com/Ray-lea/Argus",
       "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "44,273",
-      "forks": "1,410",
+      "stars": "44,825",
+      "forks": "1,420",
       "addStars": "40,045",
       "contributors": [
         {
@@ -249,8 +318,8 @@
       "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "26,154",
-      "forks": "2,237",
+      "stars": "26,186",
+      "forks": "2,242",
       "addStars": "16,987",
       "contributors": [
         {
@@ -276,45 +345,13 @@
       ]
     },
     {
-      "title": "1jehuang/jcode",
-      "url": "https://github.com/1jehuang/jcode",
-      "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
-      "language": "Rust",
-      "languageColor": "#dea584",
-      "stars": "24,273",
-      "forks": "2,846",
-      "addStars": "2,259",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/94247773?s=40&v=4",
-          "name": "1jehuang",
-          "url": "https://github.com/1jehuang"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/98006245?s=40&v=4",
-          "name": "SiavZ",
-          "url": "https://github.com/SiavZ"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/276261816?s=40&v=4",
-          "name": "gdamprint-cmyk",
-          "url": "https://github.com/gdamprint-cmyk"
-        }
-      ]
-    },
-    {
       "title": "bevyengine/bevy",
       "url": "https://github.com/bevyengine/bevy",
       "description": "A refreshingly simple data-driven game engine built in Rust",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "51,002",
-      "forks": "5,288",
+      "stars": "51,003",
+      "forks": "5,289",
       "addStars": "998",
       "contributors": [
         {
@@ -345,13 +382,82 @@
       ]
     },
     {
+      "title": "clash-verge-rev/clash-verge-rev",
+      "url": "https://github.com/clash-verge-rev/clash-verge-rev",
+      "description": "A modern GUI client based on Tauri, designed to run in Windows, macOS and Linux for tailored proxy experience",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": "169,033",
+      "forks": "12,047",
+      "addStars": "7,789",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/77394545?s=40&v=4",
+          "name": "Tunglies",
+          "url": "https://github.com/Tunglies"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/27361820?s=40&v=4",
+          "name": "zzzgydi",
+          "url": "https://github.com/zzzgydi"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/96291150?s=40&v=4",
+          "name": "wonfen",
+          "url": "https://github.com/wonfen"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/152463842?s=40&v=4",
+          "name": "MystiPanda",
+          "url": "https://github.com/MystiPanda"
+        }
+      ]
+    },
+    {
+      "title": "pydantic/monty",
+      "url": "https://github.com/pydantic/monty",
+      "description": "A secure Python sandbox, written in Rust, for code written by AI.",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": "10,517",
+      "forks": "634",
+      "addStars": "1,351",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/4039449?s=40&v=4",
+          "name": "samuelcolvin",
+          "url": "https://github.com/samuelcolvin"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1939362?s=40&v=4",
+          "name": "davidhewitt",
+          "url": "https://github.com/davidhewitt"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/33395399?s=40&v=4",
+          "name": "rewitt94",
+          "url": "https://github.com/rewitt94"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/133732?s=40&v=4",
+          "name": "jaheba",
+          "url": "https://github.com/jaheba"
+        }
+      ]
+    },
+    {
       "title": "zed-industries/gpui",
       "url": "https://github.com/zed-industries/gpui",
       "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "9,243",
-      "forks": "653",
+      "stars": "9,273",
+      "forks": "660",
       "addStars": "6,550",
       "contributors": [
         {
@@ -387,7 +493,7 @@
       "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "15,396",
+      "stars": "15,416",
       "forks": "1,117",
       "addStars": "5,334",
       "contributors": [
@@ -414,29 +520,19 @@
       ]
     },
     {
-      "title": "cube-js/cube",
-      "url": "https://github.com/cube-js/cube",
-      "description": "📊 Cube Core is open-source semantic layer for AI, BI and embedded analytics",
+      "title": "AlexsJones/llmfit",
+      "url": "https://github.com/AlexsJones/llmfit",
+      "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "21,835",
-      "forks": "2,282",
-      "addStars": "547",
+      "stars": "42,152",
+      "forks": "2,789",
+      "addStars": "2,789",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/323320?s=40&v=4",
-          "name": "paveltiunov",
-          "url": "https://github.com/paveltiunov"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/572096?s=40&v=4",
-          "name": "ovr",
-          "url": "https://github.com/ovr"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/3852894?s=40&v=4",
-          "name": "igorlukanin",
-          "url": "https://github.com/igorlukanin"
+          "avatar": "https://avatars.githubusercontent.com/u/1235925?s=40&v=4",
+          "name": "AlexsJones",
+          "url": "https://github.com/AlexsJones"
         },
         {
           "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
@@ -444,152 +540,9 @@
           "url": "https://github.com/claude"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/4973437?s=40&v=4",
-          "name": "vasilev-alex",
-          "url": "https://github.com/vasilev-alex"
-        }
-      ]
-    },
-    {
-      "title": "FortoGraphy/prism-download-manager",
-      "url": "https://github.com/FortoGraphy/prism-download-manager",
-      "description": "Free, open-source IDM alternative for Windows, macOS and Linux — up to 32 connections, browser integration, video & MP3 downloads, torrents, crash-safe resume.",
-      "language": "Rust",
-      "languageColor": "#dea584",
-      "stars": "7,980",
-      "forks": "422",
-      "addStars": "5,282",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/102880056?s=40&v=4",
-          "name": "FortoGraphy",
-          "url": "https://github.com/FortoGraphy"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/41591815?s=40&v=4",
-          "name": "Illumye",
-          "url": "https://github.com/Illumye"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1025552?s=40&v=4",
-          "name": "limburatorul",
-          "url": "https://github.com/limburatorul"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/273751266?s=40&v=4",
-          "name": "BiparJoy",
-          "url": "https://github.com/BiparJoy"
-        }
-      ]
-    },
-    {
-      "title": "andrewyng/openworker",
-      "url": "https://github.com/andrewyng/openworker",
-      "description": "",
-      "language": "Rust",
-      "languageColor": "#dea584",
-      "stars": "24,294",
-      "forks": "3,418",
-      "addStars": "4,719",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1796239?s=40&v=4",
-          "name": "rohitprasad15",
-          "url": "https://github.com/rohitprasad15"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/41356850?s=40&v=4",
-          "name": "devikaverma",
-          "url": "https://github.com/devikaverma"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/46809528?s=40&v=4",
-          "name": "pj991207",
-          "url": "https://github.com/pj991207"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/13429181?s=40&v=4",
-          "name": "rkfshakti",
-          "url": "https://github.com/rkfshakti"
-        }
-      ]
-    },
-    {
-      "title": "pydantic/monty",
-      "url": "https://github.com/pydantic/monty",
-      "description": "A secure Python sandbox, written in Rust, for code written by AI.",
-      "language": "Rust",
-      "languageColor": "#dea584",
-      "stars": "10,514",
-      "forks": "634",
-      "addStars": "1,351",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/4039449?s=40&v=4",
-          "name": "samuelcolvin",
-          "url": "https://github.com/samuelcolvin"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1939362?s=40&v=4",
-          "name": "davidhewitt",
-          "url": "https://github.com/davidhewitt"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/33395399?s=40&v=4",
-          "name": "rewitt94",
-          "url": "https://github.com/rewitt94"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/133732?s=40&v=4",
-          "name": "jaheba",
-          "url": "https://github.com/jaheba"
-        }
-      ]
-    },
-    {
-      "title": "clash-verge-rev/clash-verge-rev",
-      "url": "https://github.com/clash-verge-rev/clash-verge-rev",
-      "description": "A modern GUI client based on Tauri, designed to run in Windows, macOS and Linux for tailored proxy experience",
-      "language": "Rust",
-      "languageColor": "#dea584",
-      "stars": "168,908",
-      "forks": "12,041",
-      "addStars": "7,789",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/77394545?s=40&v=4",
-          "name": "Tunglies",
-          "url": "https://github.com/Tunglies"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/27361820?s=40&v=4",
-          "name": "zzzgydi",
-          "url": "https://github.com/zzzgydi"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/96291150?s=40&v=4",
-          "name": "wonfen",
-          "url": "https://github.com/wonfen"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/152463842?s=40&v=4",
-          "name": "MystiPanda",
-          "url": "https://github.com/MystiPanda"
+          "avatar": "https://avatars.githubusercontent.com/u/261414774?s=40&v=4",
+          "name": "three-foxes-in-a-trenchcoat",
+          "url": "https://github.com/three-foxes-in-a-trenchcoat"
         }
       ]
     }

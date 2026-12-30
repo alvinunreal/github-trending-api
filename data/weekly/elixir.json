@@ -2,85 +2,16 @@
   "title": "GitHub Elixir Languages Weekly Trending",
   "description": "Weekly Trending of Elixir Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Wed, 30 Dec 2026 07:10:10 GMT",
+  "pubDate": "Wed, 30 Dec 2026 13:07:17 GMT",
   "items": [
-    {
-      "title": "elixir-lang/elixir",
-      "url": "https://github.com/elixir-lang/elixir",
-      "description": "Simple from zero to scale",
-      "language": "Elixir",
-      "languageColor": "#8847B9",
-      "stars": "26,836",
-      "forks": "3,569",
-      "addStars": "25",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/9582?s=40&v=4",
-          "name": "josevalim",
-          "url": "https://github.com/josevalim"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/9133420?s=40&v=4",
-          "name": "eksperimental",
-          "url": "https://github.com/eksperimental"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/248290?s=40&v=4",
-          "name": "lexmag",
-          "url": "https://github.com/lexmag"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/3890250?s=40&v=4",
-          "name": "whatyouhide",
-          "url": "https://github.com/whatyouhide"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/316890?s=40&v=4",
-          "name": "ericmj",
-          "url": "https://github.com/ericmj"
-        }
-      ]
-    },
-    {
-      "title": "plausible/analytics",
-      "url": "https://github.com/plausible/analytics",
-      "description": "Open source, privacy-first web analytics. Lightweight, cookie-free Google Analytics alternative. Self-hosted or cloud.",
-      "language": "Elixir",
-      "languageColor": "#8847B9",
-      "stars": "30,263",
-      "forks": "1,991",
-      "addStars": "63",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/3731516?s=40&v=4",
-          "name": "ukutaht",
-          "url": "https://github.com/ukutaht"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/173738?s=40&v=4",
-          "name": "aerosol",
-          "url": "https://github.com/aerosol"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/588351?s=40&v=4",
-          "name": "zoldar",
-          "url": "https://github.com/zoldar"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/56999674?s=40&v=4",
-          "name": "RobertJoonas",
-          "url": "https://github.com/RobertJoonas"
-        }
-      ]
-    },
     {
       "title": "livebook-dev/livebook",
       "url": "https://github.com/livebook-dev/livebook",
       "description": "Automate code & data workflows with interactive Elixir notebooks",
       "language": "Elixir",
       "languageColor": "#8847B9",
-      "stars": "6,142",
-      "forks": "554",
+      "stars": "6,144",
+      "forks": "555",
       "addStars": "72",
       "contributors": [
         {
@@ -116,8 +47,8 @@
       "description": "A self-hosted data logger for your Tesla 🚘 [main maintainer=@JakobLichterfeld]",
       "language": "Elixir",
       "languageColor": "#8847B9",
-      "stars": "9,468",
-      "forks": "1,068",
+      "stars": "9,471",
+      "forks": "1,069",
       "addStars": "35",
       "contributors": [
         {
@@ -143,12 +74,49 @@
       ]
     },
     {
+      "title": "elixir-lang/elixir",
+      "url": "https://github.com/elixir-lang/elixir",
+      "description": "Simple from zero to scale",
+      "language": "Elixir",
+      "languageColor": "#8847B9",
+      "stars": "26,836",
+      "forks": "3,567",
+      "addStars": "25",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/9582?s=40&v=4",
+          "name": "josevalim",
+          "url": "https://github.com/josevalim"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/9133420?s=40&v=4",
+          "name": "eksperimental",
+          "url": "https://github.com/eksperimental"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/248290?s=40&v=4",
+          "name": "lexmag",
+          "url": "https://github.com/lexmag"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/3890250?s=40&v=4",
+          "name": "whatyouhide",
+          "url": "https://github.com/whatyouhide"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/316890?s=40&v=4",
+          "name": "ericmj",
+          "url": "https://github.com/ericmj"
+        }
+      ]
+    },
+    {
       "title": "tuist/tuist",
       "url": "https://github.com/tuist/tuist",
       "description": "Tuist builds infrastructure for faster, more reliable build and test workflows across developers, CI, and coding agents. Shared cache, tests, and insights that sit alongside your existing CI.",
       "language": "Elixir",
       "languageColor": "#8847B9",
-      "stars": "5,900",
+      "stars": "5,899",
       "forks": "792",
       "addStars": "15",
       "contributors": [
@@ -176,6 +144,38 @@
           "avatar": "https://avatars.githubusercontent.com/u/961874?s=40&v=4",
           "name": "esnunes",
           "url": "https://github.com/esnunes"
+        }
+      ]
+    },
+    {
+      "title": "blockscout/blockscout",
+      "url": "https://github.com/blockscout/blockscout",
+      "description": "Blockchain explorer for Ethereum based network and a tool for inspecting and analyzing EVM based blockchains.",
+      "language": "Elixir",
+      "languageColor": "#8847B9",
+      "stars": "4,807",
+      "forks": "3,249",
+      "addStars": "8",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/4341812?s=40&v=4",
+          "name": "vbaranov",
+          "url": "https://github.com/vbaranov"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/6567687?s=40&v=4",
+          "name": "ayrat555",
+          "url": "https://github.com/ayrat555"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/32202610?s=40&v=4",
+          "name": "nikitosing",
+          "url": "https://github.com/nikitosing"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/298259?s=40&v=4",
+          "name": "KronicDeth",
+          "url": "https://github.com/KronicDeth"
         }
       ]
     },
@@ -212,70 +212,6 @@
       ]
     },
     {
-      "title": "AFK-surf/Comma",
-      "url": "https://github.com/AFK-surf/Comma",
-      "description": "Best free & open source super agent. Always-on, proactive, sessionless. Browser, computer use, files, remote control. Compatible with ChatGPT/codex and claude code. Selfhost your open source alternative to Muse, Dots and Town. Built with Go/Elixir/Lean.",
-      "language": "Elixir",
-      "languageColor": "#8847B9",
-      "stars": "866",
-      "forks": "77",
-      "addStars": "15",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/584378?s=40&v=4",
-          "name": "pengx17",
-          "url": "https://github.com/pengx17"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/40333372?s=40&v=4",
-          "name": "zanwei",
-          "url": "https://github.com/zanwei"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/6104981?s=40&v=4",
-          "name": "losfair",
-          "url": "https://github.com/losfair"
-        }
-      ]
-    },
-    {
-      "title": "blockscout/blockscout",
-      "url": "https://github.com/blockscout/blockscout",
-      "description": "Blockchain explorer for Ethereum based network and a tool for inspecting and analyzing EVM based blockchains.",
-      "language": "Elixir",
-      "languageColor": "#8847B9",
-      "stars": "4,807",
-      "forks": "3,250",
-      "addStars": "8",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/4341812?s=40&v=4",
-          "name": "vbaranov",
-          "url": "https://github.com/vbaranov"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/6567687?s=40&v=4",
-          "name": "ayrat555",
-          "url": "https://github.com/ayrat555"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/32202610?s=40&v=4",
-          "name": "nikitosing",
-          "url": "https://github.com/nikitosing"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/298259?s=40&v=4",
-          "name": "KronicDeth",
-          "url": "https://github.com/KronicDeth"
-        }
-      ]
-    },
-    {
       "title": "phoenixframework/phoenix",
       "url": "https://github.com/phoenixframework/phoenix",
       "description": "Peace of mind from prototype to production",
@@ -308,39 +244,34 @@
       ]
     },
     {
-      "title": "glific/glific",
-      "url": "https://github.com/glific/glific",
-      "description": "The Main application that provides the core interface via the glific APIs",
+      "title": "plausible/analytics",
+      "url": "https://github.com/plausible/analytics",
+      "description": "Open source, privacy-first web analytics. Lightweight, cookie-free Google Analytics alternative. Self-hosted or cloud.",
       "language": "Elixir",
       "languageColor": "#8847B9",
-      "stars": "225",
-      "forks": "99",
-      "addStars": "2",
+      "stars": "30,264",
+      "forks": "1,990",
+      "addStars": "63",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/409069?s=40&v=4",
-          "name": "dlobo",
-          "url": "https://github.com/dlobo"
+          "avatar": "https://avatars.githubusercontent.com/u/3731516?s=40&v=4",
+          "name": "ukutaht",
+          "url": "https://github.com/ukutaht"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/10670690?s=40&v=4",
-          "name": "pankaj-ag",
-          "url": "https://github.com/pankaj-ag"
+          "avatar": "https://avatars.githubusercontent.com/u/173738?s=40&v=4",
+          "name": "aerosol",
+          "url": "https://github.com/aerosol"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/40158831?s=40&v=4",
-          "name": "AkhileshNegi",
-          "url": "https://github.com/AkhileshNegi"
+          "avatar": "https://avatars.githubusercontent.com/u/588351?s=40&v=4",
+          "name": "zoldar",
+          "url": "https://github.com/zoldar"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/42372297?s=40&v=4",
-          "name": "anshulrr",
-          "url": "https://github.com/anshulrr"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/90472056?s=40&v=4",
-          "name": "AmishaBisht",
-          "url": "https://github.com/AmishaBisht"
+          "avatar": "https://avatars.githubusercontent.com/u/56999674?s=40&v=4",
+          "name": "RobertJoonas",
+          "url": "https://github.com/RobertJoonas"
         }
       ]
     },
@@ -378,6 +309,43 @@
           "avatar": "https://avatars.githubusercontent.com/u/7374640?s=40&v=4",
           "name": "snewcomer",
           "url": "https://github.com/snewcomer"
+        }
+      ]
+    },
+    {
+      "title": "glific/glific",
+      "url": "https://github.com/glific/glific",
+      "description": "The Main application that provides the core interface via the glific APIs",
+      "language": "Elixir",
+      "languageColor": "#8847B9",
+      "stars": "226",
+      "forks": "99",
+      "addStars": "2",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/409069?s=40&v=4",
+          "name": "dlobo",
+          "url": "https://github.com/dlobo"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/10670690?s=40&v=4",
+          "name": "pankaj-ag",
+          "url": "https://github.com/pankaj-ag"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/40158831?s=40&v=4",
+          "name": "AkhileshNegi",
+          "url": "https://github.com/AkhileshNegi"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/42372297?s=40&v=4",
+          "name": "anshulrr",
+          "url": "https://github.com/anshulrr"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/90472056?s=40&v=4",
+          "name": "AmishaBisht",
+          "url": "https://github.com/AmishaBisht"
         }
       ]
     },
@@ -447,6 +415,38 @@
           "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
           "name": "claude",
           "url": "https://github.com/claude"
+        }
+      ]
+    },
+    {
+      "title": "AFK-surf/Comma",
+      "url": "https://github.com/AFK-surf/Comma",
+      "description": "Best free & open source super agent. Always-on, proactive, sessionless. Browser, computer use, files, remote control. Compatible with ChatGPT/codex and claude code. Selfhost your open source alternative to Muse, Dots and Town. Built with Go/Elixir/Lean.",
+      "language": "Elixir",
+      "languageColor": "#8847B9",
+      "stars": "866",
+      "forks": "77",
+      "addStars": "15",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/584378?s=40&v=4",
+          "name": "pengx17",
+          "url": "https://github.com/pengx17"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/40333372?s=40&v=4",
+          "name": "zanwei",
+          "url": "https://github.com/zanwei"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/6104981?s=40&v=4",
+          "name": "losfair",
+          "url": "https://github.com/losfair"
         }
       ]
     },

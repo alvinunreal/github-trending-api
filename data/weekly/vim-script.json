@@ -2,7 +2,7 @@
   "title": "GitHub Vim-script Languages Weekly Trending",
   "description": "Weekly Trending of Vim-script Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Wed, 30 Dec 2026 07:10:10 GMT",
+  "pubDate": "Wed, 30 Dec 2026 13:07:17 GMT",
   "items": [
     {
       "title": "vim/vim",
@@ -10,7 +10,7 @@
       "description": "The official Vim repository",
       "language": "Vim Script",
       "languageColor": "#199f4b",
-      "stars": "41,639",
+      "stars": "41,638",
       "forks": "6,272",
       "addStars": "188",
       "contributors": [
@@ -47,7 +47,7 @@
       "description": "Vim-fork focused on extensibility and usability",
       "language": "Vim Script",
       "languageColor": "#199f4b",
-      "stars": "104,652",
+      "stars": "104,663",
       "forks": "7,412",
       "addStars": "328",
       "contributors": [
@@ -75,6 +75,43 @@
           "avatar": "https://avatars.githubusercontent.com/u/2361214?s=40&v=4",
           "name": "clason",
           "url": "https://github.com/clason"
+        }
+      ]
+    },
+    {
+      "title": "mbbill/undotree",
+      "url": "https://github.com/mbbill/undotree",
+      "description": "The undo history visualizer for VIM",
+      "language": "Vim Script",
+      "languageColor": "#199f4b",
+      "stars": "4,559",
+      "forks": "122",
+      "addStars": "3",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/841602?s=40&v=4",
+          "name": "mbbill",
+          "url": "https://github.com/mbbill"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/13660997?s=40&v=4",
+          "name": "AshishBhattarai",
+          "url": "https://github.com/AshishBhattarai"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/181261?s=40&v=4",
+          "name": "inkarkat",
+          "url": "https://github.com/inkarkat"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/5598066?s=40&v=4",
+          "name": "PhilRunninger",
+          "url": "https://github.com/PhilRunninger"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/45028928?s=40&v=4",
+          "name": "tmillr",
+          "url": "https://github.com/tmillr"
         }
       ]
     },
@@ -116,160 +153,12 @@
       ]
     },
     {
-      "title": "mbbill/undotree",
-      "url": "https://github.com/mbbill/undotree",
-      "description": "The undo history visualizer for VIM",
-      "language": "Vim Script",
-      "languageColor": "#199f4b",
-      "stars": "4,560",
-      "forks": "122",
-      "addStars": "3",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/841602?s=40&v=4",
-          "name": "mbbill",
-          "url": "https://github.com/mbbill"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/13660997?s=40&v=4",
-          "name": "AshishBhattarai",
-          "url": "https://github.com/AshishBhattarai"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/181261?s=40&v=4",
-          "name": "inkarkat",
-          "url": "https://github.com/inkarkat"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/5598066?s=40&v=4",
-          "name": "PhilRunninger",
-          "url": "https://github.com/PhilRunninger"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/45028928?s=40&v=4",
-          "name": "tmillr",
-          "url": "https://github.com/tmillr"
-        }
-      ]
-    },
-    {
-      "title": "junegunn/vim-plug",
-      "url": "https://github.com/junegunn/vim-plug",
-      "description": "🌺 Minimalist Vim Plugin Manager",
-      "language": "Vim Script",
-      "languageColor": "#199f4b",
-      "stars": "35,787",
-      "forks": "1,928",
-      "addStars": "6",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/700826?s=40&v=4",
-          "name": "junegunn",
-          "url": "https://github.com/junegunn"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/470400?s=40&v=4",
-          "name": "starcraftman",
-          "url": "https://github.com/starcraftman"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/8740057?s=40&v=4",
-          "name": "janlazo",
-          "url": "https://github.com/janlazo"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/9766?s=40&v=4",
-          "name": "blueyed",
-          "url": "https://github.com/blueyed"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/10111?s=40&v=4",
-          "name": "mattn",
-          "url": "https://github.com/mattn"
-        }
-      ]
-    },
-    {
-      "title": "dense-analysis/ale",
-      "url": "https://github.com/dense-analysis/ale",
-      "description": "Check syntax in Vim/Neovim asynchronously and fix files, with Language Server Protocol (LSP) support",
-      "language": "Vim Script",
-      "languageColor": "#199f4b",
-      "stars": "14,026",
-      "forks": "1,498",
-      "addStars": "1",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/3518142?s=40&v=4",
-          "name": "w0rp",
-          "url": "https://github.com/w0rp"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/900716?s=40&v=4",
-          "name": "hsanson",
-          "url": "https://github.com/hsanson"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/3816565?s=40&v=4",
-          "name": "thindil",
-          "url": "https://github.com/thindil"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1872836?s=40&v=4",
-          "name": "jhlink",
-          "url": "https://github.com/jhlink"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1049222?s=40&v=4",
-          "name": "neersighted",
-          "url": "https://github.com/neersighted"
-        }
-      ]
-    },
-    {
-      "title": "tpope/vim-commentary",
-      "url": "https://github.com/tpope/vim-commentary",
-      "description": "commentary.vim: comment stuff out",
-      "language": "Vim Script",
-      "languageColor": "#199f4b",
-      "stars": "6,170",
-      "forks": "212",
-      "addStars": "3",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/378?s=40&v=4",
-          "name": "tpope",
-          "url": "https://github.com/tpope"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/234774?s=40&v=4",
-          "name": "habamax",
-          "url": "https://github.com/habamax"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/326587?s=40&v=4",
-          "name": "maxbrunsfeld",
-          "url": "https://github.com/maxbrunsfeld"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/464832?s=40&v=4",
-          "name": "gsauthof",
-          "url": "https://github.com/gsauthof"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1397534?s=40&v=4",
-          "name": "mMontu",
-          "url": "https://github.com/mMontu"
-        }
-      ]
-    },
-    {
       "title": "preservim/tagbar",
       "url": "https://github.com/preservim/tagbar",
       "description": "Vim plugin that displays tags in a window, ordered by scope",
       "language": "Vim Script",
       "languageColor": "#199f4b",
-      "stars": "6,214",
+      "stars": "6,215",
       "forks": "476",
       "addStars": "0",
       "contributors": [
@@ -301,12 +190,108 @@
       ]
     },
     {
+      "title": "dense-analysis/ale",
+      "url": "https://github.com/dense-analysis/ale",
+      "description": "Check syntax in Vim/Neovim asynchronously and fix files, with Language Server Protocol (LSP) support",
+      "language": "Vim Script",
+      "languageColor": "#199f4b",
+      "stars": "14,025",
+      "forks": "1,498",
+      "addStars": "1",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/3518142?s=40&v=4",
+          "name": "w0rp",
+          "url": "https://github.com/w0rp"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/900716?s=40&v=4",
+          "name": "hsanson",
+          "url": "https://github.com/hsanson"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/3816565?s=40&v=4",
+          "name": "thindil",
+          "url": "https://github.com/thindil"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1872836?s=40&v=4",
+          "name": "jhlink",
+          "url": "https://github.com/jhlink"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1049222?s=40&v=4",
+          "name": "neersighted",
+          "url": "https://github.com/neersighted"
+        }
+      ]
+    },
+    {
+      "title": "junegunn/vim-plug",
+      "url": "https://github.com/junegunn/vim-plug",
+      "description": "🌺 Minimalist Vim Plugin Manager",
+      "language": "Vim Script",
+      "languageColor": "#199f4b",
+      "stars": "35,788",
+      "forks": "1,926",
+      "addStars": "6",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/700826?s=40&v=4",
+          "name": "junegunn",
+          "url": "https://github.com/junegunn"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/470400?s=40&v=4",
+          "name": "starcraftman",
+          "url": "https://github.com/starcraftman"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/8740057?s=40&v=4",
+          "name": "janlazo",
+          "url": "https://github.com/janlazo"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/9766?s=40&v=4",
+          "name": "blueyed",
+          "url": "https://github.com/blueyed"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/10111?s=40&v=4",
+          "name": "mattn",
+          "url": "https://github.com/mattn"
+        }
+      ]
+    },
+    {
+      "title": "github/copilot.vim",
+      "url": "https://github.com/github/copilot.vim",
+      "description": "Neovim plugin for GitHub Copilot",
+      "language": "Vim Script",
+      "languageColor": "#199f4b",
+      "stars": "11,736",
+      "forks": "857",
+      "addStars": "5",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/378?s=40&v=4",
+          "name": "tpope",
+          "url": "https://github.com/tpope"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/782512?s=40&v=4",
+          "name": "djensenius",
+          "url": "https://github.com/djensenius"
+        }
+      ]
+    },
+    {
       "title": "vim-airline/vim-airline",
       "url": "https://github.com/vim-airline/vim-airline",
       "description": "lean & mean status/tabline for vim that's light as air",
       "language": "Vim Script",
       "languageColor": "#199f4b",
-      "stars": "17,951",
+      "stars": "17,953",
       "forks": "1,101",
       "addStars": "1",
       "contributors": [
@@ -334,6 +319,43 @@
           "avatar": "https://avatars.githubusercontent.com/u/9766?s=40&v=4",
           "name": "blueyed",
           "url": "https://github.com/blueyed"
+        }
+      ]
+    },
+    {
+      "title": "tpope/vim-commentary",
+      "url": "https://github.com/tpope/vim-commentary",
+      "description": "commentary.vim: comment stuff out",
+      "language": "Vim Script",
+      "languageColor": "#199f4b",
+      "stars": "6,169",
+      "forks": "212",
+      "addStars": "3",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/378?s=40&v=4",
+          "name": "tpope",
+          "url": "https://github.com/tpope"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/234774?s=40&v=4",
+          "name": "habamax",
+          "url": "https://github.com/habamax"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/326587?s=40&v=4",
+          "name": "maxbrunsfeld",
+          "url": "https://github.com/maxbrunsfeld"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/464832?s=40&v=4",
+          "name": "gsauthof",
+          "url": "https://github.com/gsauthof"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1397534?s=40&v=4",
+          "name": "mMontu",
+          "url": "https://github.com/mMontu"
         }
       ]
     },
@@ -402,6 +424,43 @@
       ]
     },
     {
+      "title": "vim-airline/vim-airline-themes",
+      "url": "https://github.com/vim-airline/vim-airline-themes",
+      "description": "A collection of themes for vim-airline",
+      "language": "Vim Script",
+      "languageColor": "#199f4b",
+      "stars": "2,065",
+      "forks": "347",
+      "addStars": "0",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/306502?s=40&v=4",
+          "name": "bling",
+          "url": "https://github.com/bling"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/244927?s=40&v=4",
+          "name": "chrisbra",
+          "url": "https://github.com/chrisbra"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/36619465?s=40&v=4",
+          "name": "get-me-power",
+          "url": "https://github.com/get-me-power"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/9766?s=40&v=4",
+          "name": "blueyed",
+          "url": "https://github.com/blueyed"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1803997?s=40&v=4",
+          "name": "notpratheek",
+          "url": "https://github.com/notpratheek"
+        }
+      ]
+    },
+    {
       "title": "kristijanhusak/vim-dadbod-ui",
       "url": "https://github.com/kristijanhusak/vim-dadbod-ui",
       "description": "Simple UI for https://github.com/tpope/vim-dadbod",
@@ -435,55 +494,6 @@
           "avatar": "https://avatars.githubusercontent.com/u/26745575?s=40&v=4",
           "name": "harryvederci",
           "url": "https://github.com/harryvederci"
-        }
-      ]
-    },
-    {
-      "title": "vim-test/vim-test",
-      "url": "https://github.com/vim-test/vim-test",
-      "description": "Run your tests at the speed of thought",
-      "language": "Vim Script",
-      "languageColor": "#199f4b",
-      "stars": "3,168",
-      "forks": "414",
-      "addStars": "1",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/795488?s=40&v=4",
-          "name": "janko",
-          "url": "https://github.com/janko"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/2069958?s=40&v=4",
-          "name": "codeinabox",
-          "url": "https://github.com/codeinabox"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/5612942?s=40&v=4",
-          "name": "trisys3",
-          "url": "https://github.com/trisys3"
-        }
-      ]
-    },
-    {
-      "title": "github/copilot.vim",
-      "url": "https://github.com/github/copilot.vim",
-      "description": "Neovim plugin for GitHub Copilot",
-      "language": "Vim Script",
-      "languageColor": "#199f4b",
-      "stars": "11,735",
-      "forks": "857",
-      "addStars": "5",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/378?s=40&v=4",
-          "name": "tpope",
-          "url": "https://github.com/tpope"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/782512?s=40&v=4",
-          "name": "djensenius",
-          "url": "https://github.com/djensenius"
         }
       ]
     },

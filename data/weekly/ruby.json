@@ -2,117 +2,16 @@
   "title": "GitHub Ruby Languages Weekly Trending",
   "description": "Weekly Trending of Ruby Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Wed, 30 Dec 2026 07:10:10 GMT",
+  "pubDate": "Wed, 30 Dec 2026 13:07:17 GMT",
   "items": [
-    {
-      "title": "rails/rails",
-      "url": "https://github.com/rails/rails",
-      "description": "Ruby on Rails",
-      "language": "Ruby",
-      "languageColor": "#701516",
-      "stars": "59,301",
-      "forks": "22,386",
-      "addStars": "163",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/47848?s=40&v=4",
-          "name": "rafaelfranca",
-          "url": "https://github.com/rafaelfranca"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/12642?s=40&v=4",
-          "name": "kamipo",
-          "url": "https://github.com/kamipo"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/199?s=40&v=4",
-          "name": "jeremy",
-          "url": "https://github.com/jeremy"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/3124?s=40&v=4",
-          "name": "tenderlove",
-          "url": "https://github.com/tenderlove"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/44640?s=40&v=4",
-          "name": "byroot",
-          "url": "https://github.com/byroot"
-        }
-      ]
-    },
-    {
-      "title": "ruby/ruby",
-      "url": "https://github.com/ruby/ruby",
-      "description": "The Ruby Programming Language",
-      "language": "Ruby",
-      "languageColor": "#701516",
-      "stars": "23,948",
-      "forks": "5,755",
-      "addStars": "33",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/16700?s=40&v=4",
-          "name": "nobu",
-          "url": "https://github.com/nobu"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/29403229?s=40&v=4",
-          "name": "matzbot",
-          "url": "https://github.com/matzbot"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/12301?s=40&v=4",
-          "name": "hsbt",
-          "url": "https://github.com/hsbt"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/10538?s=40&v=4",
-          "name": "akr",
-          "url": "https://github.com/akr"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/3138447?s=40&v=4",
-          "name": "k0kubun",
-          "url": "https://github.com/k0kubun"
-        }
-      ]
-    },
-    {
-      "title": "mastodon/mastodon",
-      "url": "https://github.com/mastodon/mastodon",
-      "description": "Your self-hosted, globally interconnected microblogging community",
-      "language": "Ruby",
-      "languageColor": "#701516",
-      "stars": "50,968",
-      "forks": "7,593",
-      "addStars": "187",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/184731?s=40&v=4",
-          "name": "Gargron",
-          "url": "https://github.com/Gargron"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/384364?s=40&v=4",
-          "name": "ClearlyClaire",
-          "url": "https://github.com/ClearlyClaire"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/225?s=40&v=4",
-          "name": "mjankowski",
-          "url": "https://github.com/mjankowski"
-        }
-      ]
-    },
     {
       "title": "github-linguist/linguist",
       "url": "https://github.com/github-linguist/linguist",
       "description": "Language Savant. If your repository's language is being reported incorrectly, send us a pull request!",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "13,930",
-      "forks": "5,610",
+      "stars": "13,929",
+      "forks": "5,611",
       "addStars": "76",
       "contributors": [
         {
@@ -143,12 +42,81 @@
       ]
     },
     {
+      "title": "rails/rails",
+      "url": "https://github.com/rails/rails",
+      "description": "Ruby on Rails",
+      "language": "Ruby",
+      "languageColor": "#701516",
+      "stars": "59,293",
+      "forks": "22,382",
+      "addStars": "163",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/47848?s=40&v=4",
+          "name": "rafaelfranca",
+          "url": "https://github.com/rafaelfranca"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/12642?s=40&v=4",
+          "name": "kamipo",
+          "url": "https://github.com/kamipo"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/199?s=40&v=4",
+          "name": "jeremy",
+          "url": "https://github.com/jeremy"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/3124?s=40&v=4",
+          "name": "tenderlove",
+          "url": "https://github.com/tenderlove"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/44640?s=40&v=4",
+          "name": "byroot",
+          "url": "https://github.com/byroot"
+        }
+      ]
+    },
+    {
+      "title": "huginn/huginn",
+      "url": "https://github.com/huginn/huginn",
+      "description": "Create agents that monitor and act on your behalf. Your agents are standing by!",
+      "language": "Ruby",
+      "languageColor": "#701516",
+      "stars": "50,951",
+      "forks": "4,416",
+      "addStars": "105",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/10236?s=40&v=4",
+          "name": "knu",
+          "url": "https://github.com/knu"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/83835?s=40&v=4",
+          "name": "cantino",
+          "url": "https://github.com/cantino"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/20943?s=40&v=4",
+          "name": "dsander",
+          "url": "https://github.com/dsander"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/382862?s=40&v=4",
+          "name": "albertsun",
+          "url": "https://github.com/albertsun"
+        }
+      ]
+    },
+    {
       "title": "Freika/dawarich",
       "url": "https://github.com/Freika/dawarich",
       "description": "Your favorite self-hostable alternative to Google Timeline (Google Location History)",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "11,306",
+      "stars": "11,310",
       "forks": "461",
       "addStars": "111",
       "contributors": [
@@ -175,71 +143,29 @@
       ]
     },
     {
-      "title": "huginn/huginn",
-      "url": "https://github.com/huginn/huginn",
-      "description": "Create agents that monitor and act on your behalf. Your agents are standing by!",
+      "title": "mastodon/mastodon",
+      "url": "https://github.com/mastodon/mastodon",
+      "description": "Your self-hosted, globally interconnected microblogging community",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "50,951",
-      "forks": "4,414",
-      "addStars": "105",
+      "stars": "50,974",
+      "forks": "7,591",
+      "addStars": "187",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/10236?s=40&v=4",
-          "name": "knu",
-          "url": "https://github.com/knu"
+          "avatar": "https://avatars.githubusercontent.com/u/184731?s=40&v=4",
+          "name": "Gargron",
+          "url": "https://github.com/Gargron"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/83835?s=40&v=4",
-          "name": "cantino",
-          "url": "https://github.com/cantino"
+          "avatar": "https://avatars.githubusercontent.com/u/384364?s=40&v=4",
+          "name": "ClearlyClaire",
+          "url": "https://github.com/ClearlyClaire"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/20943?s=40&v=4",
-          "name": "dsander",
-          "url": "https://github.com/dsander"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/382862?s=40&v=4",
-          "name": "albertsun",
-          "url": "https://github.com/albertsun"
-        }
-      ]
-    },
-    {
-      "title": "spree/spree",
-      "url": "https://github.com/spree/spree",
-      "description": "Open Source Platform for DTC, B2B Commerce, Marketplaces & Omnichannel. REST APIs, TypeScript SDKs, and production-ready Next.js storefront. Self-host it. Own your data. No vendor lock-in. Zero platform fees.",
-      "language": "Ruby",
-      "languageColor": "#701516",
-      "stars": "15,914",
-      "forks": "5,345",
-      "addStars": "18",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/55154?s=40&v=4",
-          "name": "damianlegawiec",
-          "url": "https://github.com/damianlegawiec"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/2687?s=40&v=4",
-          "name": "radar",
-          "url": "https://github.com/radar"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/85518?s=40&v=4",
-          "name": "schof",
-          "url": "https://github.com/schof"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1240766?s=40&v=4",
-          "name": "MatthewKennedy",
-          "url": "https://github.com/MatthewKennedy"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
+          "avatar": "https://avatars.githubusercontent.com/u/225?s=40&v=4",
+          "name": "mjankowski",
+          "url": "https://github.com/mjankowski"
         }
       ]
     },
@@ -249,8 +175,8 @@
       "description": "🚀 The easiest way to automate building and releasing your iOS and Android apps",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "42,732",
-      "forks": "6,095",
+      "stars": "42,731",
+      "forks": "6,096",
       "addStars": "43",
       "contributors": [
         {
@@ -281,12 +207,49 @@
       ]
     },
     {
+      "title": "ruby/ruby",
+      "url": "https://github.com/ruby/ruby",
+      "description": "The Ruby Programming Language",
+      "language": "Ruby",
+      "languageColor": "#701516",
+      "stars": "23,945",
+      "forks": "5,753",
+      "addStars": "33",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/16700?s=40&v=4",
+          "name": "nobu",
+          "url": "https://github.com/nobu"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/29403229?s=40&v=4",
+          "name": "matzbot",
+          "url": "https://github.com/matzbot"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/12301?s=40&v=4",
+          "name": "hsbt",
+          "url": "https://github.com/hsbt"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/10538?s=40&v=4",
+          "name": "akr",
+          "url": "https://github.com/akr"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/3138447?s=40&v=4",
+          "name": "k0kubun",
+          "url": "https://github.com/k0kubun"
+        }
+      ]
+    },
+    {
       "title": "rapid7/metasploit-framework",
       "url": "https://github.com/rapid7/metasploit-framework",
       "description": "Metasploit Framework",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "39,942",
+      "stars": "39,945",
       "forks": "15,140",
       "addStars": "82",
       "contributors": [
@@ -318,12 +281,49 @@
       ]
     },
     {
+      "title": "spree/spree",
+      "url": "https://github.com/spree/spree",
+      "description": "Open Source Platform for DTC, B2B Commerce, Marketplaces & Omnichannel. REST APIs, TypeScript SDKs, and production-ready Next.js storefront. Self-host it. Own your data. No vendor lock-in. Zero platform fees.",
+      "language": "Ruby",
+      "languageColor": "#701516",
+      "stars": "15,915",
+      "forks": "5,345",
+      "addStars": "18",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/55154?s=40&v=4",
+          "name": "damianlegawiec",
+          "url": "https://github.com/damianlegawiec"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/2687?s=40&v=4",
+          "name": "radar",
+          "url": "https://github.com/radar"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/85518?s=40&v=4",
+          "name": "schof",
+          "url": "https://github.com/schof"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1240766?s=40&v=4",
+          "name": "MatthewKennedy",
+          "url": "https://github.com/MatthewKennedy"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        }
+      ]
+    },
+    {
       "title": "discourse/discourse",
       "url": "https://github.com/discourse/discourse",
       "description": "A platform for community discussion. Free, open, simple.",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "48,240",
+      "stars": "48,238",
       "forks": "9,067",
       "addStars": "34",
       "contributors": [
@@ -387,6 +387,43 @@
       ]
     },
     {
+      "title": "Homebrew/homebrew-core",
+      "url": "https://github.com/Homebrew/homebrew-core",
+      "description": "🍻 Default and OSS formulae (built-from-source packages) for the package manager for everywhere",
+      "language": "Ruby",
+      "languageColor": "#701516",
+      "stars": "15,744",
+      "forks": "14,035",
+      "addStars": "12",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1589480?s=40&v=4",
+          "name": "BrewTestBot",
+          "url": "https://github.com/BrewTestBot"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1580956?s=40&v=4",
+          "name": "chenrui333",
+          "url": "https://github.com/chenrui333"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/20700669?s=40&v=4",
+          "name": "cho-m",
+          "url": "https://github.com/cho-m"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1980544?s=40&v=4",
+          "name": "fxcoudert",
+          "url": "https://github.com/fxcoudert"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/30379873?s=40&v=4",
+          "name": "carlocab",
+          "url": "https://github.com/carlocab"
+        }
+      ]
+    },
+    {
       "title": "ruby/rubygems",
       "url": "https://github.com/ruby/rubygems",
       "description": "Library packaging and distribution for Ruby.",
@@ -429,8 +466,8 @@
       "description": "🍻 Default casks (upstream binary packages) for the package manager for everywhere",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "22,372",
-      "forks": "12,332",
+      "stars": "22,373",
+      "forks": "12,331",
       "addStars": "19",
       "contributors": [
         {
@@ -461,50 +498,13 @@
       ]
     },
     {
-      "title": "rubocop/rubocop",
-      "url": "https://github.com/rubocop/rubocop",
-      "description": "A Ruby static code analyzer and formatter, based on the community Ruby style guide.",
-      "language": "Ruby",
-      "languageColor": "#701516",
-      "stars": "12,935",
-      "forks": "3,199",
-      "addStars": "4",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/13203?s=40&v=4",
-          "name": "koic",
-          "url": "https://github.com/koic"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/103882?s=40&v=4",
-          "name": "bbatsov",
-          "url": "https://github.com/bbatsov"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/336720?s=40&v=4",
-          "name": "jonas054",
-          "url": "https://github.com/jonas054"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/57964?s=40&v=4",
-          "name": "dvandersluis",
-          "url": "https://github.com/dvandersluis"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/5259935?s=40&v=4",
-          "name": "Drenmi",
-          "url": "https://github.com/Drenmi"
-        }
-      ]
-    },
-    {
       "title": "jekyll/jekyll",
       "url": "https://github.com/jekyll/jekyll",
       "description": "🌐 Jekyll is a blog-aware static site generator in Ruby",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "51,851",
-      "forks": "10,325",
+      "stars": "51,847",
+      "forks": "10,324",
       "addStars": "24",
       "contributors": [
         {
@@ -535,76 +535,76 @@
       ]
     },
     {
-      "title": "Homebrew/homebrew-core",
-      "url": "https://github.com/Homebrew/homebrew-core",
-      "description": "🍻 Default and OSS formulae (built-from-source packages) for the package manager for everywhere",
+      "title": "rubocop/rubocop",
+      "url": "https://github.com/rubocop/rubocop",
+      "description": "A Ruby static code analyzer and formatter, based on the community Ruby style guide.",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "15,743",
-      "forks": "14,035",
-      "addStars": "12",
+      "stars": "12,934",
+      "forks": "3,202",
+      "addStars": "4",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/1589480?s=40&v=4",
-          "name": "BrewTestBot",
-          "url": "https://github.com/BrewTestBot"
+          "avatar": "https://avatars.githubusercontent.com/u/13203?s=40&v=4",
+          "name": "koic",
+          "url": "https://github.com/koic"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/1580956?s=40&v=4",
-          "name": "chenrui333",
-          "url": "https://github.com/chenrui333"
+          "avatar": "https://avatars.githubusercontent.com/u/103882?s=40&v=4",
+          "name": "bbatsov",
+          "url": "https://github.com/bbatsov"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/20700669?s=40&v=4",
-          "name": "cho-m",
-          "url": "https://github.com/cho-m"
+          "avatar": "https://avatars.githubusercontent.com/u/336720?s=40&v=4",
+          "name": "jonas054",
+          "url": "https://github.com/jonas054"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/1980544?s=40&v=4",
-          "name": "fxcoudert",
-          "url": "https://github.com/fxcoudert"
+          "avatar": "https://avatars.githubusercontent.com/u/57964?s=40&v=4",
+          "name": "dvandersluis",
+          "url": "https://github.com/dvandersluis"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/30379873?s=40&v=4",
-          "name": "carlocab",
-          "url": "https://github.com/carlocab"
+          "avatar": "https://avatars.githubusercontent.com/u/5259935?s=40&v=4",
+          "name": "Drenmi",
+          "url": "https://github.com/Drenmi"
         }
       ]
     },
     {
-      "title": "solidusio/solidus",
-      "url": "https://github.com/solidusio/solidus",
-      "description": "🛒 Solidus, the open-source eCommerce framework for industry trailblazers.",
+      "title": "community/community",
+      "url": "https://github.com/community/community",
+      "description": "Public feedback discussions for: GitHub Mobile, GitHub Discussions, GitHub Codespaces, GitHub Sponsors, GitHub Issues and more!",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "5,355",
-      "forks": "1,410",
-      "addStars": "3",
+      "stars": "9,056",
+      "forks": "4,975",
+      "addStars": "29",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/2687?s=40&v=4",
-          "name": "radar",
-          "url": "https://github.com/radar"
+          "avatar": "https://avatars.githubusercontent.com/u/92824518?s=40&v=4",
+          "name": "queenofcorgis",
+          "url": "https://github.com/queenofcorgis"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/85518?s=40&v=4",
-          "name": "schof",
-          "url": "https://github.com/schof"
+          "avatar": "https://avatars.githubusercontent.com/u/17725?s=40&v=4",
+          "name": "mgriffin",
+          "url": "https://github.com/mgriffin"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/167946?s=40&v=4",
-          "name": "kennyadsl",
-          "url": "https://github.com/kennyadsl"
+          "avatar": "https://avatars.githubusercontent.com/u/4041275?s=40&v=4",
+          "name": "samus-aran",
+          "url": "https://github.com/samus-aran"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/131752?s=40&v=4",
-          "name": "jhawthorn",
-          "url": "https://github.com/jhawthorn"
+          "avatar": "https://avatars.githubusercontent.com/u/98657639?s=40&v=4",
+          "name": "natalierjackson",
+          "url": "https://github.com/natalierjackson"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/703401?s=40&v=4",
-          "name": "mamhoff",
-          "url": "https://github.com/mamhoff"
+          "avatar": "https://avatars.githubusercontent.com/u/95834130?s=40&v=4",
+          "name": "Akash1134",
+          "url": "https://github.com/Akash1134"
         }
       ]
     },
@@ -614,7 +614,7 @@
       "description": "Integration of React + Webpack + Rails including server-side rendering of React, enabling a better developer experience and faster client performance.",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "5,194",
+      "stars": "5,193",
       "forks": "628",
       "addStars": "0",
       "contributors": [
@@ -646,103 +646,39 @@
       ]
     },
     {
-      "title": "basecamp/kamal",
-      "url": "https://github.com/basecamp/kamal",
-      "description": "Deploy web apps anywhere.",
+      "title": "solidusio/solidus",
+      "url": "https://github.com/solidusio/solidus",
+      "description": "🛒 Solidus, the open-source eCommerce framework for industry trailblazers.",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "14,835",
-      "forks": "788",
-      "addStars": "15",
+      "stars": "5,356",
+      "forks": "1,410",
+      "addStars": "3",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/1734607?s=40&v=4",
-          "name": "djmb",
-          "url": "https://github.com/djmb"
+          "avatar": "https://avatars.githubusercontent.com/u/2687?s=40&v=4",
+          "name": "radar",
+          "url": "https://github.com/radar"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/2741?s=40&v=4",
-          "name": "dhh",
-          "url": "https://github.com/dhh"
+          "avatar": "https://avatars.githubusercontent.com/u/85518?s=40&v=4",
+          "name": "schof",
+          "url": "https://github.com/schof"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/17698?s=40&v=4",
-          "name": "nickhammond",
-          "url": "https://github.com/nickhammond"
+          "avatar": "https://avatars.githubusercontent.com/u/167946?s=40&v=4",
+          "name": "kennyadsl",
+          "url": "https://github.com/kennyadsl"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/100725?s=40&v=4",
-          "name": "igor-alexandrov",
-          "url": "https://github.com/igor-alexandrov"
+          "avatar": "https://avatars.githubusercontent.com/u/131752?s=40&v=4",
+          "name": "jhawthorn",
+          "url": "https://github.com/jhawthorn"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/480921?s=40&v=4",
-          "name": "calmyournerves",
-          "url": "https://github.com/calmyournerves"
-        }
-      ]
-    },
-    {
-      "title": "endoflife-date/endoflife.date",
-      "url": "https://github.com/endoflife-date/endoflife.date",
-      "description": "Informative site with EoL dates of everything",
-      "language": "Ruby",
-      "languageColor": "#701516",
-      "stars": "3,493",
-      "forks": "1,396",
-      "addStars": "4",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/2988912?s=40&v=4",
-          "name": "marcwrobel",
-          "url": "https://github.com/marcwrobel"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/112882?s=40&v=4",
-          "name": "usta",
-          "url": "https://github.com/usta"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/13657422?s=40&v=4",
-          "name": "BiNZGi",
-          "url": "https://github.com/BiNZGi"
-        }
-      ]
-    },
-    {
-      "title": "Shopify/liquid",
-      "url": "https://github.com/Shopify/liquid",
-      "description": "Liquid markup language. Safe, customer facing template language for flexible web apps.",
-      "language": "Ruby",
-      "languageColor": "#701516",
-      "stars": "11,987",
-      "forks": "1,567",
-      "addStars": "52",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/954402?s=40&v=4",
-          "name": "dylanahsmith",
-          "url": "https://github.com/dylanahsmith"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/984857?s=40&v=4",
-          "name": "pushrax",
-          "url": "https://github.com/pushrax"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/2072686?s=40&v=4",
-          "name": "fw42",
-          "url": "https://github.com/fw42"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/2475611?s=40&v=4",
-          "name": "ggmichaelgo",
-          "url": "https://github.com/ggmichaelgo"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/53470248?s=40&v=4",
-          "name": "shopmike",
-          "url": "https://github.com/shopmike"
+          "avatar": "https://avatars.githubusercontent.com/u/703401?s=40&v=4",
+          "name": "mamhoff",
+          "url": "https://github.com/mamhoff"
         }
       ]
     },
@@ -753,7 +689,7 @@
       "language": "Ruby",
       "languageColor": "#701516",
       "stars": "13,655",
-      "forks": "1,453",
+      "forks": "1,452",
       "addStars": "5",
       "contributors": [
         {
@@ -780,6 +716,43 @@
           "avatar": "https://avatars.githubusercontent.com/u/700876?s=40&v=4",
           "name": "cosmo0920",
           "url": "https://github.com/cosmo0920"
+        }
+      ]
+    },
+    {
+      "title": "sidekiq/sidekiq",
+      "url": "https://github.com/sidekiq/sidekiq",
+      "description": "Simple, efficient background processing for Ruby",
+      "language": "Ruby",
+      "languageColor": "#701516",
+      "stars": "13,578",
+      "forks": "2,476",
+      "addStars": "6",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/2911?s=40&v=4",
+          "name": "mperham",
+          "url": "https://github.com/mperham"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/2394703?s=40&v=4",
+          "name": "seuros",
+          "url": "https://github.com/seuros"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/744212?s=40&v=4",
+          "name": "brandonhilkert",
+          "url": "https://github.com/brandonhilkert"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/5657035?s=40&v=4",
+          "name": "fatkodima",
+          "url": "https://github.com/fatkodima"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/18191?s=40&v=4",
+          "name": "jc00ke",
+          "url": "https://github.com/jc00ke"
         }
       ]
     },
@@ -821,34 +794,34 @@
       ]
     },
     {
-      "title": "dependabot/dependabot-core",
-      "url": "https://github.com/dependabot/dependabot-core",
-      "description": "🤖 Dependabot's core logic for creating update PRs.",
+      "title": "alphagov/govuk_publishing_components",
+      "url": "https://github.com/alphagov/govuk_publishing_components",
+      "description": "A gem to document and distribute frontend components for GOV.UK applications",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "5,932",
-      "forks": "1,658",
-      "addStars": "19",
+      "stars": "97",
+      "forks": "32",
+      "addStars": "0",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/1144873?s=40&v=4",
-          "name": "greysteil",
-          "url": "https://github.com/greysteil"
+          "avatar": "https://avatars.githubusercontent.com/u/861310?s=40&v=4",
+          "name": "andysellick",
+          "url": "https://github.com/andysellick"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/20165?s=40&v=4",
-          "name": "feelepxyz",
-          "url": "https://github.com/feelepxyz"
+          "avatar": "https://avatars.githubusercontent.com/u/788096?s=40&v=4",
+          "name": "alex-ju",
+          "url": "https://github.com/alex-ju"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/1358764?s=40&v=4",
-          "name": "JamieMagee",
-          "url": "https://github.com/JamieMagee"
+          "avatar": "https://avatars.githubusercontent.com/u/8880610?s=40&v=4",
+          "name": "AshGDS",
+          "url": "https://github.com/AshGDS"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/749864?s=40&v=4",
-          "name": "jurre",
-          "url": "https://github.com/jurre"
+          "avatar": "https://avatars.githubusercontent.com/u/28779939?s=40&v=4",
+          "name": "MartinJJones",
+          "url": "https://github.com/MartinJJones"
         }
       ]
     }

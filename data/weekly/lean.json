@@ -2,7 +2,7 @@
   "title": "GitHub Lean Languages Weekly Trending",
   "description": "Weekly Trending of Lean Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Wed, 30 Dec 2026 07:10:10 GMT",
+  "pubDate": "Wed, 30 Dec 2026 13:07:17 GMT",
   "items": [
     {
       "title": "leanprover-community/mathlib4",
@@ -10,8 +10,8 @@
       "description": "The math library of Lean 4",
       "language": "Lean",
       "languageColor": "#3d6ac9",
-      "stars": "4,948",
-      "forks": "2,156",
+      "stars": "4,949",
+      "forks": "2,155",
       "addStars": "46",
       "contributors": [
         {
@@ -47,7 +47,7 @@
       "description": "A frontier formalization of all of theoretical computer science built atop CSLib.",
       "language": "Lean",
       "languageColor": "#3d6ac9",
-      "stars": "120",
+      "stars": "121",
       "forks": "97",
       "addStars": "17",
       "contributors": [
@@ -84,7 +84,7 @@
       "description": "Lean 3's obsolete mathematical components library: please use mathlib4",
       "language": "Lean",
       "languageColor": "#3d6ac9",
-      "stars": "1,666",
+      "stars": "1,665",
       "forks": "293",
       "addStars": "0",
       "contributors": [
@@ -112,38 +112,6 @@
           "avatar": "https://avatars.githubusercontent.com/u/5636705?s=40&v=4",
           "name": "jcommelin",
           "url": "https://github.com/jcommelin"
-        }
-      ]
-    },
-    {
-      "title": "leanprover/verso",
-      "url": "https://github.com/leanprover/verso",
-      "description": "Lean documentation authoring tool",
-      "language": "Lean",
-      "languageColor": "#3d6ac9",
-      "stars": "447",
-      "forks": "137",
-      "addStars": "8",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/115330?s=40&v=4",
-          "name": "david-christiansen",
-          "url": "https://github.com/david-christiansen"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/442315?s=40&v=4",
-          "name": "robsimmons",
-          "url": "https://github.com/robsimmons"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/477956?s=40&v=4",
-          "name": "kim-em",
-          "url": "https://github.com/kim-em"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/2920383?s=40&v=4",
-          "name": "jakobvase",
-          "url": "https://github.com/jakobvase"
         }
       ]
     },
@@ -181,6 +149,75 @@
           "avatar": "https://avatars.githubusercontent.com/u/614704?s=40&v=4",
           "name": "lizthegrey",
           "url": "https://github.com/lizthegrey"
+        }
+      ]
+    },
+    {
+      "title": "leanprover/verso",
+      "url": "https://github.com/leanprover/verso",
+      "description": "Lean documentation authoring tool",
+      "language": "Lean",
+      "languageColor": "#3d6ac9",
+      "stars": "447",
+      "forks": "137",
+      "addStars": "8",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/115330?s=40&v=4",
+          "name": "david-christiansen",
+          "url": "https://github.com/david-christiansen"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/442315?s=40&v=4",
+          "name": "robsimmons",
+          "url": "https://github.com/robsimmons"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/477956?s=40&v=4",
+          "name": "kim-em",
+          "url": "https://github.com/kim-em"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/2920383?s=40&v=4",
+          "name": "jakobvase",
+          "url": "https://github.com/jakobvase"
+        }
+      ]
+    },
+    {
+      "title": "leanprover/lean4",
+      "url": "https://github.com/leanprover/lean4",
+      "description": "Lean 4 programming language and theorem prover",
+      "language": "Lean",
+      "languageColor": "#3d6ac9",
+      "stars": "11,303",
+      "forks": "1,259",
+      "addStars": "139",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/2778936?s=40&v=4",
+          "name": "leodemoura",
+          "url": "https://github.com/leodemoura"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/109126?s=40&v=4",
+          "name": "Kha",
+          "url": "https://github.com/Kha"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/477956?s=40&v=4",
+          "name": "kim-em",
+          "url": "https://github.com/kim-em"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/9020483?s=40&v=4",
+          "name": "tydeu",
+          "url": "https://github.com/tydeu"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
         }
       ]
     },
@@ -254,6 +291,38 @@
       ]
     },
     {
+      "title": "LeanPool/lean-pool",
+      "url": "https://github.com/LeanPool/lean-pool",
+      "description": "",
+      "language": "Lean",
+      "languageColor": "#3d6ac9",
+      "stars": "166",
+      "forks": "62",
+      "addStars": "2",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/17322558?s=40&v=4",
+          "name": "Vilin97",
+          "url": "https://github.com/Vilin97"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/6161385?s=40&v=4",
+          "name": "mycaule",
+          "url": "https://github.com/mycaule"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/217084312?s=40&v=4",
+          "name": "malahydeal",
+          "url": "https://github.com/malahydeal"
+        }
+      ]
+    },
+    {
       "title": "leanprover/lean-kernel-arena",
       "url": "https://github.com/leanprover/lean-kernel-arena",
       "description": "",
@@ -287,191 +356,6 @@
           "avatar": "https://avatars.githubusercontent.com/u/27491?s=40&v=4",
           "name": "alexy",
           "url": "https://github.com/alexy"
-        }
-      ]
-    },
-    {
-      "title": "Th0rgal/orb",
-      "url": "https://github.com/Th0rgal/orb",
-      "description": "All your AI providers, machines, and agent harnesses in one place. Free & native",
-      "language": "Lean",
-      "languageColor": "#3d6ac9",
-      "stars": "741",
-      "forks": "74",
-      "addStars": "2",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/41830259?s=40&v=4",
-          "name": "Th0rgal",
-          "url": "https://github.com/Th0rgal"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/6303520?s=40&v=4",
-          "name": "adrienlacombe",
-          "url": "https://github.com/adrienlacombe"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/241987901?s=40&v=4",
-          "name": "garvrao80",
-          "url": "https://github.com/garvrao80"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/29175356?s=40&v=4",
-          "name": "KultureElectric",
-          "url": "https://github.com/KultureElectric"
-        }
-      ]
-    },
-    {
-      "title": "AeneasVerif/kraken",
-      "url": "https://github.com/AeneasVerif/kraken",
-      "description": "assembly-level instruction-set semantics in Lean",
-      "language": "Lean",
-      "languageColor": "#3d6ac9",
-      "stars": "220",
-      "forks": "40",
-      "addStars": "36",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/214707?s=40&v=4",
-          "name": "protz",
-          "url": "https://github.com/protz"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/8932755?s=40&v=4",
-          "name": "zrlk",
-          "url": "https://github.com/zrlk"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/4044200?s=40&v=4",
-          "name": "aferr",
-          "url": "https://github.com/aferr"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/918403?s=40&v=4",
-          "name": "andres-erbsen",
-          "url": "https://github.com/andres-erbsen"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/10120821?s=40&v=4",
-          "name": "ctiller",
-          "url": "https://github.com/ctiller"
-        }
-      ]
-    },
-    {
-      "title": "leanprover-community/physlib",
-      "url": "https://github.com/leanprover-community/physlib",
-      "description": "A project to digitalise results from physics into Lean.",
-      "language": "Lean",
-      "languageColor": "#3d6ac9",
-      "stars": "1,005",
-      "forks": "310",
-      "addStars": "11",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/72603918?s=40&v=4",
-          "name": "jstoobysmith",
-          "url": "https://github.com/jstoobysmith"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/568733?s=40&v=4",
-          "name": "Timeroot",
-          "url": "https://github.com/Timeroot"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/46996788?s=40&v=4",
-          "name": "zhikaip",
-          "url": "https://github.com/zhikaip"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/38562595?s=40&v=4",
-          "name": "pitmonticone",
-          "url": "https://github.com/pitmonticone"
-        }
-      ]
-    },
-    {
-      "title": "mit-pdos/perennial",
-      "url": "https://github.com/mit-pdos/perennial",
-      "description": "Verifying concurrent storage and distributed systems",
-      "language": "Lean",
-      "languageColor": "#3d6ac9",
-      "stars": "290",
-      "forks": "60",
-      "addStars": "2",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/10575923?s=40&v=4",
-          "name": "upamanyus",
-          "url": "https://github.com/upamanyus"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/828308?s=40&v=4",
-          "name": "zeldovich",
-          "url": "https://github.com/zeldovich"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1111495?s=40&v=4",
-          "name": "kaashoek",
-          "url": "https://github.com/kaashoek"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/329801667?s=40&v=4",
-          "name": "upamanyus-agent",
-          "url": "https://github.com/upamanyus-agent"
-        }
-      ]
-    },
-    {
-      "title": "leanprover/lean4",
-      "url": "https://github.com/leanprover/lean4",
-      "description": "Lean 4 programming language and theorem prover",
-      "language": "Lean",
-      "languageColor": "#3d6ac9",
-      "stars": "11,296",
-      "forks": "1,256",
-      "addStars": "139",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/2778936?s=40&v=4",
-          "name": "leodemoura",
-          "url": "https://github.com/leodemoura"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/109126?s=40&v=4",
-          "name": "Kha",
-          "url": "https://github.com/Kha"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/477956?s=40&v=4",
-          "name": "kim-em",
-          "url": "https://github.com/kim-em"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/9020483?s=40&v=4",
-          "name": "tydeu",
-          "url": "https://github.com/tydeu"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
         }
       ]
     }

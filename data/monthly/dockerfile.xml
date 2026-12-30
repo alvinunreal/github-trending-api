@@ -3,7 +3,7 @@
     <title>GitHub Dockerfile Languages Monthly Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Monthly Trending of Dockerfile Languages in GitHub</description>
-    <pubDate>Wed, 30 Dec 2026 07:10:10 GMT</pubDate>
+    <pubDate>Wed, 30 Dec 2026 13:07:17 GMT</pubDate>
     <item>
       <title>vulhub/vulhub</title>
       <link>https://github.com/vulhub/vulhub</link>
@@ -11,8 +11,8 @@
       <guid>https://github.com/vulhub/vulhub</guid>
       <language>Dockerfile</language>
       <languageColor>#384d54</languageColor>
-      <stars>21,718</stars>
-      <forks>4,840</forks>
+      <stars>21,720</stars>
+      <forks>4,842</forks>
       <addStars>204</addStars>
       <contributors>
         <contributor>
@@ -43,40 +43,35 @@
       </contributors>
     </item>
     <item>
-      <title>anthropics/oss-scanner</title>
-      <link>https://github.com/anthropics/oss-scanner</link>
+      <title>kubernetes-sigs/contributor-playground</title>
+      <link>https://github.com/kubernetes-sigs/contributor-playground</link>
       <description/>
-      <guid>https://github.com/anthropics/oss-scanner</guid>
+      <guid>https://github.com/kubernetes-sigs/contributor-playground</guid>
       <language>Dockerfile</language>
       <languageColor>#384d54</languageColor>
-      <stars>2,203</stars>
-      <forks>1,468</forks>
-      <addStars>332</addStars>
+      <stars>301</stars>
+      <forks>2,222</forks>
+      <addStars>3</addStars>
       <contributors>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/1365454?s=40&amp;v=4</avatar>
-          <name>sb-</name>
-          <url>https://github.com/sb-</url>
+          <avatar>https://avatars.githubusercontent.com/u/20407524?s=40&amp;v=4</avatar>
+          <name>k8s-ci-robot</name>
+          <url>https://github.com/k8s-ci-robot</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
-          <name>claude</name>
-          <url>https://github.com/claude</url>
+          <avatar>https://avatars.githubusercontent.com/u/748740?s=40&amp;v=4</avatar>
+          <name>atoato88</name>
+          <url>https://github.com/atoato88</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/264015705?s=40&amp;v=4</avatar>
-          <name>srxzr-ant</name>
-          <url>https://github.com/srxzr-ant</url>
+          <avatar>https://avatars.githubusercontent.com/u/12838129?s=40&amp;v=4</avatar>
+          <name>shu-mutou</name>
+          <url>https://github.com/shu-mutou</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/1269300?s=40&amp;v=4</avatar>
-          <name>carlini</name>
-          <url>https://github.com/carlini</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/5110813?s=40&amp;v=4</avatar>
-          <name>UlisesGascon</name>
-          <url>https://github.com/UlisesGascon</url>
+          <avatar>https://avatars.githubusercontent.com/u/92832323?s=40&amp;v=4</avatar>
+          <name>ziyi-xie</name>
+          <url>https://github.com/ziyi-xie</url>
         </contributor>
       </contributors>
     </item>
@@ -87,7 +82,7 @@
       <guid>https://github.com/mikeroyal/Self-Hosting-Guide</guid>
       <language>Dockerfile</language>
       <languageColor>#384d54</languageColor>
-      <stars>23,923</stars>
+      <stars>23,925</stars>
       <forks>1,185</forks>
       <addStars>265</addStars>
       <contributors>
@@ -115,6 +110,44 @@
           <avatar>https://avatars.githubusercontent.com/u/2357342?s=40&amp;v=4</avatar>
           <name>dmayboroda</name>
           <url>https://github.com/dmayboroda</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>anthropics/oss-scanner</title>
+      <link>https://github.com/anthropics/oss-scanner</link>
+      <description/>
+      <guid>https://github.com/anthropics/oss-scanner</guid>
+      <language>Dockerfile</language>
+      <languageColor>#384d54</languageColor>
+      <stars>2,203</stars>
+      <forks>1,469</forks>
+      <addStars>332</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/1365454?s=40&amp;v=4</avatar>
+          <name>sb-</name>
+          <url>https://github.com/sb-</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
+          <name>claude</name>
+          <url>https://github.com/claude</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/264015705?s=40&amp;v=4</avatar>
+          <name>srxzr-ant</name>
+          <url>https://github.com/srxzr-ant</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/1269300?s=40&amp;v=4</avatar>
+          <name>carlini</name>
+          <url>https://github.com/carlini</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/5110813?s=40&amp;v=4</avatar>
+          <name>UlisesGascon</name>
+          <url>https://github.com/UlisesGascon</url>
         </contributor>
       </contributors>
     </item>
@@ -157,75 +190,14 @@
       </contributors>
     </item>
     <item>
-      <title>kubernetes-sigs/contributor-playground</title>
-      <link>https://github.com/kubernetes-sigs/contributor-playground</link>
-      <description/>
-      <guid>https://github.com/kubernetes-sigs/contributor-playground</guid>
-      <language>Dockerfile</language>
-      <languageColor>#384d54</languageColor>
-      <stars>301</stars>
-      <forks>2,222</forks>
-      <addStars>3</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/20407524?s=40&amp;v=4</avatar>
-          <name>k8s-ci-robot</name>
-          <url>https://github.com/k8s-ci-robot</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/748740?s=40&amp;v=4</avatar>
-          <name>atoato88</name>
-          <url>https://github.com/atoato88</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/12838129?s=40&amp;v=4</avatar>
-          <name>shu-mutou</name>
-          <url>https://github.com/shu-mutou</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/92832323?s=40&amp;v=4</avatar>
-          <name>ziyi-xie</name>
-          <url>https://github.com/ziyi-xie</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
-      <title>render-examples/mysql</title>
-      <link>https://github.com/render-examples/mysql</link>
-      <description>MySQL 8.0 and 5.7 on Render</description>
-      <guid>https://github.com/render-examples/mysql</guid>
-      <language>Dockerfile</language>
-      <languageColor>#384d54</languageColor>
-      <stars>46</stars>
-      <forks>1,251</forks>
-      <addStars>0</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/59905?s=40&amp;v=4</avatar>
-          <name>anurag</name>
-          <url>https://github.com/anurag</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/106683122?s=40&amp;v=4</avatar>
-          <name>zach-render</name>
-          <url>https://github.com/zach-render</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/66637250?s=40&amp;v=4</avatar>
-          <name>davidmauskop</name>
-          <url>https://github.com/davidmauskop</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
       <title>autowarefoundation/autoware</title>
       <link>https://github.com/autowarefoundation/autoware</link>
       <description>Autoware - the world's leading open-source software project for autonomous driving</description>
       <guid>https://github.com/autowarefoundation/autoware</guid>
       <language>Dockerfile</language>
       <languageColor>#384d54</languageColor>
-      <stars>12,365</stars>
-      <forks>3,755</forks>
+      <stars>12,368</stars>
+      <forks>3,756</forks>
       <addStars>99</addStars>
       <contributors>
         <contributor>
@@ -246,30 +218,30 @@
       </contributors>
     </item>
     <item>
-      <title>jaywcjlove/reference</title>
-      <link>https://github.com/jaywcjlove/reference</link>
-      <description>面向开发者的技术速查清单（Cheat Sheets）集合，整理常见技术、工具与开发流程，帮助快速查阅关键信息，提高开发效率。</description>
-      <guid>https://github.com/jaywcjlove/reference</guid>
+      <title>render-examples/mysql</title>
+      <link>https://github.com/render-examples/mysql</link>
+      <description>MySQL 8.0 and 5.7 on Render</description>
+      <guid>https://github.com/render-examples/mysql</guid>
       <language>Dockerfile</language>
       <languageColor>#384d54</languageColor>
-      <stars>15,249</stars>
-      <forks>2,214</forks>
-      <addStars>42</addStars>
+      <stars>46</stars>
+      <forks>1,252</forks>
+      <addStars>0</addStars>
       <contributors>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/1680273?s=40&amp;v=4</avatar>
-          <name>jaywcjlove</name>
-          <url>https://github.com/jaywcjlove</url>
+          <avatar>https://avatars.githubusercontent.com/u/59905?s=40&amp;v=4</avatar>
+          <name>anurag</name>
+          <url>https://github.com/anurag</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/82551626?s=40&amp;v=4</avatar>
-          <name>fwqaaq</name>
-          <url>https://github.com/fwqaaq</url>
+          <avatar>https://avatars.githubusercontent.com/u/106683122?s=40&amp;v=4</avatar>
+          <name>zach-render</name>
+          <url>https://github.com/zach-render</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
-          <name>claude</name>
-          <url>https://github.com/claude</url>
+          <avatar>https://avatars.githubusercontent.com/u/66637250?s=40&amp;v=4</avatar>
+          <name>davidmauskop</name>
+          <url>https://github.com/davidmauskop</url>
         </contributor>
       </contributors>
     </item>
@@ -314,7 +286,7 @@
       <language>Dockerfile</language>
       <languageColor>#384d54</languageColor>
       <stars>30</stars>
-      <forks>4,212</forks>
+      <forks>4,214</forks>
       <addStars>1</addStars>
       <contributors>
         <contributor>
@@ -325,129 +297,30 @@
       </contributors>
     </item>
     <item>
-      <title>laradock/laradock</title>
-      <link>https://github.com/laradock/laradock</link>
-      <description>Full PHP development environment for Docker. Run Laravel, Symfony, CodeIgniter, Phalcon, WordPress, Drupal, Magento, Moodle, or any PHP project with 70+ pre-configured services: Nginx, Apache, PHP-FPM, MySQL, PostgreSQL, MongoDB, Redis, Elasticsearch &amp; more.</description>
-      <guid>https://github.com/laradock/laradock</guid>
+      <title>jaywcjlove/reference</title>
+      <link>https://github.com/jaywcjlove/reference</link>
+      <description>面向开发者的技术速查清单（Cheat Sheets）集合，整理常见技术、工具与开发流程，帮助快速查阅关键信息，提高开发效率。</description>
+      <guid>https://github.com/jaywcjlove/reference</guid>
       <language>Dockerfile</language>
       <languageColor>#384d54</languageColor>
-      <stars>12,668</stars>
-      <forks>4,277</forks>
-      <addStars>10</addStars>
+      <stars>15,248</stars>
+      <forks>2,214</forks>
+      <addStars>42</addStars>
       <contributors>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/1983984?s=40&amp;v=4</avatar>
-          <name>Mahmoudz</name>
-          <url>https://github.com/Mahmoudz</url>
+          <avatar>https://avatars.githubusercontent.com/u/1680273?s=40&amp;v=4</avatar>
+          <name>jaywcjlove</name>
+          <url>https://github.com/jaywcjlove</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/4023909?s=40&amp;v=4</avatar>
-          <name>bestlong</name>
-          <url>https://github.com/bestlong</url>
+          <avatar>https://avatars.githubusercontent.com/u/82551626?s=40&amp;v=4</avatar>
+          <name>fwqaaq</name>
+          <url>https://github.com/fwqaaq</url>
         </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/33116358?s=40&amp;v=4</avatar>
-          <name>traviscibot</name>
-          <url>https://github.com/traviscibot</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/756956?s=40&amp;v=4</avatar>
-          <name>winfried-van-loon</name>
-          <url>https://github.com/winfried-van-loon</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
-      <title>microsoft/mssql-docker</title>
-      <link>https://github.com/microsoft/mssql-docker</link>
-      <description>Official Microsoft repository for SQL Server in Docker resources</description>
-      <guid>https://github.com/microsoft/mssql-docker</guid>
-      <language>Dockerfile</language>
-      <languageColor>#384d54</languageColor>
-      <stars>1,893</stars>
-      <forks>765</forks>
-      <addStars>1</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/4452738?s=40&amp;v=4</avatar>
-          <name>jamesongithub</name>
-          <url>https://github.com/jamesongithub</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/14988070?s=40&amp;v=4</avatar>
-          <name>twright-msft</name>
-          <url>https://github.com/twright-msft</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/63835878?s=40&amp;v=4</avatar>
-          <name>amvin87-zz</name>
-          <url>https://github.com/amvin87-zz</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/885585?s=40&amp;v=4</avatar>
-          <name>LuisBosquez</name>
-          <url>https://github.com/LuisBosquez</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/7462604?s=40&amp;v=4</avatar>
-          <name>perrysk-msft</name>
-          <url>https://github.com/perrysk-msft</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
-      <title>datawhalechina/vibe-vibe</title>
-      <link>https://github.com/datawhalechina/vibe-vibe</link>
-      <description>AI for All: The First Systematic Vibe Coding Tutorial | From Zero to Full-Stack, Bring Your Ideas to Life | Live at: www.vibevibe.cn ；全民AI学习第一课，首个系统化 Vibe Coding 开源教程 | 零基础到全栈实战，让人人都能借助 AI 实现自己的想法与创意 | 在线地址：www.vibevibe.cn</description>
-      <guid>https://github.com/datawhalechina/vibe-vibe</guid>
-      <language>Dockerfile</language>
-      <languageColor>#384d54</languageColor>
-      <stars>6,352</stars>
-      <forks>508</forks>
-      <addStars>92</addStars>
-      <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
           <name>claude</name>
           <url>https://github.com/claude</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/228831800?s=40&amp;v=4</avatar>
-          <name>happy-otter</name>
-          <url>https://github.com/happy-otter</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/92302656?s=40&amp;v=4</avatar>
-          <name>Barca0412</name>
-          <url>https://github.com/Barca0412</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/2700910?s=40&amp;v=4</avatar>
-          <name>cnb</name>
-          <url>https://github.com/cnb</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
-      <title>TristanCage/CypherX</title>
-      <link>https://github.com/TristanCage/CypherX</link>
-      <description>CypherX Repository</description>
-      <guid>https://github.com/TristanCage/CypherX</guid>
-      <language>Dockerfile</language>
-      <languageColor>#384d54</languageColor>
-      <stars>299</stars>
-      <forks>818</forks>
-      <addStars>11</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/185170039?s=40&amp;v=4</avatar>
-          <name>Dark-Xploit</name>
-          <url>https://github.com/Dark-Xploit</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/236496610?s=40&amp;v=4</avatar>
-          <name>TristanCage</name>
-          <url>https://github.com/TristanCage</url>
         </contributor>
       </contributors>
     </item>
@@ -490,40 +363,162 @@
       </contributors>
     </item>
     <item>
-      <title>poulainpi/oryx-with-custom-qmk</title>
-      <link>https://github.com/poulainpi/oryx-with-custom-qmk</link>
-      <description>Enhance your Oryx layout with advanced QMK features like Achordion, while retaining the ability to edit it via Oryx, then build it seamlessly with GitHub Actions</description>
-      <guid>https://github.com/poulainpi/oryx-with-custom-qmk</guid>
+      <title>laradock/laradock</title>
+      <link>https://github.com/laradock/laradock</link>
+      <description>Full PHP development environment for Docker. Run Laravel, Symfony, CodeIgniter, Phalcon, WordPress, Drupal, Magento, Moodle, or any PHP project with 70+ pre-configured services: Nginx, Apache, PHP-FPM, MySQL, PostgreSQL, MongoDB, Redis, Elasticsearch &amp; more.</description>
+      <guid>https://github.com/laradock/laradock</guid>
       <language>Dockerfile</language>
       <languageColor>#384d54</languageColor>
-      <stars>227</stars>
-      <forks>558</forks>
+      <stars>12,668</stars>
+      <forks>4,276</forks>
+      <addStars>10</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/1983984?s=40&amp;v=4</avatar>
+          <name>Mahmoudz</name>
+          <url>https://github.com/Mahmoudz</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/4023909?s=40&amp;v=4</avatar>
+          <name>bestlong</name>
+          <url>https://github.com/bestlong</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/33116358?s=40&amp;v=4</avatar>
+          <name>traviscibot</name>
+          <url>https://github.com/traviscibot</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/756956?s=40&amp;v=4</avatar>
+          <name>winfried-van-loon</name>
+          <url>https://github.com/winfried-van-loon</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>k8s-operatorhub/community-operators</title>
+      <link>https://github.com/k8s-operatorhub/community-operators</link>
+      <description>The canonical source for Kubernetes Operators that are published on OperatorHub.io and part of the default catalog of the Operator Lifecycle Manager.</description>
+      <guid>https://github.com/k8s-operatorhub/community-operators</guid>
+      <language>Dockerfile</language>
+      <languageColor>#384d54</languageColor>
+      <stars>275</stars>
+      <forks>811</forks>
       <addStars>0</addStars>
       <contributors>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/28201009?s=40&amp;v=4</avatar>
-          <name>poulainpi</name>
-          <url>https://github.com/poulainpi</url>
+          <avatar>https://avatars.githubusercontent.com/u/82905295?s=40&amp;v=4</avatar>
+          <name>ack-bot</name>
+          <url>https://github.com/ack-bot</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/1190255?s=40&amp;v=4</avatar>
-          <name>radmen</name>
-          <url>https://github.com/radmen</url>
+          <avatar>https://avatars.githubusercontent.com/u/73172904?s=40&amp;v=4</avatar>
+          <name>mvalarh</name>
+          <url>https://github.com/mvalarh</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/661570?s=40&amp;v=4</avatar>
-          <name>blehrer</name>
-          <url>https://github.com/blehrer</url>
+          <avatar>https://avatars.githubusercontent.com/u/100235670?s=40&amp;v=4</avatar>
+          <name>quay-devel</name>
+          <url>https://github.com/quay-devel</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/1008043?s=40&amp;v=4</avatar>
-          <name>nivekmai</name>
-          <url>https://github.com/nivekmai</url>
+          <avatar>https://avatars.githubusercontent.com/u/44651360?s=40&amp;v=4</avatar>
+          <name>streamnativebot</name>
+          <url>https://github.com/streamnativebot</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>microsoft/mssql-docker</title>
+      <link>https://github.com/microsoft/mssql-docker</link>
+      <description>Official Microsoft repository for SQL Server in Docker resources</description>
+      <guid>https://github.com/microsoft/mssql-docker</guid>
+      <language>Dockerfile</language>
+      <languageColor>#384d54</languageColor>
+      <stars>1,893</stars>
+      <forks>765</forks>
+      <addStars>1</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/4452738?s=40&amp;v=4</avatar>
+          <name>jamesongithub</name>
+          <url>https://github.com/jamesongithub</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/1675958?s=40&amp;v=4</avatar>
-          <name>omus</name>
-          <url>https://github.com/omus</url>
+          <avatar>https://avatars.githubusercontent.com/u/14988070?s=40&amp;v=4</avatar>
+          <name>twright-msft</name>
+          <url>https://github.com/twright-msft</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/63835878?s=40&amp;v=4</avatar>
+          <name>amvin87-zz</name>
+          <url>https://github.com/amvin87-zz</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/885585?s=40&amp;v=4</avatar>
+          <name>LuisBosquez</name>
+          <url>https://github.com/LuisBosquez</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/7462604?s=40&amp;v=4</avatar>
+          <name>perrysk-msft</name>
+          <url>https://github.com/perrysk-msft</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>TristanCage/CypherX</title>
+      <link>https://github.com/TristanCage/CypherX</link>
+      <description>CypherX Repository</description>
+      <guid>https://github.com/TristanCage/CypherX</guid>
+      <language>Dockerfile</language>
+      <languageColor>#384d54</languageColor>
+      <stars>299</stars>
+      <forks>819</forks>
+      <addStars>11</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/185170039?s=40&amp;v=4</avatar>
+          <name>Dark-Xploit</name>
+          <url>https://github.com/Dark-Xploit</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/236496610?s=40&amp;v=4</avatar>
+          <name>TristanCage</name>
+          <url>https://github.com/TristanCage</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>datawhalechina/vibe-vibe</title>
+      <link>https://github.com/datawhalechina/vibe-vibe</link>
+      <description>AI for All: The First Systematic Vibe Coding Tutorial | From Zero to Full-Stack, Bring Your Ideas to Life | Live at: www.vibevibe.cn ；全民AI学习第一课，首个系统化 Vibe Coding 开源教程 | 零基础到全栈实战，让人人都能借助 AI 实现自己的想法与创意 | 在线地址：www.vibevibe.cn</description>
+      <guid>https://github.com/datawhalechina/vibe-vibe</guid>
+      <language>Dockerfile</language>
+      <languageColor>#384d54</languageColor>
+      <stars>6,353</stars>
+      <forks>508</forks>
+      <addStars>92</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
+          <name>claude</name>
+          <url>https://github.com/claude</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/228831800?s=40&amp;v=4</avatar>
+          <name>happy-otter</name>
+          <url>https://github.com/happy-otter</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/92302656?s=40&amp;v=4</avatar>
+          <name>Barca0412</name>
+          <url>https://github.com/Barca0412</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/2700910?s=40&amp;v=4</avatar>
+          <name>cnb</name>
+          <url>https://github.com/cnb</url>
         </contributor>
       </contributors>
     </item>
