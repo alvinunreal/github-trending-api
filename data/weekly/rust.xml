@@ -3,7 +3,7 @@
     <title>GitHub Rust Languages Weekly Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Weekly Trending of Rust Languages in GitHub</description>
-    <pubDate>Thu, 31 Dec 2026 07:10:13 GMT</pubDate>
+    <pubDate>Thu, 31 Dec 2026 13:06:54 GMT</pubDate>
     <item>
       <title>fastrepl/anarlog</title>
       <link>https://github.com/fastrepl/anarlog</link>
@@ -11,7 +11,7 @@
       <guid>https://github.com/fastrepl/anarlog</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>15,471</stars>
+      <stars>15,486</stars>
       <forks>1,124</forks>
       <addStars>1,867</addStars>
       <contributors>
@@ -44,7 +44,7 @@
       <guid>https://github.com/pydantic/monty</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>10,531</stars>
+      <stars>10,539</stars>
       <forks>635</forks>
       <addStars>881</addStars>
       <contributors>
@@ -82,8 +82,8 @@
       <guid>https://github.com/Ray-lea/Argus</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>45,772</stars>
-      <forks>1,451</forks>
+      <stars>46,169</stars>
+      <forks>1,463</forks>
       <addStars>11,076</addStars>
       <contributors>
         <contributor>
@@ -120,8 +120,8 @@
       <guid>https://github.com/qarmin/czkawka</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>36,897</stars>
-      <forks>1,346</forks>
+      <stars>36,917</stars>
+      <forks>1,347</forks>
       <addStars>391</addStars>
       <contributors>
         <contributor>
@@ -152,14 +152,90 @@
       </contributors>
     </item>
     <item>
+      <title>physicsdolphin/nv-uefi-unlocker</title>
+      <link>https://github.com/physicsdolphin/nv-uefi-unlocker</link>
+      <description>UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -&gt; FWSEC/WPR2 -&gt; signed Booter -&gt; general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 &amp; GTX 16 Series.</description>
+      <guid>https://github.com/physicsdolphin/nv-uefi-unlocker</guid>
+      <language>Rust</language>
+      <languageColor>#dea584</languageColor>
+      <stars>7,042</stars>
+      <forks>510</forks>
+      <addStars>1,864</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/93106514?s=40&amp;v=4</avatar>
+          <name>physicsdolphin</name>
+          <url>https://github.com/physicsdolphin</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
+          <name>claude</name>
+          <url>https://github.com/claude</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/35616917?s=40&amp;v=4</avatar>
+          <name>Catnip202X</name>
+          <url>https://github.com/Catnip202X</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/182636351?s=40&amp;v=4</avatar>
+          <name>steppergg</name>
+          <url>https://github.com/steppergg</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/185898027?s=40&amp;v=4</avatar>
+          <name>forgottenlab</name>
+          <url>https://github.com/forgottenlab</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>krakenfx/kraken-cli</title>
+      <link>https://github.com/krakenfx/kraken-cli</link>
+      <description>Trade crypto, tokenized stocks, forex and futures on Kraken from your terminal or your AI agent. Built-in MCP server for Claude, Codex and Cursor, JSON output, and paper trading on live prices.</description>
+      <guid>https://github.com/krakenfx/kraken-cli</guid>
+      <language>Rust</language>
+      <languageColor>#dea584</languageColor>
+      <stars>1,334</stars>
+      <forks>169</forks>
+      <addStars>168</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/154452313?s=40&amp;v=4</avatar>
+          <name>agent-smith-k</name>
+          <url>https://github.com/agent-smith-k</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/309752195?s=40&amp;v=4</avatar>
+          <name>MaxOxide</name>
+          <url>https://github.com/MaxOxide</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/83423188?s=40&amp;v=4</avatar>
+          <name>theghostmac</name>
+          <url>https://github.com/theghostmac</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/132492430?s=40&amp;v=4</avatar>
+          <name>jkosik-832gh8qwebc8</name>
+          <url>https://github.com/jkosik-832gh8qwebc8</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/348789428?s=40&amp;v=4</avatar>
+          <name>liveinkraken</name>
+          <url>https://github.com/liveinkraken</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
       <title>alphaXiv/OpenResearch</title>
       <link>https://github.com/alphaXiv/OpenResearch</link>
       <description>Turn your coding agents into research agents</description>
       <guid>https://github.com/alphaXiv/OpenResearch</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>9,758</stars>
-      <forks>724</forks>
+      <stars>9,803</stars>
+      <forks>726</forks>
       <addStars>641</addStars>
       <contributors>
         <contributor>
@@ -196,8 +272,8 @@
       <guid>https://github.com/nautechsystems/nautilus_trader</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>33,014</stars>
-      <forks>4,614</forks>
+      <stars>33,020</stars>
+      <forks>4,613</forks>
       <addStars>366</addStars>
       <contributors>
         <contributor>
@@ -224,115 +300,6 @@
           <avatar>https://avatars.githubusercontent.com/u/49148?s=40&amp;v=4</avatar>
           <name>davidsblom</name>
           <url>https://github.com/davidsblom</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
-      <title>opengeos/RustGIS</title>
-      <link>https://github.com/opengeos/RustGIS</link>
-      <description>A fast, free and open-source GIS in pure Rust.</description>
-      <guid>https://github.com/opengeos/RustGIS</guid>
-      <language>Rust</language>
-      <languageColor>#dea584</languageColor>
-      <stars>3,836</stars>
-      <forks>589</forks>
-      <addStars>279</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/5016453?s=40&amp;v=4</avatar>
-          <name>giswqs</name>
-          <url>https://github.com/giswqs</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/240104191?s=40&amp;v=4</avatar>
-          <name>Mavrick-F</name>
-          <url>https://github.com/Mavrick-F</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
-          <name>claude</name>
-          <url>https://github.com/claude</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/13458271?s=40&amp;v=4</avatar>
-          <name>jgregoriorincon</name>
-          <url>https://github.com/jgregoriorincon</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/262988855?s=40&amp;v=4</avatar>
-          <name>elpidioassinaturas</name>
-          <url>https://github.com/elpidioassinaturas</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
-      <title>thisnick/agent-wechat</title>
-      <link>https://github.com/thisnick/agent-wechat</link>
-      <description>Paused. Updates: thisnick.me/updates</description>
-      <guid>https://github.com/thisnick/agent-wechat</guid>
-      <language>HTML</language>
-      <languageColor>#e34c26</languageColor>
-      <stars>5,815</stars>
-      <forks>2,353</forks>
-      <addStars>5,147</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/11659178?s=40&amp;v=4</avatar>
-          <name>thisnick</name>
-          <url>https://github.com/thisnick</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
-          <name>claude</name>
-          <url>https://github.com/claude</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/229419000?s=40&amp;v=4</avatar>
-          <name>teest114514</name>
-          <url>https://github.com/teest114514</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/106290465?s=40&amp;v=4</avatar>
-          <name>muzi-xiaoren</name>
-          <url>https://github.com/muzi-xiaoren</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
-      <title>physicsdolphin/nv-uefi-unlocker</title>
-      <link>https://github.com/physicsdolphin/nv-uefi-unlocker</link>
-      <description>UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -&gt; FWSEC/WPR2 -&gt; signed Booter -&gt; general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 &amp; GTX 16 Series.</description>
-      <guid>https://github.com/physicsdolphin/nv-uefi-unlocker</guid>
-      <language>Rust</language>
-      <languageColor>#dea584</languageColor>
-      <stars>6,462</stars>
-      <forks>485</forks>
-      <addStars>1,864</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/93106514?s=40&amp;v=4</avatar>
-          <name>physicsdolphin</name>
-          <url>https://github.com/physicsdolphin</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
-          <name>claude</name>
-          <url>https://github.com/claude</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/35616917?s=40&amp;v=4</avatar>
-          <name>Catnip202X</name>
-          <url>https://github.com/Catnip202X</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/182636351?s=40&amp;v=4</avatar>
-          <name>steppergg</name>
-          <url>https://github.com/steppergg</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/185898027?s=40&amp;v=4</avatar>
-          <name>forgottenlab</name>
-          <url>https://github.com/forgottenlab</url>
         </contributor>
       </contributors>
     </item>

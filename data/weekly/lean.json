@@ -2,7 +2,7 @@
   "title": "GitHub Lean Languages Weekly Trending",
   "description": "Weekly Trending of Lean Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Thu, 31 Dec 2026 07:10:13 GMT",
+  "pubDate": "Thu, 31 Dec 2026 13:06:54 GMT",
   "items": [
     {
       "title": "leanprover-community/mathlib4",
@@ -10,8 +10,8 @@
       "description": "The math library of Lean 4",
       "language": "Lean",
       "languageColor": "#3d6ac9",
-      "stars": "4,960",
-      "forks": "2,159",
+      "stars": "4,963",
+      "forks": "2,161",
       "addStars": "56",
       "contributors": [
         {
@@ -38,6 +38,43 @@
           "avatar": "https://avatars.githubusercontent.com/u/37772949?s=40&v=4",
           "name": "joelriou",
           "url": "https://github.com/joelriou"
+        }
+      ]
+    },
+    {
+      "title": "leanprover/lean4",
+      "url": "https://github.com/leanprover/lean4",
+      "description": "Lean 4 programming language and theorem prover",
+      "language": "Lean",
+      "languageColor": "#3d6ac9",
+      "stars": "11,323",
+      "forks": "1,268",
+      "addStars": "145",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/2778936?s=40&v=4",
+          "name": "leodemoura",
+          "url": "https://github.com/leodemoura"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/109126?s=40&v=4",
+          "name": "Kha",
+          "url": "https://github.com/Kha"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/477956?s=40&v=4",
+          "name": "kim-em",
+          "url": "https://github.com/kim-em"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/9020483?s=40&v=4",
+          "name": "tydeu",
+          "url": "https://github.com/tydeu"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
         }
       ]
     },
@@ -185,43 +222,6 @@
       ]
     },
     {
-      "title": "leanprover/lean4",
-      "url": "https://github.com/leanprover/lean4",
-      "description": "Lean 4 programming language and theorem prover",
-      "language": "Lean",
-      "languageColor": "#3d6ac9",
-      "stars": "11,319",
-      "forks": "1,265",
-      "addStars": "145",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/2778936?s=40&v=4",
-          "name": "leodemoura",
-          "url": "https://github.com/leodemoura"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/109126?s=40&v=4",
-          "name": "Kha",
-          "url": "https://github.com/Kha"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/477956?s=40&v=4",
-          "name": "kim-em",
-          "url": "https://github.com/kim-em"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/9020483?s=40&v=4",
-          "name": "tydeu",
-          "url": "https://github.com/tydeu"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
-        }
-      ]
-    },
-    {
       "title": "MathePhysics/4D_Wilson_Loop_RG",
       "url": "https://github.com/MathePhysics/4D_Wilson_Loop_RG",
       "description": "Computing correlation functions of physical observables of 4D YM by extending Bałaban's method to the expectation of renormalised Wilson loops.",
@@ -291,46 +291,14 @@
       ]
     },
     {
-      "title": "LeanPool/lean-pool",
-      "url": "https://github.com/LeanPool/lean-pool",
-      "description": "",
+      "title": "leanprover/lean4export",
+      "url": "https://github.com/leanprover/lean4export",
+      "description": "Plain-text declaration export for Lean 4",
       "language": "Lean",
       "languageColor": "#3d6ac9",
-      "stars": "166",
-      "forks": "62",
+      "stars": "57",
+      "forks": "32",
       "addStars": "1",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/17322558?s=40&v=4",
-          "name": "Vilin97",
-          "url": "https://github.com/Vilin97"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/6161385?s=40&v=4",
-          "name": "mycaule",
-          "url": "https://github.com/mycaule"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/217084312?s=40&v=4",
-          "name": "malahydeal",
-          "url": "https://github.com/malahydeal"
-        }
-      ]
-    },
-    {
-      "title": "leanprover/lean-kernel-arena",
-      "url": "https://github.com/leanprover/lean-kernel-arena",
-      "description": "",
-      "language": "Lean",
-      "languageColor": "#3d6ac9",
-      "stars": "80",
-      "forks": "80",
-      "addStars": "4",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/148037?s=40&v=4",
@@ -338,24 +306,61 @@
           "url": "https://github.com/nomeata"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
+          "avatar": "https://avatars.githubusercontent.com/u/477956?s=40&v=4",
+          "name": "kim-em",
+          "url": "https://github.com/kim-em"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/939644?s=40&v=4",
-          "name": "jasisz",
-          "url": "https://github.com/jasisz"
+          "avatar": "https://avatars.githubusercontent.com/u/11077553?s=40&v=4",
+          "name": "Garmelon",
+          "url": "https://github.com/Garmelon"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/148660026?s=40&v=4",
-          "name": "intgrah",
-          "url": "https://github.com/intgrah"
+          "avatar": "https://avatars.githubusercontent.com/u/33270164?s=40&v=4",
+          "name": "hargoniX",
+          "url": "https://github.com/hargoniX"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/27491?s=40&v=4",
-          "name": "alexy",
-          "url": "https://github.com/alexy"
+          "avatar": "https://avatars.githubusercontent.com/u/46387933?s=40&v=4",
+          "name": "ammkrn",
+          "url": "https://github.com/ammkrn"
+        }
+      ]
+    },
+    {
+      "title": "eunomia-bpf/bpftime",
+      "url": "https://github.com/eunomia-bpf/bpftime",
+      "description": "Userspace eBPF runtime for Observability, Network, GPU & General Extensions Framework",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": "1,656",
+      "forks": "206",
+      "addStars": "8",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/34985212?s=40&v=4",
+          "name": "yunwei37",
+          "url": "https://github.com/yunwei37"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/8090425?s=40&v=4",
+          "name": "Littlefisher619",
+          "url": "https://github.com/Littlefisher619"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/9004058?s=40&v=4",
+          "name": "Officeyutong",
+          "url": "https://github.com/Officeyutong"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/17983607?s=40&v=4",
+          "name": "test22345",
+          "url": "https://github.com/test22345"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1285848?s=40&v=4",
+          "name": "fripSide",
+          "url": "https://github.com/fripSide"
         }
       ]
     }

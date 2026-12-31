@@ -2,45 +2,8 @@
   "title": "GitHub Bitbake Languages Monthly Trending",
   "description": "Monthly Trending of Bitbake Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Thu, 31 Dec 2026 07:10:13 GMT",
+  "pubDate": "Thu, 31 Dec 2026 13:06:54 GMT",
   "items": [
-    {
-      "title": "space-grade-linux/meta-sgl",
-      "url": "https://github.com/space-grade-linux/meta-sgl",
-      "description": "",
-      "language": "BitBake",
-      "languageColor": "#00bce4",
-      "stars": "114",
-      "forks": "31",
-      "addStars": "52",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/28444365?s=40&v=4",
-          "name": "robwoolley",
-          "url": "https://github.com/robwoolley"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/317648?s=40&v=4",
-          "name": "mrpollo",
-          "url": "https://github.com/mrpollo"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/119699?s=40&v=4",
-          "name": "balister",
-          "url": "https://github.com/balister"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/240630?s=40&v=4",
-          "name": "asimonov",
-          "url": "https://github.com/asimonov"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/58344653?s=40&v=4",
-          "name": "alenik22",
-          "url": "https://github.com/alenik22"
-        }
-      ]
-    },
     {
       "title": "openembedded/meta-openembedded",
       "url": "https://github.com/openembedded/meta-openembedded",
@@ -79,39 +42,39 @@
       ]
     },
     {
-      "title": "kraj/meta-clang",
-      "url": "https://github.com/kraj/meta-clang",
-      "description": "Clang C/C++ cross compiler and runtime for OpenEmbedded/Yocto Project",
+      "title": "space-grade-linux/meta-sgl",
+      "url": "https://github.com/space-grade-linux/meta-sgl",
+      "description": "",
       "language": "BitBake",
       "languageColor": "#00bce4",
-      "stars": "198",
-      "forks": "253",
-      "addStars": "0",
+      "stars": "114",
+      "forks": "31",
+      "addStars": "52",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/465279?s=40&v=4",
-          "name": "kraj",
-          "url": "https://github.com/kraj"
+          "avatar": "https://avatars.githubusercontent.com/u/28444365?s=40&v=4",
+          "name": "robwoolley",
+          "url": "https://github.com/robwoolley"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/1234642?s=40&v=4",
-          "name": "shr-project",
-          "url": "https://github.com/shr-project"
+          "avatar": "https://avatars.githubusercontent.com/u/317648?s=40&v=4",
+          "name": "mrpollo",
+          "url": "https://github.com/mrpollo"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/32394?s=40&v=4",
-          "name": "rossburton",
-          "url": "https://github.com/rossburton"
+          "avatar": "https://avatars.githubusercontent.com/u/119699?s=40&v=4",
+          "name": "balister",
+          "url": "https://github.com/balister"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/179131?s=40&v=4",
-          "name": "dankm",
-          "url": "https://github.com/dankm"
+          "avatar": "https://avatars.githubusercontent.com/u/240630?s=40&v=4",
+          "name": "asimonov",
+          "url": "https://github.com/asimonov"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/9674237?s=40&v=4",
-          "name": "Ecordonnier",
-          "url": "https://github.com/Ecordonnier"
+          "avatar": "https://avatars.githubusercontent.com/u/58344653?s=40&v=4",
+          "name": "alenik22",
+          "url": "https://github.com/alenik22"
         }
       ]
     },
@@ -122,7 +85,7 @@
       "language": "BitBake",
       "languageColor": "#00bce4",
       "stars": "184",
-      "forks": "423",
+      "forks": "424",
       "addStars": "4",
       "contributors": [
         {
@@ -149,6 +112,43 @@
           "avatar": "https://avatars.githubusercontent.com/u/4164703?s=40&v=4",
           "name": "quaresmajose",
           "url": "https://github.com/quaresmajose"
+        }
+      ]
+    },
+    {
+      "title": "openembedded/openembedded-core",
+      "url": "https://github.com/openembedded/openembedded-core",
+      "description": "The official Git repository is at https://git.openembedded.org/openembedded-core/.",
+      "language": "BitBake",
+      "languageColor": "#00bce4",
+      "stars": "476",
+      "forks": "596",
+      "addStars": "5",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1184070?s=40&v=4",
+          "name": "rpurdie",
+          "url": "https://github.com/rpurdie"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/32394?s=40&v=4",
+          "name": "rossburton",
+          "url": "https://github.com/rossburton"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1011938?s=40&v=4",
+          "name": "kanavin",
+          "url": "https://github.com/kanavin"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/465279?s=40&v=4",
+          "name": "kraj",
+          "url": "https://github.com/kraj"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/37888291?s=40&v=4",
+          "name": "wangmingyu84",
+          "url": "https://github.com/wangmingyu84"
         }
       ]
     },
@@ -186,6 +186,43 @@
           "avatar": "https://avatars.githubusercontent.com/u/526481?s=40&v=4",
           "name": "amboar",
           "url": "https://github.com/amboar"
+        }
+      ]
+    },
+    {
+      "title": "kraj/meta-clang",
+      "url": "https://github.com/kraj/meta-clang",
+      "description": "Clang C/C++ cross compiler and runtime for OpenEmbedded/Yocto Project",
+      "language": "BitBake",
+      "languageColor": "#00bce4",
+      "stars": "198",
+      "forks": "253",
+      "addStars": "0",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/465279?s=40&v=4",
+          "name": "kraj",
+          "url": "https://github.com/kraj"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1234642?s=40&v=4",
+          "name": "shr-project",
+          "url": "https://github.com/shr-project"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/32394?s=40&v=4",
+          "name": "rossburton",
+          "url": "https://github.com/rossburton"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/179131?s=40&v=4",
+          "name": "dankm",
+          "url": "https://github.com/dankm"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/9674237?s=40&v=4",
+          "name": "Ecordonnier",
+          "url": "https://github.com/Ecordonnier"
         }
       ]
     },

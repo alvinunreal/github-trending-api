@@ -2,7 +2,7 @@
   "title": "GitHub Elixir Languages Weekly Trending",
   "description": "Weekly Trending of Elixir Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Thu, 31 Dec 2026 07:10:13 GMT",
+  "pubDate": "Thu, 31 Dec 2026 13:06:54 GMT",
   "items": [
     {
       "title": "livebook-dev/livebook",
@@ -10,7 +10,7 @@
       "description": "Automate code & data workflows with interactive Elixir notebooks",
       "language": "Elixir",
       "languageColor": "#8847B9",
-      "stars": "6,147",
+      "stars": "6,148",
       "forks": "557",
       "addStars": "63",
       "contributors": [
@@ -47,8 +47,8 @@
       "description": "A self-hosted data logger for your Tesla 🚘 [main maintainer=@JakobLichterfeld]",
       "language": "Elixir",
       "languageColor": "#8847B9",
-      "stars": "9,474",
-      "forks": "1,070",
+      "stars": "9,476",
+      "forks": "1,072",
       "addStars": "36",
       "contributors": [
         {
@@ -70,6 +70,43 @@
           "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
           "name": "claude",
           "url": "https://github.com/claude"
+        }
+      ]
+    },
+    {
+      "title": "tuist/tuist",
+      "url": "https://github.com/tuist/tuist",
+      "description": "Tuist builds infrastructure for faster, more reliable build and test workflows across developers, CI, and coding agents. Shared cache, tests, and insights that sit alongside your existing CI.",
+      "language": "Elixir",
+      "languageColor": "#8847B9",
+      "stars": "5,900",
+      "forks": "793",
+      "addStars": "16",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/9371695?s=40&v=4",
+          "name": "fortmarek",
+          "url": "https://github.com/fortmarek"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/289058786?s=40&v=4",
+          "name": "ampagent",
+          "url": "https://github.com/ampagent"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/663605?s=40&v=4",
+          "name": "pepicrft",
+          "url": "https://github.com/pepicrft"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/961874?s=40&v=4",
+          "name": "esnunes",
+          "url": "https://github.com/esnunes"
         }
       ]
     },
@@ -111,39 +148,34 @@
       ]
     },
     {
-      "title": "tuist/tuist",
-      "url": "https://github.com/tuist/tuist",
-      "description": "Tuist builds infrastructure for faster, more reliable build and test workflows across developers, CI, and coding agents. Shared cache, tests, and insights that sit alongside your existing CI.",
+      "title": "phoenixframework/phoenix",
+      "url": "https://github.com/phoenixframework/phoenix",
+      "description": "Peace of mind from prototype to production",
       "language": "Elixir",
       "languageColor": "#8847B9",
-      "stars": "5,900",
-      "forks": "792",
-      "addStars": "16",
+      "stars": "23,246",
+      "forks": "3,153",
+      "addStars": "6",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/9371695?s=40&v=4",
-          "name": "fortmarek",
-          "url": "https://github.com/fortmarek"
+          "avatar": "https://avatars.githubusercontent.com/u/576796?s=40&v=4",
+          "name": "chrismccord",
+          "url": "https://github.com/chrismccord"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/289058786?s=40&v=4",
-          "name": "ampagent",
-          "url": "https://github.com/ampagent"
+          "avatar": "https://avatars.githubusercontent.com/u/9582?s=40&v=4",
+          "name": "josevalim",
+          "url": "https://github.com/josevalim"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/663605?s=40&v=4",
-          "name": "pepicrft",
-          "url": "https://github.com/pepicrft"
+          "avatar": "https://avatars.githubusercontent.com/u/359224?s=40&v=4",
+          "name": "lancehalvorsen",
+          "url": "https://github.com/lancehalvorsen"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/961874?s=40&v=4",
-          "name": "esnunes",
-          "url": "https://github.com/esnunes"
+          "avatar": "https://avatars.githubusercontent.com/u/4116351?s=40&v=4",
+          "name": "SteffenDE",
+          "url": "https://github.com/SteffenDE"
         }
       ]
     },
@@ -212,66 +244,39 @@
       ]
     },
     {
-      "title": "phoenixframework/phoenix",
-      "url": "https://github.com/phoenixframework/phoenix",
-      "description": "Peace of mind from prototype to production",
+      "title": "elixir-ecto/ecto",
+      "url": "https://github.com/elixir-ecto/ecto",
+      "description": "A toolkit for data mapping and language integrated query.",
       "language": "Elixir",
       "languageColor": "#8847B9",
-      "stars": "23,246",
-      "forks": "3,153",
-      "addStars": "6",
+      "stars": "6,517",
+      "forks": "1,497",
+      "addStars": "2",
       "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/576796?s=40&v=4",
-          "name": "chrismccord",
-          "url": "https://github.com/chrismccord"
-        },
         {
           "avatar": "https://avatars.githubusercontent.com/u/9582?s=40&v=4",
           "name": "josevalim",
           "url": "https://github.com/josevalim"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/359224?s=40&v=4",
-          "name": "lancehalvorsen",
-          "url": "https://github.com/lancehalvorsen"
+          "avatar": "https://avatars.githubusercontent.com/u/316890?s=40&v=4",
+          "name": "ericmj",
+          "url": "https://github.com/ericmj"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/4116351?s=40&v=4",
-          "name": "SteffenDE",
-          "url": "https://github.com/SteffenDE"
-        }
-      ]
-    },
-    {
-      "title": "plausible/analytics",
-      "url": "https://github.com/plausible/analytics",
-      "description": "Open source, privacy-first web analytics. Lightweight, cookie-free Google Analytics alternative. Self-hosted or cloud.",
-      "language": "Elixir",
-      "languageColor": "#8847B9",
-      "stars": "30,273",
-      "forks": "1,992",
-      "addStars": "68",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/3731516?s=40&v=4",
-          "name": "ukutaht",
-          "url": "https://github.com/ukutaht"
+          "avatar": "https://avatars.githubusercontent.com/u/477062?s=40&v=4",
+          "name": "michalmuskala",
+          "url": "https://github.com/michalmuskala"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/173738?s=40&v=4",
-          "name": "aerosol",
-          "url": "https://github.com/aerosol"
+          "avatar": "https://avatars.githubusercontent.com/u/7695024?s=40&v=4",
+          "name": "greg-rychlewski",
+          "url": "https://github.com/greg-rychlewski"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/588351?s=40&v=4",
-          "name": "zoldar",
-          "url": "https://github.com/zoldar"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/56999674?s=40&v=4",
-          "name": "RobertJoonas",
-          "url": "https://github.com/RobertJoonas"
+          "avatar": "https://avatars.githubusercontent.com/u/76071?s=40&v=4",
+          "name": "wojtekmach",
+          "url": "https://github.com/wojtekmach"
         }
       ]
     },
@@ -309,6 +314,102 @@
           "avatar": "https://avatars.githubusercontent.com/u/7374640?s=40&v=4",
           "name": "snewcomer",
           "url": "https://github.com/snewcomer"
+        }
+      ]
+    },
+    {
+      "title": "plausible/analytics",
+      "url": "https://github.com/plausible/analytics",
+      "description": "Open source, privacy-first web analytics. Lightweight, cookie-free Google Analytics alternative. Self-hosted or cloud.",
+      "language": "Elixir",
+      "languageColor": "#8847B9",
+      "stars": "30,276",
+      "forks": "1,993",
+      "addStars": "68",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/3731516?s=40&v=4",
+          "name": "ukutaht",
+          "url": "https://github.com/ukutaht"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/173738?s=40&v=4",
+          "name": "aerosol",
+          "url": "https://github.com/aerosol"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/588351?s=40&v=4",
+          "name": "zoldar",
+          "url": "https://github.com/zoldar"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/56999674?s=40&v=4",
+          "name": "RobertJoonas",
+          "url": "https://github.com/RobertJoonas"
+        }
+      ]
+    },
+    {
+      "title": "operately/operately",
+      "url": "https://github.com/operately/operately",
+      "description": "Open source company operating system that brings goals, projects, and KPIs together.",
+      "language": "Elixir",
+      "languageColor": "#8847B9",
+      "stars": "643",
+      "forks": "88",
+      "addStars": "4",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/80377510?s=40&v=4",
+          "name": "Rockyy174",
+          "url": "https://github.com/Rockyy174"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1779493?s=40&v=4",
+          "name": "shiroyasha",
+          "url": "https://github.com/shiroyasha"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/284899432?s=40&v=4",
+          "name": "mancinux",
+          "url": "https://github.com/mancinux"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/307978323?s=40&v=4",
+          "name": "superplaneagent",
+          "url": "https://github.com/superplaneagent"
+        }
+      ]
+    },
+    {
+      "title": "AFK-surf/Comma",
+      "url": "https://github.com/AFK-surf/Comma",
+      "description": "Best free & open source super agent. Always-on, proactive, sessionless. Browser, computer use, files, remote control. Compatible with ChatGPT/codex and claude code. Selfhost your open source alternative to Muse, Dots and Town. Built with Go/Elixir/Lean.",
+      "language": "Elixir",
+      "languageColor": "#8847B9",
+      "stars": "868",
+      "forks": "79",
+      "addStars": "15",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/584378?s=40&v=4",
+          "name": "pengx17",
+          "url": "https://github.com/pengx17"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/40333372?s=40&v=4",
+          "name": "zanwei",
+          "url": "https://github.com/zanwei"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/6104981?s=40&v=4",
+          "name": "losfair",
+          "url": "https://github.com/losfair"
         }
       ]
     },
@@ -415,70 +516,6 @@
           "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
           "name": "claude",
           "url": "https://github.com/claude"
-        }
-      ]
-    },
-    {
-      "title": "AFK-surf/Comma",
-      "url": "https://github.com/AFK-surf/Comma",
-      "description": "Best free & open source super agent. Always-on, proactive, sessionless. Browser, computer use, files, remote control. Compatible with ChatGPT/codex and claude code. Selfhost your open source alternative to Muse, Dots and Town. Built with Go/Elixir/Lean.",
-      "language": "Elixir",
-      "languageColor": "#8847B9",
-      "stars": "868",
-      "forks": "79",
-      "addStars": "15",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/584378?s=40&v=4",
-          "name": "pengx17",
-          "url": "https://github.com/pengx17"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/40333372?s=40&v=4",
-          "name": "zanwei",
-          "url": "https://github.com/zanwei"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/6104981?s=40&v=4",
-          "name": "losfair",
-          "url": "https://github.com/losfair"
-        }
-      ]
-    },
-    {
-      "title": "operately/operately",
-      "url": "https://github.com/operately/operately",
-      "description": "Open source company operating system that brings goals, projects, and KPIs together.",
-      "language": "Elixir",
-      "languageColor": "#8847B9",
-      "stars": "643",
-      "forks": "88",
-      "addStars": "4",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/80377510?s=40&v=4",
-          "name": "Rockyy174",
-          "url": "https://github.com/Rockyy174"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1779493?s=40&v=4",
-          "name": "shiroyasha",
-          "url": "https://github.com/shiroyasha"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/284899432?s=40&v=4",
-          "name": "mancinux",
-          "url": "https://github.com/mancinux"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/307978323?s=40&v=4",
-          "name": "superplaneagent",
-          "url": "https://github.com/superplaneagent"
         }
       ]
     }

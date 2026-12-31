@@ -2,7 +2,7 @@
   "title": "GitHub Nix Languages Weekly Trending",
   "description": "Weekly Trending of Nix Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Thu, 31 Dec 2026 07:10:13 GMT",
+  "pubDate": "Thu, 31 Dec 2026 13:06:54 GMT",
   "items": [
     {
       "title": "NixOS/nixpkgs",
@@ -10,8 +10,8 @@
       "description": "Nix Packages collection & NixOS",
       "language": "Nix",
       "languageColor": "#7e7eff",
-      "stars": "27,470",
-      "forks": "21,280",
+      "stars": "27,473",
+      "forks": "21,282",
       "addStars": "156",
       "contributors": [
         {
@@ -148,7 +148,7 @@
       "description": "Manage your macOS using Nix",
       "language": "Nix",
       "languageColor": "#7e7eff",
-      "stars": "6,185",
+      "stars": "6,186",
       "forks": "691",
       "addStars": "23",
       "contributors": [
@@ -181,7 +181,7 @@
       "language": "Nix",
       "languageColor": "#7e7eff",
       "stars": "2,456",
-      "forks": "385",
+      "forks": "387",
       "addStars": "31",
       "contributors": [
         {
@@ -198,6 +198,28 @@
           "avatar": "https://avatars.githubusercontent.com/u/67085791?s=40&v=4",
           "name": "mulatta",
           "url": "https://github.com/mulatta"
+        }
+      ]
+    },
+    {
+      "title": "Mic92/sops-nix",
+      "url": "https://github.com/Mic92/sops-nix",
+      "description": "Atomic secret provisioning for NixOS based on sops",
+      "language": "Nix",
+      "languageColor": "#7e7eff",
+      "stars": "3,375",
+      "forks": "252",
+      "addStars": "17",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/96200?s=40&v=4",
+          "name": "Mic92",
+          "url": "https://github.com/Mic92"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/4971975?s=40&v=4",
+          "name": "dasJ",
+          "url": "https://github.com/dasJ"
         }
       ]
     }
