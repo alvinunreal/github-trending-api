@@ -2,7 +2,7 @@
   "title": "GitHub Llvm Languages Monthly Trending",
   "description": "Monthly Trending of Llvm Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Fri, 01 Jan 2027 07:10:26 GMT",
+  "pubDate": "Fri, 01 Jan 2027 13:06:54 GMT",
   "items": [
     {
       "title": "llvm/llvm-project",
@@ -10,8 +10,8 @@
       "description": "The LLVM Project is a collection of modular and reusable compiler and toolchain technologies.",
       "language": "LLVM",
       "languageColor": "#185619",
-      "stars": "42,052",
-      "forks": "20,546",
+      "stars": "42,055",
+      "forks": "20,553",
       "addStars": "482",
       "contributors": [
         {
@@ -112,6 +112,43 @@
           "avatar": "https://avatars.githubusercontent.com/u/138339?s=40&v=4",
           "name": "arsenm",
           "url": "https://github.com/arsenm"
+        }
+      ]
+    },
+    {
+      "title": "EnzymeAD/Enzyme",
+      "url": "https://github.com/EnzymeAD/Enzyme",
+      "description": "High-performance automatic differentiation of LLVM and MLIR.",
+      "language": "LLVM",
+      "languageColor": "#185619",
+      "stars": "1,754",
+      "forks": "215",
+      "addStars": "16",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1260124?s=40&v=4",
+          "name": "wsmoses",
+          "url": "https://github.com/wsmoses"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/7985149?s=40&v=4",
+          "name": "tgymnich",
+          "url": "https://github.com/tgymnich"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/145258?s=40&v=4",
+          "name": "vchuravy",
+          "url": "https://github.com/vchuravy"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/25483084?s=40&v=4",
+          "name": "ZuseZ4",
+          "url": "https://github.com/ZuseZ4"
         }
       ]
     }

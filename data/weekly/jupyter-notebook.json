@@ -2,15 +2,47 @@
   "title": "GitHub Jupyter-notebook Languages Weekly Trending",
   "description": "Weekly Trending of Jupyter-notebook Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Fri, 01 Jan 2027 07:10:26 GMT",
+  "pubDate": "Fri, 01 Jan 2027 13:06:54 GMT",
   "items": [
+    {
+      "title": "microsoft/ML-For-Beginners",
+      "url": "https://github.com/microsoft/ML-For-Beginners",
+      "description": "12 weeks, 26 lessons, 52 quizzes, classic Machine Learning for all",
+      "language": "Jupyter Notebook",
+      "languageColor": "#DA5B0B",
+      "stars": "93,156",
+      "forks": "23,180",
+      "addStars": "199",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1450004?s=40&v=4",
+          "name": "jlooper",
+          "url": "https://github.com/jlooper"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/99078115?s=40&v=4",
+          "name": "skytin1004",
+          "url": "https://github.com/skytin1004"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/2511341?s=40&v=4",
+          "name": "leestott",
+          "url": "https://github.com/leestott"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/3022824?s=40&v=4",
+          "name": "hereje",
+          "url": "https://github.com/hereje"
+        }
+      ]
+    },
     {
       "title": "GoogleCloudPlatform/python-docs-samples",
       "url": "https://github.com/GoogleCloudPlatform/python-docs-samples",
       "description": "Code samples used on cloud.google.com",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "8,178",
+      "stars": "8,180",
       "forks": "6,744",
       "addStars": "2",
       "contributors": [
@@ -32,13 +64,45 @@
       ]
     },
     {
+      "title": "NVIDIA-NeMo/Nemotron",
+      "url": "https://github.com/NVIDIA-NeMo/Nemotron",
+      "description": "Developer Asset Hub for NVIDIA Nemotron — A one-stop resource for training recipes, usage cookbooks, datasets, and full end-to-end reference examples to build with Nemotron models",
+      "language": "Jupyter Notebook",
+      "languageColor": "#DA5B0B",
+      "stars": "2,940",
+      "forks": "610",
+      "addStars": "163",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/161380339?s=40&v=4",
+          "name": "chrisalexiuk-nvidia",
+          "url": "https://github.com/chrisalexiuk-nvidia"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/3015785?s=40&v=4",
+          "name": "marcromeyn",
+          "url": "https://github.com/marcromeyn"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/67914344?s=40&v=4",
+          "name": "anushapant",
+          "url": "https://github.com/anushapant"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1216955?s=40&v=4",
+          "name": "oliverholworthy",
+          "url": "https://github.com/oliverholworthy"
+        }
+      ]
+    },
+    {
       "title": "shap/shap",
       "url": "https://github.com/shap/shap",
       "description": "A game theoretic approach to explain the output of any machine learning model.",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
       "stars": "25,970",
-      "forks": "3,888",
+      "forks": "3,889",
       "addStars": "26",
       "contributors": [
         {
@@ -60,43 +124,6 @@
           "avatar": "https://avatars.githubusercontent.com/u/17132636?s=40&v=4",
           "name": "ryserrao",
           "url": "https://github.com/ryserrao"
-        }
-      ]
-    },
-    {
-      "title": "NirDiamant/RAG_Techniques",
-      "url": "https://github.com/NirDiamant/RAG_Techniques",
-      "description": "This repository showcases various advanced techniques for Retrieval-Augmented Generation (RAG) systems. Each technique has a detailed notebook tutorial.",
-      "language": "Jupyter Notebook",
-      "languageColor": "#DA5B0B",
-      "stars": "30,954",
-      "forks": "3,765",
-      "addStars": "119",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/28316913?s=40&v=4",
-          "name": "NirDiamant",
-          "url": "https://github.com/NirDiamant"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/39863822?s=40&v=4",
-          "name": "tevfikcagridural",
-          "url": "https://github.com/tevfikcagridural"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/97222085?s=40&v=4",
-          "name": "lzytitan494",
-          "url": "https://github.com/lzytitan494"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/5808240?s=40&v=4",
-          "name": "Ori226",
-          "url": "https://github.com/Ori226"
         }
       ]
     },
@@ -133,12 +160,49 @@
       ]
     },
     {
+      "title": "NirDiamant/RAG_Techniques",
+      "url": "https://github.com/NirDiamant/RAG_Techniques",
+      "description": "This repository showcases various advanced techniques for Retrieval-Augmented Generation (RAG) systems. Each technique has a detailed notebook tutorial.",
+      "language": "Jupyter Notebook",
+      "languageColor": "#DA5B0B",
+      "stars": "30,960",
+      "forks": "3,766",
+      "addStars": "119",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/28316913?s=40&v=4",
+          "name": "NirDiamant",
+          "url": "https://github.com/NirDiamant"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/39863822?s=40&v=4",
+          "name": "tevfikcagridural",
+          "url": "https://github.com/tevfikcagridural"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/97222085?s=40&v=4",
+          "name": "lzytitan494",
+          "url": "https://github.com/lzytitan494"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/5808240?s=40&v=4",
+          "name": "Ori226",
+          "url": "https://github.com/Ori226"
+        }
+      ]
+    },
+    {
       "title": "jpmorganchase/python-training",
       "url": "https://github.com/jpmorganchase/python-training",
       "description": "Python training for business analysts and traders",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "14,835",
+      "stars": "14,838",
       "forks": "2,354",
       "addStars": "206",
       "contributors": [
@@ -170,8 +234,8 @@
       "description": "Repo to accompany my mastering LLM engineering course",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "8,426",
-      "forks": "8,079",
+      "stars": "8,427",
+      "forks": "8,080",
       "addStars": "79",
       "contributors": [
         {
@@ -197,45 +261,13 @@
       ]
     },
     {
-      "title": "microsoft/ML-For-Beginners",
-      "url": "https://github.com/microsoft/ML-For-Beginners",
-      "description": "12 weeks, 26 lessons, 52 quizzes, classic Machine Learning for all",
-      "language": "Jupyter Notebook",
-      "languageColor": "#DA5B0B",
-      "stars": "93,155",
-      "forks": "23,177",
-      "addStars": "199",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1450004?s=40&v=4",
-          "name": "jlooper",
-          "url": "https://github.com/jlooper"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/99078115?s=40&v=4",
-          "name": "skytin1004",
-          "url": "https://github.com/skytin1004"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/2511341?s=40&v=4",
-          "name": "leestott",
-          "url": "https://github.com/leestott"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/3022824?s=40&v=4",
-          "name": "hereje",
-          "url": "https://github.com/hereje"
-        }
-      ]
-    },
-    {
       "title": "rasbt/LLMs-from-scratch",
       "url": "https://github.com/rasbt/LLMs-from-scratch",
       "description": "Implement a ChatGPT-like LLM in PyTorch from scratch, step by step",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "110,865",
-      "forks": "17,157",
+      "stars": "110,875",
+      "forks": "17,162",
       "addStars": "422",
       "contributors": [
         {
@@ -266,12 +298,34 @@
       ]
     },
     {
+      "title": "karpathy/nn-zero-to-hero",
+      "url": "https://github.com/karpathy/nn-zero-to-hero",
+      "description": "Neural Networks: Zero to Hero",
+      "language": "Jupyter Notebook",
+      "languageColor": "#DA5B0B",
+      "stars": "26,929",
+      "forks": "3,890",
+      "addStars": "231",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/241138?s=40&v=4",
+          "name": "karpathy",
+          "url": "https://github.com/karpathy"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/216141?s=40&v=4",
+          "name": "edvenson",
+          "url": "https://github.com/edvenson"
+        }
+      ]
+    },
+    {
       "title": "hugo2046/QuantsPlaybook",
       "url": "https://github.com/hugo2046/QuantsPlaybook",
       "description": "量化研究-券商金工研报复现",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "7,170",
+      "stars": "7,171",
       "forks": "1,580",
       "addStars": "122",
       "contributors": [
@@ -288,14 +342,14 @@
       ]
     },
     {
-      "title": "karpathy/nn-zero-to-hero",
-      "url": "https://github.com/karpathy/nn-zero-to-hero",
-      "description": "Neural Networks: Zero to Hero",
+      "title": "karpathy/micrograd",
+      "url": "https://github.com/karpathy/micrograd",
+      "description": "A tiny scalar-valued autograd engine and a neural net library on top of it with PyTorch-like API",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "26,929",
-      "forks": "3,889",
-      "addStars": "231",
+      "stars": "19,645",
+      "forks": "3,135",
+      "addStars": "136",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/241138?s=40&v=4",
@@ -303,46 +357,9 @@
           "url": "https://github.com/karpathy"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/216141?s=40&v=4",
-          "name": "edvenson",
-          "url": "https://github.com/edvenson"
-        }
-      ]
-    },
-    {
-      "title": "DataExpert-io/data-engineer-handbook",
-      "url": "https://github.com/DataExpert-io/data-engineer-handbook",
-      "description": "This is a repo with links to everything you'd ever want to learn about data engineering",
-      "language": "Jupyter Notebook",
-      "languageColor": "#DA5B0B",
-      "stars": "45,715",
-      "forks": "9,534",
-      "addStars": "114",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/4583288?s=40&v=4",
-          "name": "EcZachly",
-          "url": "https://github.com/EcZachly"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/72290009?s=40&v=4",
-          "name": "ry-v1",
-          "url": "https://github.com/ry-v1"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/188408630?s=40&v=4",
-          "name": "isangwanrahul",
-          "url": "https://github.com/isangwanrahul"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/57084343?s=40&v=4",
-          "name": "evil-in",
-          "url": "https://github.com/evil-in"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/6037277?s=40&v=4",
-          "name": "damaradiprabowo",
-          "url": "https://github.com/damaradiprabowo"
+          "avatar": "https://avatars.githubusercontent.com/u/1837749?s=40&v=4",
+          "name": "bpesquet",
+          "url": "https://github.com/bpesquet"
         }
       ]
     },
@@ -352,8 +369,8 @@
       "description": "21 Lessons, Get Started Building with Generative AI",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "126,335",
-      "forks": "68,322",
+      "stars": "126,345",
+      "forks": "68,332",
       "addStars": "459",
       "contributors": [
         {
@@ -379,66 +396,12 @@
       ]
     },
     {
-      "title": "NVIDIA-NeMo/Nemotron",
-      "url": "https://github.com/NVIDIA-NeMo/Nemotron",
-      "description": "Developer Asset Hub for NVIDIA Nemotron — A one-stop resource for training recipes, usage cookbooks, datasets, and full end-to-end reference examples to build with Nemotron models",
-      "language": "Jupyter Notebook",
-      "languageColor": "#DA5B0B",
-      "stars": "2,935",
-      "forks": "609",
-      "addStars": "163",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/161380339?s=40&v=4",
-          "name": "chrisalexiuk-nvidia",
-          "url": "https://github.com/chrisalexiuk-nvidia"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/3015785?s=40&v=4",
-          "name": "marcromeyn",
-          "url": "https://github.com/marcromeyn"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/67914344?s=40&v=4",
-          "name": "anushapant",
-          "url": "https://github.com/anushapant"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1216955?s=40&v=4",
-          "name": "oliverholworthy",
-          "url": "https://github.com/oliverholworthy"
-        }
-      ]
-    },
-    {
-      "title": "karpathy/micrograd",
-      "url": "https://github.com/karpathy/micrograd",
-      "description": "A tiny scalar-valued autograd engine and a neural net library on top of it with PyTorch-like API",
-      "language": "Jupyter Notebook",
-      "languageColor": "#DA5B0B",
-      "stars": "19,647",
-      "forks": "3,134",
-      "addStars": "136",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/241138?s=40&v=4",
-          "name": "karpathy",
-          "url": "https://github.com/karpathy"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1837749?s=40&v=4",
-          "name": "bpesquet",
-          "url": "https://github.com/bpesquet"
-        }
-      ]
-    },
-    {
       "title": "google-gemini/cookbook",
       "url": "https://github.com/google-gemini/cookbook",
       "description": "Examples and guides for using the Gemini API",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "18,361",
+      "stars": "18,363",
       "forks": "2,892",
       "addStars": "60",
       "contributors": [
@@ -470,88 +433,14 @@
       ]
     },
     {
-      "title": "NirDiamant/GenAI_Agents",
-      "url": "https://github.com/NirDiamant/GenAI_Agents",
-      "description": "50+ tutorials and implementations for Generative AI Agent techniques, from basic conversational bots to complex multi-agent systems.",
+      "title": "ed-donner/undercover",
+      "url": "https://github.com/ed-donner/undercover",
+      "description": "",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "25,460",
-      "forks": "4,242",
-      "addStars": "81",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/28316913?s=40&v=4",
-          "name": "NirDiamant",
-          "url": "https://github.com/NirDiamant"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/178707668?s=40&v=4",
-          "name": "Avtr99",
-          "url": "https://github.com/Avtr99"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/70663775?s=40&v=4",
-          "name": "MichaelDeng03",
-          "url": "https://github.com/MichaelDeng03"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/7294670?s=40&v=4",
-          "name": "kgang",
-          "url": "https://github.com/kgang"
-        }
-      ]
-    },
-    {
-      "title": "mrdbourke/pytorch-deep-learning",
-      "url": "https://github.com/mrdbourke/pytorch-deep-learning",
-      "description": "Materials for the Learn PyTorch for Deep Learning: Zero to Mastery course.",
-      "language": "Jupyter Notebook",
-      "languageColor": "#DA5B0B",
-      "stars": "19,634",
-      "forks": "5,280",
-      "addStars": "42",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/16750345?s=40&v=4",
-          "name": "mrdbourke",
-          "url": "https://github.com/mrdbourke"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/92997306?s=40&v=4",
-          "name": "pritesh2000",
-          "url": "https://github.com/pritesh2000"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/36633619?s=40&v=4",
-          "name": "Alejandro-Casanova",
-          "url": "https://github.com/Alejandro-Casanova"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/44616784?s=40&v=4",
-          "name": "anakin87",
-          "url": "https://github.com/anakin87"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/59410571?s=40&v=4",
-          "name": "daspartho",
-          "url": "https://github.com/daspartho"
-        }
-      ]
-    },
-    {
-      "title": "ed-donner/agents",
-      "url": "https://github.com/ed-donner/agents",
-      "description": "Repo for the Complete Agentic AI Engineering Course",
-      "language": "Jupyter Notebook",
-      "languageColor": "#DA5B0B",
-      "stars": "6,881",
-      "forks": "5,975",
-      "addStars": "49",
+      "stars": "219",
+      "forks": "597",
+      "addStars": "23",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/96339824?s=40&v=4",
@@ -559,61 +448,93 @@
           "url": "https://github.com/ed-donner"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/12548302?s=40&v=4",
-          "name": "mihaly-hazag",
-          "url": "https://github.com/mihaly-hazag"
-        },
-        {
           "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
           "name": "claude",
           "url": "https://github.com/claude"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/7513418?s=40&v=4",
-          "name": "syntrydy",
-          "url": "https://github.com/syntrydy"
+          "avatar": "https://avatars.githubusercontent.com/u/30172374?s=40&v=4",
+          "name": "Darko-Martinovic",
+          "url": "https://github.com/Darko-Martinovic"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/26044227?s=40&v=4",
-          "name": "iamwales",
-          "url": "https://github.com/iamwales"
+          "avatar": "https://avatars.githubusercontent.com/u/335531678?s=40&v=4",
+          "name": "VerbodhDev",
+          "url": "https://github.com/VerbodhDev"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/5165142?s=40&v=4",
+          "name": "stevehome",
+          "url": "https://github.com/stevehome"
         }
       ]
     },
     {
-      "title": "PyPortfolio/PyPortfolioOpt",
-      "url": "https://github.com/PyPortfolio/PyPortfolioOpt",
-      "description": "Financial portfolio optimization in python, including classical efficient frontier, Black-Litterman, Hierarchical Risk Parity",
+      "title": "higgsfield-ai/higgsfield",
+      "url": "https://github.com/higgsfield-ai/higgsfield",
+      "description": "Fault-tolerant, highly scalable GPU orchestration, and a machine learning framework designed for training models with billions to trillions of parameters",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "6,304",
-      "forks": "1,225",
-      "addStars": "45",
+      "stars": "6,508",
+      "forks": "1,301",
+      "addStars": "28",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/11792905?s=40&v=4",
-          "name": "robertmartin8",
-          "url": "https://github.com/robertmartin8"
+          "avatar": "https://avatars.githubusercontent.com/u/14979358?s=40&v=4",
+          "name": "arpanetus",
+          "url": "https://github.com/arpanetus"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/44360364?s=40&v=4",
-          "name": "phschiele",
-          "url": "https://github.com/phschiele"
+          "avatar": "https://avatars.githubusercontent.com/u/24421551?s=40&v=4",
+          "name": "higgsfield",
+          "url": "https://github.com/higgsfield"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/75633566?s=40&v=4",
-          "name": "SeaPea1",
-          "url": "https://github.com/SeaPea1"
+          "avatar": "https://avatars.githubusercontent.com/u/3302371?s=40&v=4",
+          "name": "zxcjhg",
+          "url": "https://github.com/zxcjhg"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/7985502?s=40&v=4",
-          "name": "fkiraly",
-          "url": "https://github.com/fkiraly"
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        }
+      ]
+    },
+    {
+      "title": "DataExpert-io/data-engineer-handbook",
+      "url": "https://github.com/DataExpert-io/data-engineer-handbook",
+      "description": "This is a repo with links to everything you'd ever want to learn about data engineering",
+      "language": "Jupyter Notebook",
+      "languageColor": "#DA5B0B",
+      "stars": "45,716",
+      "forks": "9,534",
+      "addStars": "114",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/4583288?s=40&v=4",
+          "name": "EcZachly",
+          "url": "https://github.com/EcZachly"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/9514491?s=40&v=4",
-          "name": "88d52bdba0366127fffca9dfa93895",
-          "url": "https://github.com/88d52bdba0366127fffca9dfa93895"
+          "avatar": "https://avatars.githubusercontent.com/u/72290009?s=40&v=4",
+          "name": "ry-v1",
+          "url": "https://github.com/ry-v1"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/188408630?s=40&v=4",
+          "name": "isangwanrahul",
+          "url": "https://github.com/isangwanrahul"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/57084343?s=40&v=4",
+          "name": "evil-in",
+          "url": "https://github.com/evil-in"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/6037277?s=40&v=4",
+          "name": "damaradiprabowo",
+          "url": "https://github.com/damaradiprabowo"
         }
       ]
     },
@@ -650,39 +571,150 @@
       ]
     },
     {
-      "title": "DataTalksClub/data-engineering-zoomcamp",
-      "url": "https://github.com/DataTalksClub/data-engineering-zoomcamp",
-      "description": "Data Engineering Zoomcamp is a free 12-week course on building production-ready data pipelines. Join the course here 👇🏼",
+      "title": "mrdbourke/pytorch-deep-learning",
+      "url": "https://github.com/mrdbourke/pytorch-deep-learning",
+      "description": "Materials for the Learn PyTorch for Deep Learning: Zero to Mastery course.",
       "language": "Jupyter Notebook",
       "languageColor": "#DA5B0B",
-      "stars": "47,703",
-      "forks": "9,195",
-      "addStars": "122",
+      "stars": "19,635",
+      "forks": "5,280",
+      "addStars": "42",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/875246?s=40&v=4",
-          "name": "alexeygrigorev",
-          "url": "https://github.com/alexeygrigorev"
+          "avatar": "https://avatars.githubusercontent.com/u/16750345?s=40&v=4",
+          "name": "mrdbourke",
+          "url": "https://github.com/mrdbourke"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/4315804?s=40&v=4",
-          "name": "Victoriapm",
-          "url": "https://github.com/Victoriapm"
+          "avatar": "https://avatars.githubusercontent.com/u/92997306?s=40&v=4",
+          "name": "pritesh2000",
+          "url": "https://github.com/pritesh2000"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/9307691?s=40&v=4",
-          "name": "sejalv",
-          "url": "https://github.com/sejalv"
+          "avatar": "https://avatars.githubusercontent.com/u/36633619?s=40&v=4",
+          "name": "Alejandro-Casanova",
+          "url": "https://github.com/Alejandro-Casanova"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/3662357?s=40&v=4",
-          "name": "AnkushKhanna",
-          "url": "https://github.com/AnkushKhanna"
+          "avatar": "https://avatars.githubusercontent.com/u/44616784?s=40&v=4",
+          "name": "anakin87",
+          "url": "https://github.com/anakin87"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/34094921?s=40&v=4",
-          "name": "wrussell1999",
-          "url": "https://github.com/wrussell1999"
+          "avatar": "https://avatars.githubusercontent.com/u/59410571?s=40&v=4",
+          "name": "daspartho",
+          "url": "https://github.com/daspartho"
+        }
+      ]
+    },
+    {
+      "title": "ed-donner/agents",
+      "url": "https://github.com/ed-donner/agents",
+      "description": "Repo for the Complete Agentic AI Engineering Course",
+      "language": "Jupyter Notebook",
+      "languageColor": "#DA5B0B",
+      "stars": "6,884",
+      "forks": "5,978",
+      "addStars": "49",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/96339824?s=40&v=4",
+          "name": "ed-donner",
+          "url": "https://github.com/ed-donner"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/12548302?s=40&v=4",
+          "name": "mihaly-hazag",
+          "url": "https://github.com/mihaly-hazag"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/7513418?s=40&v=4",
+          "name": "syntrydy",
+          "url": "https://github.com/syntrydy"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/26044227?s=40&v=4",
+          "name": "iamwales",
+          "url": "https://github.com/iamwales"
+        }
+      ]
+    },
+    {
+      "title": "NirDiamant/GenAI_Agents",
+      "url": "https://github.com/NirDiamant/GenAI_Agents",
+      "description": "50+ tutorials and implementations for Generative AI Agent techniques, from basic conversational bots to complex multi-agent systems.",
+      "language": "Jupyter Notebook",
+      "languageColor": "#DA5B0B",
+      "stars": "25,463",
+      "forks": "4,242",
+      "addStars": "81",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/28316913?s=40&v=4",
+          "name": "NirDiamant",
+          "url": "https://github.com/NirDiamant"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/178707668?s=40&v=4",
+          "name": "Avtr99",
+          "url": "https://github.com/Avtr99"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/70663775?s=40&v=4",
+          "name": "MichaelDeng03",
+          "url": "https://github.com/MichaelDeng03"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/7294670?s=40&v=4",
+          "name": "kgang",
+          "url": "https://github.com/kgang"
+        }
+      ]
+    },
+    {
+      "title": "PyPortfolio/PyPortfolioOpt",
+      "url": "https://github.com/PyPortfolio/PyPortfolioOpt",
+      "description": "Financial portfolio optimization in python, including classical efficient frontier, Black-Litterman, Hierarchical Risk Parity",
+      "language": "Jupyter Notebook",
+      "languageColor": "#DA5B0B",
+      "stars": "6,306",
+      "forks": "1,223",
+      "addStars": "45",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/11792905?s=40&v=4",
+          "name": "robertmartin8",
+          "url": "https://github.com/robertmartin8"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/44360364?s=40&v=4",
+          "name": "phschiele",
+          "url": "https://github.com/phschiele"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/75633566?s=40&v=4",
+          "name": "SeaPea1",
+          "url": "https://github.com/SeaPea1"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/7985502?s=40&v=4",
+          "name": "fkiraly",
+          "url": "https://github.com/fkiraly"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/9514491?s=40&v=4",
+          "name": "88d52bdba0366127fffca9dfa93895",
+          "url": "https://github.com/88d52bdba0366127fffca9dfa93895"
         }
       ]
     }

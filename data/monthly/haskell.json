@@ -2,7 +2,7 @@
   "title": "GitHub Haskell Languages Monthly Trending",
   "description": "Monthly Trending of Haskell Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Fri, 01 Jan 2027 07:10:26 GMT",
+  "pubDate": "Fri, 01 Jan 2027 13:06:54 GMT",
   "items": [
     {
       "title": "simplex-chat/simplex-chat",
@@ -10,7 +10,7 @@
       "description": "SimpleX - the first messaging network operating without user identifiers of any kind - 100% private by design! iOS, Android and desktop apps 📱!",
       "language": "Haskell",
       "languageColor": "#5e5086",
-      "stars": "19,985",
+      "stars": "19,987",
       "forks": "1,293",
       "addStars": "250",
       "contributors": [
@@ -47,8 +47,8 @@
       "description": "Dockerfile linter, validate inline bash, written in Haskell",
       "language": "Haskell",
       "languageColor": "#5e5086",
-      "stars": "12,633",
-      "forks": "535",
+      "stars": "12,634",
+      "forks": "536",
       "addStars": "91",
       "contributors": [
         {
@@ -79,8 +79,8 @@
       "description": "ShellCheck, a static analysis tool for shell scripts",
       "language": "Haskell",
       "languageColor": "#5e5086",
-      "stars": "40,688",
-      "forks": "2,017",
+      "stars": "40,692",
+      "forks": "2,019",
       "addStars": "324",
       "contributors": [
         {
@@ -116,7 +116,7 @@
       "description": "Monoscope lets you ingest and explore your logs, traces and metrics. We store these in S3 compatible buckets. Query in natural language via LLMs.",
       "language": "Haskell",
       "languageColor": "#5e5086",
-      "stars": "2,329",
+      "stars": "2,332",
       "forks": "96",
       "addStars": "173",
       "contributors": [
@@ -207,43 +207,6 @@
       ]
     },
     {
-      "title": "jgm/pandoc",
-      "url": "https://github.com/jgm/pandoc",
-      "description": "Universal markup converter",
-      "language": "Haskell",
-      "languageColor": "#5e5086",
-      "stars": "47,467",
-      "forks": "4,104",
-      "addStars": "521",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/3044?s=40&v=4",
-          "name": "jgm",
-          "url": "https://github.com/jgm"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/507994?s=40&v=4",
-          "name": "tarleb",
-          "url": "https://github.com/tarleb"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/835121?s=40&v=4",
-          "name": "jkr",
-          "url": "https://github.com/jkr"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1216657?s=40&v=4",
-          "name": "mpickering",
-          "url": "https://github.com/mpickering"
-        }
-      ]
-    },
-    {
       "title": "mtolly/onyx",
       "url": "https://github.com/mtolly/onyx",
       "description": "Toolkit for converting and building songs for Rock Band, Guitar Hero, Clone Hero, and other similar rhythm games",
@@ -277,6 +240,43 @@
           "avatar": "https://avatars.githubusercontent.com/u/154037463?s=40&v=4",
           "name": "Rulas25",
           "url": "https://github.com/Rulas25"
+        }
+      ]
+    },
+    {
+      "title": "jgm/pandoc",
+      "url": "https://github.com/jgm/pandoc",
+      "description": "Universal markup converter",
+      "language": "Haskell",
+      "languageColor": "#5e5086",
+      "stars": "47,467",
+      "forks": "4,104",
+      "addStars": "521",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/3044?s=40&v=4",
+          "name": "jgm",
+          "url": "https://github.com/jgm"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/507994?s=40&v=4",
+          "name": "tarleb",
+          "url": "https://github.com/tarleb"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/835121?s=40&v=4",
+          "name": "jkr",
+          "url": "https://github.com/jkr"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1216657?s=40&v=4",
+          "name": "mpickering",
+          "url": "https://github.com/mpickering"
         }
       ]
     },
@@ -324,7 +324,7 @@
       "language": "Haskell",
       "languageColor": "#5e5086",
       "stars": "883",
-      "forks": "137",
+      "forks": "138",
       "addStars": "17",
       "contributors": [
         {
@@ -397,7 +397,7 @@
       "description": "Robust, fast, intuitive plain text accounting tool with CLI, TUI and web interfaces.",
       "language": "Haskell",
       "languageColor": "#5e5086",
-      "stars": "4,887",
+      "stars": "4,888",
       "forks": "436",
       "addStars": "58",
       "contributors": [

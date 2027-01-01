@@ -2,7 +2,7 @@
   "title": "GitHub C Languages Weekly Trending",
   "description": "Weekly Trending of C Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Fri, 01 Jan 2027 07:10:26 GMT",
+  "pubDate": "Fri, 01 Jan 2027 13:06:54 GMT",
   "items": [
     {
       "title": "Gamer92000/echo-dot-assist",
@@ -10,8 +10,8 @@
       "description": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "4,854",
-      "forks": "431",
+      "stars": "4,875",
+      "forks": "433",
       "addStars": "1,532",
       "contributors": [
         {
@@ -47,8 +47,8 @@
       "description": "Free, open-source iCloud activation lock bypass tool. Remove iCloud lock from iPhone 5s through iPhone 15 Pro (iOS 12-26.1). Fully offline -- no servers, no payments. Supports checkm8 (A5-A11) and session activation (A12+).",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "2,143",
-      "forks": "533",
+      "stars": "2,146",
+      "forks": "532",
       "addStars": "331",
       "contributors": [
         {
@@ -69,50 +69,13 @@
       ]
     },
     {
-      "title": "ESPARGOS/esp-sdr",
-      "url": "https://github.com/ESPARGOS/esp-sdr",
-      "description": "ESP-SDR uses the undocumented raw I/Q capture functionality of ESP32 family chips to turn them into (low-duty-cycle) Software Defined Radios",
-      "language": "C",
-      "languageColor": "#555555",
-      "stars": "2,292",
-      "forks": "353",
-      "addStars": "258",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1311964?s=40&v=4",
-          "name": "Jeija",
-          "url": "https://github.com/Jeija"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/12879385?s=40&v=4",
-          "name": "14sea",
-          "url": "https://github.com/14sea"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/16337823?s=40&v=4",
-          "name": "zodoczi",
-          "url": "https://github.com/zodoczi"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/5267490?s=40&v=4",
-          "name": "iamzoumao",
-          "url": "https://github.com/iamzoumao"
-        }
-      ]
-    },
-    {
       "title": "opa334/Dopamine",
       "url": "https://github.com/opa334/Dopamine",
       "description": "Dopamine is a semi-untethered jailbreak for iOS 15 to 26(.0.1)",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "7,855",
-      "forks": "6,667",
+      "stars": "7,860",
+      "forks": "6,669",
       "addStars": "159",
       "contributors": [
         {
@@ -143,182 +106,39 @@
       ]
     },
     {
-      "title": "apache/nuttx",
-      "url": "https://github.com/apache/nuttx",
-      "description": "Apache NuttX is a mature, real-time embedded operating system (RTOS)",
+      "title": "ESPARGOS/esp-sdr",
+      "url": "https://github.com/ESPARGOS/esp-sdr",
+      "description": "ESP-SDR uses the undocumented raw I/Q capture functionality of ESP32 family chips to turn them into (low-duty-cycle) Software Defined Radios",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "4,197",
-      "forks": "1,873",
-      "addStars": "15",
+      "stars": "2,296",
+      "forks": "356",
+      "addStars": "258",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/7749654?s=40&v=4",
-          "name": "gregory-nutt",
-          "url": "https://github.com/gregory-nutt"
+          "avatar": "https://avatars.githubusercontent.com/u/1311964?s=40&v=4",
+          "name": "Jeija",
+          "url": "https://github.com/Jeija"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/18066964?s=40&v=4",
-          "name": "xiaoxiang781216",
-          "url": "https://github.com/xiaoxiang781216"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/6563055?s=40&v=4",
-          "name": "raiden00pl",
-          "url": "https://github.com/raiden00pl"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/3879784?s=40&v=4",
-          "name": "casaroli",
-          "url": "https://github.com/casaroli"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/758493?s=40&v=4",
-          "name": "anchao",
-          "url": "https://github.com/anchao"
-        }
-      ]
-    },
-    {
-      "title": "darktable-org/darktable",
-      "url": "https://github.com/darktable-org/darktable",
-      "description": "darktable is an open source photography workflow application and raw developer",
-      "language": "C",
-      "languageColor": "#555555",
-      "stars": "13,905",
-      "forks": "1,581",
-      "addStars": "97",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/467069?s=40&v=4",
-          "name": "TurboGit",
-          "url": "https://github.com/TurboGit"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1574185?s=40&v=4",
-          "name": "hanatos",
-          "url": "https://github.com/hanatos"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1624064?s=40&v=4",
-          "name": "houz",
-          "url": "https://github.com/houz"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/88600?s=40&v=4",
-          "name": "LebedevRI",
-          "url": "https://github.com/LebedevRI"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/50982232?s=40&v=4",
-          "name": "jenshannoschwalm",
-          "url": "https://github.com/jenshannoschwalm"
-        }
-      ]
-    },
-    {
-      "title": "libuv/libuv",
-      "url": "https://github.com/libuv/libuv",
-      "description": "Cross-platform asynchronous I/O",
-      "language": "C",
-      "languageColor": "#555555",
-      "stars": "27,425",
-      "forks": "4,072",
-      "addStars": "31",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/275871?s=40&v=4",
-          "name": "bnoordhuis",
-          "url": "https://github.com/bnoordhuis"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/218257?s=40&v=4",
-          "name": "piscisaureus",
-          "url": "https://github.com/piscisaureus"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/317464?s=40&v=4",
-          "name": "saghul",
-          "url": "https://github.com/saghul"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/80?s=40&v=4",
-          "name": "ry",
-          "url": "https://github.com/ry"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/2512748?s=40&v=4",
-          "name": "cjihrig",
-          "url": "https://github.com/cjihrig"
-        }
-      ]
-    },
-    {
-      "title": "HandBrake/HandBrake",
-      "url": "https://github.com/HandBrake/HandBrake",
-      "description": "HandBrake's development repository",
-      "language": "C",
-      "languageColor": "#555555",
-      "stars": "25,705",
-      "forks": "1,822",
-      "addStars": "176",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/628593?s=40&v=4",
-          "name": "sr55",
-          "url": "https://github.com/sr55"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/709720?s=40&v=4",
-          "name": "jstebbins",
-          "url": "https://github.com/jstebbins"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/4305519?s=40&v=4",
-          "name": "galad87",
-          "url": "https://github.com/galad87"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/70239?s=40&v=4",
-          "name": "bradleysepos",
-          "url": "https://github.com/bradleysepos"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/374913?s=40&v=4",
-          "name": "jbrjake",
-          "url": "https://github.com/jbrjake"
-        }
-      ]
-    },
-    {
-      "title": "drakmor/nanoDNS",
-      "url": "https://github.com/drakmor/nanoDNS",
-      "description": "Playstation 4/5 DNS proxy server",
-      "language": "C",
-      "languageColor": "#555555",
-      "stars": "962",
-      "forks": "45",
-      "addStars": "191",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1344732?s=40&v=4",
-          "name": "drakmor",
-          "url": "https://github.com/drakmor"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/8991621?s=40&v=4",
-          "name": "antonioacg",
-          "url": "https://github.com/antonioacg"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/29142615?s=40&v=4",
-          "name": "cobanov",
-          "url": "https://github.com/cobanov"
+          "avatar": "https://avatars.githubusercontent.com/u/12879385?s=40&v=4",
+          "name": "14sea",
+          "url": "https://github.com/14sea"
         },
         {
           "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
           "name": "claude",
           "url": "https://github.com/claude"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/16337823?s=40&v=4",
+          "name": "zodoczi",
+          "url": "https://github.com/zodoczi"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/5267490?s=40&v=4",
+          "name": "iamzoumao",
+          "url": "https://github.com/iamzoumao"
         }
       ]
     },
@@ -356,6 +176,255 @@
           "avatar": "https://avatars.githubusercontent.com/u/203186797?s=40&v=4",
           "name": "Techsociology",
           "url": "https://github.com/Techsociology"
+        }
+      ]
+    },
+    {
+      "title": "effekseer/Effekseer",
+      "url": "https://github.com/effekseer/Effekseer",
+      "description": "",
+      "language": "C",
+      "languageColor": "#555555",
+      "stars": "3,069",
+      "forks": "532",
+      "addStars": "213",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/5775729?s=40&v=4",
+          "name": "durswd",
+          "url": "https://github.com/durswd"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1732153?s=40&v=4",
+          "name": "ueshita",
+          "url": "https://github.com/ueshita"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/59052150?s=40&v=4",
+          "name": "OmaeY",
+          "url": "https://github.com/OmaeY"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/8991185?s=40&v=4",
+          "name": "lriki",
+          "url": "https://github.com/lriki"
+        }
+      ]
+    },
+    {
+      "title": "HandBrake/HandBrake",
+      "url": "https://github.com/HandBrake/HandBrake",
+      "description": "HandBrake's development repository",
+      "language": "C",
+      "languageColor": "#555555",
+      "stars": "25,712",
+      "forks": "1,822",
+      "addStars": "176",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/628593?s=40&v=4",
+          "name": "sr55",
+          "url": "https://github.com/sr55"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/709720?s=40&v=4",
+          "name": "jstebbins",
+          "url": "https://github.com/jstebbins"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/4305519?s=40&v=4",
+          "name": "galad87",
+          "url": "https://github.com/galad87"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/70239?s=40&v=4",
+          "name": "bradleysepos",
+          "url": "https://github.com/bradleysepos"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/374913?s=40&v=4",
+          "name": "jbrjake",
+          "url": "https://github.com/jbrjake"
+        }
+      ]
+    },
+    {
+      "title": "meta/muse-gadget-sdk",
+      "url": "https://github.com/meta/muse-gadget-sdk",
+      "description": "Open source SDK to build Muse gadgets",
+      "language": "C",
+      "languageColor": "#555555",
+      "stars": "3,616",
+      "forks": "908",
+      "addStars": "162",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/37190?s=40&v=4",
+          "name": "anantn",
+          "url": "https://github.com/anantn"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/333577952?s=40&v=4",
+          "name": "jerpay-meta",
+          "url": "https://github.com/jerpay-meta"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/556530?s=40&v=4",
+          "name": "shaeberling",
+          "url": "https://github.com/shaeberling"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/188819057?s=40&v=4",
+          "name": "nozomugit",
+          "url": "https://github.com/nozomugit"
+        }
+      ]
+    },
+    {
+      "title": "libuv/libuv",
+      "url": "https://github.com/libuv/libuv",
+      "description": "Cross-platform asynchronous I/O",
+      "language": "C",
+      "languageColor": "#555555",
+      "stars": "27,427",
+      "forks": "4,072",
+      "addStars": "31",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/275871?s=40&v=4",
+          "name": "bnoordhuis",
+          "url": "https://github.com/bnoordhuis"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/218257?s=40&v=4",
+          "name": "piscisaureus",
+          "url": "https://github.com/piscisaureus"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/317464?s=40&v=4",
+          "name": "saghul",
+          "url": "https://github.com/saghul"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/80?s=40&v=4",
+          "name": "ry",
+          "url": "https://github.com/ry"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/2512748?s=40&v=4",
+          "name": "cjihrig",
+          "url": "https://github.com/cjihrig"
+        }
+      ]
+    },
+    {
+      "title": "luka-dev/mib2q-carplay-rgi",
+      "url": "https://github.com/luka-dev/mib2q-carplay-rgi",
+      "description": "Better CarPlay for MHI2Q! Wireless, Cluster Map, HUD Projection, Spatial Audio and more",
+      "language": "C",
+      "languageColor": "#555555",
+      "stars": "919",
+      "forks": "130",
+      "addStars": "144",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/43535027?s=40&v=4",
+          "name": "luka-dev",
+          "url": "https://github.com/luka-dev"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/37409593?s=40&v=4",
+          "name": "tigerblue77",
+          "url": "https://github.com/tigerblue77"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/48729601?s=40&v=4",
+          "name": "tfourj",
+          "url": "https://github.com/tfourj"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/153354288?s=40&v=4",
+          "name": "wwisheess",
+          "url": "https://github.com/wwisheess"
+        }
+      ]
+    },
+    {
+      "title": "darktable-org/darktable",
+      "url": "https://github.com/darktable-org/darktable",
+      "description": "darktable is an open source photography workflow application and raw developer",
+      "language": "C",
+      "languageColor": "#555555",
+      "stars": "13,911",
+      "forks": "1,581",
+      "addStars": "97",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/467069?s=40&v=4",
+          "name": "TurboGit",
+          "url": "https://github.com/TurboGit"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1574185?s=40&v=4",
+          "name": "hanatos",
+          "url": "https://github.com/hanatos"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1624064?s=40&v=4",
+          "name": "houz",
+          "url": "https://github.com/houz"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/88600?s=40&v=4",
+          "name": "LebedevRI",
+          "url": "https://github.com/LebedevRI"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/50982232?s=40&v=4",
+          "name": "jenshannoschwalm",
+          "url": "https://github.com/jenshannoschwalm"
+        }
+      ]
+    },
+    {
+      "title": "drakmor/nanoDNS",
+      "url": "https://github.com/drakmor/nanoDNS",
+      "description": "Playstation 4/5 DNS proxy server",
+      "language": "C",
+      "languageColor": "#555555",
+      "stars": "967",
+      "forks": "45",
+      "addStars": "191",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1344732?s=40&v=4",
+          "name": "drakmor",
+          "url": "https://github.com/drakmor"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/8991621?s=40&v=4",
+          "name": "antonioacg",
+          "url": "https://github.com/antonioacg"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/29142615?s=40&v=4",
+          "name": "cobanov",
+          "url": "https://github.com/cobanov"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
         }
       ]
     }

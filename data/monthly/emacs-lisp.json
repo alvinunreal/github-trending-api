@@ -2,7 +2,7 @@
   "title": "GitHub Emacs-lisp Languages Monthly Trending",
   "description": "Monthly Trending of Emacs-lisp Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Fri, 01 Jan 2027 07:10:26 GMT",
+  "pubDate": "Fri, 01 Jan 2027 13:06:54 GMT",
   "items": [
     {
       "title": "emacs-mirror/emacs",
@@ -11,7 +11,7 @@
       "language": "Emacs Lisp",
       "languageColor": "#c065db",
       "stars": "5,288",
-      "forks": "1,435",
+      "forks": "1,434",
       "addStars": "38",
       "contributors": [
         {
@@ -121,8 +121,8 @@
       "description": "Recipes and build machinery for the biggest Emacs package repo",
       "language": "Emacs Lisp",
       "languageColor": "#c065db",
-      "stars": "2,997",
-      "forks": "2,861",
+      "stars": "2,998",
+      "forks": "2,862",
       "addStars": "10",
       "contributors": [
         {
@@ -158,7 +158,7 @@
       "description": "Style guides for Google-originated open-source projects",
       "language": "Emacs Lisp",
       "languageColor": "#c065db",
-      "stars": "40,007",
+      "stars": "40,006",
       "forks": "12,895",
       "addStars": "164",
       "contributors": [
@@ -227,7 +227,7 @@
       "description": "The Clojure Interactive Development Environment that Rocks for Emacs",
       "language": "Emacs Lisp",
       "languageColor": "#c065db",
-      "stars": "3,684",
+      "stars": "3,683",
       "forks": "648",
       "addStars": "7",
       "contributors": [
@@ -255,43 +255,6 @@
           "avatar": "https://avatars.githubusercontent.com/u/1363467?s=40&v=4",
           "name": "vspinu",
           "url": "https://github.com/vspinu"
-        }
-      ]
-    },
-    {
-      "title": "google-coral/coralnpu",
-      "url": "https://github.com/google-coral/coralnpu",
-      "description": "A machine learning accelerator core designed for energy-efficient AI at the edge.",
-      "language": "Emacs Lisp",
-      "languageColor": "#c065db",
-      "stars": "2,790",
-      "forks": "404",
-      "addStars": "63",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/168087?s=40&v=4",
-          "name": "atvrager",
-          "url": "https://github.com/atvrager"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1381752?s=40&v=4",
-          "name": "davidgao",
-          "url": "https://github.com/davidgao"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/605639?s=40&v=4",
-          "name": "unrepentantgeek",
-          "url": "https://github.com/unrepentantgeek"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/107084677?s=40&v=4",
-          "name": "derekjchow-google",
-          "url": "https://github.com/derekjchow-google"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/5769457?s=40&v=4",
-          "name": "mhoangy",
-          "url": "https://github.com/mhoangy"
         }
       ]
     },
@@ -329,6 +292,80 @@
           "avatar": "https://avatars.githubusercontent.com/u/255802?s=40&v=4",
           "name": "liaowang11",
           "url": "https://github.com/liaowang11"
+        }
+      ]
+    },
+    {
+      "title": "doomemacs/modules",
+      "url": "https://github.com/doomemacs/modules",
+      "description": "Official module library for Doom Emacs",
+      "language": "Emacs Lisp",
+      "languageColor": "#c065db",
+      "stars": "72",
+      "forks": "62",
+      "addStars": "3",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/510883?s=40&v=4",
+          "name": "hlissner",
+          "url": "https://github.com/hlissner"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/217326?s=40&v=4",
+          "name": "kovan",
+          "url": "https://github.com/kovan"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1071625?s=40&v=4",
+          "name": "real-or-random",
+          "url": "https://github.com/real-or-random"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/4078489?s=40&v=4",
+          "name": "maikol-solis",
+          "url": "https://github.com/maikol-solis"
+        }
+      ]
+    },
+    {
+      "title": "google-coral/coralnpu",
+      "url": "https://github.com/google-coral/coralnpu",
+      "description": "A machine learning accelerator core designed for energy-efficient AI at the edge.",
+      "language": "Emacs Lisp",
+      "languageColor": "#c065db",
+      "stars": "2,790",
+      "forks": "404",
+      "addStars": "63",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/168087?s=40&v=4",
+          "name": "atvrager",
+          "url": "https://github.com/atvrager"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1381752?s=40&v=4",
+          "name": "davidgao",
+          "url": "https://github.com/davidgao"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/605639?s=40&v=4",
+          "name": "unrepentantgeek",
+          "url": "https://github.com/unrepentantgeek"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/107084677?s=40&v=4",
+          "name": "derekjchow-google",
+          "url": "https://github.com/derekjchow-google"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/5769457?s=40&v=4",
+          "name": "mhoangy",
+          "url": "https://github.com/mhoangy"
         }
       ]
     }

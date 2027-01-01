@@ -2,8 +2,40 @@
   "title": "GitHub Haskell Languages Weekly Trending",
   "description": "Weekly Trending of Haskell Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Fri, 01 Jan 2027 07:10:26 GMT",
+  "pubDate": "Fri, 01 Jan 2027 13:06:54 GMT",
   "items": [
+    {
+      "title": "hadolint/hadolint",
+      "url": "https://github.com/hadolint/hadolint",
+      "description": "Dockerfile linter, validate inline bash, written in Haskell",
+      "language": "Haskell",
+      "languageColor": "#5e5086",
+      "stars": "12,634",
+      "forks": "536",
+      "addStars": "33",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/37621?s=40&v=4",
+          "name": "lorenzo",
+          "url": "https://github.com/lorenzo"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/17141774?s=40&v=4",
+          "name": "m-ildefons",
+          "url": "https://github.com/m-ildefons"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1288339?s=40&v=4",
+          "name": "lukasmartinelli",
+          "url": "https://github.com/lukasmartinelli"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/18702153?s=40&v=4",
+          "name": "zemanlx",
+          "url": "https://github.com/zemanlx"
+        }
+      ]
+    },
     {
       "title": "jgm/pandoc",
       "url": "https://github.com/jgm/pandoc",
@@ -42,45 +74,13 @@
       ]
     },
     {
-      "title": "hadolint/hadolint",
-      "url": "https://github.com/hadolint/hadolint",
-      "description": "Dockerfile linter, validate inline bash, written in Haskell",
-      "language": "Haskell",
-      "languageColor": "#5e5086",
-      "stars": "12,633",
-      "forks": "535",
-      "addStars": "33",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/37621?s=40&v=4",
-          "name": "lorenzo",
-          "url": "https://github.com/lorenzo"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/17141774?s=40&v=4",
-          "name": "m-ildefons",
-          "url": "https://github.com/m-ildefons"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1288339?s=40&v=4",
-          "name": "lukasmartinelli",
-          "url": "https://github.com/lukasmartinelli"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/18702153?s=40&v=4",
-          "name": "zemanlx",
-          "url": "https://github.com/zemanlx"
-        }
-      ]
-    },
-    {
       "title": "koalaman/shellcheck",
       "url": "https://github.com/koalaman/shellcheck",
       "description": "ShellCheck, a static analysis tool for shell scripts",
       "language": "Haskell",
       "languageColor": "#5e5086",
-      "stars": "40,688",
-      "forks": "2,017",
+      "stars": "40,692",
+      "forks": "2,019",
       "addStars": "129",
       "contributors": [
         {
@@ -116,7 +116,7 @@
       "description": "Monoscope lets you ingest and explore your logs, traces and metrics. We store these in S3 compatible buckets. Query in natural language via LLMs.",
       "language": "Haskell",
       "languageColor": "#5e5086",
-      "stars": "2,329",
+      "stars": "2,332",
       "forks": "96",
       "addStars": "49",
       "contributors": [
@@ -134,75 +134,6 @@
           "avatar": "https://avatars.githubusercontent.com/u/99889673?s=40&v=4",
           "name": "jesseamos",
           "url": "https://github.com/jesseamos"
-        }
-      ]
-    },
-    {
-      "title": "unisonweb/unison",
-      "url": "https://github.com/unisonweb/unison",
-      "description": "A friendly programming language from the future",
-      "language": "Haskell",
-      "languageColor": "#5e5086",
-      "stars": "6,856",
-      "forks": "315",
-      "addStars": "11",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/11074?s=40&v=4",
-          "name": "pchiusano",
-          "url": "https://github.com/pchiusano"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/538571?s=40&v=4",
-          "name": "aryairani",
-          "url": "https://github.com/aryairani"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/6439644?s=40&v=4",
-          "name": "ChrisPenner",
-          "url": "https://github.com/ChrisPenner"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1074598?s=40&v=4",
-          "name": "mitchellwrosen",
-          "url": "https://github.com/mitchellwrosen"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/750648?s=40&v=4",
-          "name": "dolio",
-          "url": "https://github.com/dolio"
-        }
-      ]
-    },
-    {
-      "title": "haskell/cabal",
-      "url": "https://github.com/haskell/cabal",
-      "description": "Official upstream development repository for Cabal and cabal-install",
-      "language": "Haskell",
-      "languageColor": "#5e5086",
-      "stars": "1,759",
-      "forks": "781",
-      "addStars": "1",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/47439?s=40&v=4",
-          "name": "23Skidoo",
-          "url": "https://github.com/23Skidoo"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1339423?s=40&v=4",
-          "name": "dcoutts",
-          "url": "https://github.com/dcoutts"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/51087?s=40&v=4",
-          "name": "phadej",
-          "url": "https://github.com/phadej"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/13564?s=40&v=4",
-          "name": "ezyang",
-          "url": "https://github.com/ezyang"
         }
       ]
     },
@@ -244,39 +175,34 @@
       ]
     },
     {
-      "title": "simplex-chat/simplex-chat",
-      "url": "https://github.com/simplex-chat/simplex-chat",
-      "description": "SimpleX - the first messaging network operating without user identifiers of any kind - 100% private by design! iOS, Android and desktop apps 📱!",
+      "title": "IntersectMBO/ouroboros-network",
+      "url": "https://github.com/IntersectMBO/ouroboros-network",
+      "description": "Specifications of network protocols and implementations of components running these protocols which support a family of Ouroboros Consesus protocols; the diffusion layer of the Cardano Node.",
       "language": "Haskell",
       "languageColor": "#5e5086",
-      "stars": "19,985",
-      "forks": "1,293",
-      "addStars": "50",
+      "stars": "295",
+      "forks": "108",
+      "addStars": "1",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/2769109?s=40&v=4",
-          "name": "epoberezkin",
-          "url": "https://github.com/epoberezkin"
+          "avatar": "https://avatars.githubusercontent.com/u/698209?s=40&v=4",
+          "name": "coot",
+          "url": "https://github.com/coot"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/8711996?s=40&v=4",
-          "name": "spaced4ndy",
-          "url": "https://github.com/spaced4ndy"
+          "avatar": "https://avatars.githubusercontent.com/u/373460?s=40&v=4",
+          "name": "mrBliss",
+          "url": "https://github.com/mrBliss"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/7953703?s=40&v=4",
-          "name": "avently",
-          "url": "https://github.com/avently"
+          "avatar": "https://avatars.githubusercontent.com/u/935288?s=40&v=4",
+          "name": "edsko",
+          "url": "https://github.com/edsko"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/259188159?s=40&v=4",
-          "name": "evgeny-simplex",
-          "url": "https://github.com/evgeny-simplex"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/37271604?s=40&v=4",
-          "name": "shumvgolove",
-          "url": "https://github.com/shumvgolove"
+          "avatar": "https://avatars.githubusercontent.com/u/1339423?s=40&v=4",
+          "name": "dcoutts",
+          "url": "https://github.com/dcoutts"
         }
       ]
     },
@@ -313,12 +239,118 @@
       ]
     },
     {
+      "title": "simplex-chat/simplex-chat",
+      "url": "https://github.com/simplex-chat/simplex-chat",
+      "description": "SimpleX - the first messaging network operating without user identifiers of any kind - 100% private by design! iOS, Android and desktop apps 📱!",
+      "language": "Haskell",
+      "languageColor": "#5e5086",
+      "stars": "19,987",
+      "forks": "1,293",
+      "addStars": "50",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/2769109?s=40&v=4",
+          "name": "epoberezkin",
+          "url": "https://github.com/epoberezkin"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/8711996?s=40&v=4",
+          "name": "spaced4ndy",
+          "url": "https://github.com/spaced4ndy"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/7953703?s=40&v=4",
+          "name": "avently",
+          "url": "https://github.com/avently"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/259188159?s=40&v=4",
+          "name": "evgeny-simplex",
+          "url": "https://github.com/evgeny-simplex"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/37271604?s=40&v=4",
+          "name": "shumvgolove",
+          "url": "https://github.com/shumvgolove"
+        }
+      ]
+    },
+    {
+      "title": "haskell/cabal",
+      "url": "https://github.com/haskell/cabal",
+      "description": "Official upstream development repository for Cabal and cabal-install",
+      "language": "Haskell",
+      "languageColor": "#5e5086",
+      "stars": "1,759",
+      "forks": "781",
+      "addStars": "1",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/47439?s=40&v=4",
+          "name": "23Skidoo",
+          "url": "https://github.com/23Skidoo"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1339423?s=40&v=4",
+          "name": "dcoutts",
+          "url": "https://github.com/dcoutts"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/51087?s=40&v=4",
+          "name": "phadej",
+          "url": "https://github.com/phadej"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/13564?s=40&v=4",
+          "name": "ezyang",
+          "url": "https://github.com/ezyang"
+        }
+      ]
+    },
+    {
+      "title": "unisonweb/unison",
+      "url": "https://github.com/unisonweb/unison",
+      "description": "A friendly programming language from the future",
+      "language": "Haskell",
+      "languageColor": "#5e5086",
+      "stars": "6,856",
+      "forks": "315",
+      "addStars": "11",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/11074?s=40&v=4",
+          "name": "pchiusano",
+          "url": "https://github.com/pchiusano"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/538571?s=40&v=4",
+          "name": "aryairani",
+          "url": "https://github.com/aryairani"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/6439644?s=40&v=4",
+          "name": "ChrisPenner",
+          "url": "https://github.com/ChrisPenner"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1074598?s=40&v=4",
+          "name": "mitchellwrosen",
+          "url": "https://github.com/mitchellwrosen"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/750648?s=40&v=4",
+          "name": "dolio",
+          "url": "https://github.com/dolio"
+        }
+      ]
+    },
+    {
       "title": "hledgerorg/hledger",
       "url": "https://github.com/hledgerorg/hledger",
       "description": "Robust, fast, intuitive plain text accounting tool with CLI, TUI and web interfaces.",
       "language": "Haskell",
       "languageColor": "#5e5086",
-      "stars": "4,887",
+      "stars": "4,888",
       "forks": "436",
       "addStars": "12",
       "contributors": [
@@ -346,80 +378,6 @@
           "avatar": "https://avatars.githubusercontent.com/u/898989?s=40&v=4",
           "name": "thielema",
           "url": "https://github.com/thielema"
-        }
-      ]
-    },
-    {
-      "title": "PostgREST/postgrest",
-      "url": "https://github.com/PostgREST/postgrest",
-      "description": "REST API for any Postgres database",
-      "language": "Haskell",
-      "languageColor": "#5e5086",
-      "stars": "27,813",
-      "forks": "1,249",
-      "addStars": "16",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1829294?s=40&v=4",
-          "name": "steve-chavez",
-          "url": "https://github.com/steve-chavez"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/911911?s=40&v=4",
-          "name": "begriffs",
-          "url": "https://github.com/begriffs"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/9132420?s=40&v=4",
-          "name": "wolfgangwalther",
-          "url": "https://github.com/wolfgangwalther"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1560937?s=40&v=4",
-          "name": "nikita-volkov",
-          "url": "https://github.com/nikita-volkov"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/87592739?s=40&v=4",
-          "name": "taimoorzaeem",
-          "url": "https://github.com/taimoorzaeem"
-        }
-      ]
-    },
-    {
-      "title": "commercialhaskell/stack",
-      "url": "https://github.com/commercialhaskell/stack",
-      "description": "The Haskell Tool Stack",
-      "language": "Haskell",
-      "languageColor": "#5e5086",
-      "stars": "4,089",
-      "forks": "857",
-      "addStars": "1",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/14206448?s=40&v=4",
-          "name": "mpilgrem",
-          "url": "https://github.com/mpilgrem"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/49415?s=40&v=4",
-          "name": "snoyberg",
-          "url": "https://github.com/snoyberg"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/2164261?s=40&v=4",
-          "name": "borsboom",
-          "url": "https://github.com/borsboom"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/22570?s=40&v=4",
-          "name": "mgsloan",
-          "url": "https://github.com/mgsloan"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/11019?s=40&v=4",
-          "name": "chrisdone",
-          "url": "https://github.com/chrisdone"
         }
       ]
     },
@@ -461,13 +419,87 @@
       ]
     },
     {
+      "title": "commercialhaskell/stack",
+      "url": "https://github.com/commercialhaskell/stack",
+      "description": "The Haskell Tool Stack",
+      "language": "Haskell",
+      "languageColor": "#5e5086",
+      "stars": "4,089",
+      "forks": "857",
+      "addStars": "1",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/14206448?s=40&v=4",
+          "name": "mpilgrem",
+          "url": "https://github.com/mpilgrem"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/49415?s=40&v=4",
+          "name": "snoyberg",
+          "url": "https://github.com/snoyberg"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/2164261?s=40&v=4",
+          "name": "borsboom",
+          "url": "https://github.com/borsboom"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/22570?s=40&v=4",
+          "name": "mgsloan",
+          "url": "https://github.com/mgsloan"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/11019?s=40&v=4",
+          "name": "chrisdone",
+          "url": "https://github.com/chrisdone"
+        }
+      ]
+    },
+    {
+      "title": "diku-dk/futhark",
+      "url": "https://github.com/diku-dk/futhark",
+      "description": "💥💻💥 A data-parallel functional programming language",
+      "language": "Haskell",
+      "languageColor": "#5e5086",
+      "stars": "2,846",
+      "forks": "222",
+      "addStars": "9",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/55833?s=40&v=4",
+          "name": "athas",
+          "url": "https://github.com/athas"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1225483?s=40&v=4",
+          "name": "coancea",
+          "url": "https://github.com/coancea"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1893523?s=40&v=4",
+          "name": "nqpz",
+          "url": "https://github.com/nqpz"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/230613?s=40&v=4",
+          "name": "Munksgaard",
+          "url": "https://github.com/Munksgaard"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1054041?s=40&v=4",
+          "name": "RasmusWL",
+          "url": "https://github.com/RasmusWL"
+        }
+      ]
+    },
+    {
       "title": "simplex-chat/simplexmq",
       "url": "https://github.com/simplex-chat/simplexmq",
       "description": "⚙️ SimpleXMQ - A reference implementation of the SimpleX Messaging Protocol for simplex queues over public networks.",
       "language": "Haskell",
       "languageColor": "#5e5086",
       "stars": "883",
-      "forks": "137",
+      "forks": "138",
       "addStars": "4",
       "contributors": [
         {
@@ -494,6 +526,43 @@
           "avatar": "https://avatars.githubusercontent.com/u/486682?s=40&v=4",
           "name": "dpwiz",
           "url": "https://github.com/dpwiz"
+        }
+      ]
+    },
+    {
+      "title": "PostgREST/postgrest",
+      "url": "https://github.com/PostgREST/postgrest",
+      "description": "REST API for any Postgres database",
+      "language": "Haskell",
+      "languageColor": "#5e5086",
+      "stars": "27,813",
+      "forks": "1,249",
+      "addStars": "16",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1829294?s=40&v=4",
+          "name": "steve-chavez",
+          "url": "https://github.com/steve-chavez"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/911911?s=40&v=4",
+          "name": "begriffs",
+          "url": "https://github.com/begriffs"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/9132420?s=40&v=4",
+          "name": "wolfgangwalther",
+          "url": "https://github.com/wolfgangwalther"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1560937?s=40&v=4",
+          "name": "nikita-volkov",
+          "url": "https://github.com/nikita-volkov"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/87592739?s=40&v=4",
+          "name": "taimoorzaeem",
+          "url": "https://github.com/taimoorzaeem"
         }
       ]
     },
@@ -535,7 +604,7 @@
       "description": "Agda is a dependently typed programming language / interactive theorem prover.",
       "language": "Haskell",
       "languageColor": "#5e5086",
-      "stars": "3,022",
+      "stars": "3,023",
       "forks": "443",
       "addStars": "12",
       "contributors": [

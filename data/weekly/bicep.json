@@ -2,7 +2,7 @@
   "title": "GitHub Bicep Languages Weekly Trending",
   "description": "Weekly Trending of Bicep Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Fri, 01 Jan 2027 07:10:26 GMT",
+  "pubDate": "Fri, 01 Jan 2027 13:06:54 GMT",
   "items": [
     {
       "title": "Azure/bicep",
@@ -74,6 +74,38 @@
       ]
     },
     {
+      "title": "Azure/bicep-registry-modules",
+      "url": "https://github.com/Azure/bicep-registry-modules",
+      "description": "Azure Verified Modules (AVM) Bicep Monorepo",
+      "language": "Bicep",
+      "languageColor": "#519aba",
+      "stars": "750",
+      "forks": "580",
+      "addStars": "0",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/5365358?s=40&v=4",
+          "name": "AlexanderSehr",
+          "url": "https://github.com/AlexanderSehr"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/56914614?s=40&v=4",
+          "name": "eriqua",
+          "url": "https://github.com/eriqua"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/20225789?s=40&v=4",
+          "name": "krbar",
+          "url": "https://github.com/krbar"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/48600046?s=40&v=4",
+          "name": "ChrisSidebotham",
+          "url": "https://github.com/ChrisSidebotham"
+        }
+      ]
+    },
+    {
       "title": "MicrosoftDocs/learn",
       "url": "https://github.com/MicrosoftDocs/learn",
       "description": "Microsoft Learn: Cloud & AI Training Content. This repository is public for Instructor Led Training purposes; we do not accept pull requests in this repository.",
@@ -107,38 +139,6 @@
           "avatar": "https://avatars.githubusercontent.com/u/52923156?s=40&v=4",
           "name": "PMEds28",
           "url": "https://github.com/PMEds28"
-        }
-      ]
-    },
-    {
-      "title": "Azure/bicep-registry-modules",
-      "url": "https://github.com/Azure/bicep-registry-modules",
-      "description": "Azure Verified Modules (AVM) Bicep Monorepo",
-      "language": "Bicep",
-      "languageColor": "#519aba",
-      "stars": "750",
-      "forks": "580",
-      "addStars": "0",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/5365358?s=40&v=4",
-          "name": "AlexanderSehr",
-          "url": "https://github.com/AlexanderSehr"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/56914614?s=40&v=4",
-          "name": "eriqua",
-          "url": "https://github.com/eriqua"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/20225789?s=40&v=4",
-          "name": "krbar",
-          "url": "https://github.com/krbar"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/48600046?s=40&v=4",
-          "name": "ChrisSidebotham",
-          "url": "https://github.com/ChrisSidebotham"
         }
       ]
     }

@@ -3,7 +3,7 @@
     <title>GitHub Emacs-lisp Languages Monthly Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Monthly Trending of Emacs-lisp Languages in GitHub</description>
-    <pubDate>Fri, 01 Jan 2027 07:10:26 GMT</pubDate>
+    <pubDate>Fri, 01 Jan 2027 13:06:54 GMT</pubDate>
     <item>
       <title>emacs-mirror/emacs</title>
       <link>https://github.com/emacs-mirror/emacs</link>
@@ -12,7 +12,7 @@
       <language>Emacs Lisp</language>
       <languageColor>#c065db</languageColor>
       <stars>5,288</stars>
-      <forks>1,435</forks>
+      <forks>1,434</forks>
       <addStars>38</addStars>
       <contributors>
         <contributor>
@@ -125,8 +125,8 @@
       <guid>https://github.com/melpa/melpa</guid>
       <language>Emacs Lisp</language>
       <languageColor>#c065db</languageColor>
-      <stars>2,997</stars>
-      <forks>2,861</forks>
+      <stars>2,998</stars>
+      <forks>2,862</forks>
       <addStars>10</addStars>
       <contributors>
         <contributor>
@@ -163,7 +163,7 @@
       <guid>https://github.com/google/styleguide</guid>
       <language>Emacs Lisp</language>
       <languageColor>#c065db</languageColor>
-      <stars>40,007</stars>
+      <stars>40,006</stars>
       <forks>12,895</forks>
       <addStars>164</addStars>
       <contributors>
@@ -234,7 +234,7 @@
       <guid>https://github.com/clojure-emacs/cider</guid>
       <language>Emacs Lisp</language>
       <languageColor>#c065db</languageColor>
-      <stars>3,684</stars>
+      <stars>3,683</stars>
       <forks>648</forks>
       <addStars>7</addStars>
       <contributors>
@@ -262,44 +262,6 @@
           <avatar>https://avatars.githubusercontent.com/u/1363467?s=40&amp;v=4</avatar>
           <name>vspinu</name>
           <url>https://github.com/vspinu</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
-      <title>google-coral/coralnpu</title>
-      <link>https://github.com/google-coral/coralnpu</link>
-      <description>A machine learning accelerator core designed for energy-efficient AI at the edge.</description>
-      <guid>https://github.com/google-coral/coralnpu</guid>
-      <language>Emacs Lisp</language>
-      <languageColor>#c065db</languageColor>
-      <stars>2,790</stars>
-      <forks>404</forks>
-      <addStars>63</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/168087?s=40&amp;v=4</avatar>
-          <name>atvrager</name>
-          <url>https://github.com/atvrager</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/1381752?s=40&amp;v=4</avatar>
-          <name>davidgao</name>
-          <url>https://github.com/davidgao</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/605639?s=40&amp;v=4</avatar>
-          <name>unrepentantgeek</name>
-          <url>https://github.com/unrepentantgeek</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/107084677?s=40&amp;v=4</avatar>
-          <name>derekjchow-google</name>
-          <url>https://github.com/derekjchow-google</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/5769457?s=40&amp;v=4</avatar>
-          <name>mhoangy</name>
-          <url>https://github.com/mhoangy</url>
         </contributor>
       </contributors>
     </item>
@@ -338,6 +300,82 @@
           <avatar>https://avatars.githubusercontent.com/u/255802?s=40&amp;v=4</avatar>
           <name>liaowang11</name>
           <url>https://github.com/liaowang11</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>doomemacs/modules</title>
+      <link>https://github.com/doomemacs/modules</link>
+      <description>Official module library for Doom Emacs</description>
+      <guid>https://github.com/doomemacs/modules</guid>
+      <language>Emacs Lisp</language>
+      <languageColor>#c065db</languageColor>
+      <stars>72</stars>
+      <forks>62</forks>
+      <addStars>3</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/510883?s=40&amp;v=4</avatar>
+          <name>hlissner</name>
+          <url>https://github.com/hlissner</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/217326?s=40&amp;v=4</avatar>
+          <name>kovan</name>
+          <url>https://github.com/kovan</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/1071625?s=40&amp;v=4</avatar>
+          <name>real-or-random</name>
+          <url>https://github.com/real-or-random</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
+          <name>claude</name>
+          <url>https://github.com/claude</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/4078489?s=40&amp;v=4</avatar>
+          <name>maikol-solis</name>
+          <url>https://github.com/maikol-solis</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>google-coral/coralnpu</title>
+      <link>https://github.com/google-coral/coralnpu</link>
+      <description>A machine learning accelerator core designed for energy-efficient AI at the edge.</description>
+      <guid>https://github.com/google-coral/coralnpu</guid>
+      <language>Emacs Lisp</language>
+      <languageColor>#c065db</languageColor>
+      <stars>2,790</stars>
+      <forks>404</forks>
+      <addStars>63</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/168087?s=40&amp;v=4</avatar>
+          <name>atvrager</name>
+          <url>https://github.com/atvrager</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/1381752?s=40&amp;v=4</avatar>
+          <name>davidgao</name>
+          <url>https://github.com/davidgao</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/605639?s=40&amp;v=4</avatar>
+          <name>unrepentantgeek</name>
+          <url>https://github.com/unrepentantgeek</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/107084677?s=40&amp;v=4</avatar>
+          <name>derekjchow-google</name>
+          <url>https://github.com/derekjchow-google</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/5769457?s=40&amp;v=4</avatar>
+          <name>mhoangy</name>
+          <url>https://github.com/mhoangy</url>
         </contributor>
       </contributors>
     </item>

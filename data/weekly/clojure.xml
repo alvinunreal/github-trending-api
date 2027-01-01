@@ -3,7 +3,45 @@
     <title>GitHub Clojure Languages Weekly Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Weekly Trending of Clojure Languages in GitHub</description>
-    <pubDate>Fri, 01 Jan 2027 07:10:26 GMT</pubDate>
+    <pubDate>Fri, 01 Jan 2027 13:06:54 GMT</pubDate>
+    <item>
+      <title>penpot/penpot</title>
+      <link>https://github.com/penpot/penpot</link>
+      <description>Penpot: The open-source design platform for Product teams that need scalable collaboration.</description>
+      <guid>https://github.com/penpot/penpot</guid>
+      <language>Clojure</language>
+      <languageColor>#db5855</languageColor>
+      <stars>64,018</stars>
+      <forks>4,639</forks>
+      <addStars>305</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/843689?s=40&amp;v=4</avatar>
+          <name>niwinz</name>
+          <url>https://github.com/niwinz</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/3418223?s=40&amp;v=4</avatar>
+          <name>Alotor</name>
+          <url>https://github.com/Alotor</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/1579633?s=40&amp;v=4</avatar>
+          <name>superalex</name>
+          <url>https://github.com/superalex</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/48989967?s=40&amp;v=4</avatar>
+          <name>EvaMarco</name>
+          <url>https://github.com/EvaMarco</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/1483050?s=40&amp;v=4</avatar>
+          <name>hirunatan</name>
+          <url>https://github.com/hirunatan</url>
+        </contributor>
+      </contributors>
+    </item>
     <item>
       <title>logseq/logseq</title>
       <link>https://github.com/logseq/logseq</link>
@@ -43,44 +81,6 @@
       </contributors>
     </item>
     <item>
-      <title>penpot/penpot</title>
-      <link>https://github.com/penpot/penpot</link>
-      <description>Penpot: The open-source design platform for Product teams that need scalable collaboration.</description>
-      <guid>https://github.com/penpot/penpot</guid>
-      <language>Clojure</language>
-      <languageColor>#db5855</languageColor>
-      <stars>64,009</stars>
-      <forks>4,637</forks>
-      <addStars>305</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/843689?s=40&amp;v=4</avatar>
-          <name>niwinz</name>
-          <url>https://github.com/niwinz</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/3418223?s=40&amp;v=4</avatar>
-          <name>Alotor</name>
-          <url>https://github.com/Alotor</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/1579633?s=40&amp;v=4</avatar>
-          <name>superalex</name>
-          <url>https://github.com/superalex</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/48989967?s=40&amp;v=4</avatar>
-          <name>EvaMarco</name>
-          <url>https://github.com/EvaMarco</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/1483050?s=40&amp;v=4</avatar>
-          <name>hirunatan</name>
-          <url>https://github.com/hirunatan</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
       <title>status-im/status-legacy</title>
       <link>https://github.com/status-im/status-legacy</link>
       <description>a free (libre) open source, mobile OS for Ethereum</description>
@@ -115,6 +115,44 @@
           <avatar>https://avatars.githubusercontent.com/u/4557972?s=40&amp;v=4</avatar>
           <name>churik</name>
           <url>https://github.com/churik</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>clj-kondo/clj-kondo</title>
+      <link>https://github.com/clj-kondo/clj-kondo</link>
+      <description>Static analyzer and linter for Clojure code that sparks joy</description>
+      <guid>https://github.com/clj-kondo/clj-kondo</guid>
+      <language>Clojure</language>
+      <languageColor>#db5855</languageColor>
+      <stars>1,879</stars>
+      <forks>314</forks>
+      <addStars>2</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/284934?s=40&amp;v=4</avatar>
+          <name>borkdude</name>
+          <url>https://github.com/borkdude</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/7820865?s=40&amp;v=4</avatar>
+          <name>ericdallo</name>
+          <url>https://github.com/ericdallo</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/23078744?s=40&amp;v=4</avatar>
+          <name>jramosg</name>
+          <url>https://github.com/jramosg</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/967328?s=40&amp;v=4</avatar>
+          <name>lread</name>
+          <url>https://github.com/lread</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/33435574?s=40&amp;v=4</avatar>
+          <name>tomdl89</name>
+          <url>https://github.com/tomdl89</url>
         </contributor>
       </contributors>
     </item>
@@ -201,8 +239,8 @@
       <guid>https://github.com/metabase/metabase</guid>
       <language>Clojure</language>
       <languageColor>#db5855</languageColor>
-      <stars>51,199</stars>
-      <forks>7,181</forks>
+      <stars>51,203</stars>
+      <forks>7,180</forks>
       <addStars>117</addStars>
       <contributors>
         <contributor>
